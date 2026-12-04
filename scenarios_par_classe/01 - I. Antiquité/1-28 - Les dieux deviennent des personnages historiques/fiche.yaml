@@ -9,6 +9,9 @@ resume: >-
   justice, de secours et d’exposition dont les revenus passent à de nouveaux maîtres.
 date_divergence: "0380-02-27"
 precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Rescrit fictif de Théodose sur la reconversion des sanctuaires
 lieux_divergence:
   - nom: Palais impérial de Thessalonique (complexe de Galère)
     latitude: 40.6304
@@ -34,6 +37,7 @@ premisse_complete: >-
 publication:
   format: scenario
   statut: publie
+  date_revision: "2026-12-04"
   niveau_editorial: atelier
 classement:
   classe: I

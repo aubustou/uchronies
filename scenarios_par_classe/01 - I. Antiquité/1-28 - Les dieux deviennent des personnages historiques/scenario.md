@@ -25,7 +25,7 @@ dettes et les clés.
 
 # I. Le point de divergence — Le rescrit des fondateurs
 
-## La situation historique établie
+### La situation historique établie
 
 Le 27 février 380, à Thessalonique, la chancellerie de Théodose publie la constitution connue par ses premiers mots, *Cunctos populos*, sous les noms de Gratien, Valentinien II et Théodose. Le texte conservé s'adresse à la population de Constantinople. Il désigne la foi professée par les évêques Damase de Rome et Pierre d'Alexandrie comme norme de l'orthodoxie, et vise les dissidences chrétiennes. Il ne prescrit ni la fermeture générale des temples, ni leur conversion en bâtiments publics. [Code théodosien, XVI, 1, 2](https://droitromain.univ-grenoble-alpes.fr/Constitutiones/CTh16.html)
 
@@ -45,15 +45,13 @@ retrouver derrière chaque nom divin un individu. Il donne en revanche à un
 rédacteur chrétien un vocabulaire pour traiter de l'âge et des services d'un
 fondateur sans lui reconnaître de puissance céleste. [Lactance, *Institutions divines*, I, 11](https://www.newadvent.org/fathers/07011.htm)
 
-Rosmerta est attestée dans la région autunoise par des objets de culte,
-dont une statuette provenant d'Anost. L'enceinte d'Autun, ses baux et ses
-desservants appartiennent à cette branche, comme les ensembles suivis à Lyon
-et à Arles. Les grands changements de souveraineté fournissent la trame
-chronologique du récit jusqu'au partage entre les fils de Clotaire en 561.
-[Notice de la statuette](https://pop.culture.gouv.fr/notice/joconde/01610004876)
-[Grégoire de Tours, *Histoire des Francs*, livre IV](https://sourcebooks.web.fordham.edu/basis/gregory-hist.asp)
+Une figurine trouvée à Cortambert et conservée au musée Rolin a été
+attribuée à Rosmerta. Cette identification est discutée. L’objet donne un
+repère pour les images divines de la région. L’enceinte d’Autun, ses baux
+et ses desservants appartiennent à cette branche, comme les ensembles
+suivis à Lyon et à Arles.
 
-## La divergence
+### La divergence
 
 Le 27 février 380, au siège de la cour impériale à Thessalonique, une
 seconde décision accompagne l'expédition de *Cunctos populos*. À la demande
@@ -80,15 +78,26 @@ agents du fisc sont sensibles. Un temple vidé de ses occupants cesse souvent
 de payer son toit et ses dettes au cours du même hiver. Un bâtiment maintenu
 en service permet de lever le loyer suivant.
 
-La distinction qui passe d'un formulaire à l'autre tient dans deux cases.
-Dans celle des honneurs anciens, on inscrit ce qui se faisait devant
-l'image. Dans celle du service, on inscrit ce que le mort rend à la cité de
-son vivant. Pour se faire reconnaître comme gardienne du lieu, une
-communauté doit remplir la seconde.
+Les scribes réservent une rubrique aux honneurs anciens et une autre au
+service rendu du vivant du fondateur. La première aide à distinguer ce que
+le gouverneur interdit de reprendre dans l’enceinte. La seconde permet de
+garder une image visible. Pour obtenir l’affectation des terres et du
+bâtiment, la cité doit encore déposer un état des charges qu’elle entend
+maintenir. Il est donc possible de sauver une salle en perdant sa statue,
+ou de garder un portrait sous un portique sans recueillir le moindre
+fermage.
 
 # II. 380-386 — Qui reçoit le blé après la déesse
 
-## Les gens de la porte
+### Les gens de la porte
+
+Dans l’histoire réelle, une décision de novembre 382 permet de laisser
+ouvert au public un temple du ressort du duc d’Osrhoène pour la valeur
+artistique de ses statues, en maintenant l’interdiction des sacrifices.
+Elle ne demande aucune biographie humaine des dieux. En Gaule, dans cette
+branche, la copie autorisée par Gratien fournit une procédure différente.
+Les magistrats doivent instruire ensemble l’affectation du bâtiment, le
+maintien des charges et le sort de chaque image.
 
 À l'automne 382, une copie occidentale du formulaire arrive à Autun avec le
 dossier de trois immeubles. Le receveur Faustinus propose de commencer par
@@ -129,7 +138,7 @@ le récit à son enfant peut y mettre une famine, une guerre ou le froid.
 Quand l'enfant demande où est le corps, elle peut toujours montrer la clef
 accrochée au mur.
 
-## La première audience
+### La première audience
 
 L'administration impériale affecte la galerie aux audiences qu'un délégué du
 gouverneur tient dans la ville. La pièce intérieure sert de dépôt pour le
@@ -147,7 +156,7 @@ demande. L'un d'eux sait à peine ce que ce nom lui permet de faire.
 
 # III. 387-395 — Des hommes derrière les statues
 
-## Une histoire pour chaque ville
+### Une histoire pour chaque ville
 
 À Lyon, des bateliers de la Saône paient pour que le portrait de Mercure,
 repris d'un sanctuaire dont le revenu s'épuise, soit installé sous un
@@ -174,7 +183,7 @@ portant un nom neuf, les fonctionnaires rangent tout sous le même intitulé
 fiscal. Le nombre d'affectations est ainsi supérieur à celui des édifices
 qui restent ouverts.
 
-## Les mains et les paroles
+### Les mains et les paroles
 
 Quand les interdictions de sacrifier s'étendent au début des années 390, les
 gouverneurs disposent déjà d'un moyen de fermer l'autel tout en maintenant
@@ -208,7 +217,7 @@ l'écheveau.
 
 # IV. 396-410 — Les comptes franchissent moins bien les routes
 
-## Le prix d'une protection
+### Le prix d'une protection
 
 Après la mort de Théodose, la pratique s'installe séparément sous les deux
 cours. Des cités d'Orient donnent le nom d'un premier roi à une image
@@ -228,7 +237,7 @@ pendant trente ans et que le receveur reprend à son décès faute d'un bail
 transmissible. Sa fille Valeria connaît la provenance du bois parce que
 l'homme chargé de l'abattage lui demande son outil.
 
-## Les billets de logement
+### Les billets de logement
 
 À mesure que le trouble des routes et les besoins militaires rendent les
 réquisitions plus lourdes, l'armée romaine prend ce qui se trouve à portée
@@ -256,7 +265,7 @@ servent chaque semaine.
 
 # V. 411-438 — Les familles demandent des héritages
 
-## Les descendants de Mercure
+### Les descendants de Mercure
 
 À Lyon, un maître de bateaux nommé Ursus se présente comme descendant du
 maître des passages. Il réclame la location d'une cale à un tarif ancien,
@@ -275,7 +284,12 @@ loyer, il perçoit une fraction supplémentaire sur le transport des
 barriques. Les petits bateliers comprennent très vite le prix d'une victoire
 acquise au nom de la cité.
 
-## Le cahier des charges
+### Le cahier des charges
+
+Dans l’histoire réelle, une constitution conservée au Code théodosien
+prévoit déjà l’affectation publique des bâtiments des temples et sépare
+leur sort de celui de leurs autels. Le régime fictif ajoute à cette
+affectation une biographie civique et un compte des charges maintenues.
 
 Lorsqu'en 438 la codification théodosienne fournit un cadre commun aux
 juges, les rédacteurs de cette branche y maintiennent le droit d'affecter un
@@ -303,7 +317,7 @@ pour cuire le pain qu'à ce qu'on mange ce jour-là.
 
 # VI. 439-476 — Les royaumes reprennent les clés
 
-## Les revenus qui changent de maître
+### Les revenus qui changent de maître
 
 Les pertes de ressources impériales, notamment en Afrique, rendent les
 règlements locaux plus importants que les droits reconnus à distance. En
@@ -338,7 +352,7 @@ ménage. L'investiture de l'officier burgonde n'intéresse le maçon qu'au
 moment où le percepteur conclut que la mule figure déjà dans les biens qui
 garantissent le fermage.
 
-## Le bronze descendu
+### Le bronze descendu
 
 À Arles, le passage sous domination wisigothique rend les recettes du port
 plus convoitées. Une partie des bronzes de l'enclos de Neptune est vendue.
@@ -351,7 +365,7 @@ avant que le souvenir cesse de circuler.
 
 # VII. 477-507 — Des fondateurs pour des maîtres nouveaux
 
-## La place du juge
+### La place du juge
 
 Les agents des royaumes héritiers choisissent ce qu'ils gardent des
 anciennes affectations en fonction des routes et des hommes qui les servent.
@@ -369,7 +383,7 @@ se termine au dépôt des tuiles. Il veut empêcher le charpentier de lui
 compter ensuite une journée à soulever les poutres. Son recours réussit
 parce qu'un propriétaire fait ajouter la même clause pour ses propres bêtes.
 
-## Des ancêtres qu'on peut acquérir
+### Des ancêtres qu'on peut acquérir
 
 Les Francs qui prennent pied en Gaule rencontrent dans les villes des
 fondateurs dont le crédit tient à la porte qu'on leur prête ou au poids que
@@ -401,11 +415,11 @@ un battant.
 
 # VIII. 508-534 — Ce que le baptême ne tranche pas
 
-## Deux distributions
+### Deux distributions
 
 Dans les royaumes mérovingiens, la royauté chrétienne confirme des
 possessions d'églises et attend des évêques qu'ils lui fournissent des
-interlocuteurs locaux. Les Églises de Gaule disposent de leurs propres
+interlocuteurs locaux. Les églises de Gaule disposent de leurs propres
 hommes et de leurs propres ressources de secours. La coexistence d'une
 distribution ecclésiastique et d'une distribution civile adossée à une
 ancienne figure divine soulève d'abord une question de calendrier. Les gens
@@ -419,10 +433,10 @@ nourrir. Nectarius reçoit mandat pour parler du grain et revient sans
 promesse sur les poutres. Le compromis laisse le compte du blé au tribunal
 et confie la distribution à deux hommes de l'église, dont chacun doit faire
 vérifier ses mesures par le gardien. Le prêtre peut servir les pauvres en
-son nom. Les vassaux du roi continuent de loger leurs hommes dans la cour
+son nom. Les fidèles du roi continuent de loger leurs hommes dans la cour
 quand le juge les y autorise.
 
-## Une guerre de recettes
+### Une guerre de recettes
 
 Au fil des guerres franques contre les rois burgondes, le prix politique des
 anciennes charges se mesure en sacs, en journées et en mois de retard. Les
@@ -454,7 +468,7 @@ reste.
 
 # IX. 535-545 — Les morts devant les visiteurs
 
-## Enseigner un passé de ville
+### Enseigner un passé de ville
 
 Quand le pouvoir de la Provence passe aux Francs, les hommes du port d'Arles
 profitent du besoin de continuité pour faire protéger par le roi les
@@ -475,7 +489,7 @@ Saône. Il doit lui montrer les lacunes du texte autant que ses mots. Le
 soir, elle lui fait vérifier sur un compte le péage d'un chargement dont
 elle paie la perte.
 
-## Les droits de la mémoire
+### Les droits de la mémoire
 
 Un maître qui enseigne ces récits dispose d'exemples faciles à retenir. Le
 marin choisit sa route, la fondatrice ouvre un grenier, le peseur règle la
@@ -496,7 +510,7 @@ quand on les approche de la clef.
 
 # X. 546-553 — Les vivants demandent leur part
 
-## L'hiver des petites mesures
+### L'hiver des petites mesures
 
 Deux fermages rentrent mal à Autun après des récoltes médiocres. Le gardien,
 Paulus, ajoute des entailles sur une planche pour dénombrer ceux qui
@@ -515,7 +529,7 @@ boulangère. Le surlendemain, la belle-sœur vient garder ses deux plus jeunes
 enfants pendant qu'elle tient l'étal. Le registre ne conserve que la
 diminution du lot de Fausta.
 
-## Le revenu et le rite
+### Le revenu et le rite
 
 Les hommes qui obtiennent la charge de gardien s'opposent à ceux qui veulent
 transférer les maisons de visite aux églises. Une partie des prêtres
@@ -537,7 +551,7 @@ l'huile du vestibule.
 
 # XI. 554-561 — À qui appartient une ville divisée
 
-## Le dernier compte du roi
+### Le dernier compte du roi
 
 Sous Clotaire, le rassemblement temporaire des royaumes francs place
 plusieurs anciens sièges de justice sous une même autorité. Les agents du
@@ -555,7 +569,7 @@ devra poursuivre si les fils de Clotaire se partagent la recette avant le
 fermage. Le juge lui dit de faire deux copies. Pour la seconde, il doit
 donner au clerc deux journées de son bois de chauffage.
 
-## Les pièces que l'on emporte
+### Les pièces que l'on emporte
 
 À la mort de Clotaire, les hommes des héritiers évaluent ce qu'ils peuvent
 recevoir. Laurentius, devenu vieux, sait reconnaître les pièces qu'un agent
@@ -578,15 +592,15 @@ payé en grain et voir son nom à côté de la date des travaux.
 
 # État final — 31 décembre 561
 
-## Institutions et justice
+### Institutions et justice
 
 À Autun, la cour, la salle d'audience et la galerie de visite remplissent
 trois fonctions sur la même parcelle. Le juge reçoit son pouvoir du roi, le
 gardien doit ses gages aux revenus assignés à l'édifice et l'église aide à
-distribuer le grain. Chacun possède une copie différente du compte. Au
-dernier jour de 561, la part franque dont relèvent les officiers locaux se
-précise encore à la vitesse des serments, des messagers et des recettes
-effectivement encaissées. La garde du bâtiment reste à Paulus jusqu'au
+distribuer le grain. Chacun possède une copie différente du compte. Autun relève de la part de Gontran. Au
+dernier jour de 561, ses hommes ont fait connaître leur autorité. Les
+recettes promises par les officiers de Clotaire restent à rapprocher des
+versements que les fermiers peuvent prouver. La garde du bâtiment reste à Paulus jusqu'au
 prochain versement.
 
 Cette répartition des pouvoirs connaît des équivalents de part et d'autre
@@ -597,7 +611,7 @@ visiteurs ne contiennent plus que des inscriptions. D'autres temples ont
 perdu leurs toits ou servi de carrière, surtout là où ni une autorité de
 justice ni un groupe de donateurs n'a intérêt à payer un gardien.
 
-## Société et économie
+### Société et économie
 
 La conversion maintient en circulation des loyers, des terres et des
 obligations dont les anciens titulaires disparaissent des actes. Des lignées
@@ -615,7 +629,7 @@ d'un mort les services de Dieu. Un gardien peut lui facturer le remplacement
 d'une grille. Les deux interventions n'atteignent pas la même chose et
 n'arrivent pas toujours le même jour.
 
-## Armée et place de la future France
+### Armée et place de la future France
 
 Les rois francs disposent de leurs suites, des hommes que rassemblent leurs
 agents et des vivres qu'ils obtiennent en route. Les anciens greniers
