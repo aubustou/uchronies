@@ -26,3 +26,9 @@ tient à une protection personnelle, révocable. Elle n’implique aucune
 modification générale des droits des Juifs dans le royaume. Le parcours de
 Berger, les ateliers et leurs personnages sont imaginés à partir des usages
 de lecture, de commande et de crédit de l’époque.
+
+## Portée de la protection du roi
+
+- Catalogue collectif de France, [lettres patentes de Louis XIII en faveur des Juifs de Metz, 1632](https://ccfr.bnf.fr/portailccfr/ark:/16871/004D05013215). Cette notice fournit un analogue pour une protection royale expresse avec un périmètre défini. Elle concerne une communauté et un lieu précis. Le sauf-conduit individuel de 1626, sa validité entre Nantes et Paris et l’emploi de Berger comme correspondant attaché au roi sont trois décisions fictives. Elles ne prolongent aucun privilège messin et ne créent aucun droit général d’installation ni d’accès aux offices.
+
+- Gérard Nahon, [« Les rapports des communautés judéo-portugaises de France avec celle d’Amsterdam au XVIIe et au XVIIIe siècle »](https://www.academia.edu/35966105/), *Studia Rosenthaliana*, 10(1), 1976, p. 37–78, sur les lettres d’expulsion de 1615. La [notice Patrimonia de Nantes Métropole](https://patrimonia.nantes.fr/fiches-encyclopediques/juifs/) distingue la présence de Portugais d’ascendance juive d’une communauté pratiquant ouvertement le judaïsme. Berger ne bénéficie d’aucun statut collectif à Nantes. Le récit suppose une protection signée qui l’autorise personnellement à voyager et à rendre compte au souverain.
