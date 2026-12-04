@@ -1,8 +1,8 @@
 schema_version: 1
 slug: dantzig
-nom: Gdańsk
+nom: Dantzig
 type: lieu
 alias:
-- Dantzig
+- Gdańsk
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Gdańsk

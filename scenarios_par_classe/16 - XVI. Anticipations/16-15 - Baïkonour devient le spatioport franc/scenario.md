@@ -211,7 +211,7 @@ créneaux garantis et missions déplacées sur un site national.
 
 ## Les droits d’usage
 
-Le 18 mai 2053, les délégations signent à Astana le statut de
+Le 19 mai 2053, les délégations signent à Astana le statut de
 Baïkonour. Il entre en vigueur le 1er février suivant. L’autorité
 commune du spatioport gère les réseaux industriels, les créneaux et
 les marchés de service. Le Kazakhstan conserve le cadastre, les
@@ -243,7 +243,7 @@ paie la fusée et inscrit le satellite sur son registre.
 
 L’entreprise privée Orbe Passage obtient une licence de courtage de
 cinq ans. Elle loue de la place sur des vols et revend des services
-de préparation. Une deuxième société candidate au rôle d’exploitant
+de préparation. Une deuxième société se porte candidate au rôle d’exploitant
 d’aire, avec obligation de caution. Les partenaires qui renouvellent
 des réservations peuvent s’opposer à une hausse du tarif commun au
 conseil. Aucun n’a de veto sur le permis de son concurrent.
@@ -252,17 +252,25 @@ motiver sa décision par écrit.
 
 ## La ville dans le texte
 
-La circulation des personnes et des marchandises donne lieu à un
-second texte kazakh. Il crée une carte de résident pour les anciens
-habitants, offre un traitement fiscal temporaire aux équipements
-effectivement affectés aux vols et confie les services urbains à une
-municipalité de droit kazakh. Certaines écoles peuvent conserver
-l’enseignement en russe sous convention, avec reconnaissance des
-parcours scolaires pendant la transition. Les conventions des
-partenaires financent aussi des places en crèche et à la
-polyclinique, accessibles sur critères municipaux.
+Une loi kazakhe confie aux élus locaux les services ordinaires et
+crée un conseil mixte pour les quartiers sous convention. Les
+partenaires du spatioport y désignent chacun un délégué. Les
+représentants de la ville disposent de la moitié des sièges. Le
+conseil approuve les baux de résidence liés aux emplois du site,
+les budgets communs du chauffage et des transports, et les
+conventions linguistiques des écoles. Une dépense doit réunir
+une majorité dans les deux collèges. Les tribunaux kazakhs
+conservent leur compétence. Un salarié peut contester son bail
+sans que son employeur décide de son droit de demeurer en ville.
 
-Un délégué français introduit dans les comptes rendus le surnom de «
+Les anciens habitants reçoivent une carte de résident. Les écoles
+peuvent conserver des enseignements en russe par convention. Les
+partenaires financent des places en crèche et à la polyclinique.
+En échange, ils votent l’affectation des crédits avec la commune.
+Saparova obtient qu’une part des redevances soit versée avant le
+premier hiver, ce qui donne au conseil de quoi exercer ce droit.
+
+Un représentant du CNES au sein de la délégation de l’ESA introduit dans les comptes rendus le surnom de «
 spatioport franc ». Le mot passe sur les panneaux des entrepreneurs.
 À la douane, celle qui dirige le service du matériel scientifique,
 Gulmira Nurgaliyeva, le traduit aux nouveaux arrivants en leur
@@ -271,7 +279,8 @@ régime temporaire. Sur le second, il change de propriétaire et les
 droits deviennent exigibles. Un collègue fait plastifier les
 formulaires, car les mêmes discussions reviennent chaque semaine.
 
-La comparaison avec Tanger, Shanghai et Dantzig traverse les débats
+La comparaison avec la zone internationale de Tanger, la concession
+internationale de Shanghai et la Ville libre de Dantzig traverse les débats
 sur le statut. Saparova en entend surtout parler quand les
 journalistes visitent la ville. Dans ses comptes, les droits
 distincts se lisent sur le côté gauche de la feuille, où figurent
@@ -292,7 +301,7 @@ scellés plutôt que le contenu des armoires. Il lui faut deux jours
 pour obtenir de son siège le droit de joindre au dossier une
 photographie du couloir.
 
-Les vols suivants espacés de plusieurs mois révèlent la capacité
+Les vols suivants, espacés de plusieurs mois, révèlent la capacité
 réelle du site. Les bâtiments d’un partenaire occupent des emprises
 distinctes, tandis que l’accès ferroviaire, les pompiers, l’alerte
 médicale et la surveillance de la zone sous trajectoire mobilisent
@@ -422,7 +431,7 @@ contrat d’images. L’autorité met ensuite la preuve d’accord sur le
 registre parmi les pièces du dossier à déposer avant l’achat ferme du
 créneau.
 
-## Le jugement que personne ne peut abriter derrière une grille
+## Douze minutes à la grille
 
 Une chambre spécialisée de la justice kazakhe siège à Kyzylorda pour
 les litiges du spatioport. Elle peut faire traduire des pièces et
@@ -559,7 +568,7 @@ souscrit une autre réservation en couverture.
 
 ## Deux lignes de commande
 
-La France paie à la fois des services continentaux par sa
+La France paie à la fois des services de lancement à Baïkonour par sa
 participation aux programmes de l’ESA et une capacité de lancement
 en Guyane. En 2071, une commission parlementaire entend Maël Vignal,
 qui travaille désormais pour un assureur. Elle attend de lui un
@@ -603,7 +612,7 @@ immédiatement sur le budget des réseaux.
 
 À l’expiration de l’avenant russe en 2074, le Kazakhstan remet en
 concurrence les services de l’une des deux aires. L’exploitant privé
-qui avait candidaté à l’ouverture obtient finalement la concession.
+qui s’était porté candidat à l’ouverture obtient finalement la concession.
 Il reprend une partie du personnel sous contrat kazakh et finance sa
 caution en renonçant à ses dividendes pendant trois exercices.
 L’argent des nouveaux contrats permet de convertir un bâtiment
@@ -644,11 +653,11 @@ l’autorisation des lancements. L’autorité commune fournit les moyens
 partagés et tient le calendrier. Les quatre partenaires extérieurs
 possèdent encore des droits différents. Les opérateurs privés y
 entrent par licence et apportent leur caution. Quinze tirs ont eu
-lieu pendant l’année, sur dix-huit réservés. Les trois autres
-occupent des lignes dans le bilan des reports, parce que leur coût
-existe déjà.
+lieu pendant l’année, sur dix-huit réservés. Les trois vols reportés figurent déjà au bilan. Leurs frais de
+préparation et de gardiennage sont engagés.
 
-La ville finance le chauffage et les services urbains par les
+Le conseil mixte vote le chauffage des quartiers sous convention.
+La commune finance les autres services urbains par les
 recettes ordinaires et la part garantie des redevances. La
 polyclinique a prolongé ses horaires. La transition des pensions
 russes dépend encore d’accords entre les deux États et des
@@ -678,6 +687,20 @@ entretient en Guyane. Les ingénieurs français qui viennent à
 Baïkonour gardent la responsabilité des pièces qu’ils remettent. Les
 techniciens qui les reçoivent peuvent désormais repousser une
 livraison, documenter un écart et facturer le temps supplémentaire.
+
+La France perd la possibilité de décider seule du calendrier de
+ces missions. Un départ reporté continue de coûter à Toulouse et
+en Guyane, où une capacité de secours doit rester disponible.
+À Kourou, ces commandes garantissent du travail, tout en laissant
+les élus guyanais négocier des investissements pour une activité
+dont une partie est désormais décidée ailleurs.
+
+Les équipes de Toulouse se spécialisent dans les interfaces et
+l’instruction des désaccords. Leur compétence tient de plus en
+plus à des décisions qu’elles doivent faire accepter à d’autres
+ateliers. La politique spatiale française devient une négociation
+entre ses territoires, l’ESA et un État qui fixe les conditions
+d’accès au site où une partie de ses missions commence.
 
 Le dernier jour de 2077, une classe de l’école de quartier visite le
 bâtiment où l’on conserve les archives de la ville. Bektassova fait
