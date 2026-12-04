@@ -94,6 +94,7 @@ entites:
     - arnaut-du-vendonnais
     - aude-de-lubersac
     - etienne-du-vendonnais
+    - henri-ii-dangleterre
     - henri-le-jeune
     - richard-coeur-de-lion
     - ademar-v-de-limoges
@@ -107,6 +108,7 @@ entites:
     - louis-ix
   personnages_libres:
     - Alais
+    - Durand
   organisations:
     - capuchonnes
     - vicomte-de-limoges
