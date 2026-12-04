@@ -321,7 +321,7 @@ phrase prononcée.
 Barnabé demande une journée avant que la ville ne se divise. Il produit la
 lettre de Tyr et demande que Mara soit entendue, non comme arbitre de la
 Loi, mais comme témoin d'un repas ancien.
-Personne à Antioche n'accepte d'abord qu'une vieille femme de port puisse peser sur une
+Personne à Antioche n'accepte d'abord qu'une jeune femme du port puisse peser sur une
 dispute entre hommes renommés.
 La nécessité d'éviter une scission rend pourtant l'invitation possible.
 
@@ -492,11 +492,7 @@ véritablement l'étranger.
 Les évêques comprennent alors qu'une hospitalité sans critère peut devenir le véhicule de toute
 autorité concurrente.
 
-Des listes de lectures et des professions de foi se fixent donc, plus tôt
-et plus visiblement, autour des repas publics.
-On ne demande pas seulement ce qu'un croyant mange ; on lui demande quelles
-histoires il autorise à être lues devant la table.
-La communauté gagne une discipline, mais perd une part de l'improvisation des premières maisons.
+Les conflits sur les lectures et la doctrine continuent selon leurs logiques propres. L’accord de Tyr reste invoqué pour une question plus étroite. Qui peut participer à un repas de secours quand les anciens refusent à sa communauté l’accès à leur célébration ? Dans une maison où les deux repas se tenaient le même soir, on finit par ouvrir deux portes à des heures distinctes. Les gens qui distribuent le pain craignent que les réserves cessent d’être communes.
 
 Les communautés juives voisines ne deviennent pas pour autant des annexes chrétiennes. Elles refusent
 souvent un récit qui fait de Jésus le centre de leur rapport à Dieu.
@@ -589,11 +585,7 @@ Les gardiens de seuil protestent lorsque les distributions sont réservées aux 
 contribuables dociles.
 Ils sont parfois entendus, plus souvent déplacés hors des lieux de décision.
 
-Les conciles qui définissent des formules doctrinales ne deviennent pas des assemblées de cuisine.
-Ils empruntent pourtant au vocabulaire de Tyr pour exiger qu'une minorité puisse exposer son
-refus avant une condamnation.
-La procédure ralentit certains schismes locaux. Elle ne prévient ni l'exil, ni la confiscation,
-ni les violences contre les perdants.
+Les conciles disputent de la doctrine. Dans les villes qui utilisent l’accord de Tyr, les litiges portent aussi sur les distributions relevant des évêques. Un préfet peut reprendre le compte d’un grenier sans rouvrir le jugement sur la communion. Pour les familles écartées, ce recours peut rendre une part de grain. Il laisse entière la question de leur place dans l’Église.
 
 Dans les villes de Syrie, les communautés juives invoquent à leur tour les anciennes
 chartes de voisinage. Elles refusent le baptême imposé et réclament le droit de nourrir

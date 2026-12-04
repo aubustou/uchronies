@@ -43,3 +43,5 @@ La divergence ne fait pas de l'hospitalité une solution magique. Elle rend docu
 sur les relations judéo-chrétiennes, les Églises, les politiques sociales et la France sont
 des extrapolations narratives : ils restent soumis aux guerres, aux intérêts matériels,
 aux hiérarchies et aux violences que ce seul précédent ne peut abolir.
+
+- UNESCO, [notice du site de Tyr](https://whc.unesco.org/en/list/299). Le décor de la jaquette évoque le port antique. Les fortifications des Croisades appartiennent à une autre période.

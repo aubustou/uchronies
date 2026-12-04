@@ -53,8 +53,13 @@ entites:
   personnages_libres:
     - Yaël, voisine de Thaleia
   organisations:
+    - empire-romain
+    - france
     - communaute-de-jerusalem
   lieux:
+    - galilee
+    - judee
+    - mediterranee
     - tyr
     - antioche
     - jerusalem
