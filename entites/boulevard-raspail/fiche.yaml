@@ -1,0 +1,7 @@
+schema_version: 1
+slug: boulevard-raspail
+nom: Boulevard Raspail
+type: lieu
+qualite: Voie parisienne où se trouve le théâtre de l’Alliance française
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boulevard_Raspail

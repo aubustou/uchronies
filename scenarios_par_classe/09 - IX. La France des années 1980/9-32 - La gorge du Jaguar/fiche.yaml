@@ -36,8 +36,8 @@ notes_conception: >-
 
   Prendre au sérieux la popularisation paradoxale d’une tradition d’Asie centrale dans les banlieues françaises. Le succès de NTM peut financer des tournées et rendre des artistes visibles, tout en donnant au public l’impression trompeuse que JoeyStarr ou le rap français ont inventé cette manière de chanter.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -67,10 +67,29 @@ entites:
     - Trần Quang Hải
   personnages:
     - joey-starr
-  organisations_libres:
-    - Maison des cultures du monde
   organisations:
     - supreme-ntm
+    - maison-des-cultures-du-monde
+    - alliance-francaise
+    - musee-de-lhomme
+    - epic-records
+    - envoye-special
+    - huun-huur-tu
+    - skyrock
+    - sacem
+    - ministere-de-la-culture
+    - unesco
+    - france
+    - mongolie
+    - russie
+  lieux:
+    - paris
+    - boulevard-raspail
+    - saint-denis-seine-saint-denis
+    - bobigny
+    - marseille
+    - oulan-bator
+    - touva
 relations:
   variantes: []
   scenarios_apparentes:
