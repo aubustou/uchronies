@@ -21,3 +21,5 @@
 ## Périmètre de la fiction
 
 L’instruction parisienne de l’automne 1667, les publications annuelles, les essais provinciaux et leurs suites sont fictifs. Morel, Duparc, Boucher et Jeanne Moreau sont des personnages fictifs. La date de l’instruction reste à la saison près. La couverture des relevés, les effets des secours et la portée des comparaisons savantes restent limités par les lacunes décrites dans le récit. Aucun total de décès ni nombre de vies sauvées n’est attribué à ces séries fictives.
+
+- Académie des sciences, [chronologie institutionnelle](https://www.academie-sciences.fr/pdf/documentation/RA3/files/assets/basic-html/page-5.html). La création de 1666 précède le règlement royal de 1699.

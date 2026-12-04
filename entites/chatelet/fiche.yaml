@@ -2,6 +2,6 @@ schema_version: 1
 slug: chatelet
 nom: Grand Châtelet
 type: lieu
-qualite: Siège de la prévôté et de la lieutenance de prison de Paris
+qualite: Siège de la prévôté de Paris et de la lieutenance générale de police à partir de 1667
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Grand_Ch%C3%A2telet

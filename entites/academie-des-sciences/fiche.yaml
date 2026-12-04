@@ -1,0 +1,9 @@
+schema_version: 1
+slug: academie-des-sciences
+nom: Académie des sciences
+alias:
+  - Académie royale des sciences
+type: organisation
+qualite: Fondée en 1666, dotée d’un règlement royal en 1699
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Acad%C3%A9mie_royale_des_sciences

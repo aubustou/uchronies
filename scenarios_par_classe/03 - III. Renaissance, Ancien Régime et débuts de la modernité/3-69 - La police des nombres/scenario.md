@@ -332,7 +332,7 @@ table pour compter séparément les âges qu’il peut
 contrôler et les autres.
 
 Il fait présenter une partie des états anonymes à des
-membres de l’Académie royale des sciences. Les
+membres de l’Académie des sciences. Les
 académiciens craignent que les murs de l’hôpital et
 les limites des paroisses ne découpent deux
 populations différentes. Ils demandent qu’on
@@ -657,7 +657,7 @@ et de paroisses dont les ressorts diffèrent.
 L’Hôtel-Dieu connaît ses admissions. La Salpêtrière et
 Bicêtre déclarent leurs places et leurs sorties, avec
 les intérêts de gestion qui s’attachent à chaque mot.
-Des savants peuvent revenir sur des états comparables
+Des savants de l’Académie royale des sciences, dotée de son règlement en 1699, peuvent revenir sur des états comparables
 sans disposer d’une table certaine des habitants du
 royaume.
 
