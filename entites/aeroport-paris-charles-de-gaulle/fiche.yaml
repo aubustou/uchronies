@@ -1,0 +1,6 @@
+schema_version: 1
+slug: aeroport-paris-charles-de-gaulle
+nom: Aéroport Paris-Charles-de-Gaulle
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aéroport_de_Paris-Charles-de-Gaulle

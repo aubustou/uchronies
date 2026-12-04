@@ -1,0 +1,6 @@
+schema_version: 1
+slug: covax
+nom: COVAX
+type: organisation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/COVAX

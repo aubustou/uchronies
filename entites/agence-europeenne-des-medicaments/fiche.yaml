@@ -1,0 +1,8 @@
+schema_version: 1
+slug: agence-europeenne-des-medicaments
+nom: Agence européenne des médicaments
+type: institution
+alias:
+- EMA
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Agence_européenne_des_médicaments
