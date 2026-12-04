@@ -33,8 +33,9 @@ l'insurrection de l'Ouest. La trahison de Dumouriez en avril compromet les élus
 ont défendu la guerre. Elle permet aux adversaires de Brissot de rapprocher, dans la
 même accusation, le revers des armées et les choix politiques de la Gironde. La
 Commission des Douze, constituée pour enquêter sur les autorités parisiennes, fait
-arrêter Hébert en mai. Les sections et la Commune réclament sa suppression et la
-mise en accusation de députés.
+arrêter Hébert en mai. Rétablie le 28 mai après une première suppression,
+elle est supprimée le 31. Le 2 juin, la Commune réclame l’arrestation de
+députés girondins et d’anciens membres de la commission.
 
 La rivalité ne recouvre pas un partage simple entre Paris et les provinces. Les élus
 girondins ne défendent pas tous les mêmes intérêts, et des sociétés populaires hors
@@ -52,29 +53,25 @@ gouvernement reste révolutionnaire jusqu’à la paix.
 
 ### La divergence
 
-Le dimanche 2 juin 1793, après la tentative de sortie, les députés regagnent la
-salle des Machines aux Tuileries. Dans cette branche, la Convention accorde la
-priorité à une motion de Danton et de plusieurs députés de la Plaine. La Commission
-des Douze doit disparaître sur-le-champ. Les accusations individuelles seront
-examinées en séance, pièces à l’appui, sans arrestation collective préalable. Danton
-réclame un appel nominal afin que les députés revenus de la cour puissent faire
-inscrire leur décision au procès-verbal.
+Le dimanche 2 juin 1793, après la tentative de sortie conduite par Hérault
+de Séchelles, les députés regagnent les Tuileries. La Convention accorde
+dans cette branche la priorité à une motion de Danton et de la Plaine.
+Les accusations contre les vingt-deux et les anciens membres des Douze
+seront examinées individuellement lors d’une séance hors de Paris, sur
+pièces et témoins. Danton demande un appel nominal pour que chaque
+mandataire puisse faire inscrire son vote au procès-verbal.
 
-Les délégués des sections avaient demandé que les Douze cessent de pouvoir faire
-arrêter des hommes comme Hébert. La motion leur accorde ce point. Elle soumet aussi
-au vote un mandat distinct pour avancer les fonds des livraisons de farine.
-Robespierre refuse le report des accusations, puis vote pour l’avance après avoir
-obtenu la publication des quantités reçues dans chaque quartier. Une partie de la
-Montagne le suit sur le pain. Les députés de la Plaine peuvent désormais refuser les
-arrestations sans se prononcer contre toutes les demandes parisiennes.
+Un second vote avance les fonds nécessaires aux livraisons de farine.
+Robespierre refuse le report des accusations, puis vote pour l’avance
+après avoir obtenu la publication des quantités reçues par quartier.
+Plusieurs députés de la Montagne le suivent sur les subsistances.
 
 Les secrétaires remettent à la délégation chargée de rencontrer la Commune deux
 actes signés, chacun avec son propre résultat. Hanriot sait ce que les sections
 attendaient de sa présence. À la municipalité, les délégués se divisent sur la
-suite. Poursuivre l’encerclement laisserait en suspens le paiement des livraisons et
-obligerait la Commune à contester un acte qui vient de supprimer les Douze. Elle
-publie leur dissolution comme une victoire et demande de reprendre le dossier des
-accusations à la prochaine séance. Les élus quittent les Tuileries sans que Brissot
+suite. Poursuivre l’encerclement laisserait en suspens le paiement des livraisons.
+La Commune publie le décret sur la farine et demande que ses délégués
+puissent porter eux-mêmes les pièces de l’accusation. Les élus quittent les Tuileries sans que Brissot
 ait été livré à la garde. Le lendemain, l’Assemblée doit encore trouver une majorité
 pour décider de son lieu de réunion.
 
@@ -82,13 +79,13 @@ pour décider de son lieu de réunion.
 
 ### Paris garde les bureaux
 
-Pendant une semaine, Paris et les députés discutent des conditions dans lesquelles
-la Convention pourrait siéger de nouveau. Des administrateurs mettent des locaux à
-disposition à Bourges. Danton obtient un transfert provisoire de trente jours, voté
-à Paris. Les mandats restent valables et les députés de la Seine peuvent siéger dans
-la nouvelle salle. La première séance s’ouvre le 18 juin après la vérification des
-présences. Le registre compte aussi les élus qui sont restés à Paris et ceux dont
-personne ne sait encore à quelle séance ils pourront revenir.
+Le 9 juin, à Paris, Danton fait voter un décret de transfert provisoire
+de trente jours à Bourges, où des administrateurs ont proposé des locaux.
+Les députés gardent tous leur mandat, y compris ceux de la Seine. Plusieurs
+montagnards refusent le transfert. Les sections déposent une protestation
+et la Commune choisit d’envoyer des délégués avec les pièces qu’elle veut
+faire examiner. La première séance s’ouvre le 18 juin après la vérification
+des présences. Le registre compte aussi les élus restés à Paris.
 
 Le ministre de la Guerre laisse des commis à Paris, près des fournisseurs. Il faut
 plusieurs jours pour qu’un ordre revienne de Bourges avec sa confirmation. Un
@@ -297,7 +294,7 @@ vote chaque année.
 
 Bonaparte fait campagne à Bordeaux sur le remboursement des avances, à Lyon sur
 l'achat fédéral de draps, à Toulouse sur l'argent disponible pour le transit des
-grains. Il est élu en 1802. Les journaux de défense le baptisent « président
+grains. Il est élu en 1802. Les journaux qui le soutiennent le baptisent « président
 impérial » après l'adoption de crédits qui lui permettent de lever directement un
 emprunt, de traiter avec les puissances et de proposer sans passer par les
 gouverneurs le chef de chaque armée. Il reprend l'expression sur les affiches de sa
@@ -356,8 +353,11 @@ taxe.
 
 ### Un président sort avec ses malles
 
-En 1812, la présidence réclame un troisième effort contre les puissances
-continentales qui laissent passer les produits britanniques. Toulouse et Bordeaux
+En 1812, Bonaparte demande d’étendre la guerre au Piémont, dont les ports
+laissent entrer des produits britanniques. La guerre engagée contre le
+Royaume-Uni pour le contrôle des échanges maritimes se poursuit. Les
+chambres maintiennent le crédit des escortes et des garnisons déjà en
+place. Le nouvel emprunt doit payer une campagne terrestre distincte. Toulouse et Bordeaux
 refusent l'emprunt. Ils font aussi voter un principe que les frontières du Nord
 acceptent avec réticence. Toute opération de plus de six mois menée au-delà des
 frontières exige une autorisation renouvelée des deux chambres. Le gouvernement
@@ -369,14 +369,15 @@ Bonaparte voudrait changer l'article sur les mandats avant l'élection de 1814. 
 dispose de l'appui de nombreux soldats et de la presse de Paris. Deux gouverneurs
 lui promettent leurs voix s'il garantit leurs commandes, un troisième réclame une
 route et un quatrième la reprise d'une dette. En achetant ces voix, il épuiserait le
-crédit du gouvernement sans atteindre la majorité de révision. Il se résout à
-soutenir un candidat qui perd la Chambre dès les premiers débats de paix. Le 3 mai
+crédit du gouvernement sans atteindre la majorité de révision. Il soutient Cambacérès, élu en 1814 par un compromis entre les États.
+La Chambre des citoyens lui refuse les crédits pour prolonger les
+garnisons extérieures et lui offre de financer leur rapatriement. Le 3 mai
 1814, il quitte les bâtiments de l'exécutif à Bourges. Ses aides ont le droit
 d'emporter ses cartes personnelles. Un ancien capitaine doit revenir chercher, sur
 ordre du greffier, trois carnets où figurent des paiements du Trésor.
 
-La paix de 1816 conserve l'essentiel du territoire de la République et lui impose de
-renoncer aux garnisons qui lui restent au-delà des frontières négociées. Les
+La paix négociée avec Londres en 1816 conserve l’essentiel du territoire
+de la Fédération, qui évacue ses garnisons au-delà des frontières négociées. Les
 gouverneurs des zones évacuées réclament une indemnité pour les œuvres et les
 meubles des juridictions repliées. On reconstitue les régiments sur des bases
 territoriales et on répartit les vétérans invalides entre les caisses locales. Un
@@ -409,15 +410,13 @@ Rennes.
 
 ### Les comptes du dey
 
-Dans la branche réelle, les différends financiers liés aux livraisons de blé et la
-crise diplomatique de 1827 débouchent sur l'expédition de 1830. Dans la branche
-fédérale, plusieurs créances similaires existent et les armateurs marseillais
-demandent aussi réparation pour des saisies et des captures. Ils sollicitent en 1829
-un crédit naval pour imposer un règlement au dey d'Alger. La chambre haute refuse la
-ligne destinée à l'occupation du port. Les élus de la Corse estiment que le crédit
-de guerre absorbera celui qui entretient les lignes de cabotage. Bordeaux et Nantes
-ont leurs propres routes à assurer. Le président obtient un convoi de protection et
-le mandat de négocier.
+À partir de 1827, le contentieux des créances sur les livraisons de blé
+envenime les relations avec Alger. Les armateurs marseillais réclament
+aussi des réparations pour les saisies. En 1829, ils demandent un crédit
+naval. La chambre haute refuse de payer l’occupation du port. Les élus
+corses craignent de perdre leur crédit de cabotage, tandis que Bordeaux
+et Nantes doivent déjà assurer leurs routes. Le président obtient un
+convoi de protection et un mandat pour négocier.
 
 Les autorités de la Régence d’Alger disposent de leurs troupes, de recettes
 portuaires et de pouvoirs inégaux dans les provinces. Elles négocient avec plusieurs
@@ -515,7 +514,7 @@ rejet d'un officier qui se souvient parfaitement de l'exercice. L'officier signe
 attestation privée. Le demandeur doit la joindre au dossier que l'officier a
 publiquement refusé de certifier.
 
-# VIII. 1871–1914 — Un traité autour de trois ports
+# VIII. 1871–1917 — Un traité autour de trois ports
 
 ### Les délégués du littoral et ceux des terres
 
@@ -558,18 +557,19 @@ collectif. L'entrepreneur récupère son avance sur la récolte de trois famille
 de la sécheresse suivante, deux d'entre elles doivent vendre les bêtes qui avaient
 justifié le premier emprunt.
 
-# IX. 1914–1946 — La guerre élargit la citoyenneté
+# IX. 1917–1947 — La guerre élargit la citoyenneté
 
 ### Des permissions qui ne valent pas un passeport
 
-L'industrie a déplacé vers les régions du Nord et de l'Est une part de la
-main-d'œuvre, et les États réclament un partage plus large des dépenses de défense.
-Dans les crises européennes du début du siècle, les gouvernements fédéraux se lient
-aux puissances capables de protéger leurs frontières et leurs échanges. Quand la
-guerre atteint ces frontières en 1914, les chambres délèguent la conduite des
-opérations et votent tous les ans les fonds. Les gardes restent responsables des
-dépôts et des voies de circulation. Les unités engagées au front relèvent toutes du
-commandement fédéral.
+Dans la seconde moitié du XIXe siècle, les États allemands du Nord forment
+une union douanière et militaire autour de la Prusse. Les États du Sud
+n’y entrent pas tous. En 1917, le gouvernement de cette union veut faire
+payer un droit de transit sur le Rhin aux compagnies fédérales qui
+livrent du charbon à la Suisse. Après la saisie de plusieurs cargaisons,
+des gouvernements riverains demandent l’appui de Bourges. Londres laisse
+passer les approvisionnements fédéraux par mer pour défendre la liberté
+de commerce. Les chambres financent une guerre limitée au Rhin et votent
+chaque année ses crédits. Les gardes restent responsables des dépôts.
 
 Au début de la guerre, le gouvernement algérien fournit des travailleurs, des vivres
 et des volontaires. Il négocie des engagements de deux ans, avec rapatriement et
@@ -582,7 +582,7 @@ appartienne au travailleur lui-même.
 
 ### Une preuve de résidence
 
-À Nantes, en 1919, Eugénie Le Guen, veuve d'un ajusteur, tient les comptes d'une
+À Nantes, en 1922, Eugénie Le Guen, veuve d'un ajusteur, tient les comptes d'une
 section d'entraide ouverte aux travailleuses des ateliers du port. Son État autorise
 le vote communal des femmes contribuables. Pour la Fédération, elle demeure exclue
 du scrutin. Une ouvrière qui logeait dans une chambre mise à disposition par l'usine
@@ -593,7 +593,7 @@ ouvrières. Les deux liasses servent à prouver une présence que l'administrati
 travail connaissait chaque matin.
 
 Le contentieux sur les pensions et ces conflits de preuve donnent aux organisations
-féminines une cause commune. Elles obtiennent l'égalité électorale fédérale en 1932
+féminines une cause commune. Elles obtiennent l'égalité électorale fédérale en 1934
 après avoir gagné des majorités dans plusieurs États. L'amendement s'applique aussi
 aux scrutins régionaux. Les élus de certains territoires acceptent ce changement en
 échange d'un calcul de la représentation sur la population résidente. Les
@@ -602,17 +602,22 @@ gouverneurs des régions industrielles y gagnent des sièges grâce aux ouvriers
 
 ### L'exécutif sans ses chambres
 
-Pendant une nouvelle guerre continentale, les centres industriels et Paris sont
-occupés. Des élus déplacés, rassemblés à Toulouse, reconstituent un quorum avec les
-suppléants prévus par les constitutions régionales. Dans les États occupés, certains
-gouverneurs restent en fonction pour payer les secours et protéger les dépôts.
-D'autres mettent leurs gardes au service des autorités d'occupation. Les chambres de
-Toulouse suspendent formellement ces derniers, sans disposer de la force pour les
-relever. Des administrations régionales participent à la persécution de familles
-juives. Ailleurs, des agents refusent de livrer des renseignements et s’exposent à
-des sanctions. À la Libération, les chambres découvrent que les dispositions du
-pacte sur la responsabilité des gouverneurs disent peu des recours ouverts aux
-victimes et à leurs proches.
+Les dettes de la guerre du Rhin divisent l’union allemande après la paix.
+Dans les années trente, une Ligue du Reich gagne les élections du Nord
+en promettant d’annuler les dettes et de réserver les droits civiques à
+ceux qu’elle reconnaît comme Allemands de naissance. Elle écarte les
+oppositions parlementaires. Sa propagande antisémite rend les familles
+juives et les créanciers étrangers responsables des pénuries. En 1942,
+après un refus de renégocier les droits du Rhin, son gouvernement rompt
+la trêve et envahit les États de l’Est. Paris tombe l’année suivante.
+
+Les élus déplacés reconstituent à Toulouse un quorum fédéral. Certains
+gouverneurs restent en place pour payer les secours. D’autres prêtent
+leur concours aux autorités d’occupation, qui excluent des droits
+ordinaires les familles qu’elles désignent comme juives. Les chambres
+suspendent ces gouverneurs sans pouvoir les relever. Après le retrait
+des forces d’occupation en 1947, elles doivent inventer des recours pour
+les familles expulsées de leur logement ou dépouillées de leurs biens.
 
 Le gouvernement algérien autorise le ravitaillement des forces restées fidèles aux
 chambres et reçoit des fonctionnaires déplacés avec leurs familles. À la fin de la
@@ -623,7 +628,7 @@ lui reprochent encore l'inégalité du suffrage selon les communes et l'étendue
 insuffisante des garanties pour les résidents. À Alger, les partisans d'une
 association renforcée reprennent ces griefs pour attaquer leur propre gouvernement.
 
-# X. 1946–1965 — L'État d'Algérie tient son premier scrutin
+# X. 1947–1965 — L'État d'Algérie tient son premier scrutin
 
 ### Le prix des deux consentements
 
@@ -647,7 +652,7 @@ droit de s'établir des deux côtés de la mer et impose des obligations militai
 identiques, sous la réserve d'un service civil reconnu par la loi.
 
 L'accord est soumis au vote de la population d'Algérie, hommes et femmes adultes, le
-19 octobre 1958. Les partisans de l'Union obtiennent 57 % des voix exprimées, avec
+23 octobre 1959. Les partisans de l'Union obtiennent 57 % des voix exprimées, avec
 des majorités opposées entre plusieurs villes et leurs campagnes. La constitution
 fédérale amendée exige aussi l'accord des deux tiers des États. Les grandes régions
 du littoral approuvent. Des États de l'Est votent contre, craignant de financer une
@@ -718,7 +723,7 @@ Les accords européens de cette branche apportent des débouchés industriels, d
 normes communes et des décisions dont les régions veulent surveiller la négociation.
 Les exportateurs lyonnais soutiennent les accords commerciaux qui donnent accès aux
 marchés voisins. Marseille et Alger réclament que ces textes couvrent leurs échanges
-et leurs droits de pêche. En 1992, les chambres approuvent la participation au
+et leurs droits de pêche. En 1995, les chambres approuvent la participation au
 marché européen avec une clause de réexamen sur les régions méditerranéennes. Les
 statuts de l'Algérie fédérée et la libre circulation intérieure obligent la
 Fédération à défendre une frontière douanière dont le tracé passe aussi au sud de la
