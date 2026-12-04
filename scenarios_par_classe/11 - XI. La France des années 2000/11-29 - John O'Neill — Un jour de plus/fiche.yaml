@@ -17,7 +17,7 @@ source_idee:
   auteur: moi
 premisse_complete: |-
   Le 22 août 2001, John O’Neill, responsable de la lutte antiterroriste au bureau
-  du FBI de New York, reporte de quelques semaines son départ à la retraite pour
+  du FBI de New York, reporte de quelques jours son départ à la retraite pour
   achever le suivi de l’enquête sur l’attentat contre l’USS Cole. Le lendemain,
   alors qu’il dirige toujours son service, arrivent de nouveaux renseignements
   sur Khalid al-Mihdhar et Nawaf al-Hazmi, deux membres d’Al-Qaïda entrés aux
@@ -58,7 +58,14 @@ entites:
     - nawaf-al-hazmi
     - hani-hanjour
     - mohamed-atta
+    - marwan-al-shehhi
+    - ziad-jarrah
+    - oussama-ben-laden
     - george-w-bush
+    - jacques-chirac
+    - lionel-jospin
+    - dominique-de-villepin
+    - saddam-hussein
   organisations:
     - fbi
     - cia
