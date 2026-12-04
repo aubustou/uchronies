@@ -26,7 +26,7 @@ convention sur l'eau. Le registre de 1793 reste ouvert.
 
 # I. Le point de divergence — L'appel des mandats
 
-### La situation historique établie
+## La situation historique établie
 
 Au printemps 1793, la République combat une coalition de monarchies et affronte
 l'insurrection de l'Ouest. La trahison de Dumouriez en avril compromet les élus qui
@@ -51,7 +51,7 @@ députés et de ministres. Le rapport de forces permet ensuite l’adoption de l
 Constitution montagnarde le 24 juin. Son entrée en application est différée et le
 gouvernement reste révolutionnaire jusqu’à la paix.
 
-### La divergence
+## La divergence
 
 Le dimanche 2 juin 1793, après la tentative de sortie conduite par Hérault
 de Séchelles, les députés regagnent les Tuileries. La Convention accorde
@@ -77,7 +77,7 @@ pour décider de son lieu de réunion.
 
 # II. 1793–1794 — Deux villes pour une République
 
-### Paris garde les bureaux
+## Paris garde les bureaux
 
 Le 9 juin, à Paris, Danton fait voter un décret de transfert provisoire
 de trente jours à Bourges, où des administrateurs ont proposé des locaux.
@@ -113,7 +113,7 @@ remet ce qu'il possède et laisse la commission publier le reste de ses griefs. 
 novembre, elle conclut que les éléments réunis ne justifient pas une mise en
 accusation. Sa disculpation laisse entière la question de sa politique de guerre.
 
-### L'obligation de défendre le voisin
+## L'obligation de défendre le voisin
 
 Dans l'Ouest, les réquisitions et la levée de février ont déjà poussé une partie des
 campagnes à la révolte. La défaite parlementaire de la Commune ne ramène pas les
@@ -133,7 +133,7 @@ armes et acceptent les autorités civiles, avec liberté du culte exercé hors d
 laisse des villages sous autorité militaire pendant deux hivers et permet à des
 propriétaires de récupérer des fermes dont les tenanciers se sont enfuis.
 
-### La caisse avant les institutions
+## La caisse avant les institutions
 
 Le Comité de salut public garde la direction des opérations et reçoit un crédit de
 six mois, distinct de celui des autorités locales. Comme l'assignat se déprécie, les
@@ -155,7 +155,7 @@ modèle aux recours entre départements.
 
 # III. 1794–1797 — Les départements écrivent leurs constitutions
 
-### Le pacte de Bourges
+## Le pacte de Bourges
 
 Le 17 septembre 1794, Brissot présente un projet de pacte préparé avec des délégués
 des administrations départementales. Il emploie le mot « fédération » après avoir
@@ -190,7 +190,7 @@ lever les anciennes contributions sont entendues devant la Cour du pacte. Un dro
 administrer les affaires locales prend forme jusque dans des communes qui contestent
 les conditions de sa naissance.
 
-### L'autonomie se mesure en traitements
+## L'autonomie se mesure en traitements
 
 Chaque département devient un État régional. Il adopte sa propre constitution et
 élit un gouverneur, directement ou par son assemblée selon le texte qu'il se donne.
@@ -220,7 +220,7 @@ vote sur le taux de l'octroi. Il demeure influent dans l'État et fait réélire
 quelques alliés. Son parti national se défait entre les élus qui veulent garder la
 libre réglementation des prix et ceux qui comptent sur une loi de la Fédération.
 
-### Un seul drapeau sur le papier
+## Un seul drapeau sur le papier
 
 En février 1794, Jean-Baptiste Belley et les élus de Saint-Domingue font entendre à
 Bourges ce que l’Assemblée sait mal depuis le continent. La révolte des esclaves et
@@ -242,7 +242,7 @@ avec l’avis qui diffère sa représentation.
 
 # IV. 1797–1806 — Le président impérial et ses créanciers
 
-### Bonaparte sert trois caisses
+## Bonaparte sert trois caisses
 
 À Toulon, en 1793, une partie des autorités locales a livré la rade aux Britanniques
 pour échapper à ses adversaires et préserver son commerce. La reprise du port a fait
@@ -261,7 +261,7 @@ ateliers et le directoire un répit sur le continent. Le Conseil ratifie la paix
 après avoir supprimé du projet les clauses d'annexion que les États de frontière
 refusent de financer.
 
-### Le premier inventaire d'Ajaccio
+## Le premier inventaire d'Ajaccio
 
 La famille de Bonaparte a quitté la Corse en 1793 après la rupture avec les
 partisans de Pascal Paoli. L'île a passé deux ans sous protection britannique.
@@ -281,7 +281,7 @@ demander le renvoi devant la juridiction fédérale pour un litige de compétenc
 n'a aucun moyen légal d'obtenir le champ. L'île entre dans son système politique en
 lui opposant déjà ses propres actes.
 
-### L'impôt du président
+## L'impôt du président
 
 En 1801, une crise du crédit rend les cinq directeurs incapables de s'accorder sur
 la liquidation des contrats militaires. Leurs majorités changent à chaque
@@ -314,7 +314,7 @@ haïtien augmente la taxe sur le café.
 
 # V. 1806–1816 — Les villes refusent la troisième guerre
 
-### Le marché du blocus
+## Le marché du blocus
 
 Confronté à la supériorité navale britannique, Bonaparte propose de fermer le marché
 fédéral aux cargaisons associées à l'ennemi et de contraindre les voisins à en faire
@@ -333,7 +333,7 @@ fournisseur, qui porte son assurance chez un concurrent. Le bureau la rembourse 
 ans plus tard. La maison a entre-temps vendu sa part du navire. Les statistiques du
 port n'enregistrent qu'une mutation de propriété.
 
-### Le refus des gardes
+## Le refus des gardes
 
 Bonaparte obtient sa réélection en 1808, à trois voix d'État près. Il tente de faire
 indemniser les industriels des commandes perdues par une taxe de sortie sur les
@@ -351,7 +351,7 @@ son ministre négocier un accord avec Nantes. L'État prête des gardes pour un 
 reçoit le relevé complet des saisies pratiquées depuis l'entrée en vigueur de la
 taxe.
 
-### Un président sort avec ses malles
+## Un président sort avec ses malles
 
 En 1812, Bonaparte demande d’étendre la guerre au Piémont, dont les ports
 laissent entrer des produits britanniques. La guerre engagée contre le
@@ -387,7 +387,7 @@ pour la même jambe perdue.
 
 # VI. 1816–1848 — Le rivage breton et le refus d'Alger
 
-### Rennes et Nantes se disputent la Bretagne
+## Rennes et Nantes se disputent la Bretagne
 
 En Bretagne, la liberté du culte, les garanties sur les biens communaux et la
 possibilité de gouverner en pays familier rendent la fidélité à la Fédération
@@ -408,7 +408,7 @@ littoral soient ventilés par ancien département. La Bretagne est plus autonome
 l'égard de Bourges. Un maire du littoral doit désormais faire le voyage jusqu'à
 Rennes.
 
-### Les comptes du dey
+## Les comptes du dey
 
 À partir de 1827, le contentieux des créances sur les livraisons de blé
 envenime les relations avec Alger. Les armateurs marseillais réclament
@@ -437,7 +437,7 @@ aussi bien qu’un arbitrage extérieur. La tutelle financière du port divise
 durablement la Régence. Elle n’équivaut pas à une conquête et n’offre aucune
 garantie d’indépendance aux générations suivantes.
 
-### Le contrat de l'orge
+## Le contrat de l'orge
 
 Youssef ben M'hamed, courtier d'Alger, avance l'argent d'une livraison d'orge dont
 le navire a changé trois fois de date de départ. Il garantit la quantité auprès du
@@ -458,7 +458,7 @@ ensuite devant celui des juges qui veut bien entendre leurs témoins.
 
 # VII. 1848–1871 — Qui paie pour la liberté de circuler ?
 
-### Le printemps des ateliers
+## Le printemps des ateliers
 
 À Lyon, les ouvriers de la soie négocient des tarifs avec des donneurs d'ouvrage qui
 peuvent déplacer une commande à quelques lieues, dans un autre État. La liberté de
@@ -477,7 +477,7 @@ encore de l'affilier. Les unions de métier commencent par lever un sou à chaqu
 paiement pour assurer ces journées sans revenu. Leurs bureaux s'installent près des
 ateliers plutôt que dans les mairies.
 
-### La bataille du tracé
+## La bataille du tracé
 
 Les premiers chemins de fer font de l'économie des États une affaire fédérale.
 Toulouse veut expédier ses grains vers Bordeaux mais demande une liaison vers
@@ -495,7 +495,7 @@ cette bande apprennent par un avis du juge qu'ils n'ont droit qu'au remboursemen
 leurs plants. Les entrepôts recrutent leurs fils quelques mois plus tard et les
 congédient dès que le chantier ferme pour l'hiver.
 
-### La solde au-delà du clocher
+## La solde au-delà du clocher
 
 Les rivalités continentales de la fin des années 1860 poussent les gouverneurs à
 conclure une entente sur les réserves. Les États contrôlent leurs gardes et
@@ -516,7 +516,7 @@ publiquement refusé de certifier.
 
 # VIII. 1871–1917 — Un traité autour de trois ports
 
-### Les délégués du littoral et ceux des terres
+## Les délégués du littoral et ceux des terres
 
 La Régence s'est endettée à mesure que les ports ont investi dans les quais et la
 conservation des céréales. Les recettes de l'arrière-pays échappent en partie à ses
@@ -537,7 +537,7 @@ représentants parce que leur contribution sert à gager un emprunt. Ils apprenn
 que leur voix vaut moins que celle du créancier tant que celui-ci contrôle le
 produit de la douane.
 
-### L'association qui engage les deux rives
+## L'association qui engage les deux rives
 
 En 1908, la convention d'association ouvre le marché fédéral aux produits algériens
 et autorise des poursuites communes contre les fraudes aux titres fonciers. Le
@@ -559,7 +559,7 @@ justifié le premier emprunt.
 
 # IX. 1917–1947 — La guerre élargit la citoyenneté
 
-### Des permissions qui ne valent pas un passeport
+## Des permissions qui ne valent pas un passeport
 
 Dans la seconde moitié du XIXe siècle, les États allemands du Nord forment
 une union douanière et militaire autour de la Prusse. Les États du Sud
@@ -580,7 +580,7 @@ femme sans une autorisation que son employeur peut lui retirer. Les bureaux des
 anciens combattants algériens demandent après l'armistice que le droit de circuler
 appartienne au travailleur lui-même.
 
-### Une preuve de résidence
+## Une preuve de résidence
 
 À Nantes, en 1922, Eugénie Le Guen, veuve d'un ajusteur, tient les comptes d'une
 section d'entraide ouverte aux travailleuses des ateliers du port. Son État autorise
@@ -600,7 +600,7 @@ aux scrutins régionaux. Les élus de certains territoires acceptent ce changeme
 gouverneurs des régions industrielles y gagnent des sièges grâce aux ouvriers
 étrangers, qui restent exclus du vote.
 
-### L'exécutif sans ses chambres
+## L'exécutif sans ses chambres
 
 Les dettes de la guerre du Rhin divisent l’union allemande après la paix.
 Dans les années trente, une Ligue du Reich gagne les élections du Nord
@@ -630,7 +630,7 @@ association renforcée reprennent ces griefs pour attaquer leur propre gouvernem
 
 # X. 1947–1965 — L'État d'Algérie tient son premier scrutin
 
-### Le prix des deux consentements
+## Le prix des deux consentements
 
 Les négociations opposent à Alger des défenseurs de la souveraineté, des
 fédéralistes qui veulent sécuriser l'accès au marché, et des notables qui craignent
@@ -661,7 +661,7 @@ actes après que Bourges accepte une clause de sortie, ouverte au bout de vingt 
 tout État dont le statut d'adhésion la prévoit, par double vote à cinq ans
 d'intervalle. L'admission prend effet le 1er janvier 1960.
 
-### Le premier pli revenu de Bourges
+## Le premier pli revenu de Bourges
 
 Au greffe d'une commune des environs d'Alger, Zohra bent Saïd Aït Larbi, dont le
 père tenait les rôles de la contribution rurale, travaille à la vérification des
@@ -673,7 +673,7 @@ du fichier en français. Zohra doit trouver le témoin qui lui permet de rectifi
 deux mentions. Le témoin, frère de la résidente, est parti travailler à Lyon avec la
 liberté de circulation que sa sœur a votée.
 
-### La péréquation met les perdants dans la même salle
+## La péréquation met les perdants dans la même salle
 
 Les États ont la responsabilité des écoles, des soins courants et de l'aménagement
 des villes. Les recettes n'y suivent pas le même rythme que les besoins. La loi de
@@ -686,7 +686,7 @@ découvrent qu'un taux commun peut les obliger à verser davantage qu'ils ne tou
 
 # XI. 1965–2003 — Les capitales apprennent à perdre un vote
 
-### Le droit de demeurer
+## Le droit de demeurer
 
 Les familles qui partent d'Algérie vers les ateliers lyonnais et les chantiers de
 Marseille s'installent souvent par chaînes de recrutement. Le contremaître rappelle
@@ -708,7 +708,7 @@ produit ses relevés de garde d'enfant. Plusieurs cotisantes font valoir, après
 que des justificatifs conservés dans une cuisine valent les archives d'une usine
 liquidée.
 
-### Un contrôle à plusieurs échelles
+## Un contrôle à plusieurs échelles
 
 Chaque État fixe ses programmes scolaires à l'intérieur du droit fédéral aux études.
 En Bretagne, les communes qui demandent une classe bilingue doivent réunir assez
@@ -729,7 +729,7 @@ statuts de l'Algérie fédérée et la libre circulation intérieure obligent la
 Fédération à défendre une frontière douanière dont le tracé passe aussi au sud de la
 Méditerranée.
 
-### La tentation de s'en aller
+## La tentation de s'en aller
 
 Le premier vote algérien sur l'ouverture d'une procédure de sortie, en 1984, donne
 46 % aux partisans de la séparation. Ils progressent dans des villes qui attribuent
@@ -752,7 +752,7 @@ une ville et convaincre ceux qui la dirigent d'y élever leurs enfants.
 
 # XII. 2003–2026 — L'eau aux frontières intérieures
 
-### La facture de l'été
+## La facture de l'été
 
 Les sécheresses répétées mettent sous tension les centrales, les canaux, les usages
 agricoles et l'eau potable. L'urbanisation des littoraux expose aussi les
@@ -773,7 +773,7 @@ les résidences qui possèdent une citerne. L'État veut des crédits calculés 
 desserte réelle. Les gouverneurs des États qui ont déjà renouvelé leurs conduites
 demandent qu'on tienne compte de leurs investissements antérieurs.
 
-### La réunion de Toulouse
+## La réunion de Toulouse
 
 En octobre 2026, les délégués se retrouvent à Toulouse, où les services fédéraux
 chargés des assurances agricoles disposent des séries de sinistres. Pour la première
@@ -795,7 +795,7 @@ gouverneurs avant le vote.
 
 # État final — 24 novembre 2026
 
-### Les pouvoirs et leurs ressources
+## Les pouvoirs et leurs ressources
 
 La Fédération française est une république à deux chambres avec un président élu au
 suffrage indirect pour six ans, renouvelable une fois. Bourges abrite les chambres
@@ -815,7 +815,7 @@ et les traités demeurent fédéraux. La moitié des conflits entre gouvernement
 consiste à décider si une installation dessert un seul territoire ou fournit un
 service à plusieurs.
 
-### Les familles et les échanges
+## Les familles et les échanges
 
 Pour les salariés des ports et des industries, suivre une offre d'emploi à Lyon,
 Marseille ou Alger est un droit que les administrations appliquent après
@@ -838,7 +838,7 @@ et renfort territorial. Leur passage sous commandement fédéral doit être limi
 un acte publié. Les contributions des États aux dépenses d'urgence restent un objet
 de révision régulière.
 
-### La dépense en suspens
+## La dépense en suspens
 
 À midi, la délégation de l'Algérie approuve un crédit d'essai pour deux années
 d'interventions sur les réseaux. La Bretagne et plusieurs États de l'Ouest votent

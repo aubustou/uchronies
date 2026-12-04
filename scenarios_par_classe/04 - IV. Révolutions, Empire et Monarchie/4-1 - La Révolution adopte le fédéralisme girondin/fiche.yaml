@@ -84,10 +84,14 @@ entites:
     - etats-unis
     - royaume-uni
     - autriche
+    - royaume-de-prusse
+    - allemagne
     - haiti
     - federation-francaise-girondine
     - cour-du-pacte
     - regence-d-alger
+  organisations_libres:
+    - Ligue du Reich
   lieux:
     - palais-des-tuileries
     - paris
