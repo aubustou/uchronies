@@ -272,13 +272,15 @@ Un agent de liaison auprès de la Federal Aviation Administration demande si les
 
 ## Le témoin matériel
 
+À l’échéance du 31 août, la direction confie le poste d’O’Neill à son successeur. Elle maintient provisoirement O’Neill à disposition de la cellule jusqu’à la fin des diligences autorisées par le parquet.
+
 Le 4 septembre, la cellule obtient une information qui ne vient pas d’une confession ni d’une interception miraculeuse.
 Un homme ayant fourni des certificats de résidence accepte de parler après qu’un avocat lui explique les risques d’une fausse déclaration.
 Il décrit plusieurs hommes, leurs passages à l’administration des véhicules et l’adresse d’Alexandria.
 
 Il ne connaît ni leurs projets ni leurs noms complets.
 Son témoignage confirme toutefois que les documents n’ont pas été obtenus par une simple erreur administrative.
-Le procureur autorise des mandats ciblés pour les dossiers de location, les factures téléphoniques et les boîtes postales associées.
+Le procureur requiert les pièces auprès des tiers et demande un mandat pour la perquisition. Un magistrat fédéral examine la demande et délivre le mandat.
 
 La procédure est lente au regard d’un thriller.
 Elle est rapide au regard de l’administration américaine de 2001, où ces bases ne se parlent pas spontanément.
@@ -286,7 +288,7 @@ O’Neill passe ses journées à obtenir des rappels, à apaiser des supérieurs
 
 ## Les listes incomplètes
 
-Les résultats des mandats arrivent le 6 septembre.
+Les premières pièces réclamées aux tiers arrivent le 6 septembre.
 Ils révèlent un petit groupe plus large que prévu : des hommes installés entre la Virginie, le New Jersey et la Floride, des locations et des réservations liées par des numéros de téléphone partagés.
 Les noms de Mohamed Atta, Marwan al-Shehhi et Ziad Jarrah apparaissent encore comme des lignes isolées.
 
@@ -300,7 +302,7 @@ Il donne néanmoins aux bureaux de Boston, Newark et Washington un travail préc
 
 ## L’interpellation d’Alexandria
 
-Le 7 septembre à l’aube, les agents interviennent à Alexandria pour exécuter les mandats liés aux faux certificats et entendre Mihdhar et Hazmi comme témoins matériels du dossier *Cole*.
+Le 7 septembre à l’aube, les agents interviennent à Alexandria pour exécuter le mandat de perquisition et entendre Mihdhar et Hazmi comme témoins matériels du dossier *Cole*.
 L’opération n’a rien d’une bataille.
 Les portes sont ouvertes après des minutes de confusion, les occupants sont séparés, les avocats sont prévenus.
 
@@ -334,17 +336,7 @@ Dans les aéroports, personne ne sait encore que le lendemain est la date choisi
 
 ## Boston
 
-À l’aube, les contrôles commencent comme des contrôles ordinaires.
-Mohamed Atta et Abdulaziz al-Omari arrivent à Logan avec des billets valides et des bagages peu remarquables.
-Leurs noms ne figurent pas initialement dans les recherches les plus solides.
-
-Mais l’interpellation d’Alexandria a fourni dans la nuit un numéro de réservation et une adresse de contact qui les relient aux hommes retenus en Virginie.
-Un agent demande un contrôle secondaire avant l’embarquement.
-Atta comprend que quelque chose a changé.
-
-Il ne peut ni appeler ses relais, déjà surveillés, ni réunir les hommes dispersés dans l’aéroport.
-Il quitte la file, affirme qu’il reviendra, puis est retenu quelques minutes plus tard sur une incohérence documentaire.
-Le vol 11 décolle avec retard, sans lui.
+À Boston, l’alerte issue du dossier d’Alexandria conduit les autorités à suspendre les départs des vols 11 et 175 avant l’embarquement. Atta et al-Shehhi sont empêchés de partir pendant que les agents établissent ce qui peut leur être reproché. Les passagers des deux vols attendent une décision de la compagnie. Au premier comptoir, une employée recommence les réservations pour les voyageurs qui renoncent déjà à leurs correspondances.
 
 ## Washington
 
@@ -513,7 +505,11 @@ Les programmes de collecte massive rencontrent plus tôt des résistances politi
 Cette retenue ralentit parfois les recherches.
 Elle pousse aussi les enquêteurs à documenter leurs soupçons au lieu de les compenser par l’accumulation indifférenciée de données.
 
-O’Neill quitte finalement le FBI à la fin de 2005.
+Après l’opération, O’Neill renonce au poste privé du World Trade Center.
+Son successeur prend bien les fonctions de direction qui lui étaient
+promises. La direction du FBI maintient O’Neill dans une mission distincte
+de coordination des dossiers, qu’elle renouvelle après examen. Il quitte
+finalement le FBI à la fin de 2005.
 Il ne devient pas directeur d’agence ni héros de cinéma.
 Il dirige un institut de formation pour responsables de sécurité, où il répète que le courage consiste souvent à dire à son supérieur que son information est insuffisante.
 
