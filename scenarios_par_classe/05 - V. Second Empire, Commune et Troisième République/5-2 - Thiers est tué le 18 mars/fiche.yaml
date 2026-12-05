@@ -7,6 +7,38 @@ date_divergence: '1871'
 entites:
   personnages:
   - adolphe-thiers
+  organisations:
+  - armee-francaise
+  - assemblee-nationale
+  - banque-de-france
+  - commune-de-paris
+  - empire-allemand-1871-1918
+  - france
+  - garde-nationale
+  - ministere-de-la-justice
+  - prefecture-de-police-de-paris
+  - quai-dorsay
+  - senat
+  - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+  - ville-de-paris
+  lieux:
+  - alsace
+  - alsace-lorraine
+  - bordeaux
+  - fort-du-mont-valerien
+  - francfort-sur-le-main
+  - hotel-de-ville-de-paris
+  - limoges
+  - lyon
+  - marseille
+  - metz
+  - montmartre
+  - narbonne
+  - nouvelle-caledonie
+  - paris
+  - rue-des-rosiers-montmartre
+  - rue-lepic
+  - versailles
 precision_date: annee
 lieux_divergence:
 - nom: Montmartre, Paris, France
@@ -23,8 +55,8 @@ premisse_complete: 'Lors de la tentative de reprise des canons de Montmartre, Th
 
   Le martyr de Thiers pourrait unir contre elle une France qui, historiquement, était encore fragmentée.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
