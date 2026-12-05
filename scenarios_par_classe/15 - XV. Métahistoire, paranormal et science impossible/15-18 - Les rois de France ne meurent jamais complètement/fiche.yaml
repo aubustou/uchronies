@@ -2,33 +2,87 @@ schema_version: 2
 numero: "15-18"
 slug: les-rois-de-france-ne-meurent-jamais-completement
 titre: Les rois de France ne meurent jamais complètement
-resume: Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
-date_divergence: '987'
-precision_date: annee
+resume: >-
+  À la mort d’Hugues Capet, la conscience de chaque roi rejoint son successeur.
+  L’exécution de Louis XVI sans héritier reconnu brise huit siècles de mémoire
+  en trente-trois objets parlants que la République doit apprendre à conserver
+  sans leur obéir.
+date_divergence: '0996-10-24'
+precision_date: jour
+lieux_divergence:
+  - nom: Prasville, France
+    commune: Prasville
+    pays: France
+    latitude: 48.2762
+    longitude: 1.7085
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Le principe des deux corps du roi est littéralement vrai. À chaque succession, la conscience politique du monarque précédent rejoint celle de son héritier.
-
-
-  Louis XVI contient donc en partie Louis XV, Louis XIV, Henri IV, François Ier et tous leurs prédécesseurs.
-
-
-  Au fil des siècles, la monarchie française devient un esprit collectif de plus en plus puissant et instable.
-
-
-  Lors de la Révolution, l’exécution de Louis XVI libère d’un seul coup huit siècles de consciences royales dans Paris.
-
-
-  ---'
+premisse_complete: >-
+  Le 24 octobre 996, à la mort d’Hugues Capet, Robert II reçoit les souvenirs et
+  la voix de son père. Le phénomène accompagne ensuite la dignité royale : chaque
+  souverain reconnu porte les consciences de ses prédécesseurs, avec leurs savoirs,
+  leurs préjugés et leurs erreurs, mais sans prescience ni pouvoir de possession.
+  La monarchie gagne une mémoire durable et s’enferme dans un conseil de morts
+  que le roi vivant reste libre d’écouter ou d’ignorer. En 1774, Louis XVI reçoit
+  ainsi trente-deux voix contradictoires qui aggravent autant son indécision
+  qu’elles éclairent les précédents de la crise. Le 21 janvier 1793, la royauté
+  abolie ne reconnaît aucun successeur : l’exécution brise le corps politique en
+  trente-trois consciences fixées à des objets présents sur la place de la
+  Révolution. De la Terreur à la République de 2026, la France doit transformer
+  ces rois parlants en sources historiques publiques, sans leur rendre une
+  autorité constitutionnelle.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XV
   periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+    - tragique
+entites:
+  personnages:
+    - hugues-capet
+    - robert-ii
+    - louis-ix
+    - philippe-iv-le-bel
+    - charles-vii
+    - henri-iv
+    - louis-xiii
+    - louis-xiv
+    - louis-xv
+    - louis-xvi
+    - louis-xviii
+    - napoleon-bonaparte
+    - maximilien-robespierre
+  organisations:
+    - convention-nationale
+    - comite-de-surete-generale
+    - etablissement-public-des-memoires-de-souverainete
+  lieux:
+    - basilique-cathedrale-saint-denis
+    - chateau-de-versailles
+    - place-de-la-concorde
+    - palais-des-tuileries
 relations:
   variantes: []
   scenarios_apparentes: []
+jaquette:
+  description: >-
+    Une main révolutionnaire tient un petit objet royal fendu dont s’échappent
+    des silhouettes de souverains translucides au-dessus de Paris en janvier 1793.
+apport_original: >-
+  Le scénario littéralise les deux corps du roi sans transformer la monarchie en
+  oracle : les consciences ne conservent que leurs souvenirs situés et leurs
+  préjugés. Leur dispersion en objets d’archives fait de la rupture révolutionnaire
+  le point de départ d’un droit républicain de la source, de la contradiction et
+  de la continuité sans légitimité automatique.
