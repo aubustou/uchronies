@@ -53,8 +53,8 @@ lieux_divergence:
   latitude: 48.886
   longitude: 2.343
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -73,6 +73,29 @@ entites:
   - lucien-boyer
   organisations:
   - republique-de-montmartre
+  - commune-libre-de-montmartre
+  - prefecture-de-police-de-paris
+  - ministere-de-l-interieur
+  - france
+  - allemagne
+  - autriche
+  - suisse
+  - etat-francais
+  - ofpra
+  lieux:
+  - montmartre
+  - rue-lepic
+  - paris
+  - turin
+  - lyon
+  - geneve
+  - berlin
+  - vienne
+  - barcelone
+  - camp-d-argeles-sur-mer
+  - marseille
+  - camp-de-drancy
+  - indochine-francaise
 relations:
   variantes: []
   scenarios_apparentes: []
