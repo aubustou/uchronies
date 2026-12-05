@@ -1,0 +1,13 @@
+schema_version: 1
+slug: henri-wallon
+nom: Henri Wallon
+fictif: false
+nom_de_tri: Wallon, Henri
+qualite: Historien et député à l’origine de l’amendement républicain de 1875
+naissance: '1812-12-23'
+mort: '1904-11-13'
+alias:
+- Henri-Alexandre Wallon
+- Wallon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_Wallon_%281812-1904%29
