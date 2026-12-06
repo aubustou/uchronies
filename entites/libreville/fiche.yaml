@@ -1,0 +1,7 @@
+schema_version: 1
+slug: libreville
+nom: Libreville
+type: lieu
+qualite: Capitale du Gabon et port sur l’estuaire du Gabon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Libreville

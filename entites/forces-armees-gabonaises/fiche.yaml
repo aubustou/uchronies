@@ -1,0 +1,8 @@
+schema_version: 1
+slug: forces-armees-gabonaises
+nom: Forces armées gabonaises
+type: organisation
+alias:
+- Armée gabonaise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forces_armées_gabonaises

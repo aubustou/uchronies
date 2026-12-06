@@ -1,0 +1,8 @@
+schema_version: 1
+slug: bloc-democratique-gabonais
+nom: Bloc démocratique gabonais
+type: mouvement
+alias:
+- BDG
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bloc_démocratique_gabonais
