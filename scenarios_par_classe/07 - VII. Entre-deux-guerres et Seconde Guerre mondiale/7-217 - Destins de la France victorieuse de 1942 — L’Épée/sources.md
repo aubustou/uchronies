@@ -8,10 +8,10 @@ La chronologie politique postérieure à 1942 est celle du scénario compagnon �
 
 ## La campagne et les commandements
 
-- Ministère des Armées, Chemins de mémoire, « [La drôle de guerre 39-40](https://www.cheminsdememoire.gouv.fr/fr/la-drole-de-guerre-39-40) » : progression du groupe d’armées de Prételat, arrêt du 12 septembre, dimensions du terrain occupé, repli d’octobre et ordre de grandeur des pertes.
-- Ministère des Armées, Chemins de mémoire, « [Enseigner 1940](https://www.cheminsdememoire.gouv.fr/fr/enseigner-1940-1) » : articulation historique de l’offensive allemande en Belgique et sur la Meuse, engagement des meilleures forces alliées au nord et rupture du front à Sedan.
-- Ministère des Armées, Chemins de mémoire, « [Le sport pendant la “drôle de guerre” : occuper les soldats ?](https://www.cheminsdememoire.gouv.fr/fr/le-sport-pendant-la-drole-de-guerre-occuper-les-soldats) » : horizon historique d’une offensive française de grande ampleur reportée et effets de l’attente sur les unités mobilisées.
-- Assemblée nationale, « [Des décrets-lois du gouvernement Daladier au vote des pleins pouvoirs](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoir-au-marechal-petain) » : pouvoirs de guerre et report des élections, point de départ institutionnel commun avec « L’Action ».
+- Service historique de la Défense, « [Projet d’opérations “Sarre”](https://www.servicehistorique.sga.defense.gouv.fr/ark/1454586) » : plans de 1938-1939, occupation envisagée de la rive gauche de la Sarre et objectifs limités proposés contre les fortifications allemandes.
+- Wikipédia, « [Offensive de la Sarre](https://fr.wikipedia.org/wiki/Offensive_de_la_Sarre) » : déroulement de l’avance française, arrêt de septembre et repli d’octobre 1939.
+- The National Archives, « [British Army operations in the Second World War](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-operations-second-world-war/) » : journaux du corps expéditionnaire britannique et dossiers de la campagne de France utilisés pour situer la manœuvre alliée de 1940.
+- Assemblée nationale, « [Des décrets-lois du gouvernement Daladier au vote des pleins pouvoirs](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/deuxieme-guerre-mondiale/des-decrets-lois-du-gouvernement-daladier-au-vote-par-la-chambre-des-deputes-et-le-senat-des-pleins-pouvoirs-au-marechal-petain) » : pouvoirs de guerre et report des élections, point de départ institutionnel commun avec « L’Action ».
 
 ## Les carrières que la défaite a produites
 
@@ -22,8 +22,8 @@ La chronologie politique postérieure à 1942 est celle du scénario compagnon �
 ## Le *Rhin* et les identités de clandestinité
 
 - Mémorial national des marins morts pour la France, [Victoire Madeleine Bayard, alias Barclay](https://memorial-national-des-marins.fr/b/7019-bayard-alias-barclay-victoire-madeleine) : activité de Péri et Bayard avant la défaite, emploi clandestin du *Rhin*, refus de servir Vichy et passage dans les services britanniques.
-- Fondation de la France libre, « [Le ralliement des marins à Gibraltar](https://www.france-libre.net/site/wp-content/uploads/2009/02/pdf_revue-n471.pdf) » : arrivée du *Rhin* à Gibraltar en juin 1940 et intégration du navire au dispositif de la France libre.
-- Mémorial des officiers de marine, [liste des officiers morts en service](https://memorial-aen.fr/liste_aff.php) : identité complète de Claude André Michel Péri et disparition à bord du HMS *Fidelity*.
+- Fondation de la France libre, *Revue de la France Libre*, n° 47 (mars 2013), « [Gibraltar : un roc pour les Français Libres](https://www.france-libre.net/site/wp-content/uploads/2009/02/pdf_revue-n471.pdf) » : arrivée du *Rhin* à Gibraltar en juin 1940 et intégration du navire au dispositif de la France libre.
+- Mémorial des officiers de marine, [liste des officiers morts en service](https://www.memorial-aen.fr/liste_aff.php) : identité complète de Claude André Michel Péri et disparition à bord du HMS *Fidelity*.
 
 Les dossiers budgétaires, formulaires, photographies, commissions et scènes dialoguées du récit
 sont fictifs. Ils matérialisent les conséquences institutionnelles de la branche et ne sont pas

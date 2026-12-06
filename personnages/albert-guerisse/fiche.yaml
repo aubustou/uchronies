@@ -6,5 +6,7 @@ alias:
 fictif: false
 nom_de_tri: Guérisse, Albert
 qualite: Médecin militaire belge et organisateur d’une filière d’évasion
+naissance: '1911'
+mort: '1989'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Albert_Guérisse
