@@ -1,0 +1,7 @@
+schema_version: 1
+slug: abbeville
+nom: Abbeville
+type: lieu
+qualite: Ville de la première réunion du Conseil suprême de guerre allié en 1939
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abbeville

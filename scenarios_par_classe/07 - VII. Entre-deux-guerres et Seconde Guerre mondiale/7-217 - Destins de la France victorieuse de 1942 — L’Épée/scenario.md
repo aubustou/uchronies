@@ -15,101 +15,132 @@ cadre, insuffisant pour le registre des inscrits maritimes. Le photographe ne la
 indication sur les trois matelots derrière eux. Aux deux bouts de la table, le lieutenant doit
 résoudre deux sortes de silence laissées par la même victoire.
 
-# I. Le point de divergence — Le prix du maintien en Sarre
+# I. Le point de divergence — Abbeville, 12 septembre 1939
 
 ## La situation historique établie
 
 Le 1er septembre 1939, l’Allemagne envahit la Pologne. La France et le Royaume-Uni lui déclarent
-la guerre le 3. Maurice Gamelin dirige les forces terrestres françaises, Alphonse Georges
-commande sur le front du Nord-Est, et le groupe d’armées d’André-Gaston Prételat est chargé de
-l’opération de Sarre. Gaston Billotte commande le principal dispositif du Nord. Joseph Vuillemin
-est à la tête de l’armée de l’Air. Cette répartition donne à chaque chef une responsabilité
-particulière. Sur le papier, elle laisse encore ouverte la question de savoir qui arbitre quand
-les intérêts de deux fronts se contredisent.
+la guerre le 3. Maurice Gamelin commande les forces terrestres françaises ; Alphonse Georges
+dirige le théâtre du Nord-Est. Le groupe d’armées d’André-Gaston Prételat reçoit la Sarre,
+celui de Gaston Billotte le front du Nord. Joseph Vuillemin est chef d’état-major général de
+l’armée de l’Air. Cette architecture répartit les responsabilités sans donner à un seul homme
+les trains, les avions et les réserves dont chacun aura besoin.
 
-Dans les faits, la progression française de septembre reste limitée. Le groupe de Prételat avance devant la ligne Siegfried et le commandement suspend l’attaque de plus grande ampleur envisagée vers Sarrelouis. Le gros des forces françaises revient derrière sa frontière à l’automne. La Pologne est envahie à l’est par l’Union soviétique le 17 septembre. Il ne reste alors aux Alliés aucun moyen terrestre de rejoindre effectivement les armées polonaises. [Chemins de mémoire, ministère des Armées](https://www.cheminsdememoire.gouv.fr/fr/la-drole-de-guerre-39-40).
+Dans l’histoire établie, les unités de Prételat se mettent en mouvement dans la nuit du 5 au
+6 septembre. Elles avancent dans une zone évacuée, minée et couverte par les avant-postes de la
+ligne Siegfried. Elles occupent des villages et franchissent localement la Sarre, mais Gamelin
+arrête l’avance le 12 septembre. Le terrain conquis mesure environ vingt-cinq kilomètres de
+front sur cinq à huit de profondeur. Le 4 octobre, Georges ordonne le retour derrière la ligne
+Maginot. L’opération a déjà coûté près de deux mille morts, blessés ou malades.
 
-Au-dessous des grands commandements, la mobilisation rappelle Charles Delestraint, atteint par la limite d’âge au printemps. On lui confie les chars de la 7e armée. Charles de Gaulle a déjà publié *Vers l’armée de métier*. Une proposition doctrinale signée d’un colonel et un commandement prévu par le tableau de mobilisation pèsent alors de manière très différente. [Ordre de la Libération, notice de Charles Delestraint](https://www.ordredelaliberation.fr/fr/compagnons/charles-delestraint).
+La décision n’est pas absurde au regard de la chute de la Pologne et d’une armée française
+préparée à une guerre longue. Elle rend toutefois le calendrier à Hitler. L’Allemagne peut
+achever sa campagne à l’est, déplacer ses divisions et choisir où concentrer les moyens de
+l’offensive suivante. Le 17 septembre, l’entrée de l’Union soviétique en Pologne achève de
+retirer à l’avance française sa justification immédiate sans lui donner un nouvel objectif.
+
+Au-dessous des grands commandements, la mobilisation rappelle Charles Delestraint, atteint par
+la limite d’âge au printemps, et lui confie les chars de la 7e armée. Charles de Gaulle a publié
+*Vers l’armée de métier*. René Prioux commande des formations mécaniques issues de la cavalerie.
+Leurs désaccords portent moins sur la vertu abstraite du char que sur les unités qu’on peut
+réellement ravitailler, réparer et déplacer. En septembre 1939, une doctrine imprimée et un
+tableau de transport ne pèsent pas du même poids.
 
 ## La divergence
 
-Le 5 septembre 1939, à Paris, Édouard Daladier demande à Gamelin de faire de l’avance en Sarre le
-premier engagement d’une offensive suivie. Le gouvernement approuve l’affectation des réserves et
-des crédits nécessaires pour tenir les gains même si la Pologne succombe. La date de décision
-précise ici l’embranchement de septembre du récit commun. À compter de ce conseil, les décisions
-et les carrières relèvent de la branche alternative.
+Le 12 septembre, après la réunion du Conseil suprême allié à Abbeville, Gamelin présente à
+Édouard Daladier l’arrêt de l’avance comme une décision militaire acquise. Dans cette branche,
+Daladier refuse que l’arrêt devienne un repli. Il accepte la pause devant les ouvrages, mais
+demande que les positions avancées soient tenues et que l’attaque vers Sarrelouis soit préparée
+pour l’automne. Le cabinet couvre la décision par écrit. Voilà la divergence : non pas une
+percée miraculeuse le premier jour, mais le refus politique de rendre l’initiative après les
+premières pertes.
 
-Gamelin demande que l’objectif tienne en une phrase qu’il puisse transmettre à Georges. Il
-obtient une limite géographique et la faculté d’arrêter une attaque locale. Daladier obtient
-qu’un repli général revienne devant le gouvernement. Les deux hommes sortent avec des raisons
-différentes de croire qu’ils ont gardé la main. Le ministre sait déjà quels députés lui
-demanderont de comparer ses pertes à celles de 1914. Le généralissime pense au délai nécessaire
-pour amener les pièces lourdes.
+Gamelin obtient une limite géographique et la faculté de suspendre toute attaque locale. Daladier
+obtient que le retrait général revienne devant le gouvernement. Georges doit transformer une
+opération de quinze jours en front durable. Prételat reçoit des pièces lourdes, des unités du
+génie et des trains qui étaient promis à d’autres armées. Billotte fait consigner ce qu’on lui
+retire. Vuillemin exige que chaque demande d’appui indique aussi le terrain où ses appareils
+devront se reposer.
 
-Une trentaine de divisions participent par échelons à la campagne, en comptant les réserves et
-les unités qui assurent les relèves. Prételat refuse de faire figurer leurs effectifs cumulés
-dans les communiqués. Les premières progressions déplacent le front de quelques kilomètres et
-menacent Sarrebruck. Elles obligent aussi à renvoyer en arrière des soldats qui ne reparaissent
-dans aucun bulletin de victoire, blessés aux jambes dans des villages dont la plupart des
-familles françaises ignorent le nom.
+Le choix ne sauve pas Varsovie. Il ne contraint même pas la Wehrmacht à abandonner la Pologne.
+Il oblige seulement l’état-major allemand à relever plus tôt des unités de l’est et à entretenir
+un front qu’il croyait secondaire. Les Français gagnent quelques kilomètres, en reperdent,
+ouvrent des passages dans les champs de mines et découvrent qu’une batterie déplacée de nuit
+peut manquer le lendemain de tracteurs pour changer encore de position.
 
-Quand les Soviétiques entrent en Pologne, la question prévue à Paris devient immédiate. Gamelin
-obtient une pause devant les ouvrages les plus solides. Georges garde les positions avancées et
-demande déjà les trains de l’hiver. Daladier défend cette dépense devant des parlementaires qui
-avaient cru voter un secours de courte durée. Des unités allemandes sont rappelées plus tôt à
-l’ouest. Varsovie tombe tout de même. Les premiers officiers polonais évacués apprennent, en
-arrivant en France, que la guerre continue pour eux sous deux autorités et que la délivrance de
-leur pays reste sans date.
+Quand l’Armée rouge entre en Pologne, Daladier perd le meilleur argument de son offensive. Il
+choisit pourtant de la poursuivre pour une raison différente : tant que la Sarre reste un front,
+Berlin ne choisit plus seul le lieu, le rythme et le prix de la guerre à l’Ouest. À la Chambre,
+il doit expliquer cette phrase à des députés qui avaient voté un secours à la Pologne et voient
+arriver les premiers avis de décès. La victoire future commence par une décision que personne ne
+peut encore appeler victorieuse.
 
-# II. 1939–1940 — Faire tenir deux fronts
+# II. 1939–1940 — Empêcher le calendrier allemand
 
 ## Les états de Georges
 
 Georges reçoit chaque matin un état des unités disponibles et un autre des unités transportables.
 Les deux documents devraient presque coïncider. En décembre, une division présente au premier
-manque entièrement au second, faute de trains en nombre suffisant. Georges renvoie les états avec
-une colonne à ajouter pour le délai de remise en ligne. Il fait inscrire les hommes à relever
-avant les effectifs de remplacement. Au printemps, les ordres d’opérations portent encore le
-style prudent de 1939, mais l’état des moyens qui les accompagne devient suffisamment précis pour
-qu’un commandant puisse objecter avant le départ.
+manque entièrement au second, faute de trains. Georges renvoie les états avec une colonne pour
+le délai de remise en ligne. Il fait compter les hommes à relever avant les effectifs de
+remplacement et les camions réparables avant les camions promis.
 
-Prételat veut des réserves pour conserver la Sarre. Billotte veut éviter qu’un effort au nord
-puisse lui prendre de vitesse sur des routes dont les deux tiers traversent des territoires
-encore neutres. Chacun a de quoi soutenir que l’autre dispose déjà de trop. Georges ne peut
-constituer sa réserve qu’en retirant une unité à chacun. Gamelin endosse la décision après que
-Daladier a refusé de faire annoncer une seconde offensive avant l’arrivée de renforts
-britanniques.
+Cette comptabilité ne modernise pas l’armée par décret. Elle rend seulement visibles des
+impossibilités que la drôle de guerre aurait laissées dormir. Un régiment tient un secteur de
+Sarre et ne peut simultanément servir de réserve à Billotte. Une escadrille affectée à Prételat
+n’est pas disponible pour les plans du Nord. À chaque arbitrage, un chef perd quelque chose et
+laisse une trace écrite de son désaccord.
+
+Prételat veut des réserves pour survivre aux contre-attaques allemandes de l’hiver. Billotte veut
+éviter qu’un engagement au nord ne l’oblige à vider le front actif. Georges obtient de Gamelin
+une réserve centrale qui ne figure dans aucun des deux dispositifs avancés. Pour la constituer,
+il retire une division à chacun et ralentit l’offensive de novembre. Daladier accepte le retard,
+mais refuse que la réserve soit absorbée par les relèves ordinaires. Ce sont ces unités, et non
+une conversion soudaine de l’état-major aux idées de de Gaulle, qui changent mai 1940.
 
 ### Les enveloppes de mai
 
-Les Belges ont autorisé des consultations discrètes à mesure que Berlin concentre ses forces près
-de leur frontière. Lorsqu’ils consentent à l’entrée préventive des Alliés, Billotte doit régler
-des entrées en territoire ami sans emporter d’un coup tous les moyens du Nord. En mai 1940, une
-alerte allemande fait demander l’ouverture anticipée de deux enveloppes d’ordres. Une seule part.
-La seconde prévoit un mouvement général que Georges estime prématuré, puisque les états reçus de
-Belgique confirment que les positions avancées tiennent.
+Pendant l’hiver, la Belgique maintient sa neutralité mais autorise des consultations discrètes.
+Elle n’invite pas préventivement les Alliés : elle craint encore de fournir à Berlin un prétexte.
+Le 10 mai 1940, l’attaque allemande contre la Belgique et les Pays-Bas lève cette réserve. Billotte
+met en mouvement le dispositif du Nord, mais Georges n’autorise pas l’engagement de la réserve
+centrale ni la course de la 7e armée jusqu’à Breda. Le front de Sarre interdit de traiter toute
+l’armée française comme si l’unique bataille décisive devait avoir lieu en Belgique.
 
-Billotte passe la soirée au téléphone avec les Britanniques. À l’aube, il traverse deux salles
-dans le même bâtiment et trouve enfin une carte à jour. La campagne que nous appelons celle de
-mai 1940 ne prend pas sa forme historique. Billotte ne quitte pas, dans l’urgence d’une coalition
-disloquée, la réunion au retour de laquelle il trouve historiquement la mort. Il survit à ce
-mois, puis commande assez longtemps pour devoir répondre lui-même des unités qu’il a engagées
-trop tôt au nord.
+Le plan allemand conserve son audace. Les blindés franchissent les Ardennes, atteignent la Meuse
+et créent une tête de pont près de Sedan. Mais les divisions que Berlin a dû laisser face à
+Prételat manquent au deuxième échelon, tandis que les Français disposent encore de formations
+transportables. Prioux couvre le décrochage de Belgique. Delestraint rassemble les chars que les
+ateliers peuvent remettre en ligne. De Gaulle reçoit une mission de contre-attaque, pas la
+preuve que ses propositions avaient toutes été justes.
 
-Des contre-attaques allemandes font reculer les Alliés sur plusieurs secteurs. Les Belges doivent
-héberger et ravitailler des hommes dont ils n’ont approuvé que tardivement l’entrée. Un
-bourgmestre refuse de faire payer à ses administrés le dégagement d’une rue encombrée de
-véhicules endommagés. Le lieutenant envoyé par Billotte revient avec une facture barrée sur
-laquelle l’élu a écrit qu’il veut un officier habilité à signer. Le quartier général en désigne
-un. La coopération commence aussi par ce genre de dette.
+Pendant quarante-huit heures, Georges résiste aux demandes de renforts venues du nord et engage
+sa réserve contre les ponts de la Meuse. Les attaques françaises sont coûteuses, mal coordonnées
+et plusieurs fois interrompues par les embouteillages. Elles ne détruisent pas les forces
+allemandes. Elles empêchent leur tête de pont de devenir le corridor continu qui, dans notre
+histoire, a séparé les armées alliées. Les Britanniques conservent leurs ports ; Billotte peut
+replier une partie de son dispositif au lieu d’en perdre le commandement.
+
+Billotte passe plusieurs nuits au téléphone avec ses interlocuteurs britanniques et belges. Il
+ne meurt pas dans l’accident survenu, dans notre histoire, au retour d’une réunion tenue au cœur
+de la catastrophe. Il survit assez longtemps pour répondre des unités engagées trop tôt au nord
+et des routes abandonnées trop tard. Des contre-attaques allemandes reprennent du terrain en
+Sarre et en Belgique. La France n’a pas gagné la campagne de mai ; elle a empêché qu’elle mette
+fin à la guerre.
+
+Un bourgmestre belge refuse de faire payer à ses administrés le dégagement d’une rue encombrée de
+véhicules alliés. Le lieutenant envoyé par Billotte revient avec une facture barrée : l’élu veut
+la signature d’un officier habilité. Le quartier général en désigne un. La coalition qui a évité
+l’encerclement commence aussi par ce genre de dette.
 
 ## Vuillemin et ses mécaniciens
 
 Quand une escadrille se replie, son compte rendu annonce les avions sauvés. Celui du dépôt
-annonce le personnel et les pièces reçus. En février 1940, Vuillemin reçoit deux comptes rendus
-dont le rapprochement révèle que des appareils évacués en état de vol sont immobilisés plusieurs
-jours, leurs spécialistes étant partis dans un train différent. Il demande que certains échelons
-au sol soient désormais comptés avec l’escadrille au moment d’autoriser un déplacement.
+annonce le personnel et les pièces reçus. En février 1940, Vuillemin rapproche deux états et
+constate que des appareils arrivés en état de vol restent immobilisés, leurs spécialistes étant
+partis dans un autre train. Il demande que certains échelons au sol soient désormais comptés
+avec l’escadrille au moment d’autoriser un déplacement.
 
 Auprès de Georges, il défend des officiers de liaison aérienne attachés durablement aux
 états-majors terrestres. Les aviateurs y voient un risque de subordination et les fantassins un
@@ -120,9 +151,10 @@ dehors.
 
 À la fin de mai, une commission de la Chambre visite des hangars remplis de cellules en attente.
 Un député arrive persuadé qu’on lui cache des avions susceptibles de combattre. Un mécanicien lui
-montre les casiers vides dans lesquels devraient se trouver des pièces de rechange. Vuillemin
-laisse durer l’entretien. Son crédit auprès des élus commence le jour où l’armée de l’Air accepte
-de mesurer publiquement l’écart entre ses livraisons et ses appareils disponibles.
+montre les casiers vides où devraient se trouver les pièces de rechange. Vuillemin laisse durer
+l’entretien. Son crédit auprès des élus commence le jour où l’armée de l’Air accepte de mesurer
+publiquement l’écart entre ses livraisons et ses appareils disponibles. Son prestige futur ne
+vient pas d’une supériorité aérienne inventée après coup, mais de la réduction lente de cet écart.
 
 # III. 1940–1941 — Les métiers de la guerre longue
 
@@ -259,27 +291,71 @@ courrier en retard.
 
 ## La Ruhr, puis Berlin
 
-Les Alliés élargissent leur front après l’ouverture des territoires belge et néerlandais. Ils
-disposent de ports et de voies de communication supplémentaires. L’Allemagne doit couvrir les
-accès à la Ruhr avec des ressources qui ne comprennent ni les usines françaises ni le matériel
-abandonné par une armée française encerclée. La pression sur le bassin industriel oblige Berlin à
-maintenir des forces considérables face à l’ouest. Sur le terrain les unités de Georges gagnent
-parfois moins de distance en un mois qu’un communiqué n’en promet en une matinée.
+Après l’échec allemand de mai 1940, la guerre reste une guerre d’usure. La Belgique est devenue
+un allié par invasion, les Pays-Bas conservent leurs ports méridionaux au prix de destructions et
+le Royaume-Uni continue le blocus. L’Italie, qui n’a devant elle aucune France en train de
+s’effondrer, demeure non belligérante. Cette abstention prive Berlin d’un front méditerranéen à
+exploiter, sans donner aux Alliés un soldat de plus sur le Rhin.
+
+Pendant l’hiver 1940-1941, les Allemands reprennent plusieurs positions de Sarre. Prételat doit
+abandonner des villages que les journaux français avaient déjà peints comme définitivement
+libérés. Georges interdit une contre-attaque immédiate : il préfère perdre une semaine de gloire
+et réunir les trains, les ponts mobiles et les munitions nécessaires. Daladier accepte le délai
+après avoir obtenu que les pertes du repli soient communiquées à la Chambre.
+
+L’offensive alliée de 1941 avance ensuite par opérations limitées. Les Français et les
+Britanniques élargissent les saillants, coupent des voies ferrées et menacent progressivement la
+Ruhr. L’Allemagne ne dispose ni des usines françaises, ni des milliers de véhicules abandonnés
+en juin 1940, ni d’un répit à l’ouest pour ouvrir une guerre contre l’Union soviétique. Elle
+conserve pourtant ses propres ressources, une armée nombreuse et un appareil de terreur. Sur le
+terrain, les unités de Georges gagnent parfois moins de distance en un mois qu’un communiqué
+n’en promet en une matinée.
 
 Billotte insiste pour que les Britanniques reçoivent les états de circulation en même temps que
-les chefs français. Il a besoin qu’ils puissent déplacer une réserve sans attendre qu’un officier
-de liaison soit disponible. La concession se paie par des décisions que les Français découvrent
-parfois après leur exécution. Quand le cabinet demande qui commande vraiment sur une portion de
-route, Billotte fait transmettre la liste des postes de contrôle. Les civils voulaient un nom à
-mettre sur une carte. Il leur donne des interlocuteurs pour le lendemain.
+les chefs français. Il a besoin qu’ils déplacent une réserve sans attendre un officier de
+liaison. La concession se paie par des décisions que les Français découvrent parfois après leur
+exécution. Quand le cabinet demande qui commande vraiment sur une route, Billotte transmet la
+liste des postes de contrôle. Les civils voulaient un nom à placer sur une carte ; il leur donne
+des interlocuteurs pour le lendemain.
 
-À mesure que le front allemand cède à l’ouest, l’Union soviétique intervient pour prendre sa part
-du règlement. Le régime hitlérien se fracture. Des chefs allemands cherchent une cessation des
-combats avec les Français et les Britanniques, tandis que des unités restent fidèles au régime.
-Au printemps 1942, les Alliés occidentaux atteignent Berlin avant les Soviétiques. Sur l’Oder,
-les problèmes du lendemain se présentent avant que tous les vaincus aient déposé les armes. Des
-officiers polonais comprennent à quel point la victoire sur l’Allemagne laisse ouverte la
-question du sort de leur territoire.
+Au début de 1942, la Ruhr n’est pas conquise, mais son trafic ferroviaire est disloqué et
+plusieurs villes sont à portée de l’artillerie ou des bombardiers alliés. Le rationnement,
+l’allongement de la guerre et l’absence de victoire décisive aggravent les rivalités au sommet du
+Reich. Des officiers hostiles à Hitler reprennent contact avec des conservateurs civils. Ils ne
+deviennent pas démocrates par nécessité narrative : ils veulent éviter l’invasion, sauver
+l’armée et contenir le communisme. Paris et Londres refusent de leur promettre l’impunité ou le
+maintien des conquêtes allemandes.
+
+L’Union soviétique massée derrière la partie orientale de la Pologne comprend que l’Allemagne
+peut s’effondrer sans l’avoir attaquée. En février, Moscou avance vers la zone polonaise occupée
+par le Reich sous le prétexte de protéger ses frontières. Cette intervention opportuniste force
+les conjurés allemands à agir avant que l’Armée rouge ne puisse prétendre au règlement de toute
+l’Europe centrale. Elle ne crée ni Grande Guerre patriotique ni marche soviétique jusqu’à
+l’Elbe ; elle donne à Staline des prisonniers, du territoire occupé et une place à la conférence
+qui suivra.
+
+En mars 1942, Hitler est renversé au terme de combats brefs mais meurtriers autour de plusieurs
+sièges du pouvoir. Des unités SS poursuivent la lutte ; d’autres formations obéissent au nouveau
+commandement. Le gouvernement provisoire allemand demande un armistice séparé aux Occidentaux.
+Les Français et les Britanniques exigent la libération des territoires occupés, le désarmement,
+la remise des responsables recherchés et l’entrée de missions alliées à Berlin. Les négociations
+durent assez pour que des soldats meurent encore après que leurs officiers savent la guerre
+perdue.
+
+Les troupes occidentales n’atteignent donc pas Berlin par une charge continue depuis la Sarre.
+Elles entrent dans la capitale en avril par des itinéraires ouverts aux commissions d’armistice,
+après avoir combattu jusqu’aux approches de la Ruhr et de la Hesse. Des détachements français
+vont ensuite jusqu’à l’Oder pour recevoir des dépôts et fixer une ligne de contact avec les
+Soviétiques. La photographie donne l’illusion d’une conquête militaire totale. Les états de
+transport montrent une victoire plus étroite : l’armée allemande a été battue assez longtemps
+pour que le régime se rompe, puis ses adversaires ont négocié avant l’occupation complète du
+pays.
+
+Pour les officiers polonais, l’armistice ne vaut pas libération. Varsovie sort du contrôle
+allemand sous la surveillance d’autorités soutenues par deux coalitions rivales, tandis que
+Moscou refuse de rendre les territoires pris en 1939. La victoire française ferme la guerre à
+l’ouest et ouvre immédiatement un contentieux que les cérémonies de Paris ne savent pas
+représenter.
 
 ### Le nom de Prételat
 
@@ -293,22 +369,25 @@ le général au centre pour que l’image demeure lisible aux visiteurs.
 ses ordres. Georges reçoit un hommage plus lent, dans les écoles où les professeurs rapprochent
 les instructions et les états de mouvement. Billotte figure dans les histoires de coalition avec
 ses interlocuteurs britanniques et belges. Vuillemin donne à l’armée de l’Air une figure publique
-qu’elle peut présenter aux familles des équipages et aux députés qui votent ses crédits.
+qu’elle peut présenter aux familles des équipages et aux députés qui votent ses crédits. Aucun
+de ces récits ne peut isoler un chef du choix initial de Daladier ni des réserves que d’autres
+fronts ont dû céder.
 
 ## Le vieux maréchal
 
-Georges Mandel prend la tête du gouvernement en 1942 et doit régler le problème allemand avec
-ceux qui ont conduit la guerre. L’élévation de Gamelin à la dignité de maréchal permet de clore
-son commandement sans priver l’État d’un visage pour les cérémonies. Albert Lebrun reçoit le
-vieux généralissime. Dans le protocole, le maréchal vient après les autorités civiles. Dans le
-journal, sa photographie occupe la moitié supérieure de la page.
+Les élections reportées par la guerre ont lieu à l’automne 1942. Daladier se retire au sommet de
+sa popularité et Georges Mandel prend la tête du gouvernement. Il doit régler le problème
+allemand avec ceux qui ont conduit la guerre, tout en rappelant que le Parlement n’a pas gagné
+ses pouvoirs en même temps que l’armée. L’élévation de Gamelin à la dignité de maréchal permet de
+clore son commandement sans priver l’État d’un visage pour les cérémonies. Albert Lebrun reçoit
+le vieux généralissime. Dans le protocole, le maréchal vient après les autorités civiles. Dans
+le journal, sa photographie occupe la moitié supérieure de la page.
 
-Lors des législatives de l’automne, les électeurs peuvent récompenser le gouvernement de guerre
-et protester contre la durée de la mobilisation dans le même bureau de vote. Un candidat d’une
-circonscription industrielle demande combien d’apprentis réquisitionnés ont acquis une
-qualification reconnue. Un conseiller de Mandel lui propose de parler de reconversion. Le
-candidat garde sa question. Des ouvriers qui ont passé trois ans à produire au rendement veulent
-en tirer un salaire de métier.
+Dans le même bureau de vote, les électeurs peuvent récompenser le gouvernement de guerre et
+protester contre la durée de la mobilisation. Un candidat d’une circonscription industrielle
+demande combien d’apprentis réquisitionnés ont acquis une qualification reconnue. Un conseiller
+de Mandel lui propose de parler de reconversion. Le candidat garde sa question. Des ouvriers qui
+ont passé trois ans à produire au rendement veulent en tirer un salaire de métier.
 
 Darlan reçoit les honneurs de la flotte victorieuse. Il accompagne ses demandes de crédits de
 chiffres sur les convois et de listes de bâtiments à réparer. Il peut aussi opposer aux critiques
@@ -342,7 +421,9 @@ garçons de son âge demeurent occupées par des professionnels plus âgés.
 
 ## L’occupation comme carrière
 
-Hauteclocque sert un temps en Allemagne. Les administrations locales ont besoin d’électricité et
+Hauteclocque sert un temps en Allemagne. Il n’est envoyé ni au Tchad sous un nom d’emprunt, ni en
+Indochine, ni dans l’inspection nord-africaine au cours de laquelle un accident d’avion lui aurait
+coûté la vie en 1947. Les administrations locales ont besoin d’électricité et
 les nouvelles autorités veulent empêcher la reconstitution de l’appareil militaire allemand. Il
 arrive que le même ingénieur indispensable à la première tâche pose problème à la seconde.
 Hauteclocque recommande qu’on consigne les décisions de maintien en poste avec leurs motifs. Un
@@ -398,7 +479,8 @@ il a obtenu le remboursement des frais, le remercie par lettre et vote pour un a
 
 ### Le formulaire de refus
 
-Sous Laval, Darnand obtient un bref secrétariat d’État aux anciens combattants. Il demande que
+Dans le gouvernement Laval formé en 1950, Darnand obtient un bref secrétariat d’État aux anciens
+combattants. Il demande que
 les associations puissent produire les attestations qui manquent dans les dossiers des blessés.
 Dans les petites communes, une telle attestation peut débloquer une demande retardée des années.
 Ailleurs, elle ferait dépendre l’accès à une pension de ceux qui apprécient la conduite privée ou
@@ -497,8 +579,9 @@ discussion d’effectifs.
 
 ## À qui appartient la caserne
 
-Sous Monnerville puis avec le gouvernement de Mendès France, les négociations associent de plus
-en plus directement les représentants des territoires. Ferhat Abbas veut que le statut fédéral
+Après l’élection de Gaston Monnerville à la présidence de la République en 1960, puis sous le
+gouvernement de Pierre Mendès France formé en 1962, les négociations associent de plus en plus
+directement les représentants des territoires. Ferhat Abbas veut que le statut fédéral
 algérien règle l’autorité sur les hommes qui gardent les dépôts. Messali Hadj rejette le
 compromis fédéral. Pour l’armée, habituée à recevoir une mission définie par Paris, il devient
 possible de disposer d’une caserne où le préfet local, le ministère et les élus n’ont pas la même
@@ -629,8 +712,9 @@ techniques soient réexaminées. Elles hésitent à ouvrir le chapitre du statio
 fleuve n’est plus le bord d’une zone. Des vétérans français y reconnaissent tout de même les
 localités qu’ils ont appris à situer à l’âge du service.
 
-Sous Giscard puis Mitterrand, le coût des engagements extérieurs devient un sujet d’alternance.
-Les gouvernements peuvent convenir de l’utilité d’une base et changer les conditions d’emploi des
+Sous les gouvernements Giscard à partir de 1974, puis Mitterrand à partir de 1978, le coût des
+engagements extérieurs devient un sujet d’alternance. Les cabinets peuvent convenir de l’utilité
+d’une base et changer les conditions d’emploi des
 hommes qui y servent. Les jeunes officiers trouvent normal de voir plusieurs majorités se
 prononcer sur le même dispositif. Leurs anciens se souviennent d’un temps où un crédit accepté
 par Daladier avait suffi pour que toute une classe d’âge passe l’hiver en Sarre. Au Sénat, un
@@ -641,8 +725,9 @@ légitimement engager ses successeurs.
 
 ## La quatrième photographie
 
-Le gouvernement de Raymond Barre doit défendre ses crédits sous la présidence de Giscard, face à
-la concurrence industrielle et aux demandes de renégociation des partenaires. Les achats
+À partir de 1982, le gouvernement de Raymond Barre doit défendre ses crédits sous la présidence
+de Giscard, face à la concurrence industrielle et aux demandes de renégociation des partenaires.
+Les achats
 d’équipements doivent désormais se justifier par les heures d’utilisation, la durée d’entretien
 et le nombre d’emplois. Aux cérémonies, le protocole garantit encore aux associations de 1942 les
 premiers rangs. Dans ces rangs, plusieurs chaises restent vides alors que les budgets qu’elles

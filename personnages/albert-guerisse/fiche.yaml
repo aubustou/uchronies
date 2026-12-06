@@ -1,0 +1,10 @@
+schema_version: 1
+slug: albert-guerisse
+nom: Albert Guérisse
+alias:
+- Pat O’Leary
+fictif: false
+nom_de_tri: Guérisse, Albert
+qualite: Médecin militaire belge et organisateur d’une filière d’évasion
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Guérisse
