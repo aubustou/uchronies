@@ -1,0 +1,6 @@
+schema_version: 1
+slug: varsovie
+nom: Varsovie
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Varsovie
