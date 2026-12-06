@@ -1,0 +1,7 @@
+schema_version: 1
+slug: genie-militaire-francais
+nom: Génie militaire français
+type: institution
+qualite: Arme chargée notamment des travaux et du franchissement pour l’armée de terre.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Génie_militaire_(France)

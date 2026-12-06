@@ -28,8 +28,8 @@ notes_conception: |-
 
   De Gaulle ne doit retrouver aucune voie providentielle vers le pouvoir. Darnand matérialise l’idée que les mêmes qualités personnelles produisent un héros ou un criminel selon les institutions qui les emploient. Le *Rhin* apporte un récit collectif et rappelle que le sabotage, le renseignement et les opérations spéciales existaient déjà avant l’effondrement.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -59,6 +59,54 @@ entites:
   - Charles Delestraint
   - Claude Péri
   - Madeleine Bayard
+  organisations:
+  - allemagne
+  - allemagne-de-l-ouest
+  - arme-blindee
+  - armee-d-afrique
+  - armee-de-lair
+  - armee-francaise
+  - belgique
+  - cagoule
+  - cargo-rhin
+  - chambre-des-deputes
+  - communaute-francaise
+  - elysee
+  - france
+  - genie-militaire-francais
+  - gouvernement-federal-allemand
+  - marine-nationale
+  - ministere-de-la-defense
+  - parti-social-francais
+  - pologne
+  - royaume-des-pays-bas
+  - royaume-uni
+  - royal-navy
+  - senat
+  - troisieme-republique
+  - union-sovietique
+  lieux:
+  - alger
+  - algerie
+  - alpes-maritimes
+  - berlin
+  - colombey-les-deux-eglises
+  - dakar
+  - ligne-siegfried
+  - lisbonne
+  - marseille
+  - mediterranee
+  - oder
+  - paris
+  - rhin
+  - ruhr
+  - sarre
+  - sarrebruck
+  - sarrelouis
+  - toulon
+  - tunis
+  - varsovie
+  - versailles
 relations:
   variantes: []
   scenarios_apparentes: []
