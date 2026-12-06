@@ -26,8 +26,8 @@ premisse_complete: 'Devant plusieurs témoins, le projectile de Villain se fige 
 
   ---'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -36,3 +36,39 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - allemagne
+    - armee-francaise
+    - autriche-hongrie
+    - belgique
+    - cgt
+    - chambre-des-deputes
+    - cour-dassises-de-la-seine
+    - france
+    - internationale-communiste
+    - lhumanite
+    - ministere-de-la-guerre
+    - reichstag-de-l-empire-allemand
+    - royaume-de-serbie
+    - russie
+    - service-de-sante-des-armees
+    - sfic
+    - sfio
+    - societe-des-nations
+    - troisieme-republique
+  organisations_libres:
+    - Camarades de la relève
+  lieux:
+    - alsace-lorraine
+    - artois
+    - cafe-du-croissant
+    - carmaux
+    - moscou
+    - paris
+    - rue-montmartre
+    - ruhr
+    - tarn
+    - tours
+    - verdun
+    - versailles
