@@ -24,7 +24,7 @@ Hugues Capet lui parle d’élection, Philippe Auguste de domaine, Saint Louis d
 
 Cette bibliothèque vivante ne sauve pas Louis XVI de l’indécision. Elle la transforme en débat permanent.
 
-Le 21 janvier 1793, la monarchie a été abolie, Louis est condamné comme citoyen et aucun successeur n’est reconnu par l’État qui le met à mort. Quand la lame tombe, le corps politique ne trouve donc aucun héritier.
+La monarchie est abolie depuis le 21 septembre 1792 ; le 21 janvier 1793, Louis est exécuté comme citoyen et l’État qui le met à mort ne reconnaît aucun successeur. Quand la lame tombe, le corps politique ne trouve donc aucun héritier.
 
 Il se brise. Trente-trois consciences royales se fixent à trente-trois objets présents sur la place de la Révolution.
 
@@ -742,7 +742,7 @@ Le public apprend à lire ces visites comme des gestes politiques, non comme des
 
 ## Les supports dans la culture commune
 
-À partir des années 1980, les enregistrements autorisés entrent dans les documentaires, les écoles et les expositions. La voix d’Hugues Capet parle un français appris au contact des porteurs successifs, mais conserve des mots et des images mentales de son temps.
+À partir des années 1980, les enregistrements autorisés entrent dans les documentaires, les écoles et les expositions. La voix d’Hugues Capet, que les porteurs successifs traduisent, conserve des mots et des images mentales de son temps.
 
 Les linguistes débattent de ce mélange. Les psychologues étudient la relation entre une conscience fixée à un objet et les personnes qui l’interrogent.
 
@@ -833,6 +833,14 @@ Les chercheurs travaillent aussi sur les silences. Plusieurs rois refusent de r�
 Le refus est conservé avec autant de soin que la parole. La recherche internationale a déplacé l’étude des supports vers une histoire comparée de la souveraineté, des archives et des rituels.
 
 La France ne présente plus l’anomalie comme la preuve de son exception universelle. Elle la présente comme un cas extrême : une institution dont la métaphore est devenue matière sans cesser d’être politique.
+
+## Économie, armée et place internationale
+
+Le budget des Mémoires de souveraineté reste modeste à l’échelle de l’État, mais les supports font vivre des laboratoires, des métiers de conservation et un tourisme historique concentré autour de Saint-Denis. Leur assurance, leurs transports et les droits de reproduction alimentent un marché étroit que l’établissement public encadre pour empêcher qu’une parole royale soit privatisée avec son objet.
+
+Les armées étudient les témoignages comme des archives opérationnelles, jamais comme des ordres. La loi interdit qu’une consultation serve à préparer une décision en cours ; les états-majors peuvent interroger un support sur une campagne achevée seulement dans un protocole publié avec les pièces qui le contredisent.
+
+À l’étranger, les expositions et les programmes de recherche donnent à la France une influence culturelle disproportionnée au nombre d’objets. Cette diplomatie patrimoniale a son revers : chaque prêt ravive les demandes de restitution, et plusieurs États refusent que Paris présente comme un bien national des consciences liées à des guerres, des alliances et des territoires qui dépassaient déjà la France actuelle.
 
 ## Tensions ouvertes
 

@@ -16,7 +16,7 @@
 ## Révolution et exécution de Louis XVI
 
 - Assemblée nationale, « [Décembre 1792 - janvier 1793 : procès et exécution de Louis XVI](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/proces-et-execution-de-louis-xvi) », consulté le 5 décembre 2026. La chronologie du procès, des votes et de l’exécution du 21 janvier 1793 à 10 h 22 constitue le socle historique du chapitre IX.
-- Conseil d’État, *[Étude annuelle 2024 — La souveraineté](https://www.vie-publique.fr/files/rapport/pdf/295786.pdf)*, La Documentation française, 2024, consultée le 5 décembre 2026. L’étude rappelle l’abolition de la monarchie par la Convention le 21 septembre 1792 et le déplacement révolutionnaire de la souveraineté vers le peuple.
+- Conseil d’État, *[Étude annuelle 2024 — La souveraineté](https://www.vie-publique.fr/rapport/301916-etude-annuelle-2024-du-conseil-detat-la-souverainete)*, La Documentation française, 2024, consultée le 5 décembre 2026. L’étude rappelle l’abolition de la monarchie par la Convention le 21 septembre 1792 et le déplacement révolutionnaire de la souveraineté vers le peuple.
 - Paris Musées, musée Carnavalet, « [L’exécution de Louis XVI, place de la Révolution, le 21 janvier 1793](https://parismuseescollections.paris.fr/ru/node/351820) », estampe de Charles Monnet gravée par Isidore-Stanislas Helman, domaine public, consultée le 5 décembre 2026. Cette source iconographique éclaire la topographie de la scène ; aucun témoignage d’objet parlant n’appartient à l’histoire réelle.
 
 ## Coordonnées
