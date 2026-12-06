@@ -4,5 +4,7 @@ nom: Bob Maloubier
 fictif: false
 nom_de_tri: Maloubier, Bob
 qualite: Agent français des opérations spéciales et nageur de combat
+naissance: '1923'
+mort: '2015'
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Bob_Maloubier

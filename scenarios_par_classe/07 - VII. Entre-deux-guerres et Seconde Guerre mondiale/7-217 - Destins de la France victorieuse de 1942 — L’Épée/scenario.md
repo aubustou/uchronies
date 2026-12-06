@@ -21,7 +21,7 @@ résoudre deux sortes de silence laissées par la même victoire.
 
 Le 1er septembre 1939, l’Allemagne envahit la Pologne. La France et le Royaume-Uni lui déclarent
 la guerre le 3. Maurice Gamelin commande les forces terrestres françaises ; Alphonse Georges
-dirige le théâtre du Nord-Est. Le groupe d’armées d’André-Gaston Prételat reçoit la Sarre,
+est son adjoint pour le front du Nord-Est. Le groupe d’armées d’André-Gaston Prételat reçoit la Sarre,
 celui de Gaston Billotte le front du Nord. Joseph Vuillemin est chef d’état-major général de
 l’armée de l’Air. Cette architecture répartit les responsabilités sans donner à un seul homme
 les trains, les avions et les réserves dont chacun aura besoin.

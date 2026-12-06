@@ -6,5 +6,7 @@ alias:
 fictif: false
 nom_de_tri: Bayard, Madeleine
 qualite: Agente française et officier du Women’s Royal Naval Service
+naissance: '1911'
+mort: '1942'
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/Madeleine_Barclay
+  wikipedia: https://fr.wikipedia.org/wiki/HMS_Fidelity_(D57)
