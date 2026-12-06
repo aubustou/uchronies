@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leon-jouhaux
+nom: Léon Jouhaux
+fictif: false
+nom_de_tri: Jouhaux, Léon
+qualite: Syndicaliste français, secrétaire général de la CGT à partir de 1909
+naissance: "1879-07-01"
+mort: "1954-04-28"
+alias:
+  - Léon Henri Jouhaux
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9on_Jouhaux
