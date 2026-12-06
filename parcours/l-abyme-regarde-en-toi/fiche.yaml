@@ -11,7 +11,7 @@ membres:
 - scenario: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
   numero: '0'
   relation: principal
-  role: L’offensive de septembre 1939 fournit le socle militaire commun ; ce cycle retient ensuite une victoire en 1941.
+  role: Le front maintenu de septembre 1939 à décembre 1940 évite la défaite sans renverser le Reich ; ce cycle accélère ensuite la crise allemande et fixe la victoire en 1941.
 - scenario: la-victoire-ne-se-partage-pas
   numero: '1'
   relation: principal

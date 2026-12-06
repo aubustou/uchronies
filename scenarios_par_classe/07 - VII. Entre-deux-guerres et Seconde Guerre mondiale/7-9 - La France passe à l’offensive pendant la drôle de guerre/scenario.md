@@ -1,820 +1,1081 @@
 # La France passe à l’offensive pendant la drôle de guerre
 
-## Résumé
+## Prologue — Le dernier soir de 1940
 
-En septembre 1939, la France ne se contente pas d’une avance prudente en Sarre. Sous l’impulsion du gouvernement Daladier et d’un état-major contraint d’accepter davantage de risques, elle lance une offensive générale contre l’ouest de l’Allemagne pendant que l’essentiel de la Wehrmacht combat en Pologne.
+Le 31 décembre 1940, le communiqué français ne revendique aucune victoire
+décisive.
 
-L’offensive française ne provoque pas une marche immédiate sur Berlin. Elle transforme cependant toute la logique de la guerre. L’Allemagne perd le contrôle du calendrier stratégique, doit rappeler prématurément des unités engagées en Pologne et affronter une guerre d’usure pour laquelle elle est mal préparée. La Belgique et les Pays-Bas finissent par abandonner leur neutralité, permettant aux forces franco-britanniques de menacer directement la Ruhr.
+Il annonce la prise de deux hauteurs boisées à l’est de la Sarre, la perte
+d’un village belge repris trois fois depuis juin et l’interruption de voies
+ferrées allemandes par les bombardiers britanniques.
 
-Lorsque l’Union soviétique tente à son tour de profiter de l’affaiblissement allemand, une partie des élites du Reich conclut qu’il vaut mieux capituler devant Daladier que tomber entre les mains de Staline. Hitler est renversé ou meurt pendant l’effondrement de son régime. Les Alliés occidentaux entrent en Allemagne et cherchent à atteindre Berlin, puis l’Oder, avant l’Armée rouge.
+Il mentionne aussi une contre-attaque ennemie et des pertes qui seront
+communiquées aux familles.
 
-La guerre européenne s’achève beaucoup plus tôt. La France sort victorieuse, intacte et dominante sur le continent. Les États-Unis demeurent la première puissance économique, mais manquent l’occasion de transformer cette supériorité en hégémonie mondiale. L’Union soviétique évite la destruction de la Grande Guerre patriotique, mais ne gagne ni son prestige, ni son empire européen, ni la légitimité née de la victoire. En Asie, la survie des empires français et néerlandais rend l’expansion japonaise vers le sud beaucoup plus difficile et rend Pearl Harbor en décembre 1941 improbable.
+Rien de cela ne ressemble aux cartes triomphales que les journaux vendaient
+quinze mois plus tôt.
 
-Le monde ainsi produit est moins détruit et probablement beaucoup moins meurtrier. Il est aussi moins marqué par la révélation complète des crimes nazis, moins pressé d’en finir avec les empires coloniaux et plus ouvert à la survie de nationalismes autoritaires. Il ne ressemble pas au monde bipolaire de 1945, mais à un XIXe siècle industrialisé et nucléarisé, dominé par plusieurs grandes puissances concurrentes.
+Rien ne ressemble davantage à la catastrophe que Berlin avait préparée pour
+l’Ouest.
 
----
+Paris n’a pas été occupé. Les armées françaises n’ont pas été rejetées sur la
+Loire. Les Britanniques tiennent les ports de la Manche et les gouvernements
+belge et néerlandais siègent encore sur leur territoire.
 
-# 1. Point de divergence
+L’Allemagne n’a conquis ni les usines françaises, ni les stocks belges, ni
+les rivages qui lui auraient permis de menacer directement Londres.
 
-## Septembre 1939 : la Sarre devient un véritable front
+Elle n’est pourtant pas vaincue.
 
-La divergence se produit dans les premiers jours de septembre 1939.
+Ses armées occupent toujours la Pologne occidentale, combattent en Rhénanie et
+tiennent une partie des Ardennes. Son aviation reste dangereuse. Ses chefs
+peuvent encore chercher une nouvelle concentration ou une crise chez leurs
+adversaires.
 
-La France respecte son engagement envers la Pologne, non par une simple démonstration destinée à fixer quelques divisions allemandes, mais par une offensive méthodique de grande ampleur. Une trentaine de divisions françaises pénètrent en Sarre, soutenues par l’artillerie lourde, le génie et une aviation employée plus agressivement contre les voies ferrées, les ponts, les dépôts et les nœuds de communication allemands.
+La France, elle aussi, a changé sans devenir l’armée parfaite de ses affiches.
 
-L’objectif initial n’est pas Berlin. Il est plus réaliste :
+Elle a appris à compter les camions qui roulent plutôt que ceux des inventaires,
+à laisser une fréquence radio aux chars et à conserver une réserve qu’aucun
+commandant de front ne peut absorber sans autorisation.
 
-- prendre les positions avancées de la ligne Siegfried ;
-- menacer Sarrebruck et les bassins industriels voisins ;
-- obliger le haut commandement allemand à dégarnir la Pologne ;
-- ouvrir une crise politique au sommet du Reich ;
-- transformer la guerre courte voulue par Hitler en guerre longue sur plusieurs fronts.
+Elle a appris le prix de chaque leçon : des morts, des blessés, des ouvriers
+épuisés et des libertés que le gouvernement promet de rendre après une guerre
+dont personne ne connaît la date de fin.
 
-La décision implique une rupture mentale majeure. Le gouvernement français accepte que les premières semaines coûtent plusieurs dizaines de milliers d’hommes. Il refuse que la mémoire de 1914-1918 se transforme en paralysie stratégique. Gamelin reste prudent, mais il ne peut plus réduire l’offensive à une occupation symbolique de quelques villages.
+Deux avenirs deviennent possibles à partir de cet hiver.
 
-La « drôle de guerre » n’a donc jamais lieu.
+Dans l’un, une crise rapide du Reich, accélérée par la menace soviétique,
+conduit à une victoire française en 1941.
 
----
+Dans l’autre, l’Allemagne résiste une année de plus et ne capitule qu’au
+printemps 1942.
 
-# 2. La bataille de la Sarre
+Ces avenirs ne produiront ni les mêmes gouvernements, ni les mêmes traités,
+ni la même République.
 
-## Les premiers succès
+Ils partagent seulement la décision qui les a rendus possibles : en septembre
+1939, la France a refusé de rendre à Hitler le choix du calendrier.
 
-Les défenses allemandes de l’ouest sont réelles, mais elles ne disposent pas encore de toute la densité que la propagande du Reich leur attribue. L’essentiel des meilleures unités allemandes est engagé contre la Pologne. Les forces laissées face à la France sont nombreuses sur le papier, mais inégalement équipées et souvent composées de réservistes.
+# I. Le point de divergence — Abbeville, 12 septembre 1939
 
-Les Français progressent dans les premiers jours. Des positions avancées tombent. Plusieurs villages sont évacués. Sarrebruck est menacée, puis partiellement abandonnée. Les détachements français atteignent certains ouvrages de la ligne Siegfried avant la fin de la campagne de Pologne.
+## Ce qui s’est réellement passé
 
-La progression reste lente. Le terrain boisé, les mines, les destructions préparées et les fortifications ralentissent l’offensive. L’armée française ne dispose ni de la culture opérationnelle allemande ni d’une doctrine d’exploitation profonde. Ses blindés sont puissants tactiquement, mais les transmissions, la coordination interarmes et la logistique limitent la vitesse de l’avance.
+Le 1er septembre 1939, l’Allemagne envahit la Pologne. La France et le
+Royaume-Uni lui déclarent la guerre le 3 septembre.
 
-Néanmoins, ce qui compte n’est pas la profondeur initiale de la percée. C’est l’obligation imposée à l’Allemagne de réagir.
+Dans la nuit du 5 au 6, les unités du groupe d’armées du général
+André-Gaston Prételat entrent en Sarre.
 
-## Le dilemme de Hitler
+Elles progressent dans une zone évacuée et minée, occupent des villages,
+franchissent localement la rivière et approchent les avant-postes de la ligne
+Siegfried.
 
-Hitler doit choisir entre trois risques :
+Cette avance n’est pas une tentative de marcher sur Berlin.
 
-1. ralentir la destruction de la Pologne en transférant des forces vers l’ouest ;
-2. laisser la France s’installer durablement en Sarre ;
-3. engager des réserves insuffisamment préparées dans une contre-offensive immédiate.
+Les plans français lui donnent des objectifs limités. Les chefs redoutent les
+mines, les fortifications et une contre-attaque allemande dès que la campagne
+de Pologne aura libéré des divisions.
 
-Il choisit un compromis. La campagne de Pologne continue, mais des unités aériennes, de l’artillerie, des états-majors et plusieurs divisions sont rappelés plus tôt que prévu. La Wehrmacht conserve l’avantage en Pologne, surtout après l’entrée de l’Union soviétique le 17 septembre, mais elle ne peut plus concentrer la totalité de ses moyens.
+Dans notre histoire, le Conseil suprême allié réuni à Abbeville le 12 septembre
+prend acte de la situation polonaise et renonce à une offensive majeure.
 
-La Pologne ne survit probablement pas. Elle résiste cependant plus longtemps. Davantage de cadres militaires, de pilotes, de techniciens et de soldats passent en Roumanie et en Hongrie. Le gouvernement polonais en exil dispose d’une armée plus nombreuse et d’un prestige renforcé : il n’a pas été abandonné sans réaction.
+L’avance s’arrête. En octobre, les forces françaises abandonnent l’essentiel
+du terrain occupé et reviennent derrière leurs positions préparées.
 
----
+L’opération a coûté des hommes sans obliger Hitler à changer son plan.
 
-# 3. La condition de réussite : ne pas s’arrêter
+Le Reich peut achever la Pologne, ramener ses unités à l’Ouest et choisir le
+moment de sa prochaine campagne.
 
-Une offensive de septembre suivie d’un retrait ou d’une immobilisation ne change pas l’histoire de manière décisive. Elle pourrait même aggraver la situation française en créant un saillant vulnérable.
+## Daladier refuse le retrait
 
-Le véritable point de divergence est donc politique : **la France poursuit la guerre offensive après la chute de la Pologne**.
+Dans cette chronologie, Maurice Gamelin présente le 12 septembre l’arrêt de la
+progression comme une nécessité militaire.
 
-## L’hiver 1939-1940
+Édouard Daladier accepte la pause devant les ouvrages, mais refuse qu’elle
+emporte automatiquement le retrait.
 
-Les Français fortifient leurs gains, rapprochent leur artillerie lourde, réparent les voies ferrées et améliorent les routes. L’industrie accélère la production de munitions, de camions, de radios, de chars et d’avions. L’expérience des premières attaques entraîne des modifications doctrinales :
+Il ne dessine pas lui-même une flèche vers la Ruhr.
 
-- meilleure concentration de l’artillerie ;
-- création d’unités cuirassées plus autonomes ;
-- usage plus systématique des transmissions radio ;
-- coopération plus étroite avec l’aviation ;
-- augmentation du nombre de véhicules de dépannage et de ravitaillement ;
-- emploi moins dispersé des chars.
+Il exige une décision plus modeste et plus lourde de conséquences : les
+positions utiles seront tenues, renforcées et reliées aux voies françaises.
+Toute évacuation générale devra revenir devant le gouvernement.
 
-L’armée française ne devient pas soudainement une armée de guerre éclair. Elle devient en revanche une armée d’offensive méthodique capable d’apprendre.
+Gamelin obtient le droit de suspendre les attaques locales trop coûteuses.
 
-La Grande-Bretagne augmente progressivement son engagement terrestre et aérien. La Royal Air Force frappe les infrastructures allemandes proches du front et renforce la défense de la France. Le blocus naval commence à peser avant que l’Allemagne ait pu s’emparer des ressources de l’Europe occidentale.
+Le général Alphonse Georges, responsable du théâtre du Nord-Est, obtient des
+délais pour amener l’artillerie, le génie et les approvisionnements.
 
-## Une Allemagne privée des ressources françaises
+Prételat reçoit la mission de faire d’un terrain conquis pour quelques jours
+un front que l’on puisse encore tenir en novembre.
 
-Dans cette chronologie, le Reich ne met jamais la main sur l’appareil industriel français.
+Daladier obtient l’essentiel : l’ennemi ne pourra plus considérer l’Ouest
+comme une frontière inerte pendant qu’il termine ses guerres ailleurs.
 
-Il ne récupère pas :
+La décision ne sauve pas Varsovie. Elle ne transforme pas les divisions
+françaises en force de percée.
 
-- les usines automobiles et aéronautiques ;
-- les locomotives, wagons et réseaux ferroviaires ;
-- les stocks de matières premières ;
-- les machines-outils ;
-- les capacités de forge et de mécanique lourde ;
-- les productions d’aluminium ;
-- les aciers spéciaux et certains procédés métallurgiques ;
-- les véhicules réquisitionnés ;
-- la main-d’œuvre industrielle française.
+Elle oblige seulement l’armée à résoudre, sous le feu, les problèmes qu’une
+attente derrière la ligne Maginot aurait laissés dans les rapports.
 
-L’industrie allemande reste puissante. Elle n’est pas technologiquement dépendante de la France. Mais elle ne bénéficie pas de l’immense extension de sa base productive que l’occupation lui procura historiquement. Elle doit mener une guerre longue avec ses seules capacités, sous blocus, sans les équipements capturés en France, en Belgique et aux Pays-Bas.
+## Un choix politique
 
-L’effet est cumulatif : moins de camions, moins de trains, moins de pièces détachées, moins d’aluminium, moins de carburant et moins d’ateliers disponibles pour réparer le matériel.
+Le désaccord ne sépare pas des offensifs clairvoyants de défensifs aveugles.
 
----
+Gamelin sait que la mobilisation demande du temps. Georges sait qu’une division
+engagée en Sarre ne peut simultanément servir de réserve face à la Belgique.
 
-# 4. Le déblocage du Benelux
+Prételat sait que les ouvrages allemands doivent ralentir une attaque jusqu’à
+l’arrivée de renforts mobiles.
 
-## La neutralité devient impossible
+Daladier ne réfute aucune de ces objections. Il en accepte le prix.
 
-Tant que la France reste derrière ses frontières, la Belgique et les Pays-Bas peuvent espérer préserver leur neutralité. Dès lors que la guerre se concentre autour de la Sarre et de la Ruhr, cette position devient intenable.
+Il estime que l’immobilité présente un danger plus grand : elle laisserait
+l’Allemagne conquérir les ressources qui lui manquent avant que la supériorité
+matérielle franco-britannique puisse produire ses effets.
 
-Berlin exerce des pressions croissantes. Des mouvements de troupes allemands apparaissent près des frontières belge et néerlandaise. Les gouvernements du Benelux comprennent qu’ils risquent d’être attaqués pour dégager la Ruhr ou contourner l’offensive française.
+Cette intuition peut être juste sans que son exécution le soit toujours.
 
-La Belgique accepte d’abord une coordination secrète. Puis, devant la menace allemande, elle autorise l’entrée préventive des forces franco-britanniques. Les Pays-Bas suivent, peut-être plus tardivement.
+La France vient d’ouvrir une campagne qu’elle n’avait ni planifiée ni
+approvisionnée pour durer.
 
-Cette décision change l’échelle du conflit.
+Chaque succès local crée une route à réparer, un saillant à défendre et un
+nouvel endroit où l’ennemi peut concentrer ses obus.
 
-## L’offensive vers la Ruhr
+# II. Septembre 1939 — Tenir ce que l’on a pris
 
-Les Alliés disposent désormais d’un front plus large et d’une logistique mieux connectée aux ports de la Manche et de la mer du Nord.
+## Les villages devant la ligne
 
-L’offensive principale peut se développer selon plusieurs axes :
+Les premiers combats ne produisent pas de percée spectaculaire.
 
-- Liège–Aix-la-Chapelle ;
-- Maastricht–Cologne ;
-- Luxembourg–Coblence ;
-- Sarrebruck–Mayence.
+Les unités françaises occupent des localités évacuées, nettoient des lisières
+et cherchent les passages entre les champs de mines.
 
-La ligne Siegfried n’est plus seulement attaquée de front. Elle est menacée par le nord. La Ruhr se trouve directement exposée aux bombardements et à une offensive terrestre. L’Allemagne doit défendre simultanément la Sarre, la Rhénanie, les Pays-Bas et les approches du bassin industriel.
+Les patrouilles allemandes reviennent la nuit. Une route ouverte le matin peut
+être battue par une batterie l’après-midi.
 
-L’armée allemande conserve une meilleure souplesse opérationnelle. Elle peut encore infliger des défaites locales et mener des contre-attaques dangereuses. Mais elle ne peut plus organiser librement la campagne de mai 1940 telle qu’elle eut lieu. Le plan des Ardennes perd une grande partie de son sens : les armées alliées ne se précipitent pas imprudemment vers la Dyle après l’ouverture des hostilités ; elles sont déjà installées, préparées et ravitaillées.
+Le génie devient la première arme de l’offensive.
 
-La guerre devient une lutte pour la Ruhr.
+Ses hommes balisent les itinéraires, réparent les ponceaux et construisent des
+abris sur un terrain qui ne devait servir qu’à une démonstration.
 
----
+Les pertes causées par les mines rendent chaque avance plus lente.
 
-# 5. L’armée française de la guerre longue
+Les commandants d’infanterie demandent des chars pour neutraliser les points
+d’appui ; les commandants de chars demandent des sapeurs pour ouvrir la route.
 
-## Le maintien des programmes d’armement
+La coopération apparaît moins comme une doctrine nouvelle que comme une dette
+réciproque.
 
-L’absence de défaite permet aux programmes français interrompus en 1940 de continuer.
+Prételat interdit plusieurs attaques dont les objectifs ne justifient pas les
+pertes prévues. Daladier l’accepte.
 
-Les B1 bis sont modernisés. Les chars Somua sont produits en plus grand nombre et réorganisés dans des divisions cuirassées disposant de davantage d’infanterie motorisée, d’artillerie et de moyens radio.
+Le gouvernement veut maintenir une menace, pas sacrifier une classe d’âge pour
+imprimer le nom d’une ville allemande dans le communiqué.
 
-Le Renault G1, dont les projets annoncent un char moyen moderne doté d’un armement principal en tourelle, peut devenir le cœur des forces blindées françaises à partir de 1941 ou 1942.
+## La réponse allemande
 
-## Le FCM F1
+Le commandement allemand ne peut abandonner la campagne de Pologne.
 
-Le FCM F1 devient le symbole de cette guerre.
+Il peut modifier plus tôt ses transports, renvoyer à l’Ouest des unités déjà
+fatiguées et renforcer l’aviation chargée d’observer les concentrations
+françaises.
 
-Ce char super-lourd, conçu pour l’attaque des fortifications, ne constitue pas une arme universelle. Il est coûteux, lent, difficile à transporter et mécaniquement complexe. Mais le front de la ligne Siegfried correspond précisément à son rôle doctrinal.
+Les ouvrages de la ligne Siegfried gagnent du temps pendant que les réserves
+s’installent.
 
-Quelques bataillons lourds sont constitués pour :
+Hitler exige une contre-attaque capable de rétablir le prestige de la frontière.
+Ses généraux proposent des actions plus limitées.
 
-- écraser les ouvrages fortifiés ;
-- soutenir les attaques du génie ;
-- détruire les points d’appui ;
-- servir de forteresses mobiles lors des percées méthodiques.
+Ils savent que l’armée polonaise se défend encore et que les trains ne peuvent
+conduire les mêmes divisions dans deux directions.
 
-Le FCM F1 n’est probablement jamais produit à des centaines d’exemplaires. Il devient l’équivalent français d’une arme de siège terrestre, impressionnante et spécialisée. Sa valeur propagandiste est immense : la France montre qu’elle peut construire des monstres industriels destinés à pénétrer le territoire allemand.
+La première contre-attaque importante reprend une hauteur, mais ne chasse pas
+les Français de leur dispositif.
 
-Le véritable char décisif reste toutefois le Renault G1 ou un dérivé développé à partir de l’expérience du front.
+L’artillerie française a eu le temps de régler ses tirs et les voies d’accès
+allemandes sont connues.
 
-## Une doctrine transformée
+Le résultat matériel reste maigre. Le résultat stratégique est visible :
+Berlin doit tenir un front avant d’avoir redistribué les forces de Pologne.
 
-La guerre prolongée oblige l’armée française à apprendre sans avoir été détruite.
+## La Pologne tombe quand même
 
-Les leçons sont intégrées progressivement :
+L’Armée rouge entre en Pologne le 17 septembre.
 
-- les chars sont concentrés ;
-- les radios deviennent indispensables ;
-- les unités de reconnaissance sont renforcées ;
-- les transmissions entre aviation et forces terrestres s’améliorent ;
-- les divisions reçoivent davantage de moyens logistiques ;
-- l’initiative locale est mieux tolérée ;
-- les réserves ne sont plus dispersées de manière purement défensive.
+La nouvelle détruit l’argument le plus simple de l’offensive française. Il
+n’existe plus de front polonais que quelques kilomètres en Sarre pourraient
+sauver.
 
-L’armée de 1942 n’est plus celle de septembre 1939. Elle demeure plus lente que la Wehrmacht, mais devient capable de conduire des offensives successives soutenues par une industrie intacte.
+Les parlementaires qui avaient accepté des pertes pour tenir un engagement
+demandent ce que l’on poursuit désormais.
 
----
+Daladier change publiquement de justification.
 
-# 6. Joliot-Curie et le nucléaire français
+La France ne combat plus pour détourner quelques divisions de Pologne. Elle
+combat pour empêcher l’Allemagne de choisir librement sa prochaine victime.
 
-## Une recherche qui ne s’interrompt pas
+Ce changement nourrit l’accusation de guerre sans but défini.
 
-Frédéric Joliot-Curie, Hans Halban, Lew Kowarski et leurs équipes poursuivent leurs travaux sans dispersion.
+Il rend aussi le gouvernement comptable d’une stratégie qui ne peut plus se
+présenter comme l’exécution automatique d’un traité.
 
-Les laboratoires français restent opérationnels. Les stocks d’eau lourde ne sont pas évacués en catastrophe. L’administration scientifique et les réseaux industriels demeurent en place. La France conserve l’un des groupes de recherche nucléaire les plus avancés du monde.
+Daladier ne peut se cacher derrière Gamelin ; Gamelin ne peut prétendre que les
+politiques lui imposent chaque objectif tactique.
 
-Le programme commence probablement par la construction d’une pile expérimentale à uranium naturel et eau lourde. Les objectifs sont scientifiques, énergétiques et militaires.
+# III. Octobre–novembre 1939 — Une armée prise dans son avance
 
-## Une bombe française immédiate ?
+## Le front absorbe les réserves
 
-La fabrication d’une arme nucléaire reste une entreprise industrielle gigantesque. La France seule aurait du mal à financer et construire rapidement les installations d’enrichissement de l’uranium ou de production du plutonium nécessaires.
+En octobre, les pluies transforment certains chemins en bourbiers.
 
-Le scénario le plus plausible est donc un programme nucléaire allié à trois niveaux :
+Les divisions demandent des relèves. Les pièces lourdes usent leurs tubes. Les
+camions effectuent des parcours pour lesquels les plans de mobilisation
+n’avaient prévu ni atelier avancé ni stock durable de pneumatiques.
 
-1. recherche fondamentale française ;
-2. moyens industriels et scientifiques franco-britanniques ;
-3. participation américaine croissante lorsque Roosevelt décide de soutenir l’effort.
+Georges fait produire deux états quotidiens : les unités théoriquement
+disponibles et celles que les chemins de fer peuvent transporter.
 
-Mais le rapport entre les partenaires est très différent de celui du projet Manhattan historique. Les savants français ne sont pas des réfugiés dépendant de Londres ou de Washington. Ils représentent une puissance combattante intacte, détentrice de brevets, de matériaux et d’équipes propres.
+L’écart entre les deux devient une mesure de la fragilité française.
 
-La première pile nucléaire européenne peut fonctionner avant le milieu des années 1940. Une arme nucléaire franco-britannique, ou un programme commun avec les États-Unis, devient envisageable vers la fin de la décennie.
+Une division peut compter ses hommes et manquer de véhicules. Un bataillon de
+chars peut avoir ses engins et attendre les wagons capables de les porter.
 
-La France entre dans l’âge atomique sans devoir reconstruire ses institutions scientifiques après l’Occupation.
+Une escadrille peut être opérationnelle et ne pas disposer d’un terrain assez
+proche du secteur où l’infanterie réclame son appui.
 
----
+Le front de Sarre ne corrige pas ces défauts. Il les empêche de rester abstraits.
 
-# 7. Roosevelt et la France
+Chaque chef doit déclarer ce qu’il peut engager dans les quarante-huit heures.
+Chaque demande doit indiquer quelle autre mission sera abandonnée.
 
-Roosevelt reste prudent en raison de l’opinion publique américaine et des lois de neutralité. Mais il n’est pas confronté à une France qui s’effondre en six semaines.
+## La réserve de Georges
 
-La République française apparaît au contraire comme la puissance continentale qui prend le risque principal contre Hitler. Elle attaque, tient, apprend et menace la Ruhr. Roosevelt peut présenter l’aide aux Alliés non comme le sauvetage d’un régime condamné, mais comme un investissement dans une coalition susceptible de gagner.
+Le principal conflit oppose Prételat, qui veut survivre à une contre-offensive
+en Sarre, et Gaston Billotte, qui prépare une entrée en Belgique.
 
-Les livraisons d’avions, de moteurs, de camions, de machines-outils et de matières premières augmentent. Les crédits sont facilités. Les coopérations scientifiques et industrielles sont renforcées.
+Chacun peut démontrer que son front sera décisif.
 
-La relation politique change également. Washington ne développe pas la même conviction que la France a cessé d’être une grande puissance. Il n’existe ni Vichy, ni querelle sur la légitimité de de Gaulle, ni projet américain d’administration militaire de la France libérée.
+Georges refuse de choisir entre eux. Il retire des unités aux deux dispositifs
+pour constituer une réserve de théâtre placée sur des nœuds ferroviaires de
+l’Est.
 
-Roosevelt considère Paris comme le partenaire continental naturel des États-Unis, tandis que Londres demeure leur partenaire maritime.
+Aucun commandant de groupe d’armées ne peut l’employer sans son accord.
 
-Mais cette réussite française produit aussi une conséquence inattendue : elle prive les États-Unis du vide de puissance qui leur aurait permis de dominer l’Europe après la guerre.
+Prételat proteste que l’on affaiblit le seul front actif. Billotte répond qu’une
+attaque par les Ardennes ou la Belgique exigera des moyens immédiats.
 
----
+Gamelin craint qu’une réserve sans mission précise n’arrive nulle part à temps.
 
-# 8. L’intervention soviétique
+Daladier soutient Georges pour une raison politique autant que militaire.
 
-## Staline attend que le fruit mûrisse
+Une armée engagée depuis septembre ne peut promettre que toutes ses forces
+seront intactes le jour choisi par l’ennemi.
 
-L’Union soviétique commence par exploiter le pacte germano-soviétique.
+Cette réserve ne gagnera pas seule une bataille. Son existence modifiera les
+choix de mai.
 
-Elle occupe l’est de la Pologne, attaque la Finlande, impose sa présence dans les États baltes et avance en Bessarabie. Staline n’a aucun intérêt à sauver immédiatement la France ou à affronter l’Allemagne tant que les deux camps s’épuisent.
+## Les Britanniques entrent dans la guerre terrestre
 
-Mais il surveille attentivement la situation.
+Le corps expéditionnaire britannique s’installe en France pendant l’automne.
 
-Si la France tient, si la Ruhr est menacée et si l’Allemagne commence à manquer de carburant, de matières premières et de réserves, le pacte avec Berlin perd sa valeur. Le Reich cesse d’être un partenaire temporaire et devient une proie.
+Londres n’accepte pas de placer toutes ses forces sous un calendrier français.
+Les Britanniques préfèrent renforcer leur aviation, le blocus et les formations
+qui arriveront avec le temps.
 
-## Une entrée en guerre plus précoce, mais opportuniste
+Le front actif leur impose cependant des choix concrets.
 
-L’URSS ne lance probablement pas une offensive générale en 1939. L’Armée rouge vient de subir les purges et révèle en Finlande de graves faiblesses de commandement.
+La Royal Air Force doit couvrir des voies ferrées et des dépôts déjà observés
+par les Allemands.
 
-En revanche, au cours de 1940 ou au début de 1941, Moscou peut multiplier les exigences :
+Les unités terrestres britanniques prennent des secteurs qui libèrent des
+divisions françaises.
 
-- extension de son contrôle en Finlande ;
-- pression sur la Roumanie ;
-- menace sur les champs pétrolifères de Ploiești ;
-- influence accrue dans les Balkans ;
-- nouvelles revendications territoriales en Pologne.
+Les ports de la Manche traitent un trafic qui ne peut plus être planifié comme
+si aucun combat majeur ne devait survenir avant 1941.
 
-Lorsque l’Allemagne paraît suffisamment affaiblie, Staline peut attaquer, peut-être sans alliance formelle avec Paris et Londres.
+La coalition ne devient pas un commandement unique.
 
-Le coup le plus dangereux pour Berlin serait une offensive soviétique vers la Roumanie. La perte du pétrole roumain, ajoutée au blocus britannique et à l’absence des ressources françaises, rendrait la poursuite de la guerre mécanisée presque impossible.
+Elle commence à connaître, avant la crise décisive, les noms des officiers,
+les capacités des gares et les délais entre une promesse britannique et un
+bataillon effectivement présent.
 
-## Une cobelligérance méfiante
+# IV. L’hiver 1939–1940 — La guerre qui devait attendre
 
-La France et le Royaume-Uni acceptent l’entrée soviétique dans la guerre, mais refusent de reconnaître définitivement toutes les annexions de Moscou.
+## Fortifier une offensive
 
-La Pologne en exil proteste. Les relations entre Alliés occidentaux et Soviétiques sont tendues dès le premier jour. Il n’existe pas de fraternité née de Stalingrad ou d’une lutte commune de quatre années. Il s’agit d’une convergence temporaire contre un adversaire allemand à bout de forces.
+L’hiver impose une contradiction visible jusque dans le paysage.
 
-Cette absence de confiance transforme la fin de la guerre en course territoriale.
+Les soldats partis pour attaquer creusent des abris, posent des barbelés et
+installent des positions de repli.
 
----
+La propagande parle de tremplin vers le Rhin. Les officiers du génie parlent
+de drainage, de champs de tir et de routes capables de porter les tracteurs.
 
-# 9. « Mieux vaut Daladier que Staline »
+Prételat organise une défense en profondeur.
 
-## Le calcul des élites allemandes
+Les positions les plus avancées ne seront pas tenues à tout prix. Elles doivent
+alerter, ralentir et obliger l’ennemi à déployer ses pièces.
 
-Lorsque les forces soviétiques commencent à avancer ou menacent d’intervenir, une partie des militaires, industriels, conservateurs, diplomates et hauts fonctionnaires allemands tire une conclusion simple :
+Derrière elles, des lignes intermédiaires protègent les axes logistiques.
 
-**la défaite face à la France est préférable à la conquête soviétique.**
+Plus loin, la ligne Maginot cesse d’être une frontière immobile et devient
+l’arrière fortifié d’une armée qui combat devant elle.
 
-Daladier peut imposer le désarmement, des réparations, une occupation et la chute du régime nazi. Mais la France ne menace pas d’abolir la propriété privée, de collectiviser l’économie ou de liquider les anciennes élites sociales allemandes.
+Cette organisation limite les gains allemands lors des attaques de décembre.
 
-L’URSS représente une menace existentielle pour toute la structure sociale du Reich.
+Elle coûte aussi une quantité immense de bois, de ciment, de fil téléphonique
+et de travail.
 
-Le complot militaire contre Hitler, qui n’avait jamais disparu, prend alors une autre dimension. Les conspirateurs ne veulent plus seulement éviter une guerre perdue ; ils veulent offrir l’Allemagne aux Occidentaux avant que l’Armée rouge n’atteigne son territoire.
+Chaque kilomètre conservé rend la campagne suivante plus possible et la
+retraite plus difficile.
 
-## La chute de Hitler
+## Apprendre sans se raconter une révolution
 
-Plusieurs variantes sont possibles :
+Les rapports signalent les mêmes défauts : radios insuffisantes, chars dispersés,
+délais d’appui aérien et réparations trop éloignées.
 
-- Hitler est assassiné lors d’un coup d’État militaire ;
-- il se suicide lorsque son arrestation devient inévitable ;
-- il est capturé et livré aux Alliés ;
-- il meurt dans les combats entre SS et unités régulières.
+Le ministère ne répond pas par une doctrine entièrement neuve.
 
-Le régime nazi se fracture. Les SS tentent de poursuivre la guerre, tandis qu’une partie de la Wehrmacht cherche un armistice immédiat avec les Franco-Britanniques.
+Il accorde des postes radio aux unités qui en manquent, regroupe des ateliers,
+augmente les moyens de dépannage et impose des exercices entre armes.
 
-Le gouvernement provisoire allemand propose :
+Des officiers résistent, moins par attachement philosophique au passé que parce
+que ces changements leur retirent des hommes et du matériel comptés ailleurs.
 
-- la capitulation à l’ouest ;
-- l’évacuation de la Pologne, de la Tchécoslovaquie et de l’Autriche ;
-- la dissolution du parti nazi ;
-- l’ouverture du territoire allemand aux forces occidentales ;
-- le maintien temporaire de certaines unités pour ralentir l’avance soviétique.
+Charles Delestraint et René Prioux obtiennent davantage de moyens pour les
+formations blindées.
 
-Paris et Londres sont confrontés à un dilemme. Accepter permet de limiter l’expansion de Staline. Refuser risque d’offrir l’Allemagne orientale à l’Armée rouge.
+Charles de Gaulle voit certaines idées confirmées, mais il ne devient ni
+l’inventeur unique de la guerre moderne ni l’homme auquel le gouvernement
+confierait toute son armée.
 
-Ils acceptent une capitulation encadrée.
+La France apprend par corrections successives.
 
----
+Elle concentre un peu mieux les chars, transmet un peu plus vite les ordres et
+répare plus près du front.
 
-# 10. La course vers Berlin et l’Oder
+Ces améliorations n’effacent ni la lenteur du commandement ni la vulnérabilité
+des colonnes sur des routes saturées.
 
-## L’effondrement du front allemand
+Elles rendent seulement moins probable une erreur identique répétée au même
+endroit.
 
-Une fois le gouvernement nazi renversé, l’avance alliée change de nature. Il ne s’agit plus de conquérir chaque position défendue jusqu’au dernier homme, mais d’occuper rapidement le territoire avant les Soviétiques.
+## Le prix intérieur
 
-Les armées françaises avancent depuis la Sarre, la Belgique et la Rhénanie. Les Britanniques progressent depuis les Pays-Bas et les ports du nord. Des unités allemandes se rendent, se replient ou se mettent à disposition du gouvernement provisoire.
+La guerre offensive exige davantage de munitions, de véhicules et de pièces de
+rechange que l’attente prévue.
 
-Paris fixe plusieurs objectifs :
+Raoul Dautry, ministre de l’Armement, réclame des priorités stables. Les
+industriels demandent des commandes assez longues pour agrandir les ateliers.
 
-- occuper la Ruhr ;
-- atteindre Berlin ;
-- sécuriser Leipzig et Dresde ;
-- pousser jusqu’à l’Oder si la logistique le permet ;
-- empêcher l’Union soviétique de contrôler l’Allemagne centrale.
+Les syndicats dénoncent les horaires, la discipline et la remise en cause des
+acquis sociaux déjà engagée avant la guerre.
 
-Atteindre l’Oder par une conquête militaire intégrale serait difficile. Mais dans le contexte d’un effondrement politique allemand, la ligne peut devenir une limite d’occupation négociée ou atteinte par des colonnes alliées progressant à travers un territoire où la résistance organisée s’est désagrégée.
+Le gouvernement réquisitionne, arbitre les matières premières et limite les
+conflits du travail.
 
-## Une victoire française
+Il peut justifier chaque mesure par un front où des hommes meurent réellement.
+Cette réalité renforce son autorité sans supprimer les raisons de contester.
 
-La France devient la principale puissance terrestre occidentale victorieuse.
+Les communistes subissent la dissolution de leurs organisations après le pacte
+germano-soviétique.
 
-Elle n’a pas été occupée. Son territoire métropolitain n’a pas été ravagé. Son administration, son industrie, son armée et son empire subsistent. Elle contrôle une part importante de l’Allemagne et dispose d’une influence déterminante en Belgique, aux Pays-Bas, au Luxembourg, en Tchécoslovaquie et peut-être en Autriche.
+Des militants qui condamnent Moscou soutiennent pourtant la guerre contre
+Hitler. D’autres refusent l’union exigée par une République qui interdit leur
+parti.
 
-Berlin peut se trouver dans la zone occidentale, ou être administrée conjointement sous une prédominance française.
+La fracture existe avant toute victoire et survivra à la campagne.
 
-Le centre de gravité politique de l’Europe se situe à Paris.
+# V. Janvier–avril 1940 — Les plans allemands sous contrainte
 
----
+## Hitler veut retrouver l’initiative
 
-# 11. L’ordre allemand d’après-guerre
+Hitler ne peut accepter une guerre d’usure à la frontière de la Ruhr.
 
-## Une Allemagne désarmée mais conservée
+Le blocus britannique ne produit pas encore l’asphyxie annoncée, mais chaque
+mois augmente le coût des importations, des transports et de la mobilisation.
 
-La France ne souhaite ni une Allemagne unifiée et puissante, ni un chaos qui ouvrirait la voie au communisme.
+L’Allemagne conserve une industrie puissante. Elle ne dispose pas des ressources
+françaises, belges et néerlandaises qu’une victoire lui livrerait.
 
-Plusieurs solutions sont envisagées :
+Le commandement prépare donc une offensive par les Pays-Bas, la Belgique, le
+Luxembourg et les Ardennes.
 
-- restauration d’une structure fédérale forte ;
-- autonomie accrue de la Bavière, de la Rhénanie et des anciens États ;
-- séparation temporaire de la Prusse ;
-- contrôle international de la Ruhr ;
-- limitations militaires durables ;
-- occupation française de la rive gauche du Rhin ou création d’États tampons.
+Son principe reste celui qui a surpris les Alliés dans notre histoire : attirer
+les meilleures forces vers le nord, concentrer les blindés ailleurs et atteindre
+la Manche avant que Paris ait compris la bataille.
 
-La solution la plus probable est une Allemagne fédérale, désarmée, contrôlée économiquement et politiquement, mais maintenue comme rempart entre l’Europe occidentale et l’Union soviétique.
+Le front de Sarre ne rend pas ce plan impossible.
 
-## Une dénazification incomplète
+Il le rend plus exigeant. Des divisions, des batteries et des avions doivent
+demeurer face à Prételat.
 
-Le régime nazi a déjà commis des crimes massifs :
+Les voies ferrées supportent les mouvements de concentration et le ravitaillement
+d’un front actif.
 
-- persécutions politiques ;
-- lois raciales ;
-- Nuit de cristal ;
-- camps de concentration ;
-- conquête et destruction de la Pologne ;
-- exécutions et déportations.
+Les Français observent des déplacements qu’une frontière calme aurait mieux
+dissimulés.
 
-Mais la guerre se termine avant l’invasion de l’URSS à l’échelle historique et avant la mise en œuvre complète de l’extermination industrielle des Juifs d’Europe.
+L’avantage allemand reste considérable : ses chefs savent quelle bataille ils
+veulent livrer. Les Alliés doivent encore deviner où elle commencera.
 
-Il n’existe ni Auschwitz-Birkenau dans son rôle historique, ni Treblinka, ni destruction de communautés juives sur tout le continent, ni découverte de millions de victimes après six années de guerre totale.
+## La Belgique ne choisit pas Paris
 
-Le nazisme est condamné comme dictature agressive et antisémite. Il n’est pas frappé du même discrédit moral absolu.
+La Belgique maintient sa politique de neutralité.
 
-Une partie de la population allemande peut alors défendre une interprétation dangereuse :
+Son gouvernement ne veut ni offrir un prétexte à Berlin ni laisser entrer des
+armées françaises qu’il ne pourrait ensuite contraindre à repartir.
 
-> Hitler avait raison sur le diagnostic, mais il a attaqué trop tôt et mal conduit la guerre.
+Il accepte des échanges discrets et prépare des destructions. Il ne rejoint pas
+formellement les Alliés avant l’attaque allemande.
 
-Si les généraux ont capitulé avant l’effondrement complet, une nouvelle légende du coup de poignard dans le dos apparaît. Les nazis accusent les militaires, les conservateurs, les catholiques, les socialistes, les communistes et les Juifs d’avoir livré une armée encore capable de combattre.
+Les Pays-Bas restent plus réservés encore.
 
-Le parti nazi est interdit. Ses idées survivent cependant dans des formations nationalistes, anticommunistes et revanchardes.
+Cette prudence interdit aux Franco-Britanniques de s’installer préventivement
+sur les positions qu’ils voudraient défendre.
 
----
+Billotte prépare l’entrée en Belgique, mais le front actif a modifié son calcul.
 
-# 12. Un fascisme qui n’est pas totalement discrédité
+Il ne reçoit pas toutes les forces demandées, parce que Prételat en emploie une
+partie et que Georges conserve sa réserve.
 
-La chute précoce de Hitler sauve des millions de vies, mais elle empêche également le monde de voir jusqu’où le régime nazi aurait pu aller.
+Le plan du Nord devient moins ambitieux par pénurie avant de le devenir par
+clairvoyance. L’armée française ne pourra pas courir aussi loin vers Breda.
 
-Le fascisme international reste donc une option politique possible.
+Cette limitation imposée par une autre bataille lui épargnera une partie du
+piège.
 
-Mussolini, s’il est resté neutre, peut conserver le pouvoir ou négocier une évolution autoritaire du régime italien. Franco demeure solidement installé en Espagne. Des mouvements nationalistes autoritaires continuent d’exister en Europe et en Amérique latine sans porter le poids moral de la catastrophe de 1945.
+## Rome et Moscou attendent
 
-Le clivage d’après-guerre n’oppose pas simplement démocratie et totalitarisme définitivement condamné. Trois familles restent en concurrence :
+Mussolini observe le rapport de forces.
 
-- démocraties libérales et conservatrices ;
-- socialismes et communismes ;
-- nationalismes autoritaires.
+Une France qui combat depuis septembre et une Allemagne qui n’a pas encore
+vaincu ne lui offrent pas la victoire à peu de frais qu’il espère.
 
-Le fascisme ne revient probablement pas exactement sous la forme des années 1930. Il apprend à dissimuler la violence biologique la plus explicite, à parler de souveraineté, d’ordre, d’identité et de lutte contre le communisme.
+Il maintient l’Italie hors de la guerre tout en préparant les revendications
+qu’il présentera au vainqueur.
 
-La menace à long terme est celle d’un néonazisme respectable en apparence, prétendant avoir corrigé les erreurs tactiques de Hitler.
+Staline exploite le pacte germano-soviétique.
 
----
+L’Union soviétique occupe l’est de la Pologne, combat la Finlande et accroît sa
+pression sur les États baltes et la Roumanie.
 
-# 13. Une nouvelle Internationale communiste
+Elle n’a aucun intérêt à sauver la France ou l’Allemagne tant que les deux camps
+s’affaiblissent.
 
-## La rupture avec Moscou
+Berlin a besoin des livraisons soviétiques et du pétrole roumain. Paris et
+Londres craignent que Staline transforme chaque difficulté allemande en annexion.
 
-Le pacte germano-soviétique a profondément compromis l’Union soviétique auprès d’une partie de la gauche européenne. Dans cette chronologie, Moscou ne peut pas effacer cette compromission par Stalingrad, la prise de Berlin et le sacrifice de dizaines de millions de citoyens soviétiques.
+Aucun embranchement futur ne pourra ignorer ce calcul ; aucun ne peut encore
+en fixer l’issue.
 
-Les partis communistes occidentaux sont divisés.
+# VI. Mai 1940 — La bataille que l’Allemagne ne termine pas
 
-Une partie reste fidèle au Komintern. Une autre affirme que l’URSS a subordonné la révolution mondiale à ses intérêts d’État et s’est accordée avec Hitler pendant que la France combattait réellement le fascisme.
+## Le 10 mai
 
-Une nouvelle Internationale peut apparaître dès 1940 ou 1941.
+Le 10 mai 1940, l’Allemagne attaque les Pays-Bas, la Belgique et le Luxembourg.
 
-Elle rassemble :
+Les gouvernements agressés appellent les Alliés. Billotte met en mouvement les
+armées du Nord.
 
-- communistes dissidents ;
-- socialistes révolutionnaires ;
-- syndicalistes ;
-- trotskistes ;
-- militants antifascistes hostiles à Moscou ;
-- intellectuels marxistes refusant le stalinisme.
+Les colonnes rencontrent sur les routes les réfugiés, les unités belges et les
+convois qui cherchent tous à utiliser les mêmes ponts.
 
-## Paris, centre du communisme occidental
+La bataille commence avec une partie des désordres de notre histoire.
 
-La France victorieuse offre un terrain particulier à ce mouvement. Les militants peuvent soutenir l’effort de guerre contre Hitler sans se soumettre au gouvernement Daladier.
+Les parachutistes allemands prennent des objectifs aux Pays-Bas. Les forces
+belges subissent les attaques aériennes et les percées.
 
-Leur programme associe :
+Les Alliés ne disposent ni d’un commandement politique unique ni de transmissions
+communes assez robustes.
 
-- lutte antifasciste ;
-- nationalisation des industries stratégiques ;
-- planification ;
-- contrôle ouvrier ;
-- démocratie politique ;
-- indépendance à l’égard de Moscou.
+Deux différences empêchent toutefois l’enchaînement historique de se reproduire
+à l’identique.
 
-Cette Internationale n’est pas dirigée par un État. Elle est donc plus pluraliste, mais aussi plus divisée et moins riche que le Komintern.
+Billotte n’a pas envoyé aussi loin vers le nord toutes les formations mobiles
+du plan initial.
 
-Elle peut néanmoins devenir le principal pôle du communisme en Europe occidentale, plusieurs décennies avant l’eurocommunisme historique.
+Georges conserve une réserve qui n’a été attribuée ni à la Belgique ni à la
+Sarre.
 
-Le communisme européen n’est plus nécessairement synonyme d’obéissance à Moscou.
+Ces choix n’annulent pas la manœuvre allemande. Ils la privent de la totalité
+de ses effets.
 
----
+## Sedan
 
-# 14. L’Union soviétique sans Grande Guerre patriotique
+Les blindés allemands traversent les Ardennes et atteignent la Meuse.
 
-## Plus intacte, mais moins transformée
+Les bombardements, les ruptures de liaison et la violence de l’assaut produisent
+des paniques locales. Des unités françaises cèdent.
 
-L’URSS évite les destructions gigantesques de l’invasion allemande.
+Les premiers ponts menacent de transformer la percée en couloir vers l’ouest.
 
-Elle conserve :
+Georges engage sa réserve plus tôt que dans notre histoire.
 
-- des dizaines de millions d’habitants ;
-- les villes et industries d’Ukraine et de Biélorussie ;
-- les infrastructures ferroviaires de l’ouest ;
-- une génération masculine qui n’est pas décimée ;
-- des ressources qui n’ont pas à être consacrées à la reconstruction.
+Il ne connaît pas exactement la force ennemie. Il sait qu’une réserve conservée
+pour une crise abstraite ne sert plus lorsque la crise possède un nom.
 
-Matériellement, elle peut paraître plus forte dans les années 1950.
+Il refuse les demandes de Prételat et de Billotte qui voudraient chacun récupérer
+une partie des moyens.
 
-Mais elle ne subit pas le choc qui força historiquement son armée et son administration à apprendre.
+Les contre-attaques françaises sont mal coordonnées.
 
-L’Armée rouge conserve plus longtemps :
+Des chars arrivent sans leur infanterie. Des batteries tirent sur des
+renseignements anciens. Les routes bloquées retardent le carburant.
 
-- la peur de l’initiative ;
-- la centralisation excessive ;
-- les effets des purges ;
-- les défauts logistiques ;
-- les mauvaises coordinations entre armes ;
-- la falsification des rapports ;
-- la promotion par loyauté politique.
+Plusieurs unités perdent en une journée une part des engins réparés pendant
+tout l’hiver.
 
-Il n’existe pas de sélection par le feu comparable. Joukov, Rokossovski, Koniev et les autres chefs ne deviennent pas les maréchaux d’une guerre victorieuse. L’appareil militaire reste immense, mais son efficacité réelle est incertaine.
+Elles obtiennent pourtant un résultat limité et décisif : les Allemands ne
+peuvent élargir assez vite leur tête de pont pour lancer toutes leurs colonnes
+vers la Manche.
 
-## Une légitimité beaucoup plus faible
+## Le front de Sarre se remet en mouvement
 
-La victoire de 1945 offrit au régime soviétique une légitimité patriotique qui dépassait largement l’idéologie communiste. Sans elle, Staline demeure surtout :
+Au même moment, Prételat attaque.
 
-- l’homme des purges ;
-- l’homme de la collectivisation ;
-- l’homme des famines ;
-- l’homme du pacte avec Hitler ;
-- le dirigeant d’un système qui n’a pas sauvé la patrie d’une guerre d’extermination.
+Il ne cherche pas la Ruhr. Il cherche à empêcher le commandement allemand de
+retirer encore des forces de la ligne Siegfried pour nourrir les Ardennes.
 
-Le régime reste puissant par la coercition, mais il ne dispose pas du mythe fondateur de la Grande Guerre patriotique.
+Les objectifs sont des ouvrages, des carrefours et des hauteurs d’où l’artillerie
+peut battre les voies ferrées.
 
-Après la mort de Staline, la succession est plus fragile. L’armée ne possède pas le même prestige. Le parti ne peut pas mobiliser la mémoire de la victoire. Les nationalités soviétiques ont moins de raisons de s’identifier à une histoire commune.
+L’offensive coûte cher.
 
-## Une stagnation plus précoce
+Les défenses sont plus fortes qu’en septembre. Les Français connaissent mieux
+le terrain, mais l’ennemi a eu huit mois pour renforcer ses positions.
 
-Sans l’urgence de la guerre, le système soviétique n’est pas contraint de simplifier la production, promouvoir les spécialistes compétents, déplacer des usines ou améliorer brutalement la logistique.
+Plusieurs bataillons gagnent moins d’un kilomètre. Un régiment abandonne le soir
+un ouvrage pris le matin.
 
-L’économie reste dominée par :
+L’effet se mesure ailleurs.
 
-- l’industrie lourde ;
-- les objectifs quantitatifs ;
-- la falsification statistique ;
-- l’agriculture inefficace ;
-- la faible innovation civile ;
-- la protection des bureaucraties.
+Les unités allemandes du secteur ne peuvent partir. Des trains destinés aux
+Ardennes transportent des munitions vers la Sarre.
 
-L’URSS est moins détruite, mais aussi moins capable de se réformer sous la contrainte.
+L’aviation partage ses missions entre la percée, les ponts et l’artillerie
+française.
 
-Elle peut devenir plus tôt une puissance « mollassonne » : immense, dangereuse, riche en ressources, mais lente, doctrinaire et administrativement figée.
+Le Reich conserve l’initiative tactique. Il perd la concentration absolue qui
+devait transformer une percée en effondrement national.
 
-## Une puissance sans empire européen
+## Le corridor se ferme
 
-L’URSS ne prend pas Berlin. Elle n’occupe pas la Pologne entière, la Tchécoslovaquie, la Hongrie, la Roumanie, la Bulgarie et l’Allemagne orientale dans les mêmes conditions.
+Pendant une semaine, l’issue reste incertaine.
 
-Elle n’acquiert donc pas :
+Les Allemands avancent vers l’ouest par endroits. Les Franco-Britanniques se
+replient de Belgique sans toujours conserver leurs armes lourdes.
 
-- les États satellites d’Europe centrale ;
-- les réparations industrielles allemandes ;
-- la profondeur stratégique jusqu’à l’Elbe ;
-- le prestige mondial de la puissance ayant détruit le nazisme.
+Les Néerlandais perdent une partie de leur territoire. Les communiqués de Paris
+minimisent des revers que les trains de blessés rendent visibles.
 
-Elle reste une grande puissance continentale, mais elle n’est pas l’une des deux maîtresses du monde.
+Les contre-attaques sur les flancs du corridor allemand finissent par rejoindre
+les positions que les Alliés ont conservées au nord.
 
----
+Il n’existe pas un encerclement parfait des blindés allemands. Une partie se
+retire. Une autre reste ravitaillée par des passages étroits et s’use.
 
-# 15. L’Asie sans effondrement européen
+La Wehrmacht n’est pas détruite. Son plan a échoué à produire la décision.
 
-## Pearl Harbor n’est pas directement conditionné par Hitler
+La France n’a pas gagné la guerre en mai 1940. Elle a empêché le mois de mai
+de la perdre.
 
-La décision japonaise d’attaquer les États-Unis naît principalement de la guerre en Chine, du besoin de pétrole, des sanctions américaines et de la volonté de conquérir les ressources d’Asie du Sud-Est.
+# VII. Juin–août 1940 — Survivre à la non-défaite
 
-Elle n’est pas automatiquement déclenchée par une avancée allemande précise.
+## Un front qui traverse trois pays
 
-Les victoires allemandes de 1940 ont cependant créé historiquement les conditions de l’expansion japonaise :
+La bataille laisse un front irrégulier.
 
-- la France vaincue ne pouvait défendre l’Indochine ;
-- les Pays-Bas occupés ne pouvaient soutenir les Indes néerlandaises ;
-- le Royaume-Uni était isolé et absorbé par la guerre européenne.
+Les Alliés tiennent les principaux ports belges et une partie du territoire
+néerlandais. Les Allemands conservent des positions dans les Ardennes.
 
-Dans cette chronologie, ces conditions n’existent pas.
+En Sarre, les gains français sont trop modestes pour menacer directement la
+Ruhr, mais assez avancés pour rendre un retrait politiquement difficile.
 
-## Une Indochine encore française
+La Belgique et les Pays-Bas sont désormais des belligérants, non des couloirs
+passifs.
 
-La France refuse l’installation de forces japonaises en Indochine. Elle peut renforcer Saigon, Cam Ranh, Haïphong et les voies de communication vers la Chine.
+Leurs gouvernements veulent récupérer leur territoire et conserver leur autorité
+sur leurs armées.
 
-Les moyens locaux restent limités, mais Tokyo ne peut pas imposer ses exigences à un gouvernement de Vichy isolé. Toute invasion de l’Indochine est une déclaration de guerre contre une France victorieuse ou en voie de l’être, soutenue par Londres.
+Ils refusent que Paris présente leurs pertes comme le prix naturel de la
+protection de la France.
 
-Les Pays-Bas restent eux aussi capables de soutenir les Indes néerlandaises. Les installations pétrolières sont mieux défendues et leurs plans de destruction sont préparés avec davantage de moyens.
+Les Britanniques renforcent les ports et les liaisons avec leur île.
 
-L’option sud devient beaucoup plus dangereuse.
+Ils savent qu’une nouvelle offensive pourrait isoler leurs forces et refusent
+une poussée profonde sans garantie logistique.
 
-## L’embargo américain peut être retardé
+Cette prudence irrite les Français qui estiment avoir supporté l’essentiel des
+combats terrestres depuis septembre.
 
-Sans occupation japonaise du sud de l’Indochine en juillet 1941, Roosevelt ne dispose pas nécessairement du même déclencheur pour imposer le gel total des avoirs japonais et interrompre presque entièrement les exportations de pétrole.
+La victoire future, si elle vient, est déjà disputée entre alliés.
 
-Les tensions restent fortes. Les États-Unis soutiennent la Chine, limitent certaines exportations et renforcent les Philippines. Mais le compte à rebours énergétique japonais est moins brutal.
+## Les pertes sans monument
 
-Pearl Harbor en décembre 1941 devient improbable.
+L’absence de défaite totale ne rend pas la campagne propre.
 
-## L’armée du Kwantung
+Les hôpitaux reçoivent les blessés de Sarre, de Sedan et de Belgique. Des
+communes du Nord et de l’Est ont été bombardées.
 
-Le lien avec les succès allemands est ici beaucoup plus direct.
+Les réfugiés ne retrouvent pas tous une maison intacte ni une administration
+capable de les indemniser rapidement.
 
-L’armée du Kwantung envisage une attaque contre l’Extrême-Orient soviétique si l’URSS paraît s’effondrer sous les coups de l’Allemagne. Sans Barbarossa, ou avec une offensive allemande très affaiblie, cette condition n’est jamais remplie.
+L’armée doit remplacer les hommes en même temps que les machines.
 
-Le souvenir de Khalkhin Gol reste vif. L’Armée rouge d’Extrême-Orient conserve ses forces. Tokyo n’attaque pas au nord.
+Les classes mobilisées comprennent que la guerre durera. Les permissions
+deviennent une question politique.
 
-Le Japon se retrouve sans solution satisfaisante :
+Les familles acceptent moins facilement les communiqués qui parlent d’une
+situation stabilisée sans dire quand les soldats rentreront.
 
-- poursuivre la guerre interminable en Chine ;
-- attaquer l’URSS sans avantage décisif ;
-- affronter au sud une coalition coloniale intacte ;
-- négocier avec Washington au prix d’un recul politique majeur.
+Daladier visite les secteurs touchés.
 
-## Une guerre du Pacifique retardée
+Il reçoit les acclamations réservées à l’homme qui a empêché la catastrophe et
+les plaintes adressées à celui qui a choisi de poursuivre la guerre.
 
-La guerre peut encore éclater en 1942, 1943 ou plus tard. Les contradictions entre le Japon et les États-Unis ne disparaissent pas.
+Son prestige et sa responsabilité grandissent ensemble.
 
-Mais chaque année supplémentaire favorise Washington :
+## L’armée juge ses chefs
 
-- construction navale accélérée ;
-- aviation plus nombreuse ;
-- Philippines mieux fortifiées ;
-- coordination accrue avec la France, le Royaume-Uni et les Pays-Bas ;
-- stocks et bases renforcés dans le Pacifique.
+Gamelin conserve son commandement, mais ne sort pas indemne de mai.
 
-Le Japon risque alors de déclencher une guerre encore plus désespérée, ou de connaître une crise politique interne avant de pouvoir agir.
+Le gouvernement lui reproche la lenteur des premières réactions. Gamelin rappelle
+que la réserve et l’attaque de Prételat appartenaient à une architecture qu’il
+avait acceptée.
 
----
+Les critiques ne disposent d’une défaite pour le chasser ni d’une victoire pour
+le transformer en maréchal incontestable.
 
-# 16. Les États-Unis manquent l’occasion de devenir les maîtres du monde
+Georges gagne en autorité pour avoir engagé la réserve au moment utile.
 
-## Une superpuissance sans hégémonie
+Billotte doit expliquer le mouvement vers la Belgique et les unités presque
+perdues. Prételat peut faire valoir qu’il a fixé l’ennemi, pas qu’il a rompu la
+ligne Siegfried.
 
-Les États-Unis restent la première puissance économique, industrielle et navale. Leur territoire n’est pas menacé, leur population augmente et leur industrie dispose d’une capacité sans équivalent.
+La France ne cherche pas encore un homme providentiel.
 
-Mais ils ne bénéficient pas du « moment 1945 ».
+Elle possède plusieurs chefs dont les décisions ont à la fois aidé et coûté.
+Cette pluralité protège le contrôle civil et prépare des querelles de mémoire.
 
-L’Europe n’est pas détruite. La France n’a pas besoin d’être libérée. Le Royaume-Uni est moins isolé et probablement moins endetté. Les empires coloniaux n’ont pas perdu le même prestige. La reconstruction européenne n’exige pas un plan Marshall de l’ampleur historique.
+# VIII. Septembre–octobre 1940 — Porter la guerre vers la Ruhr
 
-Washington ne peut donc pas transformer aussi facilement sa supériorité matérielle en domination politique.
+## Une offensive sans promesse de percée
 
-## Un ordre tripartite ou quadripartite
+Après l’été, les Alliés doivent choisir entre attendre une nouvelle attaque et
+reprendre l’initiative.
 
-L’ordre occidental repose sur plusieurs piliers :
+Daladier refuse une seconde drôle de guerre.
 
-- la France, puissance terrestre dominante en Europe ;
-- le Royaume-Uni, puissance maritime et impériale ;
-- les États-Unis, puissance industrielle et financière ;
-- éventuellement une Allemagne fédérale réarmée à terme sous contrôle occidental.
+Il autorise des opérations limitées en Rhénanie et sur les approches de la Ruhr.
+Les objectifs ne sont ni Berlin ni même Cologne.
 
-L’Union soviétique reste une grande puissance, mais ne contrôle pas l’Europe orientale.
+Il s’agit de rapprocher l’artillerie des voies industrielles, d’obliger les
+Allemands à consommer leurs réserves et de préparer 1941.
 
-Il n’existe pas de bipolarité simple entre Washington et Moscou. Le monde est multipolaire.
+Les Britanniques accroissent leur effort à condition que les ports et les voies
+de repli restent prioritaires.
 
-Les institutions internationales peuvent toujours apparaître, mais elles sont négociées entre puissances plus équilibrées. Le dollar joue un rôle central sans devenir aussi incontesté. Une alliance atlantique peut se former, mais elle ressemble davantage à une coalition de souverainetés qu’à un système placé sous commandement américain.
+Les Belges demandent que leur libération ne soit pas sacrifiée à une poussée
+française plus au sud.
 
-Les États-Unis ont manqué l’occasion de devenir les arbitres du monde, précisément parce que leurs alliés européens ont gagné sans être détruits.
+Les Néerlandais veulent protéger les digues, les estuaires et les villes qui
+supporteraient les représailles.
 
----
+La coalition ne choisit donc pas une seule grande flèche.
 
-# 17. Une Europe organisée par Paris
+Elle engage des attaques coordonnées dont chacune sert aussi un intérêt national
+différent.
 
-## La sécurité continentale
+## Ce que l’armée a appris
 
-La France cherche à empêcher trois dangers :
+Les attaques montrent des progrès mesurables.
 
-1. le retour d’une Allemagne hégémonique ;
-2. l’expansion soviétique ;
-3. la domination américaine sur l’Europe occidentale.
+L’artillerie prépare des couloirs plus précis. Les unités blindées disposent de
+davantage de radios et d’équipes de réparation.
 
-Elle construit autour d’elle un système d’alliances comprenant le Benelux, une Allemagne fédérale contrôlée, la Tchécoslovaquie restaurée, la Pologne occidentale et peut-être l’Autriche.
+Des officiers de liaison accompagnent les groupes aériens. Les réserves reçoivent
+leur itinéraire avant que la première vague atteigne son objectif.
 
-La construction européenne peut commencer plus tôt, mais elle n’est pas nécessairement fédérale.
+Ces progrès ne produisent pas une guerre éclair française.
 
-Elle repose sur :
+Les divisions avancent au rythme des ponts, des rails et des stocks d’obus. Les
+Allemands contre-attaquent avec une souplesse supérieure.
 
-- des accords industriels ;
-- une coordination militaire ;
-- le contrôle commun de la Ruhr ;
-- une union douanière progressive ;
-- des garanties mutuelles ;
-- une diplomatie dirigée par les États.
+Plusieurs positions conquises sont abandonnées parce que les routes restent
+sous le feu.
 
-La France ne cherche pas à dissoudre sa souveraineté. Elle veut utiliser l’Europe comme multiplicateur de puissance.
+La différence tient à ce qui se passe après l’échec local.
 
-## Un XIXe siècle modernisé
+Une unité retirée transmet son rapport à celle qui la remplace. Les chars
+endommagés reviennent dans des ateliers proches au lieu de disparaître des
+comptes.
 
-Le système ressemble moins à l’Union européenne historique qu’à un concert européen modernisé :
+Les chefs ne peuvent plus toujours attribuer l’échec à l’arme voisine sans
+rencontrer son officier lors de la préparation suivante.
 
-- grandes puissances ;
-- États tampons ;
-- zones d’influence ;
-- conférences diplomatiques ;
-- garanties militaires ;
-- équilibre continental.
+L’apprentissage devient une institution imparfaite, non une qualité nationale
+soudain révélée.
 
-La différence est que ce concert dispose d’avions à réaction, de blindés modernes, de radios, de missiles et bientôt d’armes nucléaires.
+## Les armes qui n’existent pas encore
 
----
+La guerre longue maintient les programmes interrompus dans notre histoire par
+la défaite.
 
-# 18. Les empires coloniaux
+Elle ne livre pas instantanément leurs prototypes aux unités.
 
-## Une décolonisation retardée
+Le Renault G1 reste un ensemble de projets concurrents, soumis aux arbitrages
+de poids, de moteur, de tourelle et de production.
 
-La France et le Royaume-Uni sortent de la guerre plus forts et moins discrédités. Ils disposent encore des moyens militaires, administratifs et financiers nécessaires pour maintenir leurs empires.
+Le FCM F1 demeure une machine de fortification dont le transport et la
+fabrication posent autant de problèmes que son emploi promet d’en résoudre.
 
-La décolonisation n’est pas annulée. Les nationalismes existent déjà. Mais elle est retardée ou prend des formes plus graduelles.
+En 1940, la campagne repose sur les matériels disponibles, leurs modifications
+et la capacité des ateliers à les remettre en ligne.
 
-Plusieurs évolutions sont possibles :
+Les programmes peuvent transformer 1941 ou 1942. Ils ne peuvent expliquer
+rétroactivement la survie de mai 1940.
 
-- transformation des empires en fédérations ;
-- représentation politique accrue des colonies ;
-- autonomies internes ;
-- citoyennetés différenciées ;
-- maintien de bases et de préférences économiques ;
-- guerres coloniales contre les mouvements les plus radicaux.
+La même prudence vaut pour le nucléaire.
 
-L’Indochine devient probablement le principal point de tension français. La Chine, le Japon et les mouvements indépendantistes locaux rendent impossible un simple retour au statu quo.
+Joliot-Curie et ses collaborateurs conservent leurs laboratoires, leurs brevets
+et leurs liens avec l’industrie.
 
-En Afrique du Nord, l’absence de défaite de 1940 réduit le discrédit de la métropole, mais ne supprime ni les inégalités ni les revendications nationales.
+Cela prépare une autre histoire scientifique. Cela ne fournit aucune arme
+capable de terminer la guerre européenne dans les deux années qui viennent.
 
-L’empire peut durer plus longtemps, au prix de conflits prolongés.
+# IX. Novembre 1940 — Le Reich sous pression
 
-## Le jugement dépend des priorités
+## Une économie qui n’a rien conquis à l’Ouest
 
-Pour certains, cette survie impériale constitue un recul politique. Pour d’autres, elle ouvre la possibilité de transformations négociées évitant certaines guerres civiles, partitions et dépendances apparues après les décolonisations historiques.
+L’Allemagne n’a pas saisi les usines, les trains, les stocks et les véhicules
+de l’Europe occidentale.
 
-Rien ne garantit cependant une évolution pacifique. Une France victorieuse peut aussi être tentée de défendre plus durement un ordre colonial qu’elle estime légitimé par sa victoire.
+Elle doit entretenir un front de la mer du Nord à la Sarre, remplacer les pertes
+de mai et protéger la Ruhr.
 
----
+Le blocus britannique complique ses approvisionnements. Les importations
+soviétiques et le pétrole roumain prennent une importance accrue.
 
-# 19. Le bilan humain
+Cette contrainte ne signifie pas l’effondrement automatique.
 
-Le principal avantage de cette chronologie est massif.
+Le Reich dispose d’une industrie, d’une administration coercitive et d’une
+population soumise à une propagande qui présente chaque recul comme l’effet
+d’une coalition mondiale.
 
-Une victoire occidentale en 1940 ou 1941 peut empêcher ou limiter :
+Il peut réduire la consommation civile, modifier ses productions et exiger
+davantage de ses partenaires.
 
-- l’invasion allemande de l’Union soviétique ;
-- la destruction de l’Ukraine, de la Biélorussie et de la Russie occidentale ;
-- la Shoah dans sa forme continentale et industrielle ;
-- la guerre aérienne stratégique prolongée ;
-- les famines liées aux occupations ;
-- les déplacements de dizaines de millions de personnes ;
-- les combats de 1942 à 1945 ;
-- les destructions de l’Allemagne et de l’Europe centrale ;
-- une grande partie de la guerre du Pacifique telle qu’elle eut lieu.
+Les bombardements perturbent les transports sans anéantir la Ruhr.
 
-La Pologne reste envahie et partagée. Les crimes nazis et soviétiques ont déjà commencé. Les persécutions antisémites ne disparaissent pas. La guerre coloniale et la guerre sino-japonaise continuent.
+La défense aérienne, la météo et la précision limitée rendent chaque objectif
+coûteux.
 
-Mais l’échelle globale de la catastrophe est sans commune mesure avec notre histoire.
+Les civils allemands subissent la guerre plus tôt, mais pas à l’échelle qui
+briserait seule le régime.
 
-Des dizaines de millions de vies peuvent être sauvées.
+## Les adversaires de Hitler calculent
 
----
+Des officiers, des conservateurs et des diplomates allemands doutent de Hitler.
 
-# 20. Le bilan politique
+Ils ne forment pas un gouvernement de remplacement prêt à agir.
 
-## Ce qui est gagné
+Ils ignorent ce que les Occidentaux exigeraient d’une Allemagne qui renverserait
+son dictateur. Ils craignent la Gestapo, les SS et l’accusation de trahison.
 
-La France gagne presque tout :
+La perspective soviétique modifie leurs calculs.
 
-- victoire militaire ;
-- prestige international ;
-- continuité de l’État ;
-- industrie intacte ;
-- empire préservé ;
-- influence sur l’Allemagne ;
-- domination continentale ;
-- avance scientifique maintenue ;
-- autonomie face à Washington et Moscou.
+Si Moscou menace les ressources ou les frontières orientales, une capitulation
+à l’Ouest peut devenir préférable à une guerre sur deux fronts.
 
-L’Europe occidentale reste un centre de puissance mondial.
+Si Staline continue de livrer Berlin, les conspirateurs ne disposent pas du
+même délai.
 
-L’Union soviétique ne conquiert pas la moitié du continent.
+La chute de Hitler n’est donc pas un événement du socle commun.
 
-Les États-Unis ne deviennent pas les arbitres incontestés du monde.
+Elle est une possibilité dont la date, les acteurs et le prix sépareront les
+deux branches.
 
-Le Japon ne profite pas aussi facilement de l’effondrement des empires européens.
+## Roosevelt aide sans diriger
 
-## Ce qui reste dangereux
+Les États-Unis observent une France qui n’a pas disparu.
 
-Le nazisme n’est pas moralement détruit par la révélation complète de ses crimes.
+Roosevelt peut défendre plus facilement les ventes, les crédits et l’aide à
+des alliés capables de tenir.
 
-Le fascisme demeure une option politique.
+Les avions, moteurs, camions et machines-outils américains renforcent une
+production européenne encore intacte.
 
-Le stalinisme survit sans avoir été transformé par la guerre.
+L’opinion américaine n’en devient pas interventionniste par enchantement.
 
-Les empires coloniaux se maintiennent plus longtemps.
+Le président doit composer avec les lois, le Congrès, les élections et ceux
+qui considèrent la guerre comme un conflit européen.
 
-L’Allemagne peut nourrir un revanchisme fondé sur une nouvelle légende du coup de poignard dans le dos.
+La France et le Royaume-Uni veulent l’aide américaine sans confier à Washington
+le règlement d’une victoire qu’ils n’ont pas encore remportée.
 
-Le monde est moins bipolaire, mais peut être plus instable, avec davantage de puissances capables de se faire concurrence.
+La relation future reste ouverte.
 
----
+# X. Décembre 1940 — La République dans la guerre longue
 
-# 21. Épilogue possible : le monde de 1960
+## Les pouvoirs que le Parlement a donnés
 
-En 1960, le monde peut présenter le visage suivant.
+Daladier n’exerce pas une dictature sans texte.
 
-## France
+Avant la guerre, le Parlement lui a accordé des pouvoirs spéciaux. Les élections
+prévues en 1940 ont été reportées à 1942.
 
-La France est la première puissance continentale européenne. Elle dispose de l’arme nucléaire, d’une armée moderne et d’un réseau d’alliances allant du Benelux à l’Europe centrale.
+Après l’entrée en guerre, les Chambres ont autorisé le gouvernement à prendre
+par décrets certaines mesures immédiates de défense, sous réserve de ratification.
 
-Paris est le centre diplomatique du continent. Le français conserve une place majeure dans les institutions internationales, les sciences et les affaires.
+L’état de siège, la censure, les réquisitions et la discipline de guerre donnent
+pourtant à l’exécutif des moyens inconnus à cette échelle.
 
-## Allemagne
+Les commissions parlementaires contrôlent, interrogent et protestent.
 
-L’Allemagne est fédérale, partiellement démilitarisée puis progressivement réarmée sous contrôle occidental.
+Elles ne peuvent ignorer que le gouvernement répond à chaque critique en
+montrant le front.
 
-Une démocratie conservatrice gouverne, mais une extrême droite nationaliste demeure puissante. Le souvenir de Hitler reste disputé : dictateur criminel pour les uns, chef malheureux ou trahi pour les autres.
+Les députés qui veulent limiter une réquisition, rouvrir un journal ou contester
+une arrestation doivent prouver qu’ils ne compromettent pas la campagne.
 
-## Royaume-Uni
+La victoire rendrait cette exception plus difficile à restituer précisément
+parce qu’elle aurait fonctionné.
 
-Le Royaume-Uni reste une grande puissance maritime et impériale. Il coopère avec la France tout en cherchant constamment à limiter sa domination continentale.
+En décembre 1940, personne ne sait encore qui tentera de la conserver ni qui
+acceptera de l’abandonner. Ce choix appartient aux embranchements.
 
-## États-Unis
+## Produire, rationner, attendre
 
-Les États-Unis sont la première économie mondiale et la principale puissance du Pacifique. Ils ne dirigent cependant pas un bloc occidental unifié. Ils doivent négocier avec Paris et Londres.
+Les villes françaises ne connaissent ni l’Occupation ni les prélèvements
+allemands.
 
-## Union soviétique
+Elles connaissent les restrictions, les files, les horaires allongés et les
+nouvelles de ceux qui combattent.
 
-L’URSS est vaste, intacte et fortement armée, mais moins prestigieuse et moins dynamique. Elle contrôle ses frontières de 1940 et quelques États dépendants, sans disposer d’un empire jusqu’au cœur de l’Europe.
+Le charbon, les transports et certaines denrées sont répartis par priorité.
+Les entreprises recrutent des femmes sans leur donner automatiquement les mêmes
+salaires ni les mêmes droits.
 
-La succession de Staline provoque une crise plus grave qu’historiquement. Le régime manque du ciment patriotique de 1945.
+Les grèves deviennent rares et politiquement explosives.
 
-## Japon
+Les revendications passent par les délégués, les ralentissements, les lettres
+aux parlementaires et les conflits de classification.
 
-Le Japon reste enlisé ou sort difficilement de la guerre de Chine. Il peut avoir connu une guerre limitée contre les puissances occidentales, une crise de régime ou un compromis humiliant avec Washington.
+Le gouvernement peut réprimer ; il doit aussi éviter que la production repose
+uniquement sur la peur.
 
-## Monde colonial
+Les paysans affrontent les réquisitions et le manque de main-d’œuvre. Les
+familles de mobilisés demandent des allocations et des permissions.
 
-Les empires européens sont en transformation. Certaines colonies ont obtenu une large autonomie, d’autres sont en guerre. La décolonisation est plus lente, plus négociée dans certains cas, plus violente dans d’autres.
+Les réfugiés rappellent que le territoire n’est pas intact partout parce que
+Paris l’est resté.
 
-## Idéologies
+La France paie la non-défaite au présent.
 
-Le monde n’est pas organisé autour d’un affrontement simple entre libéralisme américain et communisme soviétique.
+## La mémoire commence avant la fin
 
-Il oppose et combine :
+Les journaux cherchent déjà les hommes auxquels attribuer mai 1940.
 
-- libéralisme parlementaire ;
-- conservatisme impérial ;
-- socialisme démocratique ;
-- communisme indépendant de Moscou ;
-- stalinisme ;
-- nationalismes autoritaires ;
-- fascismes rénovés.
+Daladier est celui qui a refusé le retrait. Georges est celui qui a conservé la
+réserve. Prételat est celui qui a fixé l’ennemi.
 
----
+Billotte est, selon les titres, le chef qui a sauvé la Belgique ou celui qui a
+engagé trop loin ses divisions.
 
-# Conclusion
+Gamelin demeure assez haut placé pour recevoir à la fois les mérites et les
+reproches.
 
-L’offensive française de septembre 1939 ne permet pas une promenade militaire jusqu’à Berlin. Elle fait quelque chose de plus important : elle retire à Hitler le contrôle du temps.
+Cette distribution ne restera pas stable.
 
-L’Allemagne doit combattre avant d’avoir vaincu l’Europe occidentale, avant d’avoir absorbé ses industries, avant d’avoir sécurisé ses approvisionnements et avant d’avoir pu choisir le moment de chaque nouvelle guerre.
+Une victoire en 1941 consacrerait le gouvernement qui l’obtient et rendrait
+urgente la question de ses pouvoirs.
 
-La France paie le prix d’une offensive difficile, mais elle évite la catastrophe de 1940. Elle apprend au combat, conserve ses chercheurs, développe ses chars, maintient son industrie et transforme progressivement la guerre en étau.
+Une victoire en 1942 donnerait davantage de temps à l’armée, à l’industrie et
+aux oppositions pour se transformer avant les élections reportées.
 
-Lorsque Staline tente de profiter du blocage allemand, les élites du Reich choisissent la capitulation occidentale. Mieux vaut Daladier que Staline.
+Les mêmes morts pourraient servir deux légendes incompatibles.
 
-La France et le Royaume-Uni avancent alors jusqu’à Berlin et cherchent à atteindre l’Oder. La guerre européenne s’achève avant de devenir une guerre d’extermination totale.
+# XI. Deux sorties de guerre deviennent possibles
 
-Le résultat n’est pas un monde parfait. Le nazisme n’est pas totalement discrédité, le fascisme reste politiquement viable, les empires survivent et l’Union soviétique demeure dangereuse. Mais l’Europe n’est ni détruite, ni divisée entre Washington et Moscou.
+## La branche de 1941
 
-C’est un monde moins américain, moins soviétique et beaucoup plus français.
+La première possibilité suppose une accélération.
 
-Surtout, c’est un monde où des dizaines de millions de personnes ne meurent pas pour que les survivants découvrent, en 1945, jusqu’où la guerre totale pouvait conduire.
+La pression alliée sur la Ruhr doit produire des effets plus rapides que prévu.
+Moscou doit menacer les ressources ou les frontières dont Berlin dépend.
 
-Le bilan est donc celui d’une occasion historique immense : **une guerre gagnée assez tôt pour sauver l’Europe, mais peut-être trop tôt pour la guérir de toutes ses illusions.**
+Des responsables allemands doivent croire qu’ils peuvent obtenir de Paris et
+de Londres de meilleures conditions qu’auprès de l’Union soviétique.
+
+Dans cette branche, la crise du Reich se noue en 1941.
+
+La France gagne avant que l’usure ait redistribué tous les pouvoirs. Daladier
+peut revendiquer septembre 1939, la survie de mai et l’issue de la guerre.
+
+Les élections reportées, le contrôle de l’Allemagne et les pouvoirs de défense
+deviennent les arguments d’une crise sur la restitution de l’exception.
+
+Cette chronologie ouvre le cycle « L’abyme regarde en toi ».
+
+Elle ne reçoit ici ni gouvernement d’après-guerre, ni dénouement constitutionnel.
+
+La question appartient à sa suite : après avoir sauvé la République, Daladier
+accepte-t-il qu’elle puisse se passer de lui ?
+
+## La branche du printemps 1942
+
+La seconde possibilité suppose une campagne plus longue.
+
+L’Allemagne maintient son front pendant 1941. Les Alliés doivent attaquer les
+approches de la Ruhr, remplacer leurs pertes et accroître la production.
+
+Les programmes militaires mûrissent sans supprimer les contraintes de transport,
+de carburant et de commandement.
+
+Dans cette branche, le Reich ne capitule qu’au printemps 1942.
+
+La victoire arrive au moment où le report des élections ne peut plus être
+ignoré. Daladier maintient le rendez-vous électoral, puis quitte la présidence
+du Conseil après le scrutin d’automne. Georges Mandel forme le gouvernement du
+règlement européen.
+
+La continuité de la Troisième République devient le cadre de sept destins
+militaires, littéraires, savants, politiques, criminels, impériaux et mondiaux.
+
+Cette chronologie ouvre le cycle « Destins de la France victorieuse de 1942 ».
+
+Elle ne peut être projetée sur l’autre branche. Ses élections, ses gouvernements,
+ses accords et ses carrières appartiennent à ceux qui combattent un an de plus.
+
+## Ce que les deux branches ne partagent pas
+
+Elles ne partagent pas la date de la capitulation allemande.
+
+Elles ne partagent pas nécessairement le sort de Hitler, la profondeur de
+l’occupation alliée, la place de l’Armée rouge, le gouvernement français de la
+paix ni le calendrier des élections.
+
+Elles ne partagent pas davantage les choix japonais, le règlement colonial ou
+l’architecture du monde d’après-guerre.
+
+Ces décisions dépendent d’acteurs qui disposent encore, fin 1940, de plusieurs
+stratégies possibles.
+
+Leur socle est plus étroit et plus solide.
+
+La France a maintenu le front de Sarre. Elle a empêché l’Allemagne de concentrer
+sans entrave ses moyens à l’Ouest.
+
+Elle a survécu à mai sans devenir invulnérable.
+
+Elle a transformé une guerre choisie par Hitler en guerre dont plusieurs
+puissances peuvent encore disputer l’issue.
+
+# État final — 31 décembre 1940
+
+La France demeure une République en guerre.
+
+Édouard Daladier préside toujours le Conseil. Son autorité vient de septembre
+1939 et de la survie de mai 1940.
+
+Elle reste encadrée par des Chambres dont le mandat est prorogé jusqu’en 1942,
+mais les pouvoirs de guerre, la censure et l’état de siège déplacent l’équilibre
+quotidien vers l’exécutif.
+
+L’armée française tient un front actif de la Belgique à la Sarre.
+
+Elle a empêché la percée allemande de devenir un effondrement. Elle a amélioré
+ses transmissions, ses réserves, sa maintenance et sa coordination.
+
+Elle reste lente, coûteuse et dépendante de voies vulnérables. Aucun char futur,
+aucun chef unique et aucune doctrine miraculeuse ne garantissent la victoire.
+
+La Grande-Bretagne combat sur le continent et dans les airs.
+
+Elle conserve ses ports, son armée et sa liberté de négociation. Elle soutient
+la pression sur l’Allemagne sans accepter une direction française incontestée.
+
+La Belgique et les Pays-Bas ont été attaqués, mais n’ont pas disparu.
+
+Leurs territoires sont partiellement occupés et leurs armées affaiblies. Leurs
+gouvernements exigent que leur libération ne soit pas subordonnée aux seuls
+objectifs français et britanniques.
+
+L’Allemagne nazie reste dangereuse.
+
+Elle n’a pas conquis l’Europe occidentale et doit défendre la Ruhr plus tôt que
+prévu. Elle conserve une armée, une industrie et un appareil policier.
+
+Les opposants à Hitler calculent ; ils n’ont pas renversé le régime.
+
+L’Union soviétique reste extérieure à la guerre occidentale.
+
+Staline occupe les territoires acquis depuis 1939, presse la Roumanie et traite
+avec Berlin.
+
+Son choix futur peut accélérer l’effondrement allemand ou prolonger la guerre.
+
+Les États-Unis aident sans combattre.
+
+Leur industrie compte davantage dans l’effort allié, mais Washington ne dirige
+ni la coalition ni le règlement européen.
+
+En Asie, le Japon poursuit sa guerre en Chine et observe des empires européens
+qui n’ont pas subi l’effondrement historique. Ses choix restent ouverts.
+
+La société française supporte les pertes, les restrictions et la mobilisation.
+
+Elle n’a connu ni Occupation, ni Vichy, ni France libre. Les hommes et les
+institutions que ces événements auraient condamnés, sauvés ou transformés n’ont
+encore reçu aucun de ces destins.
+
+Au dernier soir de 1940, la France n’a pas gagné la guerre.
+
+Elle a obtenu quelque chose de plus limité : le droit de continuer son histoire
+sans que la défaite ait déjà choisi ses institutions, ses héros et ses morts.
+
+# Conclusion — Ce que la France a gagné, perdu et déformé
+
+La France a gagné du temps, mais pas le temps immobile de la drôle de guerre.
+
+En maintenant le front de Sarre, elle a obligé l’Allemagne à combattre à l’Ouest
+avant d’avoir choisi toutes les conditions de la bataille.
+
+Cette pression n’a pas sauvé la Pologne. Elle a empêché le Reich de préparer
+dans le même confort la destruction de l’Europe occidentale.
+
+La France a gagné la possibilité d’apprendre.
+
+Ses progrès viennent des rapports, des ateliers, des réserves conservées et des
+erreurs payées au front.
+
+Ils ne changent pas la nature de tous ses chefs ni ne transforment chaque
+prototype en arme disponible.
+
+Ils suffisent à empêcher qu’une percée allemande devienne automatiquement la
+fin de la campagne.
+
+Elle a perdu des hommes, des libertés et une part de ses certitudes.
+
+Les morts de Sarre et de mai ne sont pas effacés par l’absence de débâcle. Les
+pouvoirs de guerre et la discipline industrielle donnent à l’État des habitudes
+que la paix ne fera pas disparaître d’elle-même.
+
+Elle a enfin déformé la question de la victoire.
+
+En 1939, il s’agissait d’aider la Pologne. Fin 1940, il s’agit de savoir quel
+pays sortira de la guerre, qui parlera en son nom et quelles limites la
+République imposera à ceux qui l’auront sauvée.
+
+Une victoire en 1941 peut faire de Daladier le gardien d’une exception qu’il ne
+veut plus rendre.
+
+Une victoire au printemps 1942 peut conduire aux élections, à Mandel et aux
+sept destins d’une Troisième République prolongée.
+
+Le prologue ne choisit pas entre elles.
+
+Il s’arrête au moment où l’initiative française a rendu ces deux histoires
+possibles, mais où aucune n’est encore devenue inévitable.
