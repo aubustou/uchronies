@@ -1,0 +1,9 @@
+schema_version: 1
+slug: chemin-de-fer-congo-ocean
+nom: Chemin de fer Congo-Océan
+type: lieu
+alias:
+- Congo-Océan
+qualite: Ligne ferroviaire entre Brazzaville et Pointe-Noire
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chemin_de_fer_Congo-Océan

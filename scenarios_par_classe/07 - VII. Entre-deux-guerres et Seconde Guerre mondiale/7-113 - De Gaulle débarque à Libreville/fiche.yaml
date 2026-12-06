@@ -12,8 +12,8 @@ premisse_complete: >-
   En 1940, les autorités du Gabon rallient la France libre sans combat avant l’expédition de novembre et de Gaulle choisit Libreville comme principal siège politique de la France libre en Afrique.
 notes_conception: Transférer à Libreville une partie du rôle historique de Brazzaville.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -28,3 +28,42 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - assemblee-nationale-gabonaise
+    - bloc-democratique-gabonais
+    - comite-francais-de-la-liberation-nationale
+    - comite-national-francais
+    - communaute-francaise
+    - conseil-de-defense-de-lempire
+    - etat-francais
+    - forces-armees-gabonaises
+    - forces-francaises-libres
+    - france
+    - france-libre
+    - gabon
+    - gouvernement-britannique
+    - gouvernement-provisoire-de-la-republique-francaise
+    - organisation-des-nations-unies
+    - union-democratique-et-sociale-gabonaise
+    - union-francaise
+  lieux:
+    - afrique-equatoriale-francaise
+    - alger
+    - brazzaville
+    - cameroun
+    - chemin-de-fer-congo-ocean
+    - dakar
+    - lambarene
+    - libreville
+    - londres
+    - moyen-congo
+    - oubangui-chari
+    - paris
+    - pointe-noire
+    - port-gentil
+    - tchad
+    - vichy
+  organisations_libres:
+    - Bulletin de Libreville
+    - Cour de sûreté de l’État gabonaise
