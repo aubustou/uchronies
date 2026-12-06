@@ -51,13 +51,20 @@ entites:
     - jacques-frere-de-jesus
     - paul-de-tarse
     - ponce-pilate
+    - constantin-ier
     - ambroise-de-milan
     - charlemagne
     - louis-ix
+    - anne-robert-jacques-turgot
     - jean-jaures
     - coluche
   personnages_libres:
+    - Satan
     - Hanna de Capharnaüm
+    - Jean le Baptiste
+    - Étienne (protomartyr)
+    - Basile de Césarée
+    - Vincent de Paul
   organisations:
     - temple-de-jerusalem
     - empire-romain
