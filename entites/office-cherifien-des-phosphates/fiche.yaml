@@ -1,0 +1,9 @@
+schema_version: 1
+slug: office-cherifien-des-phosphates
+nom: Office chérifien des phosphates
+type: entreprise
+alias:
+- OCP
+qualite: Organisme chargé de l’exploitation et de la vente des phosphates marocains.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Groupe_OCP

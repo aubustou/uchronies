@@ -1,0 +1,8 @@
+schema_version: 1
+slug: tunisie
+nom: Tunisie
+type: lieu
+alias:
+- Régence de Tunis
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tunisie

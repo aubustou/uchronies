@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tunis
+nom: Tunis
+type: lieu
+qualite: Siège de la Résidence générale française en Tunisie.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tunis

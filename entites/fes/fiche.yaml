@@ -1,0 +1,7 @@
+schema_version: 1
+slug: fes
+nom: Fès
+type: lieu
+qualite: Ville où est signé le traité de protectorat de 1912.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fès

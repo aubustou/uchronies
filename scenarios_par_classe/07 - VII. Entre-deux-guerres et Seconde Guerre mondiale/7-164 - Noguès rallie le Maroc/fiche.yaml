@@ -25,8 +25,8 @@ notes_conception: >-
   est un déplacement du centre de gravité vers le Maroc et une question de
   commandement insoluble entre Noguès et de Gaulle.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -38,3 +38,67 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - allemagne
+  - armee-d-afrique
+  - armee-de-liberation-marocaine
+  - assemblee-consultative-provisoire
+  - assemblee-nationale-10-juillet-1940
+  - bbc
+  - comite-francais-de-la-liberation-nationale
+  - comite-national-francais
+  - corps-expeditionnaire-francais-en-italie
+  - espagne
+  - etat-francais
+  - etats-unis
+  - forces-armees-royales-marocaines
+  - france
+  - france-libre
+  - gouvernement-general-de-lalgerie
+  - gouvernement-provisoire-de-la-republique-francaise
+  - istiqlal
+  - italie
+  - makhzen
+  - marine-nationale
+  - maroc
+  - office-cherifien-des-phosphates
+  - residence-generale-francaise-au-maroc
+  - residence-generale-francaise-en-tunisie
+  - resistance-francaise
+  - royal-navy
+  - royaume-uni
+  - theatre-doperations-dafrique-du-nord
+  - tresor-britannique
+  - union-francaise
+  lieux:
+  - afrique-equatoriale-francaise
+  - alger
+  - algerie
+  - anfa
+  - bordeaux
+  - brazzaville
+  - casablanca
+  - dakar
+  - fes
+  - kenitra
+  - libye
+  - londres
+  - marrakech
+  - marseille
+  - mers-el-kebir
+  - oran
+  - oujda
+  - pacifique
+  - paris
+  - provence
+  - rabat
+  - setif
+  - tanger
+  - tchad
+  - tunis
+  - tunisie
+  - vichy
+  - zone-internationale-de-tanger
+  lieux_libres:
+  - Mellah de Casablanca
