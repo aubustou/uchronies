@@ -49,7 +49,7 @@ dans la journée. Thiers quitte Paris et fait replier le gouvernement et les
 troupes disponibles vers Versailles. Le soulèvement devient une guerre entre deux
 centres de pouvoir.
 
-Les récits divergent sur certains horaires et sur les responsabilités individuelles de cette journée. Le déplacement de Thiers sur la butte et la scène qui suit appartiennent à la branche alternative. [Archives des Yvelines, chronologie du siège et de ses suites](https://lelabarchives.yvelines.fr/Chronologie_du_si%C3%A8ge_de_Paris_%281870-1871%29)
+Les récits divergent sur certains horaires et sur les responsabilités individuelles de cette journée. Le déplacement de Thiers sur la butte et la scène qui suit appartiennent à la branche alternative. [Sénat, l’opération du 18 mars et le repli de Thiers](https://www.senat.fr/connaitre-le-senat/lhistoire-du-senat/dossiers-dhistoire/le-senat-sous-la-commune/dossiers-dhistoire-le-senat-sous-la-commune-3.html)
 
 ## La divergence
 
