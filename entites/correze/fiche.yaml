@@ -1,0 +1,7 @@
+schema_version: 1
+slug: correze
+nom: Corrèze
+type: lieu
+qualite: Département français en Nouvelle-Aquitaine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Corr%C3%A8ze_(d%C3%A9partement)

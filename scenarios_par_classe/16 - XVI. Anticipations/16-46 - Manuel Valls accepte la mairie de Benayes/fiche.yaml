@@ -37,8 +37,8 @@ notes_conception: |-
 
   Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
   date_creation: '2026-12-03'
@@ -58,6 +58,22 @@ classement:
 entites:
   personnages:
   - manuel-valls
+  organisations:
+  - communaute-de-communes-du-pays-de-lubersac-pompadour
+  - departement-de-la-correze
+  - france
+  - insee
+  lieux:
+  - arnac-pompadour
+  - auvezere
+  - benayes
+  - correze
+  - evry
+  - lubersac
+  - paris
+  - saint-julien-le-vendomois
+  lieux_libres:
+  - Route de Lubersac
 relations:
   variantes: []
   scenarios_apparentes: []
