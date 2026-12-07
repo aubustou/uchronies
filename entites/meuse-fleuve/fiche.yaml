@@ -1,0 +1,7 @@
+schema_version: 1
+slug: meuse-fleuve
+nom: Meuse
+type: lieu
+qualite: Fleuve qui traverse notamment la France, la Belgique et les Pays-Bas.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Meuse_(fleuve)

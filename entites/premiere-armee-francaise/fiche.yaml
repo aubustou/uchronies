@@ -1,0 +1,9 @@
+schema_version: 1
+slug: premiere-armee-francaise
+nom: 1re armée française
+type: organisation
+alias:
+- 1re armée
+qualite: Armée commandée par Georges Blanchard au début de la campagne de mai 1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/1re_armée_(France)

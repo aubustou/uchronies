@@ -1,0 +1,7 @@
+schema_version: 1
+slug: munster
+nom: Münster
+type: lieu
+qualite: Ville de Westphalie.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Münster

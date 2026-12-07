@@ -49,8 +49,8 @@ premisse_complete: |-
   La France peut gagner la campagne de 1940 parce qu’un officier allemand utilise
   le billet de train qu’il avait déjà acheté.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -66,3 +66,77 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - allemagne
+    - armee-belge
+    - armee-francaise
+    - belgique
+    - chambre-des-deputes
+    - chine
+    - corps-expeditionnaire-britannique
+    - empire-francais
+    - etats-unis
+    - france
+    - gouvernement-belge
+    - gouvernement-britannique
+    - gouvernement-imperial-japonais
+    - gouvernement-neerlandais-en-exil
+    - gouvernement-polonais-en-exil
+    - grand-etat-major-allemand
+    - groupe-darmees-a
+    - groupe-darmees-b
+    - indochine-francaise
+    - italie
+    - japon
+    - luftwaffe
+    - marine-francaise
+    - ministere-de-la-guerre
+    - neuvieme-armee-francaise
+    - parlement-francais
+    - pologne
+    - premiere-armee-francaise
+    - royaume-des-pays-bas
+    - royaume-uni
+    - senat-francais
+    - septieme-armee-francaise
+    - sncf
+    - troisieme-republique
+    - union-sovietique
+  organisations_libres:
+    - Comité d’achats franco-britannique
+  lieux:
+    - aisne-riviere
+    - algerie
+    - alpes
+    - ardennes-massif
+    - atlantique
+    - berlin
+    - breda
+    - bruxelles
+    - cologne
+    - dyle
+    - escaut
+    - fort-deben-emael
+    - gembloux
+    - hannut
+    - lille
+    - limbourg-belge
+    - londres
+    - luxembourg
+    - maasmechelen
+    - malines
+    - mediterranee
+    - mer-du-nord
+    - meuse-fleuve
+    - munster
+    - norvege
+    - pacifique
+    - paris
+    - reims
+    - roubaix
+    - ruhr
+    - sambre
+    - sedan
+    - vucht
+    - washington

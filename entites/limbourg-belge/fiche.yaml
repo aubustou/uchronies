@@ -1,0 +1,8 @@
+schema_version: 1
+slug: limbourg-belge
+nom: Limbourg belge
+type: lieu
+alias:
+- Province de Limbourg
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Province_de_Limbourg_(Belgique)

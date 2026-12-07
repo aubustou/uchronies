@@ -1,0 +1,9 @@
+schema_version: 1
+slug: septieme-armee-francaise
+nom: 7e armée française
+type: organisation
+alias:
+- 7e armée
+qualite: Armée commandée par Henri Giraud au début de la campagne de mai 1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/7e_armée_(France)

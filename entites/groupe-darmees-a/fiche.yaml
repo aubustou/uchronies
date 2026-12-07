@@ -1,0 +1,7 @@
+schema_version: 1
+slug: groupe-darmees-a
+nom: Groupe d'armées A
+type: organisation
+qualite: Grand commandement allemand dirigé par Gerd von Rundstedt en mai 1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Groupe_d%27armées_A
