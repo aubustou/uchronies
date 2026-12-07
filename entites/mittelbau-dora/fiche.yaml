@@ -1,0 +1,10 @@
+schema_version: 1
+slug: mittelbau-dora
+nom: Mittelbau-Dora
+type: lieu
+alias:
+- Dora
+- Camp de Dora
+qualite: Complexe concentrationnaire nazi près de Nordhausen dans l’histoire réelle.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mittelbau-Dora
