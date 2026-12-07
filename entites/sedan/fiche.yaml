@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sedan
+nom: Sedan
+type: lieu
+qualite: Ville française sur la Meuse.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sedan

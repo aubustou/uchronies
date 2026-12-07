@@ -1,0 +1,7 @@
+schema_version: 1
+slug: aisne-riviere
+nom: Aisne
+type: lieu
+qualite: Rivière du nord de la France, affluent de l'Oise.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aisne_(rivière)

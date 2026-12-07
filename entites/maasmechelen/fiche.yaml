@@ -1,0 +1,10 @@
+schema_version: 1
+slug: maasmechelen
+nom: Maasmechelen
+type: lieu
+alias:
+- Mechelen-aan-de-Maas
+- Malines-sur-Meuse
+qualite: Commune du Limbourg belge qui comprend Vucht et Mechelen-aan-de-Maas.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maasmechelen

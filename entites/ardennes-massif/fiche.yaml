@@ -1,0 +1,9 @@
+schema_version: 1
+slug: ardennes-massif
+nom: Ardennes
+type: lieu
+alias:
+- Massif ardennais
+qualite: Massif qui s'étend entre la Belgique, la France et le Luxembourg.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ardenne
