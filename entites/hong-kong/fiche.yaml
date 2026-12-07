@@ -1,0 +1,6 @@
+schema_version: 1
+slug: hong-kong
+nom: Hong Kong
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hong_Kong

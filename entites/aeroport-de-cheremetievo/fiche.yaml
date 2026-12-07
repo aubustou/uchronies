@@ -1,0 +1,8 @@
+schema_version: 1
+slug: aeroport-de-cheremetievo
+nom: Aéroport de Cheremetievo
+type: lieu
+alias:
+- Cheremetievo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aéroport_de_Moscou-Cheremetievo

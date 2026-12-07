@@ -19,8 +19,8 @@ premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’a
 
   Mais Snowden possède également des documents compromettants pour la France. L’asile se transforme en étrange prise d’otage réciproque : la République protège l’homme qui peut exposer ses propres secrets.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -29,3 +29,63 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - allemagne
+  - anssi
+  - armee-de-lair
+  - australie
+  - cnctr
+  - cnil
+  - commission-europeenne
+  - conseil-detat
+  - cour-de-justice-de-l-union-europeenne
+  - cour-supreme-du-royaume-uni
+  - dcri
+  - delegation-parlementaire-au-renseignement
+  - dgsi
+  - direction-generale-de-la-securite-exterieure-dgse
+  - direction-generale-de-larmement
+  - elysee
+  - equateur
+  - etats-unis
+  - france
+  - gilets-jaunes
+  - google
+  - gouvernement-britannique
+  - gouvernement-des-etats-unis
+  - ministere-de-l-interieur
+  - ministere-de-la-justice-des-etats-unis
+  - nsa
+  - ofpra
+  - otan
+  - parlement-francais
+  - pologne
+  - quai-dorsay
+  - republique-de-bolivie
+  - royaume-uni
+  - russie
+  - suede
+  - the-guardian
+  - ukraine
+  - union-europeenne
+  - wikileaks
+  organisations_libres:
+  - Le Passage
+  lieux:
+  - aeroport-de-cheremetievo
+  - base-aerienne-de-villacoublay
+  - bercy
+  - berlin
+  - bruxelles
+  - grenoble
+  - hong-kong
+  - londres
+  - moscou
+  - paris
+  - rennes
+  - roubaix
+  - strasbourg
+  - washington
+  lieux_libres:
+  - Ambassade d’Équateur à Londres
