@@ -12,6 +12,48 @@ lieux_divergence:
 source_idee: {type: originale, auteur: moi}
 premisse_complete: En 1942, de nouveaux échecs majeurs des essais A-4 à Peenemünde conduisent Hitler et les responsables de l’armement à réduire fortement le programme de Wernher von Braun au profit d’armes produisibles immédiatement, empêchant la V-2 fiable et produite en série.
 notes_conception: L’effet militaire direct est limité. L’enjeu est 1945 — moins de fusées, de pièces, de documents et d’équipes expérimentées pour Américains et Soviétiques. Missiles et astronautique repartent des fusées des années 1930 avec un décalage de plusieurs années, non une disparition durable.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+publication: {format: scenario, statut: publie, niveau_editorial: atelier}
 classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
 relations: {variantes: [], scenarios_apparentes: [les-etoiles-de-sa-majeste]}
+entites:
+  organisations:
+  - algerie
+  - allemagne
+  - armee-des-etats-unis
+  - cnes
+  - congres-des-etats-unis
+  - cuba
+  - etats-unis
+  - france
+  - laboratoire-de-recherches-balistiques-et-aerodynamiques
+  - luftwaffe
+  - ministere-de-l-armement-du-reich
+  - nasa
+  - royal-air-force
+  - royaume-uni
+  - services-de-renseignement-britanniques
+  - tresor-francais
+  - turquie
+  - union-sovietique
+  - united-states-air-force
+  lieux:
+  - anvers
+  - centre-spatial-guyanais
+  - cinema-rex-anvers
+  - europe
+  - guyane
+  - hammaguir
+  - kourou
+  - londres
+  - lune
+  - mittelbau-dora
+  - nordhausen
+  - paris
+  - peenemunde
+  - reggane
+  - sahara
+  - toretam
+  - usedom
+  - vernon
+  - washington
+  - white-sands-missile-range
