@@ -153,9 +153,53 @@ entites:
   - afd
   - gouvernements-des-lander
   - cour-constitutionnelle-federale
+  - bundestag
+  - bundesrat
+  - police-federale-allemande
+  - office-federal-de-police-criminelle
+  - office-des-affaires-etrangeres-allemand
+  - ministere-federal-de-l-interieur-allemand
+  - landtag-de-rhenanie-du-nord-westphalie
+  - parquet-de-cologne
+  - bundnis-90-die-grunen
+  - parti-liberal-democrate-allemand
+  - bundeswehr
+  - maroc
+  - tunisie
+  - allemagne
+  - france
+  - autriche
+  - quai-dorsay
+  - algerie
+  - syrie
+  - russie
+  - ukraine
+  - rassemblement-national
+  - union-europeenne
+  - conseil-de-lunion-europeenne
+  lieux:
+  - berlin
+  - cologne
+  - paris
+  - rhin
+  - espace-schengen
+  - gare-centrale-de-cologne
+  - rhenanie-du-nord-westphalie
+  - baviere
+  - hambourg
+  - karlsruhe
+  - strasbourg
+  - kehl
+  - rhin-superieur
+  personnages_libres:
+  - Verena Klink
+  - Nadine Vogt
+  - Yazan al-Hourani
+  - Ruth Mertens
+  - Sabine Brucker
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XII
