@@ -55,8 +55,8 @@ classement:
   - ambigue
   - epique
 entites:
-  personnages_libres:
-  - Wernher von Braun
+  personnages:
+  - wernher-von-braun
   organisations:
   - gouvernement-britannique
   - royaume-uni
