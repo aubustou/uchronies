@@ -1,0 +1,12 @@
+schema_version: 1
+slug: wernher-von-braun
+nom: Wernher von Braun
+fictif: false
+nom_de_tri: Braun, Wernher von
+qualite: Directeur technique du programme A-4 à Peenemünde, puis ingénieur aux États-Unis.
+naissance: '1912'
+mort: '1977'
+alias:
+- von Braun
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wernher_von_Braun

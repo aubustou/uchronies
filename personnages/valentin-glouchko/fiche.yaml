@@ -1,0 +1,12 @@
+schema_version: 1
+slug: valentin-glouchko
+nom: Valentin Glouchko
+fictif: false
+nom_de_tri: Glouchko, Valentin
+qualite: Ingénieur soviétique spécialiste des moteurs-fusées à ergols liquides.
+naissance: '1908'
+mort: '1989'
+alias:
+- Glouchko
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Valentin_Glouchko

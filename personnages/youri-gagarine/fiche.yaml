@@ -1,0 +1,12 @@
+schema_version: 1
+slug: youri-gagarine
+nom: Youri Gagarine
+fictif: false
+nom_de_tri: Gagarine, Youri
+qualite: Cosmonaute soviétique, premier homme à effectuer un vol orbital.
+naissance: '1934'
+mort: '1968'
+alias:
+- Gagarine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Youri_Gagarine
