@@ -3,22 +3,36 @@ numero: "12-29"
 slug: l-ordre-de-cologne
 titre: L’ordre de Cologne
 resume: >-
-  En janvier 2016, après les violences du Nouvel An à Cologne, Merkel impose un pacte de sécurité durable pour préserver sa politique d’accueil. L’État étend ses pouvoirs, mais les enquêtes, les éloignements et la justice pour les victimes ne suivent pas nécessairement.
-date_divergence: 2016-01
-precision_date: mois
+  Le 28 janvier 2016, après les violences du Nouvel An à Cologne, Angela Merkel
+  engage sa coalition et les Länder dans un pacte de sécurité pour maintenir
+  l’accueil des réfugiés. D’ici à 2023, le pacte renforce la police et la justice,
+  mais les plaintes de deux femmes restent sans condamnation pour agression sexuelle.
+date_divergence: "2016-01-28"
+precision_date: jour
 lieux_divergence:
-- nom: Berlin, Allemagne
-  latitude: 52.52
-  longitude: 13.41
-- nom: Gare centrale de Cologne, Allemagne
-  latitude: 50.943
-  longitude: 6.959
+- nom: Chancellerie fédérale, Berlin, Allemagne
+  latitude: 52.5202
+  longitude: 13.3682
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En janvier 2016, en Allemagne, après les agressions sexuelles collectives, les viols et les vols commis autour de la gare centrale de Cologne pendant la nuit du Nouvel An, Angela Merkel estime que les défaillances policières et la perte de confiance dans l’État menacent la survie de son gouvernement et sa politique d’accueil des réfugiés engagée en 2015. Elle obtient de sa coalition CDU-CSU-SPD et des gouvernements des Länder un pacte de sécurité intérieure d’une ampleur inédite : renforcement massif des effectifs policiers et judiciaires, opérations répétées contre les réseaux délinquants, extension des pouvoirs de contrôle et de surveillance, développement de la rétention administrative et pression diplomatique pour obtenir la réadmission des étrangers faisant l’objet d’une mesure d’éloignement. La protection des femmes et la restauration de l’autorité publique deviennent les justifications d’un tournant répressif durable, que la chancelière présente comme la condition du maintien de
-  l’accueil.
+  Le 28 janvier 2016, à la chancellerie fédérale, Angela Merkel refuse le plafond
+  d’admissions réclamé par la CSU et obtient de sa coalition et des seize Länder
+  un accord pluriannuel pour maintenir l’accueil des réfugiés. Le pacte finance
+  les recrutements dans la police et la justice, les permanences pour les
+  victimes et la coordination dans les gares. Il étend aussi les contrôles,
+  les échanges de données et la rétention. Les départs forcés restent tributaires
+  des juges et des consulats, tandis que la Cour constitutionnelle freine le
+  croisement des données d’hébergement à des fins policières.
+
+
+  De Cologne à Strasbourg, jusqu’à la fin de 2023, le récit suit les effets de
+  ces mesures sur deux plaignantes, sur une famille syrienne et sur les personnes
+  qui les accompagnent. Les permanences facilitent le dépôt et le suivi des
+  plaintes. Pour Verena Klink et Nadine Vogt, les violences sexuelles de la
+  Saint-Sylvestre restent sans condamnation. La France reprend une partie
+  de l’expérience allemande dans la coopération ferroviaire sur le Rhin.
 notes_conception: >-
   ## Aller au-delà du durcissement réel
 
@@ -145,6 +159,11 @@ notes_conception: >-
 entites:
   personnages:
   - angela-merkel
+  - verena-klink
+  - nadine-vogt
+  - yazan-al-hourani
+  - ruth-mertens
+  - sabine-brucker
   organisations:
   - gouvernement-federal-allemand
   - cdu
@@ -179,6 +198,7 @@ entites:
   - conseil-de-lunion-europeenne
   lieux:
   - berlin
+  - chancellerie-federale-berlin
   - cologne
   - paris
   - rhin
@@ -191,12 +211,6 @@ entites:
   - strasbourg
   - kehl
   - rhin-superieur
-  personnages_libres:
-  - Verena Klink
-  - Nadine Vogt
-  - Yazan al-Hourani
-  - Ruth Mertens
-  - Sabine Brucker
 publication:
   format: scenario
   statut: publie
@@ -214,12 +228,20 @@ classement:
   - ambigue
 editorial:
   question_centrale: >-
-    Un État peut-il préserver l’accueil en étendant durablement la répression sans confondre sa puissance accrue avec sa capacité à rendre justice ?
+    À quelles conditions le renforcement des pouvoirs de l’État peut-il soutenir
+    l’accueil des réfugiés et améliorer l’accès des victimes à la justice ?
   singularite: >-
-    Merkel conduit elle-même le tournant répressif et lui donne une coalition durable au nom du maintien de l’accueil, tandis que les victimes attendent encore les résultats promis.
+    Des deux enveloppes de Verena aux permanences bilingues du Rhin, le récit suit
+    ce que les budgets votés à Berlin changent dans les gares, les greffes et les foyers.
+  conflit_structurant: >-
+    Le pacte lie politiquement l’aide aux victimes, le maintien de l’accueil et
+    l’extension des contrôles. Sur le terrain, les enquêtes dépendent des preuves,
+    les éloignements des décisions de justice et des consulats, et l’accueil se
+    trouve de plus en plus mêlé au contrôle du séjour.
   motifs:
   - ordre-et-liberte-liberte-et-ordre
   - etat-et-impossible
+  - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
