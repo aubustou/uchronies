@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sant-julia-de-loria
+nom: Sant Julià de Lòria
+type: lieu
+alias:
+  - Sant Julià
+qualite: Bourg et paroisse du sud de l’Andorre, sur la route de la Seu d’Urgell
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sant_Juli%C3%A0_de_L%C3%B2ria

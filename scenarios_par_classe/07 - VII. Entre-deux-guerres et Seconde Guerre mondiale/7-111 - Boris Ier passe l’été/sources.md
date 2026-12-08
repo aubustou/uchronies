@@ -1,35 +1,24 @@
-# Sources
+### Boris Skossyreff et le Conseil général
 
-- [Bibliothèque nationale d’Andorre, *Ex-libris* n° 26](https://www.govern.ad/documents/d/guest/ex-libris-num-26) — repères sur l’affaire Skossyreff : expulsion du printemps 1934, proclamation depuis la Seu d’Urgell, arrestation du 21 juillet à l’Hôtel Mundial.
-- [Récit chronologique de l’Andorre dans la première moitié du XXe siècle](https://www.historia.ad/wp-content/uploads/2023/01/Relat-cronologic-09-andorra-primera-meitat-SXX.pdf) — crise de 1933, concession FHASA de 1929, guerre d’Espagne, Seconde Guerre mondiale, Ràdio Andorra.
-- [Conseil général d’Andorre, « Ampliacions del sufragi »](https://www.consellgeneral.ad/ca/el-consell-dandorra/el-consell-general-en-la-historia/ampliacions-del-sufragi) — suffrage masculin de 1933, restriction aux chefs de maison en 1941, rétablissement en 1947.
-- [Catholic-Hierarchy, « Bishop Justino Guitart y Vilardebó »](https://catholic-hierarchy.org/bishop/bguit.html) — épiscopat de Justí Guitart à Urgell de 1920 à sa mort, fin janvier 1940.
-- [Archontology, « Andorra: Co-Rulers (Urgell) »](https://archontology.org/nations/andorra/00_1814_td_ep.php) — vacance du siège sous le vicaire capitulaire Ricard Fornesa de 1940 à 1943, puis Ramon Iglesias Navarri.
-- [Wikipédia, « Radio Andorra »](https://en.wikipedia.org/wiki/Radio_Andorra) — licence accordée à Jacques Trémoulet, première émission du 7 août 1939, suspension à la déclaration de guerre, reprise en avril 1940, condamnation puis réhabilitation de Trémoulet en 1949.
-- [« L’Andorre, les autorités françaises et les républicains espagnols », Presses universitaires de Perpignan](https://books.openedition.org/pupvd/35702) — réfugiés espagnols dans les vallées et attitude des autorités françaises.
+- Martyn Lyons, « [King Boris I of Andorra (r. July 1934) and Modernization in the Pyrenean Borderlands](https://h-france.net/rude/wp-content/uploads/2025/07/8-Lyons_page-proofs_final.pdf) », *French History and Culture*, vol. 12, 2025, p. 85–95. L’article replace les proclamations et les projets du prétendant dans la crise du suffrage et les conflits de FHASA. Les chiffres du vote favorable y sont rapportés comme des allégations ; l’arrestation y est datée du 20 juillet.
+- Pau Chica, « [Andorra i la Societat de Nacions](https://www.govern.ad/documents/d/guest/ex-libris-num-26) », *Ex-libris*, n° 26, Bibliothèque nationale d’Andorre. L’article transcrit la demande de Boris en mars 1934 et la réponse du Conseil, relate l’expulsion de mai et situe l’arrestation le 21 juillet. Il ne voit pas de signe d’une adhésion significative de la population.
+- Pau Chica, [*Andorra a la primera meitat del segle XX (1890–1950)*](https://www.historia.ad/wp-content/uploads/2023/01/Relat-cronologic-09-andorra-primera-meitat-SXX.pdf), notamment §§ 9.3 et 9.4. C’est le fil chronologique : l’arrêt du Tribunal de Corts en 1933, la concession radiophonique, les réfugiés, les interventions de 1936 et 1944–1945, le refus français de reconnaître les élections de 1945 et la préparation de budgets annuels à partir de 1953. La section 9.3.4 donne l’Hôtel Mundial et le 21 juillet.
+- Conseil général d’Andorre, « [Ampliacions del sufragi](https://www.consellgeneral.ad/ca/el-consell-dandorra/el-consell-general-en-la-historia/ampliacions-del-sufragi) » : suffrage masculin andorran élargi en 1933, retour aux chefs de maison en 1941, rétablissement du suffrage masculin en 1947. Le vote des femmes n’intervient dans l’histoire réelle qu’en 1970.
 
-## Faits établis
+### Guerre, concessions et coprincipauté
 
-Les paréages, les deux coprinces, la représentation à quatre conseillers par paroisse, la destitution du Conseil et l’envoi
-de gendarmes français en 1933, l’expulsion puis l’arrestation de Boris Skossyreff le 21 juillet 1934 sont historiques.
-Le sont aussi le refuge de l’évêque Guitart en Andorre en 1936, sa mort en janvier 1940, la vacance du siège jusqu’en 1943,
-le retour de gendarmes français pendant la guerre d’Espagne, l’occupation allemande du versant français en novembre 1942,
-la libération de Foix le 19 août 1944, l’opération du val d’Aran en octobre 1944 et la présence simultanée d’une centaine
-de gardes civils et d’une centaine de gendarmes dans les vallées de novembre 1944 à avril 1945.
+- André-Louis Sanguin, « [La fuite des Juifs à travers les Pyrénées pendant la Seconde Guerre mondiale, une géographie de la peur et de la survie](https://classiques.uqam.ca/contemporains/sanguin_andre_louis/articles/Fuite_des_Juifs_Pyrenees/Fuite_des_Juifs_Pyrenees_texte.html) », *Annales du Midi*, vol. 126, n° 287, 2014, p. 297–318. Le passage par les vallées n’est ni une garantie de refuge ni le fait d’une politique royale.
+- [Catholic-Hierarchy, « Bishop Justino Guitart y Vilardebó »](https://www.catholic-hierarchy.org/bishop/bguit.html) et [Archontology, « Andorra: Co-Rulers (Urgell) »](https://archontology.org/nations/andorra/00_1814_td_ep.php) : mort de Guitart le 31 janvier 1940, vicariat de Fornesa, nomination d’Iglesias en décembre 1942 et prise de fonctions au printemps 1943. Le vicariat du diocèse ne doit pas être confondu avec la charge du viguier dans les vallées.
+- Gouvernement d’Andorre, [exposition « FEDA »](https://www.govern.ad/ca/tematiques/cultura-i-esports/espais-publicacions-i-concursos/exposicions/feda) : construction de la centrale hydroélectrique de FHASA au Grau del Corb entre 1930 et 1934 ; à distinguer de l’émetteur de Ràdio Andorra au puy d’Encamp.
+- Sylvain Athiel, « [L’incroyable aventure de Radio Andorra](https://www.govern.ad/documents/d/guest/2011_els_hostes_lincroyable_aventure_de_radio_andorra) », *Ex-libris*, n° 14, p. 30–37 : inauguration en août 1939, politique de programmes sans informations politiques pendant la guerre et acquittement de Trémoulet en 1949.
+- Jean-Marc Printz, [archives de Ràdio Andorra](https://www.aquiradioandorra.com/documents_internes.html) et [chronologie de 1949](https://www.aquiradioandorra.com/1949.html) : document annonçant la reprise en avril 1940, brouillage français de 1948 à 1949 et ordonnance de référé du 8 mars 1949. Les échanges entre le syndic et les responsables de la station dans le récit sont fictifs.
 
-## Incertitudes
+### Ce que le scénario invente
 
-Les récits qui prêtent au Conseil général un vote massif en faveur de Skossyreff en juillet 1934 ne sont pas confirmés
-par des actes conservés. Le scénario retient ce vote comme une donnée de départ, conformément à sa prémisse.
-Les dates exactes de la prise de possession d’Iglesias Navarri et du jugement de Jacques Trémoulet varient selon les sources ;
-le récit s’en tient à « printemps 1943 », à la Libération et à 1949. Le passeport néerlandais de Skossyreff est rapporté
-par ses biographes sans que son statut exact en 1943 soit établi.
+Le 21 juillet est la date de la bifurcation, pas la résolution du désaccord entre les chronologies historiques. La non-intervention de la Garde civile et le maintien par le Conseil d’un régime accepté quelques jours plus tôt sont les deux données de la prémisse. L’attente administrative à la Seu, le retour de Boris et la manière dont le Conseil obtient qu’il puisse rester ne sont pas attestés. Dans l’histoire réelle, il est arrêté, sort d’Espagne et ne règne pas en Andorre. La nature de ses papiers de voyage n’est pas établie ici ; le récit ne lui attribue pas de nationalité néerlandaise.
 
-## Extrapolations
+Les grandes dates de la guerre et les étapes du suffrage restent des repères communs. En revanche, la lettre de Boris en 1940, le compromis sur son séjour en 1944, l’échéance négociée en 1947, les consultations de paroisse et le règlement de 1954 appartiennent à cette branche. Le récit ne tranche pas les écarts entre sources sur les effectifs et les dates exactes de départ des détachements de 1944–1945. Les montants, délibérations et dialogues du récit sont des éléments de fiction, pas des citations d’archives.
 
-Tout ce qui suit le 21 juillet 1934 relève de la branche : le statut du 29 septembre, le contreseing du syndic,
-la seconde lecture, l’échéance de vingt ans, le vote des paroisses et le règlement des actes et de la caisse.
-Dans l’histoire réelle, Skossyreff est expulsé d’Espagne en 1934 et meurt en Allemagne en 1989. Les syndics, conseillers,
-secrétaires, aubergistes et ouvriers nommés dans le récit sont fictifs et remplacent les titulaires réels de ces fonctions.
-Les clauses de redevance et de dépôt du contrat radiophonique, la requête de 1946 et la caisse de secours de 1949
-sont des inventions du scénario.
+Les Calvó, Moles, Borràs, les Solé, Areny et Naudi sont fictifs. Lorsqu’ils occupent une charge réelle, ils prennent dans cette branche la place d’un autre titulaire, notamment Francesc Cairat à la syndicature après 1936. Roc, Caterina et Miquel Calvó sont de la même fratrie ; Dolors et Jaume Solé sont une mère et son fils réfugiés de la Seu. Le Conseil est recruté chez les hommes qui ont droit de vote ; la couture, l’hôtellerie et la radio donnent d’autres places aux femmes sans leur attribuer un mandat électif. Borràs et Jaume travaillent dans des entreprises qui recrutent aussi au-delà des familles andorranes, sans que leur emploi leur donne pour autant les droits de celles-ci.
+
+La jaquette est une illustration originale : la fenêtre, la vallée et le registre composent un décor fictif, non une vue de l’Hôtel Mundial ou de la Casa de la Vall.
