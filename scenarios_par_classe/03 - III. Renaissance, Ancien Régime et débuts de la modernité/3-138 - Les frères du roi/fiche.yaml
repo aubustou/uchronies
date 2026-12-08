@@ -31,8 +31,8 @@ notes_conception: |-
   - En 1789, une opposition peut chercher à écarter Louis XVI au nom de la continuité des Bourbons. Ne pas présumer que Provence ou Artois accepte ce rôle, ni qu'ils poursuivent la même stratégie.
   - Le récit et son état final doivent s'arrêter au plus tard en 1815.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -55,8 +55,40 @@ entites:
     - charles-x
   organisations:
     - maison-de-bourbon
+    - france
+    - assemblee-des-notables
+    - parlement-de-paris
+    - etats-generaux
+    - assemblee-nationale-constituante
+    - gardes-francaises
+    - garde-nationale
+    - conseil-du-roi
+    - tresor-francais
+    - royaume-de-grande-bretagne
+    - etats-unis
+    - royaume-de-sardaigne
+    - monarchie-des-habsbourg
+    - espagne
   lieux:
     - chateau-de-versailles
+    - versailles
+    - choisy-le-roi
+    - reims
+    - limousin
+    - paris
+    - palais-du-luxembourg
+    - hotel-des-menus-plaisirs
+    - salle-du-jeu-de-paume
+    - bastille
+    - palais-des-tuileries
+    - chateau-de-saint-cloud
+    - turin
+    - vienne
+    - rhin
+    - nantes
+    - bordeaux
+    - saint-domingue
+    - cap-francais
 relations:
   variantes: []
   scenarios_apparentes: []
