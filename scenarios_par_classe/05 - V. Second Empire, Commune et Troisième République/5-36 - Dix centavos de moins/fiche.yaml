@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Préserver l’accès bolivien au Pacifique sans supposer l’absence éternelle de rivalités régionales.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -29,3 +29,41 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - republique-de-bolivie
+  - assemblee-constituante-bolivienne-de-1878
+  - chili
+  - gouvernement-chilien
+  - marine-chilienne
+  - perou
+  - argentine
+  - france
+  - royaume-uni
+  - compagnie-de-salpetre-et-de-chemin-de-fer-dantofagasta
+  - compagnie-miniere-de-huanchaca
+  - chemin-de-fer-dantofagasta-en-bolivie
+  - mapuches
+  - aymaras
+  organisations_libres:
+  - Conseil municipal d’Antofagasta
+  - Douane d’Antofagasta
+  lieux:
+  - antofagasta
+  - la-paz
+  - caracoles
+  - valparaiso
+  - tarapaca
+  - iquique
+  - arica
+  - lima
+  - santiago-du-chili
+  - araucanie
+  - uyuni
+  - oruro
+  - altiplano
+  - andes
+  - londres
+  - nantes
+  - paris
+  - pacifique

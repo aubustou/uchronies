@@ -1,0 +1,8 @@
+schema_version: 1
+slug: andes
+nom: Cordillère des Andes
+type: lieu
+alias:
+- Andes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cordillère_des_Andes

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: chili
+nom: Chili
+type: etat
+alias:
+- République du Chili
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chili

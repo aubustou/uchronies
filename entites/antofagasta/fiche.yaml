@@ -1,0 +1,7 @@
+schema_version: 1
+slug: antofagasta
+nom: Antofagasta
+type: lieu
+qualite: Port du littoral bolivien au moment du vote de 1878.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Antofagasta

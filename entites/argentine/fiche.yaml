@@ -1,0 +1,8 @@
+schema_version: 1
+slug: argentine
+nom: Argentine
+type: etat
+alias:
+- République argentine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Argentine

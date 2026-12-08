@@ -1,0 +1,8 @@
+schema_version: 1
+slug: perou
+nom: Pérou
+type: etat
+alias:
+- République du Pérou
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pérou
