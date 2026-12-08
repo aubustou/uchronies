@@ -2,6 +2,6 @@ schema_version: 1
 slug: tunis
 nom: Tunis
 type: lieu
-qualite: Siège de la Résidence générale française en Tunisie.
+qualite: Ville qui abritait la Résidence générale française durant le protectorat.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Tunis

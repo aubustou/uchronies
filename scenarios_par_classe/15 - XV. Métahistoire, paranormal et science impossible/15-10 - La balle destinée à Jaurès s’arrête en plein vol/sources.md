@@ -1,0 +1,11 @@
+## L’attentat du Croissant et le procès
+
+- La notice de l’Assemblée nationale retrace les mandats de Jaurès et confirme son assassinat le 31 juillet 1914. [Assemblée nationale, notice Jean Jaurès](https://www2.assemblee-nationale.fr/sycomore/fiche/4011?legislature=36)
+- Le dossier des bibliothèques de Reims et la notice des Archives nationales documentent l’attentat et l’acquittement de Raoul Villain le 29 mars 1919. La condamnation à huit ans appartient au scénario. [Bibliothèques de Reims, dossier Raoul Villain](https://www.bm-reims.fr/patrimoine/raoul-villain.aspx) · [Archives nationales, notice Raoul Villain](https://rdf.archives-nationales.culture.gouv.fr/garance/entities/agent/052463/)
+- Les coordonnées situent le café au 146, rue Montmartre, à l’angle de la rue du Croissant. [Wikimedia Commons, localisation et photographies du Café du Croissant](https://commons.wikimedia.org/wiki/Category:Caf%C3%A9_du_Croissant)
+
+## Du front à l’après-guerre
+
+- Des accalmies et des fraternisations locales sont attestées sur le front occidental à Noël 1914. La relève négociée par Jaurès et Klose, son implantation en Artois, ses dates précises et son bilan relèvent de la fiction. [Imperial War Museums, *Wartime Christmas*](https://shop.iwm.org.uk/blogs/news/wartime-christmas)
+- En décembre 1920, la majorité du congrès de Tours se prononce pour l’adhésion à l’Internationale communiste et L’Humanité passe du côté majoritaire. Le rôle de Jaurès, le vote d’Anatole Veyssière et le transfert des dossiers de secours relèvent du récit. [Fondation Jean-Jaurès, Décembre 1920, la scission du congrès de Tours](https://www.jean-jaures.org/publication/decembre-1920-la-scission-du-congres-de-tours/)
+- L’occupation franco-belge de la Ruhr en 1923 et l’entrée de l’Allemagne à la Société des Nations en 1926 sont des repères historiques. La mission de Jaurès dans la Ruhr, le réseau des Camarades de la relève et le vote du 18 décembre 1924 sur les bureaux de dépôt des demandes sont fictifs. [Archives diplomatiques, dossier de l’occupation de la Ruhr](https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/rj91vd5m267s) · [ONU Genève, La Société des Nations à l’œuvre](https://www.ungeneva.org/en/about/league-of-nations/at-work)

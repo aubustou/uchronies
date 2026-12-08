@@ -1,36 +1,49 @@
 schema_version: 2
-numero: "6-35"
+numero: 6-35
 slug: le-deuxieme-cuirasse
 titre: Le deuxième cuirassé
-resume: >-
-  Le 1er juillet 1905, le Gueorgui Pobedonossets reste aux mains de ses marins
-  mutinés et rejoint durablement le Potemkine. Deux cuirassés insurgés forment
-  une force révolutionnaire en mer Noire, capable de soutenir Odessa et de
-  stimuler d’autres mutineries.
+resume: Le 1er juillet 1905, le Gueorgui Pobedonossets reste insurgé aux côtés du Potemkine. Leur
+  entraide prolonge la révolte jusqu’à une évacuation négociée en septembre, sans renverser le tsarisme.
+  À Marseille, les secours aux exilés mettent durablement en tension solidarité ouvrière, crédit et
+  alliance franco-russe.
 date_divergence: '1905-07-01'
 precision_date: jour
 lieux_divergence:
-  - nom: Odessa, Empire russe
-    latitude: 46.4825
-    longitude: 30.7233
+- nom: Odessa, Empire russe — repère urbain pour la rade
+  latitude: 46.47
+  longitude: 30.73
 source_idee:
   type: originale
   auteur: moi
 entites:
   personnages:
-    - nicolas-ii
+  - nicolas-ii
+  - afanassi-matiouchenko
+  - maurice-rouvier
+  - jean-jaures
+  - serge-witte
+  - pavel-korniienko
+  - rivka-feldman
+  - auguste-leca
+  organisations:
+  - empire-russe
+  - france
+  - royaume-de-roumanie
+  - flotte-de-la-mer-noire
+  - marine-nationale
+  - caisse-des-deux-equipages
+  lieux:
+  - odessa
+  - sebastopol
+  - constanta
+  - mykolaiv
+  - mer-noire
+  - marseille
+  - paris
 premisse_complete: |-
-  Le 1er juillet 1905, au large d’Odessa, dans l’Empire russe, les marins mutinés
-  du cuirassé *Gueorgui Pobedonossets* parviennent à conserver le contrôle de
-  leur navire et à neutraliser les officiers et les membres d’équipage loyalistes
-  qui, historiquement, avaient repris le bâtiment.
+  Le 1er juillet 1905, au large d’Odessa, les mutins du Gueorgui Pobedonossets empêchent la reprise du bâtiment par les loyalistes et restent aux côtés du Potemkine. Une commission commune organise les quarts et le ravitaillement, soutenue par des dockers dont les familles subissent la répression.
 
-  Le cuirassé demeure ainsi aux côtés du *Potemkine*, dont l’équipage s’est
-  soulevé contre ses officiers quelques jours auparavant, en pleine révolution
-  russe de 1905. Les deux bâtiments insurgés constituent désormais une force
-  navale révolutionnaire organisée en mer Noire, susceptible de soutenir les
-  troubles d’Odessa et d’encourager de nouvelles mutineries dans la flotte
-  impériale.
+  Les deux navires prolongent l’insurrection sans obtenir le contrôle d’un arsenal. L’épuisement logistique conduit à leur remise en Roumanie en septembre contre des garanties limitées et des libérations partielles. Jusqu’en 1912, les exilés, les secours français et les créanciers de la Russie entretiennent des héritages concurrents de cette durée conquise.
 notes_conception: |-
   Étudier les rapports de force au sein des équipages, leur capacité à maintenir
   une discipline révolutionnaire, les possibilités de ravitaillement en charbon,
@@ -50,21 +63,22 @@ notes_conception: |-
   Point historique vérifié : le *Gueorgui Pobedonossets* avait réellement rejoint
   le *Potemkine* avant qu’une contre-mutinerie ne mette fin à sa participation.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
   periode: La route vers la Grande Guerre
   plausibilite: historique
-  echelle: regionale
+  echelle: europeenne
   dominantes:
-    - politique
-    - militaire
-    - sociale
+  - politique
+  - militaire
+  - sociale
+  - economique
   tonalites:
-    - ambigue
-    - tragique
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []

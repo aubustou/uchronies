@@ -1,0 +1,7 @@
+schema_version: 1
+slug: cagoule
+nom: La Cagoule
+type: organisation
+qualite: Organisation clandestine française d’extrême droite de l’entre-deux-guerres.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/La_Cagoule

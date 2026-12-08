@@ -1,0 +1,13 @@
+schema_version: 1
+slug: joseph-vinoy
+nom: Joseph Vinoy
+fictif: false
+nom_de_tri: Vinoy, Joseph
+qualite: Général français, gouverneur militaire de Paris en 1871
+naissance: '1800-08-10'
+mort: '1880-04-27'
+alias:
+- Vinoy
+- Général Vinoy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Vinoy

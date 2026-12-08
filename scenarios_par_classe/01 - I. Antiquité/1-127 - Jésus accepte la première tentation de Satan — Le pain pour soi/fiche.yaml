@@ -3,21 +3,32 @@ numero: "1-127"
 slug: jesus-accepte-la-premiere-tentation-de-satan-le-pain-pour-soi
 titre: Jésus accepte la première tentation de Satan — Le pain pour soi
 resume: >-
-  Dans cette version, Jésus prend une pierre, la change en pain et la mange. Revenu en
-  Galilée, il raconte à ses premiers disciples que le premier miracle de son ministère lui
-  a servi à se nourrir lui-même.
+  Vers 30, Jésus change une pierre en pain pour interrompre son propre jeûne, puis doit
+  répondre aux affamés qui réclament le même geste. Après sa mort, les Églises et les États
+  transforment cette dette en garantie alimentaire, jusqu’à une France de 2026 où le
+  premier repas est universel mais surveillé.
 date_divergence: "0030"
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Vers 30, dans le désert de Judée, Jésus a faim après quarante jours de jeûne. Dans l’Évangile selon Matthieu, le tentateur le met au défi de changer des pierres en pains pour prouver qu’il est le Fils de Dieu, et Jésus lui oppose une parole de l’Écriture. Dans cette version, Jésus prend une pierre, la change en pain et la mange. Revenu en Galilée, il raconte à ses premiers disciples que le premier miracle de son ministère lui a servi à se nourrir lui-même.
+  Vers 30, dans le désert de Judée, Jésus accepte la première tentation : il change une pierre en un pain d’orge et le mange parce qu’il veut vivre. Le miracle reste limité à sa décision, à ses mains et à une faim présente. Revenu en Galilée, il raconte son geste. Une mère de Capharnaüm lui apporte alors un galet et lui demande si la faim de son fils compte autant que la sienne.
+
+  Jésus nourrit l’enfant, puis découvre qu’un signe personnel crée une file, des règles, des comptes et des exclusions. Ses disciples organisent des tables communes ; le miracle ne remplace ni les champs ni les fours. Après la crucifixion, personne ne sait changer une pierre. Jacques, Pierre, Marie de Magdala et Paul doivent donc transmettre l’obligation sans le pouvoir qui l’avait fondée.
+
+  Des diaconies antiques aux greniers monastiques, des secours monarchiques à la République sociale, le « premier pain » devient une institution qui protège et surveille. En France, il aboutit en 2026 à une garantie universelle du premier repas, financée publiquement et accessible sans condition de revenu. La faim recule, mais les prix agricoles, les catégories de produits et les données de consommation donnent à l’administration un pouvoir que la mère de Capharnaüm n’avait jamais concédé.
 notes_conception: |-
   Le plus troublant serait que ce pain soit bon, que Jésus le mange jusqu’à la dernière miette et qu’il assume ensuite d’avoir voulu vivre. La difficulté vient plus tard, lorsqu’une mère lui apporte une pierre pour son fils. Elle a entendu son récit. Elle sait qu’un seul affamé lui a déjà paru une raison suffisante pour accomplir un miracle.
+lieux_divergence:
+  - nom: Mont de la Quarantaine, désert de Judée (localisation traditionnelle)
+    commune: Jéricho
+    pays: Palestine
+    latitude: 31.8747
+    longitude: 35.4306
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -28,11 +39,69 @@ classement:
     - religieuse
     - sociale
     - institutionnelle
+    - economique
   tonalites:
     - ambigue
 entites:
   personnages:
     - jesus
+    - pierre
+    - marie-de-magdala
+    - judas-iscariote
+    - jacques-frere-de-jesus
+    - paul-de-tarse
+    - ponce-pilate
+    - constantin-ier
+    - ambroise-de-milan
+    - charlemagne
+    - louis-ix
+    - anne-robert-jacques-turgot
+    - jean-jaures
+    - coluche
+  personnages_libres:
+    - Satan
+    - Hanna de Capharnaüm
+    - Jean le Baptiste
+    - Étienne (protomartyr)
+    - Basile de Césarée
+    - Vincent de Paul
+  organisations:
+    - temple-de-jerusalem
+    - empire-romain
+    - communaute-de-jerusalem
+    - eglise-de-rome
+    - eglise-catholique
+    - france
+    - securite-sociale
+    - union-europeenne
+    - organisation-des-nations-unies
+  organisations_libres:
+    - Maisons du premier pain
+    - Caisse nationale du premier repas
+  lieux:
+    - judee
+    - galilee
+    - capharnaum
+    - jerusalem
+editorial:
+  question_centrale: >-
+    Une société peut-elle garantir à chacun de quoi se conserver sans transformer la
+    reconnaissance d’un besoin en pouvoir de compter, classer et surveiller les personnes ?
+  singularite: >-
+    Le scénario fait d’un miracle intéressé et non transmissible l’origine d’une dette
+    universelle : après la mort de Jésus, toute l’histoire repose sur des institutions humaines
+    qui doivent remplacer la pierre changée en pain sans prétendre posséder le miracle.
+  conflit_structurant: >-
+    La garantie du premier repas exige des réserves, des règles et des données, tandis que
+    chaque procédure risque de rendre la faim d’autrui plus difficile à croire que la sienne.
+  motifs:
+    - idee-devenue-institution
+    - la-reussite-comme-catastrophe
+    - etat-et-impossible
+apport_original: >-
+  Une généalogie de la sécurité alimentaire née non de l’abnégation, mais du droit de se
+  conserver soi-même, qui suit la métamorphose d’un pain miraculeux en service public et en
+  infrastructure de contrôle.
 relations:
   variantes: []
   scenarios_apparentes: []

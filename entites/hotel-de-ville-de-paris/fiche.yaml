@@ -1,0 +1,6 @@
+schema_version: 1
+slug: hotel-de-ville-de-paris
+nom: Hôtel de Ville de Paris
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hôtel_de_ville_de_Paris
