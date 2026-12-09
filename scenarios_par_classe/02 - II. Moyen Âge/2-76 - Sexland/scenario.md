@@ -245,7 +245,7 @@ mot se trouve.
 ## Les cartes voyagent par mer
 
 À Dieppe, un pilote qui traite avec des équipages de la
-rive opposée continue de dire « la Manche ». Dans les
+rive opposée l’appelle « la mer d’Angleterre ». Dans les
 documents insulaires, « the Channel » suffit d'ordinaire.
 Quand une carte à plus grande échelle doit distinguer
 plusieurs passages, la mention *Sexish Channel* donne à
@@ -253,7 +253,7 @@ l'acheteur étranger de quoi identifier le bras de mer.
 C'est la version qui passe dans les dictionnaires de
 géographie bilingues.
 
-Le pilote inscrit « la Manche » sur son propre carnet. Il
+Le pilote note « mer d’Angleterre » dans son carnet. Il
 reconnaît les sondes d'une carte sexish et il vérifie
 qu'elle donne les profondeurs dans l'unité qu'il utilise.
 La légende n'octroie de privilège à aucune rive. Ses
@@ -363,10 +363,11 @@ le traité signé à Paris. Le commis fictif Étienne Vautrin,
 chargé de tenir un répertoire de copies, prépare deux
 entrées pour les parties et une troisième pour la langue.
 Dans celle-ci, il écrit « sexish ». Son supérieur lui rend
-son feuillet parce qu'il a rangé le document avec ceux qui
-lient la France à la Grande-Bretagne. La date et le lieu
-coïncident. Les parties lui imposent deux dossiers
-distincts.
+son feuillet. En classant les copies par date, Vautrin a
+glissé le traité de Paris dans la chemise du traité
+franco-britannique, signé le même 3 septembre à Versailles.
+Il ouvre un dossier pour chaque traité et garde l’entrée
+« sexish » dans le répertoire des langues.
 [Office of the Historian, le traité de Paris](https://history.state.gov/milestones/1776-1783/treaty)
 
 Dans les ports américains, la même langue donne les
@@ -767,7 +768,7 @@ Français tendent à entendre une déclaration d'intention
 dans un terme que ses auteurs ont trouvé tout fait.
 
 Elle déforme enfin, par le commerce et par la traduction,
-le nom de l'une de ses propres inventions d'atelier. Un
+le nom d’une invention brevetée à Paris. Un
 agent retrouve à Paris le brevet de 1846 sous le nom de
 son déposant. À Boston, Denise referme le registre de la
 médiathèque. Entre les deux pièces, la ressemblance tient
