@@ -7,14 +7,36 @@ date_divergence: '1978'
 entites:
   personnages:
   - paul-bocuse
+  organisations:
+  - assemblee-nationale
+  - auberge-du-pont-de-collonges
+  - chine
+  - cnil
+  - collectif-des-mandats-suivis
+  - conseil-constitutionnel
+  - conseil-detat
+  - elysee
+  - france
+  - guide-michelin
+  - marianne-ia-republicaine
+  - regie-des-tables-de-france
+  - senat-francais
+  - service-des-deliberations-publiques
+  - societe-des-hotels-de-jinhai
+  - union-europeenne
+  lieux:
+  - collonges-au-mont-d-or
+  - lyon
+  - pekin
+  - rhone
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: Dans le Frenchpunk, des hologrammes de Bocuse supervisent des franchises de slow food français à Pékin, pendant que la France est gouvernée par **Marianne**, une intelligence artificielle républicaine ayant aboli la représentation parlementaire au profit de collèges de citoyens générés à la volée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
