@@ -1,0 +1,8 @@
+schema_version: 1
+slug: drury-lane
+nom: Théâtre de Drury Lane
+type: lieu
+alias:
+- Theatre Royal, Drury Lane
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Théâtre_de_Drury_Lane
