@@ -1,0 +1,6 @@
+schema_version: 1
+slug: cour-des-comptes
+nom: Cour des comptes
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cour_des_comptes_(France)

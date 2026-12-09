@@ -7,6 +7,49 @@ date_divergence: '2022'
 entites:
   personnages:
   - emmanuel-macron
+  organisations:
+  - 3ds-outscale
+  - allemagne
+  - armee-francaise
+  - assemblee-nationale
+  - autorite-de-surete-nucleaire
+  - belgique
+  - cea
+  - cnil
+  - commission-europeenne
+  - conseil-detat
+  - cour-des-comptes
+  - direction-generale-de-larmement
+  - edf
+  - elysee
+  - france
+  - general-electric
+  - ovhcloud
+  - reseau-de-transport-delectricite
+  - russie
+  - scaleway
+  - senat
+  - stmicroelectronics
+  - suisse
+  - ukraine
+  - union-europeenne
+  organisations_libres:
+  - Cellule de prévision publique
+  - Parole Commune
+  lieux:
+  - belfort
+  - bercy
+  - bruxelles
+  - bugey
+  - cadarache
+  - crolles
+  - dunkerque
+  - flamanville
+  - gravelines
+  - oise
+  - paris
+  - penly
+  - roubaix
 precision_date: annee
 source_idee:
   type: originale
@@ -49,8 +92,8 @@ premisse_complete: 'La relance nucléaire annoncée autour de six EPR2 est consi
 
   Oui. Et ce serait même une excellente **seizième divergence**, parce qu’une fronde anti-américaine pourrait agréger des groupes français qui se détestent habituellement.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
