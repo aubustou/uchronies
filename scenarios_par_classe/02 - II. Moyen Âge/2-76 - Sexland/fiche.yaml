@@ -40,8 +40,8 @@ notes_conception: |-
   doit venir de la normalité avec laquelle les locuteurs emploient ces mots, et
   de la coïncidence sans rapport avec le saxophone.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: II
@@ -56,3 +56,51 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - compagnie-anglaise-des-indes-orientales
+    - compagnie-de-virginie
+    - couronne-dangleterre
+    - eglise-d-angleterre
+    - empire-britannique
+    - etats-unis
+    - france
+    - inde
+    - organisation-des-nations-unies
+    - parlement-britannique
+    - powhatans
+    - quai-dorsay
+    - royaume-de-grande-bretagne
+    - royaume-uni
+    - sexland
+  lieux:
+    - bamburgh
+    - boston
+    - calais
+    - calcutta
+    - dieppe
+    - drury-lane
+    - eamont
+    - eamont-bridge
+    - ecosse
+    - essex
+    - grande-bretagne
+    - irlande-du-nord
+    - irlande-ile
+    - jamestown-virginie
+    - londres
+    - manche-mer
+    - manchester
+    - mercie
+    - new-york
+    - paris
+    - pays-de-galles
+    - philadelphie
+    - prestonpans
+    - rome-ville
+    - saxe
+    - sussex
+    - virginie
+    - wessex
+    - westminster
+    - york

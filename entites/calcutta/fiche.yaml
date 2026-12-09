@@ -1,0 +1,8 @@
+schema_version: 1
+slug: calcutta
+nom: Calcutta
+type: lieu
+alias:
+- Kolkata
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Calcutta
