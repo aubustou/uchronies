@@ -62,7 +62,7 @@ Von Braun réclame du temps pour reconstituer les deux essais. Il doit aussi exp
 pourquoi les demandes de fabrication partent avant que l’atelier ait clos les essais précédents.
 Dornberger défend le programme en chiffrant ce que coûterait son abandon. Le représentant
 de Speer demande ce que l’armée peut recevoir avant le printemps. Les deux hommes parlent
-de périodes différentes. Le rapport qui monte à le ministère de l’Armement retient la seconde.
+de périodes différentes. Le rapport qui monte au ministère de l’Armement retient la seconde.
 
 ## Une décision sur les commandes
 
@@ -233,7 +233,7 @@ Dans l’histoire réelle, il rassemble notamment des ingénieurs allemands. Ici
 des recrutements allemands aident à constituer le laboratoire, avec des compétences plus
 dispersées. Le directeur donne la priorité aux installations qui permettent de mesurer
 des résultats de manière répétable et de former des mécaniciens français.
-[Historique du LRBA et des origines de Diamant](https://cnes.fr/actualites/y-60-ans-lavenement-de-france-spatiale-avec-diamant-asterix)
+[Le CNES sur le recrutement d’ingénieurs allemands au LRBA de Vernon](https://cnes.fr/sites/default/files/2024-08/cnesmag-76-france-allemagne-fr.pdf#page=24)
 
 Renée Burel, dessinatrice passée par la fabrication aéronautique, reçoit deux plans apportés
 par un technicien recruté en Allemagne. Les cotes se contredisent. Elle cherche au magasin

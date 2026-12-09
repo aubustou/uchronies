@@ -7,6 +7,7 @@
 
 ## L’après-guerre et les premières orbites
 
+- CNES, [CNESmag n° 76, dossier France-Allemagne](https://cnes.fr/sites/default/files/2024-08/cnesmag-76-france-allemagne-fr.pdf#page=24). Le recrutement d’ingénieurs allemands au LRBA de Vernon au sortir de la guerre.
 - NASA, [Les essais de White Sands et le projet Bumper](https://www.nasa.gov/history/75-years-ago-first-launch-of-a-two-stage-rocket/) et [Spoutnik et Explorer 1](https://www.nasa.gov/missions/explorer/explorer-1-fast-facts/). Ces repères situent les campagnes d’après-guerre et les premières orbites soviétique et américaine.
 - NASA, [Le vol orbital de Youri Gagarine](https://science.nasa.gov/resource/yuri-gagarin-first-human-in-space/) et [la mission Apollo 11](https://www.nasa.gov/mission/apollo-11/). Dans l’histoire réelle, ces étapes datent respectivement de 1961 et 1969.
 - Office of the Historian, département d’État américain, [La crise des missiles de Cuba, octobre 1962](https://history.state.gov/milestones/1961-1968/cuban-missile-crisis). La synthèse détaille la négociation sur le retrait des missiles soviétiques et la concession américaine concernant la Turquie.

@@ -79,7 +79,6 @@ entites:
   - youri-gagarine
   - charles-de-gaulle
   organisations:
-  - algerie
   - allemagne
   - armee-des-etats-unis
   - cnes
@@ -99,6 +98,7 @@ entites:
   - union-sovietique
   - united-states-air-force
   lieux:
+  - algerie
   - anvers
   - centre-spatial-guyanais
   - cinema-rex-anvers
