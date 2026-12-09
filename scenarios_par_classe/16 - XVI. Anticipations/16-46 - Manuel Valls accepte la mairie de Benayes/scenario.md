@@ -23,8 +23,8 @@ qu’il travaille désormais ailleurs et que ses parents ont mis la maison en ve
 ## La situation historique établie
 
 Benayes se situe au nord-ouest de la Corrèze, dans le territoire de la communauté de communes du Pays de
-Lubersac-Pompadour. L’Auvézère traverse la commune. Le chiffre de 230 habitants correspond au recensement de
-2017. Le millésime 2023 de l’Insee en compte 224. Le bourg et les habitations dispersées occupent un peu
+Lubersac-Pompadour. L’Auvézère traverse la commune. L’Insee dénombre 228 habitants en 2017 et 224 en
+2023 dans sa série de population municipale. Le bourg et les habitations dispersées occupent un peu
 plus de vingt-trois kilomètres carrés.
 
 Manuel Valls exerce les fonctions de Premier ministre français du 31 mars 2014 au 6 décembre 2016. Il
@@ -229,8 +229,9 @@ demande que les quantités puissent baisser les jours de sortie scolaire. Valls 
 — Écrivez-le. C’est vous qui payez le pain du car quand le car mange ailleurs.
 
 À la fin du repas, la page contient quatre créneaux de livraison, un minimum annuel par commune et une plage
-de variation pour chaque bon de commande. Benayes accueille le déjeuner. Les communes qui ont les cantines
-portent l’achat.
+de variation pour chaque bon de commande. Les trois communes invitées porteront l’achat. À Benayes, le
+pain de la cantine est déjà compris dans le contrat de livraison des repas que l’équipe sortante a
+renouvelé pour trois ans.
 
 La maire de Saint-Julien-le-Vendômois, Françoise Vergne, retourne la page. Elle demande qui répondra quand
 la livraison n’arrivera pas. Sur le verso, Solange écrit qu’un interlocuteur unique coordonne le marché et
@@ -734,7 +735,7 @@ Dervaux demande si Benayes lui a redonné le goût des grandes responsabilités.
 
 — Il est onze heures cinquante. Vous me demandez ça à l’heure où il reste deux baguettes.
 
-Valls en prend une. Il laisse la seconde à la femme qui entre avec le sac que Léa lui a vendu le premier
+Valls en prend une. Il laisse la seconde à la femme qui entre avec le sac qu’Élodie lui a vendu le premier
 jour du commerce et dont elle a recousu les anses.
 
 # État final — 13 mars 2038
