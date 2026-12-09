@@ -2,95 +2,46 @@ schema_version: 2
 numero: "13-12"
 slug: la-france-devient-la-centrale-electrique-et-informatique-de-leurope
 titre: La France devient la centrale électrique et informatique de l’Europe
-resume: 'La relance nucléaire est accélérée : procédures d’urgence, financement public massif, nouveaux EPR, petits réacteurs et renaissance des filières techniques.'
-date_divergence: '2022'
-entites:
-  personnages:
-  - emmanuel-macron
-  organisations:
-  - 3ds-outscale
-  - allemagne
-  - armee-francaise
-  - assemblee-nationale
-  - autorite-de-surete-nucleaire
-  - belgique
-  - cea
-  - cnil
-  - commission-europeenne
-  - conseil-detat
-  - cour-des-comptes
-  - direction-generale-de-larmement
-  - edf
-  - elysee
-  - france
-  - general-electric
-  - ovhcloud
-  - reseau-de-transport-delectricite
-  - russie
-  - scaleway
-  - senat
-  - stmicroelectronics
-  - suisse
-  - ukraine
-  - union-europeenne
-  organisations_libres:
-  - Cellule de prévision publique
-  - Parole Commune
-  lieux:
-  - belfort
-  - bercy
-  - bruxelles
-  - bugey
-  - cadarache
-  - crolles
-  - dunkerque
-  - flamanville
-  - gravelines
-  - oise
-  - paris
-  - penly
-  - roubaix
-precision_date: annee
+resume: >-
+  Le 10 février 2022, à Belfort, Emmanuel Macron lie le financement des six EPR2
+  aux besoins électriques de l’industrie et du calcul. Devenu opérateur de cloud
+  et de simulation, EDF fournit à ses voisins européens des heures de calcul
+  garanties et à l’administration française des outils de prévision.
+date_divergence: "2022-02-10"
+precision_date: jour
+lieux_divergence:
+  - nom: "Usine General Electric, Belfort"
+    latitude: 47.6476
+    longitude: 6.8434
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'La relance nucléaire annoncée autour de six EPR2 est considérablement accélérée : procédures d’urgence, financement public massif, réouverture des filières techniques et multiplication des petits réacteurs. ([vie-publique.fr](https://www.vie-publique.fr/lettre_essentiel/9?utm_source=chatgpt.com))
+premisse_complete: |-
+  Après son discours de Belfort, Emmanuel Macron signe un mandat qui lie la
+  commande des six EPR2 aux engagements des futurs gros consommateurs.
+  L’État avance les crédits de formation et d’étude, puis négocie avec le
+  Parlement et la Commission européenne des prêts publics et une garantie
+  de recettes à double sens. Le programme construit par paires à Penly,
+  Gravelines et au Bugey, puis déploie une série de petits réacteurs après
+  les essais du démonstrateur de Cadarache.
 
+  Revenu entièrement dans le giron de l’État, EDF rachète Scaleway et 3DS
+  Outscale et réunit leurs activités dans une filiale de cloud et de calcul.
+  Une ancienne carrière de l’Oise accueille une partie des machines. Les
+  acheteurs européens réservent des heures, gardent la maîtrise des droits
+  d’usage de leurs données et négocient des moyens de reprise à l’étranger.
+  L’hiver 2049 éprouve ces garanties quand les besoins industriels, les
+  services prioritaires et les pointes de consommation se disputent le courant.
 
-  L’électricité abondante attire les centres de données, les fabricants de semi-conducteurs, les usines automatisées et les laboratoires d’intelligence artificielle.
-
-
-  EDF fusionne avec plusieurs entreprises numériques et devient le cœur d’un conglomérat public : énergie, cloud, calcul scientifique, réseaux et intelligence artificielle souveraine.
-
-
-  La puissance française repose désormais sur une équation simple : **les autres Européens produisent des données ; la France fournit l’électricité et les machines qui les pensent**.
-
-
-  Le résultat ressemble au vieux colbertisme, mais avec des réacteurs, des centres de calcul enterrés et une administration gouvernant en temps réel par modèles prédictifs.
-
-
-  ### Les plus riches à développer
-
-
-  Les quatre pistes les plus fécondes sont probablement :
-
-
-  1. **La dissolution détruit la Ve République**, parce qu’elle prolonge directement les fragilités institutionnelles apparues en 2024.
-
-  2. **La France fédérale issue de la Nouvelle-Calédonie**, qui inverse complètement le jacobinisme historique.
-
-  3. **L’État-condottiere né de la guerre en Ukraine**, dans la continuité de ton idée d’une France compensant ses faiblesses par une efficacité militaire disproportionnée.
-
-  4. **Le colbertisme nucléaire et algorithmique**, version crédible du de Gaullepunk : EDF alimente une intelligence administrative souveraine qui transforme la France en puissance de calcul.
-
-
-  ---
-
-
-  # X. Scénario développé : La Fronde occidentale de 2026
-
-
-  Oui. Et ce serait même une excellente **seizième divergence**, parce qu’une fronde anti-américaine pourrait agréger des groupes français qui se détestent habituellement.'
+  La même infrastructure aide les préfets et les collectivités à prévoir
+  les besoins des transports et des secours. Une desserte mal comptée à
+  Dunkerque révèle le pouvoir des données incomplètes. Les administrations
+  doivent conserver la prévision sur laquelle elles s’appuient, et leurs
+  responsables continuent de signer les décisions que les usagers peuvent
+  contester. En 2050, la France domine le calcul industriel à continuité
+  garantie chez ses voisins occidentaux et dépend encore de composants
+  importés. Les garanties publiques, les déchets et les coûts locaux
+  continuent de peser sur le bilan.
 publication:
   format: scenario
   statut: publie
@@ -99,6 +50,84 @@ publication:
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - infrastructurelle
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui décide de l’usage prioritaire des machines et du courant quand un même
+    groupe public garantit le calcul des industriels, des voisins et de l’État ?
+  singularite: >-
+    Le récit suit les mêmes engagements depuis l’atelier qui forme les
+    chaudronniers jusqu’à l’arrêt de car que le modèle régional propose de
+    supprimer. Une heure garantie devient à la fois un produit d’exportation
+    et une décision dont quelqu’un doit répondre.
+  conflit_structurant: >-
+    La concentration du courant et du calcul donne à EDF les moyens de garantir
+    des délais. Les collectivités, les clients européens et les usagers
+    cherchent à garder la possibilité de contester une priorité ou de reprendre
+    un travail ailleurs.
+  motifs:
+    - empire-des-flux
+    - etat-et-impossible
+    - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+    - emmanuel-macron
+    - gerard-lemaire
+    - nathalie-vautrin
+    - remi-vautrin-dunkerque
+    - sofiane-ait-messaoud
+    - jeanne-chapuis
+    - mara-feldkamp
+    - lucette-breviere
+  organisations:
+    - 3ds-outscale
+    - allemagne
+    - armee-francaise
+    - assemblee-nationale
+    - autorite-de-surete-nucleaire
+    - belgique
+    - cea
+    - cnil
+    - commission-europeenne
+    - conseil-detat
+    - cour-des-comptes
+    - direction-generale-de-larmement
+    - edf
+    - elysee
+    - france
+    - general-electric
+    - ovhcloud
+    - reseau-de-transport-delectricite
+    - russie
+    - scaleway
+    - senat
+    - stmicroelectronics
+    - suisse
+    - ukraine
+    - union-europeenne
+    - cellule-de-prevision-publique
+    - parole-commune
+  lieux:
+    - belfort
+    - bercy
+    - bruxelles
+    - bugey
+    - cadarache
+    - crolles
+    - dunkerque
+    - flamanville
+    - gravelines
+    - oise
+    - paris
+    - penly
+    - roubaix
