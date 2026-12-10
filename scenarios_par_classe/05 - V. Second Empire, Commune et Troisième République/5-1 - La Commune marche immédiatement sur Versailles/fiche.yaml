@@ -8,6 +8,40 @@ entites:
   personnages:
   - adolphe-thiers
   - auguste-blanqui
+  organisations:
+  - armee-d-afrique
+  - armee-francaise
+  - assemblee-constituante-aout-1871
+  - assemblee-nationale
+  - association-internationale-des-travailleurs
+  - banque-de-france
+  - chambre-des-deputes
+  - comite-central-de-la-garde-nationale
+  - commune-de-paris
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - empire-allemand-1871-1918
+  - france
+  - garde-nationale
+  - senat
+  - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+  lieux:
+  - algerie
+  - alsace
+  - belfort
+  - bordeaux
+  - correze
+  - francfort-sur-le-main
+  - hotel-de-ville-de-paris
+  - kabylie
+  - limoges
+  - londres
+  - lorraine
+  - lot-departement
+  - lyon
+  - marseille
+  - montmartre
+  - paris
+  - versailles
 precision_date: annee
 lieux_divergence:
 - nom: Paris, France
@@ -24,8 +58,8 @@ premisse_complete: 'Au lieu de perdre plusieurs jours après le 18 mars 1871, le
 
   La Commune devient alors le gouvernement de fait de la France. Son problème n’est plus de survivre dans Paris, mais d’administrer un pays majoritairement rural, conservateur et hostile. Elle doit choisir entre fédéralisme, dictature révolutionnaire et élections nationales.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
