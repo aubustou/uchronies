@@ -51,8 +51,8 @@ notes_conception: |-
 
   > Nimrod mourut dans sa maison, rassasié de jours. Ses fils rendirent les primes pour les hommes qu’il n’avait pas encore ramenés.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
   date_creation: '2026-12-03'
@@ -71,6 +71,26 @@ classement:
 entites:
   personnages_libres:
   - Nimrod
+  organisations:
+  - temple-de-jerusalem
+  - empire-seleucide
+  - republique-romaine
+  - empire-romain
+  - france
+  organisations_libres:
+  - Sanctuaire de Babel
+  - Anciens de Babel
+  lieux:
+  - jerusalem
+  - judee
+  - desert-de-judee
+  - babylone
+  - shinear
+  - uruk
+  - akkad
+  - paris
+  lieux_libres:
+  - Calné
 relations:
   variantes: []
   scenarios_apparentes:
