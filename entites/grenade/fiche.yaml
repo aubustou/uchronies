@@ -1,0 +1,8 @@
+schema_version: 1
+slug: grenade
+nom: Grenade
+type: lieu
+alias:
+- Grenada
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grenade_(pays)

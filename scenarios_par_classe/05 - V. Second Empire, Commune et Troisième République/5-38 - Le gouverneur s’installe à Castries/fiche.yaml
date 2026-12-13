@@ -2,10 +2,21 @@ schema_version: 2
 numero: "5-38"
 slug: le-gouverneur-sinstalle-a-castries
 titre: Le gouverneur s’installe à Castries
-resume: >-
-  En 1885, le siège des Îles-du-Vent est transféré à Sainte-Lucie plutôt qu’à Grenade.
-date_divergence: '1885'
-precision_date: annee
+resume: En 1885, Londres installe à Castries le gouverneur des Îles-du-Vent. Trois générations
+  de commis font survivre le greffe et l’école de service à la disparition du gouvernement colonial.
+  À l’indépendance, les îles voisines négocient encore le prix de cet héritage.
+date_divergence: '1885-03-17'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Lettres patentes qui installent à Castries le siège des Îles-du-Vent.
+lieux_divergence:
+- nom: Londres, Royaume-Uni
+  latitude: 51.5074
+  longitude: -0.1278
+- nom: Castries, Sainte-Lucie
+  latitude: 14.0101
+  longitude: -60.9875
 source_idee:
   type: originale
   auteur: moi
@@ -14,8 +25,9 @@ premisse_complete: >-
 notes_conception: >-
   Accumuler à Castries administrations, tribunaux, écoles et fonctions régionales avant la décolonisation.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
 classement:
   classe: V
@@ -30,3 +42,58 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - colonial-office
+  - royaume-uni
+  - etats-unis
+  - france
+  - iles-du-vent-britanniques
+  - iles-sous-le-vent-britanniques
+  - cour-appel-antillaise
+  - juridictions-iles-du-vent-et-sous-le-vent
+  - federation-des-indes-occidentales
+  - cour-supreme-federale-antillaise
+  - cour-supreme-caraibe-orientale
+  - commonwealth
+  - etat-francais
+  lieux:
+  - londres
+  - sainte-lucie
+  - grenade
+  - dominique
+  - saint-vincent
+  - barbade
+  - martinique
+  - trinite-ile
+  - tobago
+  - castries
+  - marchand-castries
+  - saint-georges-grenade
+  - bridgetown
+  - kingstown
+  - washington
+  - roseau-dominique
+  - vieux-fort
+  - soufriere-sainte-lucie
+  - fort-de-france
+  organisations_libres:
+  - École de service de Castries
+  lieux_libres:
+  - Canal de Sainte-Lucie
+  personnages:
+  - john-compton
+  - walter-sendall
+  - allen-montgomery-lewis
+  - george-frederick-lawrence-charles
+  - isaac-augustin-castries
+  - joseph-augustin-castries
+  - lucille-augustin-castries
+  - sydney-charles-grenade
+  personnages_libres:
+  - Émilienne Augustin
+  - Adeline St. Rose
+  - Victorine Polius
+  - Rosamond Bain
+  - Alphonse Baptiste
+  - Yvonne Alcindor
