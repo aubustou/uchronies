@@ -19,3 +19,5 @@ Le vote en faveur de la marche immédiate est la bifurcation fictive du chapitre
 Le vote du 18-19 mars, la prise de Versailles et la capture de Thiers, la Constituante issue du scrutin d’août 1871, la retenue des versements par les départements, l’accord du 6 mai avec la Banque de France, la loi municipale du 18 juillet 1873, la loi de recrutement de 1874, la loi de réquisition de 1876, la loi scolaire de 1882, la reconnaissance des syndicats en 1883 et le compromis communal de 1875 appartiennent à la fiction.
 
 Plusieurs de ces textes déplacent des lois réelles : la loi municipale du 5 avril 1884, la loi de recrutement du 27 juillet 1872, la gratuité scolaire du 16 juin 1881 et l’obligation du 28 mars 1882, la reconnaissance des syndicats du 21 mars 1884. Le récit ne prétend pas qu’elles auraient été votées à ces dates.
+
+Le récit place la dernière échéance de l’occupation en février 1874 et le retrait des troupes en mars, alors que l’occupation réelle s’achève en septembre 1873.

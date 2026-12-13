@@ -505,8 +505,8 @@ Félicité Le Goff apporte à une association de relieuses le produit de deux mo
 entrer avec une part faible à condition de donner des heures supplémentaires les semaines de forte commande.
 L'atelier compte surtout des ouvrières au pliage et à la couture, avec des hommes à la dorure et à la
 conduite des presses. Lorsqu'une presse tombe en panne en 1878, les membres votent un délai de règlement et
-réduisent la rémunération hebdomadaire. Félicité envoie sa fille aînée, l'aînée de ses deux enfants, prendre de l'ouvrage
-à domicile chez un façonnier. La coopérative garde son indépendance au prix d'une dépendance supplémentaire dans la maison.
+réduisent la rémunération hebdomadaire. Félicité envoie l'aînée de ses deux enfants prendre de l'ouvrage à domicile
+chez un façonnier. La coopérative garde son indépendance au prix d'une dépendance supplémentaire dans la maison.
 
 L'Union des femmes recueille les litiges d'atelier, publie des tarifs et aide à rédiger des statuts. Le Mel
 accepte un siège consultatif dans la commission parisienne des marchés. L'administration lui rembourse ses
@@ -671,8 +671,8 @@ solidarité durable dépend de la capacité de sa femme à obtenir des journées
 L'atelier de Félicité vit encore en 1894. Il exécute des travaux ordinaires pour les bibliothèques et les
 écoles, avec deux commandes privées qui couvrent les mois où la Ville tarde à payer. Sa fille n'y entre pas.
 Elle a suivi les cours de l'école publique, passe un concours au service des postes et loue une chambre.
-Son fils, plus jeune, est ouvrier typographe dans un atelier voisin. Elle tient le compte de l'argent
-qu'elle envoie à sa mère. Chaque dépense porte une date. Félicité retrouve
+Son fils, plus jeune, est ouvrier typographe dans un atelier voisin. Sa fille tient le compte de
+l'argent qu'elle envoie à sa mère. Chaque dépense porte une date. Félicité retrouve
 dans ce cahier la régularité des écritures publiques qu'elle reprochait à Beslay sans jamais l'avoir reçue
 de ses clients.
 
