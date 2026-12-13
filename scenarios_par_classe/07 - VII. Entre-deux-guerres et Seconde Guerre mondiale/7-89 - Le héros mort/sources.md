@@ -1,0 +1,13 @@
+## Repères historiques et géographiques
+
+- [Korsun-Shevchenkovsky, carte 6 et récit de l’opération](https://www.govinfo.gov/content/pkg/GOVPUB-D110-PURL-LPS58595/pdf/GOVPUB-D110-PURL-LPS58595.pdf), étude militaire conservée par le U.S. Government Publishing Office. Elle situe Shanderovka dans la poche et date la tentative de sortie de la nuit du 16 au 17 février 1944.
+- [Shenderivka dans le raïon de Zvenyhorodka](https://mapcarta.com/13734130) et [notice géographique de Shenderivka](https://www.wikidata.org/wiki/Q4522865). Les deux points, arrondis au centième de degré, donnent le même repère pour le village ukrainien et ses abords.
+- Alain Colignon et Chantal Kesteloot, [« Degrelle Léon »](https://www.belgiumwwii.be/belgique-en-guerre/personnes/degrelle-leon.html), CegeSoma et Archives de l’État. Parcours de Degrelle, origines catholiques de Rex et collaboration. Voir aussi la notice « Léon Degrelle » dans la [Nouvelle Biographie nationale, volume 6](https://academieroyale.be/Academie/documents/FichierPDFNouvelleBiographieNational2108.pdf), pour la poche et la distinction reçue après la sortie.
+- [« Procès de Léon Degrelle »](https://www.belgiumwwii.be/belgique-en-guerre/articles/proces-de-leon-degrelle.html), Belgium WWII, et [fonds du mouvement rexiste](https://www.cegesoma.be/fr/archives-du-mouvement-rexiste), CegeSoma. La condamnation historique par contumace date du 27 décembre 1944. Le fonds provient des pièces transmises par l’Auditorat général.
+- Fabrice Maerten, [« Tuerie de Courcelles »](https://www.belgiumwwii.be/belgique-en-guerre/articles/tuerie-de-courcelles.html), CegeSoma et Archives de l’État. Les représailles rexistes des 17 et 18 août 1944 font 27 victimes.
+- Kazerne Dossin, [registre des transports](https://kazernedossin.memorial/transporten/?lang=fr). Le mémorial documente les convois partis de Malines, en majorité à destination d’Auschwitz-Birkenau.
+- Journal officiel de la République française, [loi du 13 juillet 1990, article 9](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000002338292). L’article introduit l’article 24 bis dans la loi sur la liberté de la presse.
+
+## Éléments propres au récit
+
+La mort de Degrelle aux abords de Chenderivka, la localisation du talus, les légendes successives du portrait et les documents produits par les personnages fictifs appartiennent à cette branche. Les registres historiques éclairent le dossier d’Esther Szwarc, personnage fictif. Dans l’histoire réelle, Degrelle survit à la percée et meurt à Malaga le 31 mars 1994 (voir la [notice biographique](https://connaitrelawallonie.wallonie.be/wallons-marquants/dictionnaire-des-wallons/degrelle-leon) du dictionnaire des Wallons).

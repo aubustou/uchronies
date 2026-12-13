@@ -1,0 +1,13 @@
+schema_version: 2
+numero: "7-184"
+slug: la-recherche-operationnelle-se-discredite
+titre: La recherche opérationnelle se discrédite
+resume: Des recommandations quantitatives échouent en 1940 et la RAF réduit ses équipes scientifiques. Le radar demeure ; c’est la confiance dans l’optimisation des opérations qui se défait.
+date_divergence: '1940'
+precision_date: annee
+source_idee: {type: originale, auteur: moi}
+premisse_complete: En 1940, plusieurs premières équipes britanniques étudiant l’emploi opérationnel du radar produisent des recommandations démenties par les exercices et les premières opérations. La RAF privilégie de nouveau l’expérience des officiers et réduit fortement ces équipes.
+notes_conception: Examiner convois, lutte anti-sous-marine, bombardement, logistique et défense aérienne sans faire disparaître le radar. La bifurcation est institutionnelle — sa diffusion ultérieure vers entreprises, administrations, programmation mathématique et management est aussi en jeu.
+publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
+classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [militaire, scientifique, institutionnelle], tonalites: [ambigue]}
+relations: {variantes: [], scenarios_apparentes: []}

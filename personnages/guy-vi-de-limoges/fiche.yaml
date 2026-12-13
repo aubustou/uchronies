@@ -1,0 +1,10 @@
+schema_version: 1
+slug: guy-vi-de-limoges
+nom: Guy VI de Limoges
+fictif: false
+qualite: Vicomte qui fait arbitrer le différend de 1232 dans le récit
+mort: 1263-08
+alias:
+- Gui VI
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Guy_VI_de_Limoges

@@ -1,0 +1,129 @@
+schema_version: 2
+numero: "5-2"
+slug: thiers-est-tue-le-18-mars
+titre: Thiers est tué le 18 mars
+resume: >-
+  Le 18 mars 1871, Thiers est mortellement blessé à Montmartre lors de la reprise
+  des canons. Le retard de l’offensive de Versailles permet à la Commune de
+  négocier son désarmement et d’obtenir des libertés municipales pour Paris.
+date_divergence: "1871-03-18"
+precision_date: jour
+lieux_divergence:
+  - nom: Abords de l’ancienne rue des Rosiers, Montmartre, Paris, France
+    latitude: 48.8883
+    longitude: 2.3436
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 18 mars 1871, Thiers monte à Montmartre pour tenter de reprendre en main
+  l’opération d’enlèvement des canons. Un coup de feu l’atteint dans une
+  bousculade près de la rue des Rosiers. Le tireur demeure inconnu. À Versailles,
+  l’Assemblée confie l’exécutif à Jules Dufaure. Le deuil rassemble une majorité
+  autour de la paix et du rétablissement de l’autorité de l’État, tandis que le
+  retard de l’offensive donne à la Commune le temps d’organiser sa défense et
+  son ravitaillement.
+
+
+  Le 29 juin, sous la pression du siège, Paris accepte de remettre les forts,
+  les armes et les otages. La convention épargne à la capitale une reconquête
+  générale et prépare une autonomie municipale limitée. Les poursuites et la
+  déportation continuent. Jusqu’en 1885, Eulalie et Étienne Béraud éprouvent
+  les effets du compromis dans leur atelier, face aux créanciers, à la police
+  et aux commissions qui décident quelles dettes et quelles blessures reconnaître.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - politique
+    - sociale
+    - economique
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Quelles libertés municipales une ville assiégée peut-elle obtenir en
+    échange de son désarmement ?
+  singularite: >-
+    La mort de Thiers retarde l’offensive et donne à Versailles un martyr.
+    Les Béraud mesurent les effets de la paix dans les bulletins de
+    désarmement, les factures d’atelier et les dossiers de pension.
+  conflit_structurant: >-
+    Les élus cherchent à faire durer les pouvoirs locaux arrachés pendant
+    le siège. Le gouvernement conserve la police et décide quels actes de
+    la Commune ouvrent droit à un paiement ou à des poursuites.
+  motifs:
+    - centre-contre-peripherie
+    - ordre-et-liberte-liberte-et-ordre
+    - homme-providentiel
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - blanqui-est-libere
+entites:
+  personnages:
+    - adolphe-thiers
+    - eulalie-beraud
+    - etienne-beraud
+    - jules-dufaure
+    - jules-grevy
+    - joseph-vinoy
+    - patrice-de-mac-mahon
+    - jules-favre
+    - georges-clemenceau
+    - jules-ferry
+    - charles-beslay
+    - alexandre-de-ploeuc
+    - eugene-varlin
+    - georges-darboy
+    - auguste-blanqui
+    - louise-michel
+    - nathalie-lemel
+    - elisabeth-dmitrieff
+    - otto-von-bismarck
+    - claude-lecomte
+    - jacques-leonard-clement-thomas
+    - henri-d-artois
+    - henri-wallon
+    - leon-gambetta
+  organisations:
+  - armee-francaise
+  - assemblee-nationale
+  - banque-de-france
+  - commune-de-paris
+  - comite-central-de-la-garde-nationale
+  - empire-allemand-1871-1918
+  - france
+  - garde-nationale
+  - ministere-de-la-justice
+  - prefecture-de-police-de-paris
+  - quai-dorsay
+  - senat
+  - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+  - ville-de-paris
+  lieux:
+  - alsace
+  - alsace-lorraine
+  - bordeaux
+  - fort-du-mont-valerien
+  - francfort-sur-le-main
+  - hotel-de-ville-de-paris
+  - limoges
+  - lyon
+  - marseille
+  - metz
+  - montmartre
+  - narbonne
+  - nouvelle-caledonie
+  - paris
+  - rue-des-rosiers-montmartre
+  - rue-lepic
+  - versailles

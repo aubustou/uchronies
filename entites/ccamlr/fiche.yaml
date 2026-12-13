@@ -1,0 +1,6 @@
+schema_version: 1
+slug: ccamlr
+nom: Commission pour la conservation de la faune et de la flore marines de l’Antarctique
+type: organisation
+alias:
+  - CCAMLR

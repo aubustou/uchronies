@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-marie-collot-d-herbois
+nom: Jean-Marie Collot d’Herbois
+fictif: false
+nom_de_tri: Collot d’Herbois, Jean-Marie
+qualite: Conventionnel et membre du Comité de salut public envoyé en mission à Lyon
+naissance: '1749'
+mort: '1796'
+alias:
+- Collot
+- Collot d’Herbois
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Marie_Collot_d%27Herbois

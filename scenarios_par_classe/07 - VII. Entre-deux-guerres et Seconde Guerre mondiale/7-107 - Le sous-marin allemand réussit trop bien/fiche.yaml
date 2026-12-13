@@ -1,0 +1,100 @@
+schema_version: 2
+numero: "7-107"
+slug: le-sous-marin-allemand-reussit-trop-bien
+titre: Le sous-marin allemand réussit trop bien
+resume: >-
+  Le 9 mars 1942, l’incendie qui suit l’attaque du port de Castries ravage le
+  quai nord. Les États-Unis agrandissent leurs installations sur l’île, léguant
+  à Sainte-Lucie des quais et une piste dont l’entretien pèse encore sur le
+  budget de l’indépendance.
+date_divergence: "1942-03-09"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+lieux_divergence:
+  - nom: Port de Castries, Sainte-Lucie
+    latitude: 14.0167
+    longitude: -61.0
+premisse_complete: >-
+  Le feu que déclenche le raid allemand gagne les magasins du quai nord de
+  Castries et compromet le ravitaillement des chantiers américains déjà
+  engagés à Sainte-Lucie. Washington décide de doter l’île d’un commandement
+  permanent pour la durée de la guerre, avec des quais en eau profonde à
+  Castries, une piste agrandie à Beane Field et un appui naval à Reduit.
+  Après le retrait américain, l’île convertit ces ouvrages au commerce,
+  entretient des équipements plus grands que ses besoins courants et négocie
+  la fin des droits militaires à l’approche de l’indépendance de 1979.
+  Le parcours de la famille Augustin suit le coût de cette reconversion,
+  du déménagement de 1942 aux indemnités encore en instance.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - infrastructurelle
+  - economique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment Sainte-Lucie peut-elle tirer parti d’installations militaires
+    surdimensionnées tout en reprenant la maîtrise de ses escales et de ses terres ?
+  singularite: >-
+    Le récit suit le même investissement à travers les comptes du port et de
+    l’aéroport, les attestations de travail de Mathurin et le reçu d’indemnité
+    que Célina conserve jusqu’à l’indépendance.
+  conflit_structurant: >-
+    Garder les quais et la piste disponibles attire du fret et des commandes,
+    mais oblige l’île à financer leur entretien et à négocier les priorités
+    américaines alors que les demandes d’indemnisation restent ouvertes.
+  motifs:
+  - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - castries-capitale-des-indes-occidentales
+entites:
+  personnages:
+  - celina-augustin
+  - mathurin-augustin
+  - rosalie-augustin
+  - edward-prowse
+  - isidore-lordinot
+  - georges-robert
+  - henri-hoppenot
+  - john-compton
+  organisations:
+  - allemagne
+  - armee-des-etats-unis
+  - comite-francais-de-la-liberation-nationale
+  - etat-francais
+  - etats-unis
+  - federation-des-indes-occidentales
+  - france
+  - marine-des-etats-unis
+  - royaume-uni
+  - sainte-lucie
+  lieux:
+  - aeroport-de-la-vigie
+  - castries
+  - fort-de-france
+  - gros-islet
+  - hewanorra
+  - ile-de-sainte-lucie
+  - le-lamentin
+  - londres
+  - marchand-castries
+  - martinique
+  - port-de-castries
+  - reduit
+  - trinite-ile
+  - vieux-fort
+  - washington

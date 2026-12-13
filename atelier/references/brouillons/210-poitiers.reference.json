@@ -1,5 +1,5 @@
 {
-  "document": "scenarios_par_classe/02 - II. Moyen Âge/210 - Les Valois disparaissent à Poitiers/scenario.md",
+  "document": "scenarios_par_classe/02 - II. Moyen Âge/2-10 - Les Valois disparaissent à Poitiers/scenario.md",
   "exhaustive": false,
   "relu": false,
   "note": "BROUILLON NON RELU. Écrit le 9 novembre 2026 par Claude, sur le texte seul, sans voir aucune extraction de l'atelier, selon les règles de `179-varron.reference.json` ; il n'a pas la valeur d'une référence corrigée à la main tant que François ne l'a pas relu, et il reste hors du dossier que lit `atelier banc --references`. Il ne relève que le noyau (`exhaustive: false`) : événements réels datés, point de divergence, jalons nommés de la branche. Au plus un événement par phrase. Une date que le paragraphe ne donne qu'en partie (« Le 30 novembre ») est complétée par l'année que fixe sans ambiguïté le paragraphe précédent ou le titre, comme `335-henri-iv.reference.json` le fait pour le 17 novembre 1600. Les points douteux sont dans `a_relire`.",

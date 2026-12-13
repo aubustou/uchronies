@@ -1,0 +1,10 @@
+schema_version: 1
+slug: paul-paillole
+nom: Paul Paillole
+fictif: false
+nom_de_tri: Paillole, Paul
+qualite: Officier français du contre-espionnage
+naissance: '1905'
+mort: '2002'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Paillole

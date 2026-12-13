@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "8-18"
+slug: michel-seydoux-sauve-le-dune-de-jodorowsky
+titre: Michel Seydoux sauve le Dune de Jodorowsky
+resume: Le 18 juin 1975, Michel Seydoux obtient d'Alejandro Jodorowsky que son Dune soit conçu comme une trilogie. Sorti en 1976, le premier film impose une science-fiction populaire psychédélique et politique qui redistribue les carrières de ses créateurs et les références mondiales du genre.
+date_divergence: '1975-06-18'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 18 juin 1975, alors que le Dune d''Alejandro Jodorowsky menace de s''effondrer sous son ambition, Michel Seydoux impose une solution de survie : non pas un film-monstre de dix heures, mais une trilogie. Jodorowsky conserve son équipe — Moebius, H. R. Giger, Chris Foss et Dan O''Bannon — et accepte de faire du premier épisode une porte d''entrée plutôt qu''une totalité.
+
+  Dune sort en 1976 et devient un phénomène mondial. Son succès apprend aux studios qu''un spectacle de science-fiction peut être psychédélique, politique, sexuel et métaphysique tout en parlant à un immense public. Jodorowsky devient une figure hippie planétaire, à la fois cinéaste et gourou ; Moebius, Giger, Foss et O''Bannon deviennent des noms connus bien au-delà de la contre-culture européenne.
+
+  Cette notoriété redistribue les carrières plutôt que de les effacer. Alien est vendu comme le film horrifique des créateurs de Dune, non comme la révélation de Giger. David Lynch ne réalise pas Dune en 1984 : après The Elephant Man, il peut se consacrer plus tôt à une œuvre personnelle qui décale toute sa filmographie, de Blue Velvet à Twin Peaks.'
+lieux_divergence:
+- nom: Rue de Berri, 8e arrondissement, Paris, France
+  commune: Paris
+  pays: France
+  latitude: 48.87232
+  longitude: 2.30398
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - economique
+  tonalites:
+  - epique
+  - ambigue
+editorial:
+  question_centrale: Un producteur peut-il sauver une œuvre démesurée sans en neutraliser la puissance ?
+  singularite: Une négociation de production française devient la bifurcation fondatrice d'une autre culture mondiale de la science-fiction.
+  conflit_structurant: La forme qui rend possible le rêve collectif impose aussi à son auteur, comme à ses collaborateurs, des limites qu'ils n'ont pas choisies.
+  motifs: []
+entites:
+  personnages:
+  - michel-seydoux
+  - alejandro-jodorowsky
+  - jean-giraud-moebius
+  - h-r-giger
+  - chris-foss
+  - dan-o-bannon
+  - frank-herbert
+  - david-lynch
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Le scénario déplace l'histoire du cinéma non par un nouveau film idéal, mais par la solution de production qui permet à une équipe réelle de tourner, de négocier ses droits et d'affronter le succès.

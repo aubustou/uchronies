@@ -1,0 +1,47 @@
+schema_version: 2
+numero: "15-137"
+slug: le-gout-du-tonnerre
+titre: Le goût du tonnerre
+resume: >-
+  Vers 550, des praticiens de la région de Ctésiphon utilisent des jarres du type
+  de la pile de Bagdad pour comparer les sensations électriques sur les deux
+  côtés de la langue et consignent leurs observations dans un manuel médical.
+date_divergence: '0550'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 550, en Mésopotamie sassanide, des praticiens de la région de Ctésiphon
+  utilisent des jarres en terre cuite munies d’un cylindre de cuivre et d’une
+  tige de fer, du type de celle qu’on appellera plus tard la « pile de Bagdad ».
+  Ils s’en servent pour examiner les troubles du goût. Un manuel recopie leurs
+  observations et prescrit de comparer, chez un même patient, la sensation
+  obtenue sur les deux côtés de la langue.
+notes_conception: |-
+  ## Le socle incertain
+
+  La « pile de Bagdad » est une petite jarre contenant un cylindre de cuivre et une tige de fer. Wilhelm König a proposé d’y voir une cellule électrique. Des répliques peuvent produire une faible tension, mais l’usage antique de la jarre reste incertain. Le manuel médical et l’examen comparé de la langue constituent la divergence.
+
+  ## Le premier écrit sur l’électricité
+
+  Le premier écrit sur l’électricité pourrait être un manuel de médecine qui parle d’un « goût de métal » et explique comment le faire disparaître, puis revenir. Des siècles plus tard, quelqu’un refait l’expérience et se demande pourquoi la sensation revient même avec des contacts rincés et essuyés.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

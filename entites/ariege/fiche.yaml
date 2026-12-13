@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ariege
+nom: Ariège
+type: lieu
+qualite: Département français des Pyrénées frontalier de l’Andorre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ari%C3%A8ge_(d%C3%A9partement)

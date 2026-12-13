@@ -1,0 +1,8 @@
+schema_version: 1
+slug: taipei
+nom: Taipei
+type: lieu
+alias:
+- Taipeï
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Taipei

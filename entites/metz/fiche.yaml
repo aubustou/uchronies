@@ -1,0 +1,6 @@
+schema_version: 1
+slug: metz
+nom: Metz
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Metz

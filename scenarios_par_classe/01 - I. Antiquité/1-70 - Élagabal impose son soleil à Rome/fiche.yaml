@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "1-70"
+slug: elagabal-impose-son-soleil-a-rome
+titre: Élagabal impose son soleil à Rome
+resume: En mars 222, Élagabal garantit la succession d’Alexandre et échappe aux prétoriens. Jusqu’en 282, le culte
+  solaire devient un ordre de rites, de patrimoines et d’arbitrages qui survit aux empereurs et concurrence les
+  communautés chrétiennes sans abolir les anciens dieux.
+date_divergence: 0222-03
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En mars 222, au palais du Palatin, Élagabal accepte le compromis imposé par Julia Maesa : confirmer
+  Alexandre comme héritier et payer une gratification aux prétoriens, en échange du maintien du sanctuaire solaire.
+  La survie du prince ouvre une réforme graduelle des préséances, des collèges et des patrimoines sacrés. En séparant
+  la garde de la pierre d’Émèse de la présidence impériale des cultes, il permet à Alexandre puis à des successeurs
+  étrangers à sa famille sacerdotale de conserver cet ordre. Les guerres, les réquisitions et une sécession occidentale
+  éprouvent le système sans le détruire. À Lugdunum, notables et artisans chrétiens en subissent les protections
+  inégales et les contraintes. Au 1er mars 282, les Augustes Marcellinus et Bassus disposent d’un réseau religieux
+  et juridique concurrent du christianisme, mais ni d’une doctrine uniforme ni d’une paix garantie.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - politique
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Faire d’Élagabal l’initiateur d’une hiérarchie cultuelle romaine, sans lui attribuer un impossible
+  monothéisme pur.
+notes_conception: Le chapitre I situe la signature du pacte au palais, avant la visite au camp prétorien. Le 11
+  mars est une convention narrative explicitement annoncée ; les datations historiques de l’assassinat divergent
+  sur le jour. La fiche retient donc mars 222. Le repère cartographique représente le palais impérial du Palatin,
+  sans prétendre identifier la salle de l’entrevue. L’écart entre 222 et la victoire réelle de Constantin en 312
+  est de quatre-vingt-dix ans ; les trente ans du récit séparent son état final de 282 de ce repère. Les dates des
+  fiches de personnes réelles restent celles de l’histoire attestée, non celles de leurs vies prolongées dans cette
+  branche. Les empereurs fictifs ne sont pas identifiés aux souverains historiques de la crise du IIIe siècle.
+lieux_divergence:
+- nom: Palais impérial du Palatin (Domus Augustana), Rome
+  latitude: 41.8879
+  longitude: 12.4866
+editorial:
+  question_centrale: Un culte peut-il survivre à son fondateur en transformant la ferveur en droits, en charges
+    et en compromis ?
+  singularite: 'La pierre reste à Rome, mais ses gardiens perdent le monopole du Soleil : la concurrence avec le
+    christianisme passe par les patrimoines, les secours et les contrats autant que par les croyances.'
+  conflit_structurant: Le prince exige une loyauté rituelle commune ; les collèges, les cités et les minorités négocient
+    les exceptions qui rendent cet ordre durable sans le rendre juste.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+  - ordre-et-liberte-liberte-et-ordre
+entites:
+  personnages:
+  - elagabal
+  - julia-maesa
+  - julia-mamaea
+  - julia-soaemias
+  - severe-alexandre
+  - ulpien
+  - dion-cassius
+  - ardachir-ier
+  - caius-iulius-atepomarus
+  - caius-iulius-celsus
+  - marcus-aurelius-nereus
+  - aurelia-secunda
+  - marcus-valerius-priscus
+  - caius-iulius-sabinus
+  - marcus-aurelius-marcellinus
+  - lucius-iulius-bassus
+  personnages_libres:
+  - Aurelius Rufus
+  - Aquilia Severa
+  organisations:
+    - senat-romain
+    - garde-pretorienne
+    - conseil-solaire-de-rome
+    - colleges-sacerdotaux-romains
+    - sanctuaire-demese
+    - sanctuaire-federal-des-trois-gaules

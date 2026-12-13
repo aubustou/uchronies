@@ -1,4 +1,42 @@
-# Le tronc commun — La République victorieuse, 1945–1985
+# Le raccord de la branche — De l’hiver 1940 à la victoire de 1942
+
+Le scénario 7-9 s’arrête au 31 décembre 1940. La France a évité l’effondrement,
+mais le Reich n’a pas capitulé : le front court encore de la Belgique à la
+Sarre, la Ruhr n’est que menacée et les adversaires allemands de Hitler n’ont
+pas encore choisi d’agir.
+
+Dans cette branche, la guerre se prolonge pendant toute l’année 1941. Les
+Alliés rapprochent lentement leur artillerie et leur aviation de la Ruhr,
+remplacent les pertes de mai 1940 et apprennent à coordonner les armées
+française, britannique, belge et néerlandaise. Les nouveaux matériels arrivent
+par séries limitées ; ils améliorent les opérations sans abolir les contraintes
+de rail, de carburant et de maintenance.
+
+La pression soviétique sur la Roumanie et sur l’est du Reich transforme le
+calcul allemand au début de 1942. Des officiers et des conservateurs hostiles à
+Hitler concluent qu’une capitulation devant les Occidentaux préserverait mieux
+l’Allemagne qu’une guerre poursuivie jusqu’à une intervention de l’Armée rouge.
+Le renversement du régime et l’effondrement du front permettent aux forces
+alliées d’occuper la Ruhr et d’atteindre Berlin au printemps 1942. Les termes
+précis de la capitulation, les zones d’occupation et le règlement oriental
+relèvent du volet « Le Monde » ; ils ne sont pas communs avec la branche de
+1941 de « L’abyme regarde en toi ».
+
+La victoire ne crée pas un régime neuf. Daladier refuse de transformer son
+prestige en mandat sans terme et maintient le rendez-vous électoral. Les
+élections reportées depuis 1940 ne peuvent matériellement se tenir au 1er juin
+1942 : démobilisation partielle, révision des listes et retour des réfugiés
+conduisent à un scrutin à l’automne. Après le vote, Daladier quitte la présidence
+du Conseil au sommet de son prestige ; Georges Mandel forme le gouvernement du
+règlement allemand avec l’appui d’une coalition parlementaire.
+
+Ce raccord appartient aux seuls « Destins de la France victorieuse de 1942 ».
+Il fixe leur date de victoire, la restitution de l’exception et le passage aux
+urnes. Il ne doit jamais être utilisé pour résoudre la crise politique de
+« L’abyme regarde en toi », où la victoire arrive en 1941 et où Daladier refuse
+précisément de rendre les pouvoirs de guerre.
+
+# Le tronc commun — La République victorieuse, 1942–1985
 
 La victoire du printemps 1942 n’a pas créé un régime neuf. Elle a empêché celui de 1875 de mourir.
 

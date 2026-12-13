@@ -1,0 +1,8 @@
+schema_version: 1
+slug: jean-sans-terre
+nom: Jean sans Terre
+fictif: false
+qualite: Roi d’Angleterre et successeur de Richard Cœur de Lion
+mort: '1216-10-19'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_sans_Terre

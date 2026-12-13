@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "4-43"
+slug: balzac-devient-le-romancier-des-catholiques
+titre: Balzac devient le romancier des catholiques
+resume: >-
+  En 1841, Rome renonce à condamner les romans de Balzac en bloc : le
+  catholicisme social français gagne un grand observateur des ravages de l’argent
+  et de l’individualisme avant même sa pleine formulation politique.
+date_divergence: '1841'
+precision_date: annee
+lieux_divergence:
+  - nom: Rome
+    latitude: 41.9028
+    longitude: 12.4964
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1841, lorsque Rome examine les romans d’Honoré de Balzac et envisage de condamner collectivement ses « histoires d’amour », un rapport souligne le catholicisme affiché de plusieurs œuvres et conduit à abandonner la prohibition générale historiquement prononcée contre ses romans.
+notes_conception: |-
+  Balzac peut être revendiqué comme grand observateur catholique des ravages produits par l’argent, l’individualisme et la destruction des hiérarchies. Le catholicisme social gagne ainsi son grand romancier avant même sa formulation politique complète.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  motifs:
+    - litterature-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

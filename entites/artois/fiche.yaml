@@ -1,0 +1,7 @@
+schema_version: 1
+slug: artois
+nom: Artois
+type: lieu
+qualite: Région historique du nord de la France
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Artois

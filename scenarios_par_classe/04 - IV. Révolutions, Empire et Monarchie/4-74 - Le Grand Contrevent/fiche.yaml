@@ -1,0 +1,81 @@
+schema_version: 2
+numero: "4-74"
+slug: le-grand-contrevent
+titre: Le Grand Contrevent
+resume: >-
+  En 1816, dans le sillage du Tambora, un régime de vents permanents s’établit
+  d’est en ouest sur l’Eurasie et acquiert des propriétés physiques inconnues.
+  Depuis la Bretagne, des générations d’explorateurs français remontent le
+  courant vers son origine présumée, au-delà de la Sibérie orientale.
+date_divergence: "1816"
+precision_date: annee
+source_idee:
+  type: inspiration
+  auteur: Alain Damasio
+  oeuvre: La Horde du Contrevent
+  support: livre
+  element: >-
+    Le vent permanent, sa classification et les expéditions humaines vers
+    l’Amont, transposés sur la Terre historique à partir de 1816.
+premisse_complete: |-
+  En 1816, dans le sillage de l’éruption du Tambora, un bouleversement
+  atmosphérique inédit établit sur l’Eurasie un régime de vents permanents
+  soufflant d’est en ouest. Au fil des décennies, ces vents s’intensifient et
+  manifestent des propriétés physiques inconnues, contraignant les sociétés
+  humaines à reconstruire leurs civilisations autour de cette nouvelle réalité.
+  Depuis la France, des générations d’explorateurs entreprennent de remonter ce
+  courant jusqu’à son origine présumée, quelque part au-delà de la Sibérie
+  orientale.
+notes_conception: |-
+  - Conserver la géographie terrestre réelle et les vestiges des civilisations
+    antérieures à 1816.
+  - Ne pas réduire le phénomène à une catastrophe climatique : le vent devient
+    progressivement une composante fondamentale et mystérieuse de la physique
+    terrestre.
+  - Développer une classification des formes du vent, allant des phénomènes
+    météorologiques ordinaires aux manifestations défiant les connaissances
+    scientifiques.
+  - Introduire des volcans de vent, notamment dans les caldeiras du Kamtchatka,
+    avec des éruptions verticales et des phénomènes de solidification de l’air.
+  - Conserver des phénomènes analogues aux chrones et aux vifs, susceptibles
+    d’altérer le temps, la matière et le vivant.
+  - Explorer les transformations de l’architecture, de l’agriculture, des
+    transports, des communications, du langage et des croyances.
+  - Faire de la Bretagne le principal territoire de départ des expéditions
+    françaises vers l’Amont.
+  - Imaginer des civilisations sédentaires retranchées, mais aussi des peuples
+    nomades exploitant les courants atmosphériques.
+  - Donner aux expéditions successives une dimension scientifique, politique,
+    philosophique et spirituelle.
+  - Écarter la falaise des Confins et la révélation de la boucle géographique du
+    roman. L’origine du Grand Contrevent demeure une véritable énigme,
+    potentiellement accessible.
+lieux_divergence:
+  - nom: Mont Tambora, Sumbawa, Indonésie
+    latitude: -8.2479
+    longitude: 118.0
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - infrastructurelle
+    - sociale
+    - culturelle
+  tonalites:
+    - epique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Transposer les formes du vent et la remontée vers l’Amont sur la Terre
+  historique après Tambora, sans boucle géographique ni frontière terminale,
+  afin que l’origine du phénomène reste une énigme physique réellement
+  accessible aux expéditions successives.

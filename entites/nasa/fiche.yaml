@@ -1,0 +1,9 @@
+schema_version: 1
+slug: nasa
+nom: National Aeronautics and Space Administration
+type: institution
+alias:
+- NASA
+qualite: Agence spatiale civile des États-Unis.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/National_Aeronautics_and_Space_Administration

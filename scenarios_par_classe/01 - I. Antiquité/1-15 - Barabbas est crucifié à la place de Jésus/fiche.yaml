@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "1-15"
+slug: barabbas-est-crucifie-a-la-place-de-jesus
+titre: Barabbas est crucifié à la place de Jésus
+resume: La foule choisit Barabbas pour être crucifié ; Jésus est libéré et doit poursuivre sa prédication dans une Judée où son message a déjà provoqué une crise politique.
+date_divergence: '0030'
+entites:
+  personnages:
+  - jesus
+  - barabbas
+precision_date: annee
+lieux_divergence:
+- nom: Jérusalem, Judée
+  latitude: 31.7683
+  longitude: 35.2137
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Vers l''an 30, devant le prétoire de Jérusalem, la foule ne réclame pas la libération de Barabbas. Elle désigne au contraire le rebelle pour la croix et exige que Jésus soit relâché. Ponce Pilate accepte ce choix, moins par clémence que pour apaiser une ville au bord de l''émeute : le prédicateur galiléen paraît moins dangereux que le chef de bande associé à la violence.
+
+
+  Jésus sort libre de Jérusalem, mais la crucifixion de Barabbas transforme immédiatement sa place dans la crise. Ses disciples doivent expliquer pourquoi le messie a été épargné tandis qu''un insurgé mourait à sa place ; ses adversaires y voient la preuve qu''il a conclu un arrangement avec Rome. Jésus peut poursuivre sa prédication, organiser ses fidèles et répondre directement aux divisions entre les pauvres, les prêtres, les zélotes et les autorités romaines.
+
+
+  Le christianisme ne se construit plus autour du tombeau vide et de la résurrection d''un crucifié. Il naît de la parole d''un maître vivant, dont l''autorité dépend de ses choix politiques et religieux après la Pâque. Sa mort ultérieure, sa vieillesse ou son éventuelle capture par Rome ouvrent des voies radicalement différentes pour une foi qui ne possède plus, à son origine, le symbole central de la croix.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: I
+  periode: Antiquité
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - la-paque-de-l-exile

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: grande-assemblee-nationale-de-turquie
+nom: Grande Assemblée nationale de Turquie
+type: institution
+alias:
+- Türkiye Büyük Millet Meclisi
+- TBMM
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grande_Assemblée_nationale_de_Turquie

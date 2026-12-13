@@ -1,0 +1,164 @@
+schema_version: 2
+numero: "7-164"
+slug: nogues-rallie-le-maroc
+titre: Noguès rallie le Maroc
+resume: >-
+  Le 24 juin 1940, Noguès refuse l’armistice à Rabat. La zone française du Maroc
+  reste en guerre et offre aux Alliés une base à Casablanca, tandis que Noguès
+  et de Gaulle se disputent le droit d’engager la France.
+date_divergence: '1940-06-24'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 24 juin 1940 au soir, Noguès annonce depuis la Résidence générale de Rabat
+  qu’il poursuivra la guerre aux côtés du Royaume-Uni. Alger et Tunis appliquent
+  l’armistice. La zone française du Maroc protège les élus du Massilia et
+  échappe à l’application du statut antisémite de Vichy, tout en conservant
+  les inégalités du protectorat.
+
+  Rabat administre les ports, les caisses et les troupes, tandis que de Gaulle
+  construit depuis Londres une autorité politique. Casablanca accueille les
+  Américains sans combat en novembre 1942. À Alger et à Oran, les Alliés doivent
+  encore composer avec les autorités demeurées fidèles à Vichy. Les
+  commandements se rapprochent en 1943 et de Gaulle prend la tête du
+  Gouvernement provisoire en 1944.
+
+  Les autorisations accordées aux Alliés donnent au palais des moyens de
+  négocier sur les bases. Mohammed V échappe à la déposition en 1953 et le Maroc
+  accède à l’indépendance le 2 mars 1956. Jusqu’en 1960, les comptes de Jules
+  Féraud, les marchés d’Esther Azoulay et les registres de Driss ben Messaoud
+  montrent ce que la guerre puis la fin du protectorat laissent à régler.
+notes_conception: >-
+  La décision de Noguès est fictive. Le chapitre I la situe le soir du 24 juin,
+  avant l’entrée en vigueur des armistices. Le repère indique le site de
+  l’ancienne Résidence générale, où se passe la scène. Les clauses des accords
+  alliés et le maintien du sultan en 1953 relèvent de la fiction.
+lieux_divergence:
+  - nom: Ancienne Résidence générale du protectorat français, Rabat
+    latitude: 34.00835
+    longitude: -6.82541
+    commune: Rabat
+    pays: Maroc
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [politique, institutionnelle, militaire, economique, sociale]
+  tonalites: [ambigue]
+editorial:
+  question_centrale: >-
+    Qui peut engager la France dans la guerre quand Londres dispose de la
+    reconnaissance britannique et Rabat des troupes, des ports et des caisses ?
+  singularite: >-
+    Le récit suit les signatures qui rendent la guerre possible, de l’achat de
+    farine aux autorisations de bases alliées que le palais oppose ensuite à
+    la Résidence.
+  conflit_structurant: >-
+    Noguès défend l’autonomie de son commandement, de Gaulle cherche à unifier
+    l’autorité française et Mohammed V revendique le droit d’engager le Maroc
+    sur les terres et les revenus du protectorat.
+  motifs:
+    - centre-contre-peripherie
+    - empire-des-flux
+    - confederation-instable
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-massilia-emporte-la-republique
+entites:
+  personnages:
+  - charles-nogues
+  - charles-de-gaulle
+  - mohammed-v
+  - jules-feraud
+  - driss-ben-messaoud
+  - esther-azoulay
+  - georges-mandel
+  - pierre-mendes-france
+  - edouard-daladier
+  - georges-le-beau
+  - marcel-peyrouton
+  - philippe-petain
+  - paul-reynaud
+  - maxime-weygand
+  - marcel-gensoul
+  - felix-eboue
+  - francois-darlan
+  - dwight-eisenhower
+  - henri-giraud
+  - franklin-d-roosevelt
+  - winston-churchill
+  - ahmed-balafrej
+  - abderrahim-bouabid
+  - thami-el-glaoui
+  - hassan-ii
+  organisations:
+  - allemagne
+  - armee-d-afrique
+  - armee-de-liberation-marocaine
+  - assemblee-consultative-provisoire
+  - assemblee-nationale-10-juillet-1940
+  - bbc
+  - comite-francais-de-la-liberation-nationale
+  - comite-national-francais
+  - corps-expeditionnaire-francais-en-italie
+  - espagne
+  - etat-francais
+  - etats-unis
+  - forces-armees-royales-marocaines
+  - france
+  - france-libre
+  - gouvernement-general-de-lalgerie
+  - gouvernement-provisoire-de-la-republique-francaise
+  - istiqlal
+  - italie
+  - makhzen
+  - marine-nationale
+  - maroc
+  - office-cherifien-des-phosphates
+  - residence-generale-francaise-au-maroc
+  - residence-generale-francaise-en-tunisie
+  - resistance-francaise
+  - royal-navy
+  - royaume-uni
+  - theatre-doperations-dafrique-du-nord
+  - tresor-britannique
+  - union-francaise
+  lieux:
+  - afrique-equatoriale-francaise
+  - alger
+  - algerie
+  - anfa
+  - bordeaux
+  - brazzaville
+  - casablanca
+  - dakar
+  - fes
+  - kenitra
+  - libye
+  - londres
+  - marrakech
+  - marseille
+  - mers-el-kebir
+  - oran
+  - oujda
+  - pacifique
+  - paris
+  - provence
+  - rabat
+  - setif
+  - tanger
+  - tchad
+  - tunis
+  - tunisie
+  - vichy
+  - zone-internationale-de-tanger
+  lieux_libres:
+  - Mellah de Casablanca

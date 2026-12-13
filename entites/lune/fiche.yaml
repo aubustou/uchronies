@@ -1,0 +1,7 @@
+schema_version: 1
+slug: lune
+nom: Lune
+type: lieu
+qualite: Satellite naturel de la Terre.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lune

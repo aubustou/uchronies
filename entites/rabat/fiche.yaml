@@ -1,0 +1,7 @@
+schema_version: 1
+slug: rabat
+nom: Rabat
+type: lieu
+qualite: Siège de la Résidence générale et du palais du sultan.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rabat

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: abdel-hakim-amer
+nom: Abdel Hakim Amer
+fictif: false
+qualite: Maréchal égyptien et proche de Gamal Abdel Nasser
+nom_de_tri: Amer, Abdel Hakim
+alias:
+- Amer
+naissance: '1919-12-11'
+mort: '1967-09-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Abdel_Hakim_Amer

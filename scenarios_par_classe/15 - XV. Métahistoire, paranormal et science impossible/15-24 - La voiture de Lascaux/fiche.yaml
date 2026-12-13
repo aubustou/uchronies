@@ -1,0 +1,76 @@
+schema_version: 2
+numero: "15-24"
+slug: la-voiture-de-lascaux
+titre: La voiture de Lascaux
+resume: >-
+  Le 12 septembre 1940, les découvreurs de Lascaux trouvent une automobile peinte sur un panneau ancien. La France organise sa conservation et son expertise ; la construction d’un véhicule ressemblant au dessin brouille ensuite la frontière entre anticipation et imitation, sans prouver de voyage temporel.
+date_divergence: '1940-09-12'
+precision_date: jour
+source_idee:
+  type: inspiration
+  oeuvre: Le Dernier Jour de la création
+  auteur: Wolfgang Jeschke
+  support: livre
+premisse_complete: >-
+  À Montignac, le 12 septembre 1940, les quatre découvreurs de Lascaux reconnaissent une automobile sur un panneau inconnu de notre histoire. Henri Breuil distingue aussitôt l'identification de l'objet de la question de son ancienneté. Sous Vichy puis après la Libération, le dossier mêle protection du patrimoine, censure et espoirs industriels. L'ingénieur Auguste Chabrol refuse de confondre une image avec un plan de fabrication ; le photographe Élie Rougier conserve un état initial du panneau.
+
+
+  La fermeture de la grotte en 1963 et les reproductions touristiques déplacent le conflit vers la conservation, les emplois locaux et l'accès aux preuves. Madeleine Couderc rend les relevés comparables et corrige les erreurs du service. Des analyses renforcent progressivement l'hypothèse d'une représentation paléolithique, sans dater directement chaque trait ni expliquer l'automobile. Une loi documentaire fictive de 1996 organise la traçabilité ; le physicien Rémi Darnajou exige des protocoles réfutables.
+
+
+  Conçu à partir de 2005 pour les besoins du site, le véhicule électrique V-4 d'Odile Faye finit par ressembler au dessin. Mais le cahier des charges et ses concepteurs connaissaient celui-ci : la convergence ne constitue pas une prédiction indépendante. Les essais ne révèlent aucune communication rétrograde. Au 31 octobre 2026, V-4 est conservé comme témoin industriel, la grotte demeure protégée et la France partage les données avec des laboratoires étrangers. L'origine de l'image reste ouverte ; ses effets institutionnels, économiques et humains sont, eux, mesurables.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: francaise
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - culturelle
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Grotte de Lascaux, Montignac-Lascaux, Dordogne, France
+  latitude: 45.05377
+  longitude: 1.17096
+editorial:
+  question_centrale: >-
+    Comment conserver et partager une preuve dont l'interprétation transforme les objets censés la confirmer ?
+  singularite: >-
+    Une automobile peinte ne livre aucune technologie : elle engendre des archives, des institutions et un véhicule moderne dont la ressemblance reste contaminée par la connaissance du modèle.
+  conflit_structurant: >-
+    Préserver la paroi et rendre les preuves accessibles s'oppose aux demandes de secret, de rentabilité et de certitude ; construire la voiture rend l'épreuve d'une anticipation moins indépendante.
+  motifs:
+  - connaissance-interdite-par-retroaction
+  - gardiens-de-continuite
+  - idee-devenue-institution
+entites:
+  personnages:
+  - marcel-ravidat
+  - jacques-marsal
+  - georges-agniel
+  - simon-coencas
+  - leon-laval
+  - henri-breuil
+  - andre-malraux
+  - auguste-chabrol
+  - elie-rougier
+  - madeleine-couderc
+  - remi-darnajou
+  - odile-faye
+  - paul-veyssiere
+  personnages_libres:
+  - Lucienne
+  organisations:
+  - commission-interministerielle-dexamen-du-panneau-mecanique-de-lascaux
+  - cellule-detude-du-dossier-automobile-de-lascaux

@@ -1,0 +1,49 @@
+schema_version: 2
+numero: "1-169"
+slug: la-tour-de-babel-est-inauguree
+titre: La tour de Babel est inaugurée
+resume: >-
+  Après le Déluge, Dieu laisse les hommes achever la tour de Babel et conserver
+  leur langue commune. Leur accord survit au chantier ; il reste à savoir s’il
+  survivra à son inauguration.
+date_divergence: '-2200'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de la Genèse
+  support: livre
+  element: Le récit de la tour de Babel.
+premisse_complete: >-
+  Dans la Genèse, après le Déluge, les hommes qui parlent encore une seule langue
+  bâtissent une ville et une tour dans la plaine de Shinéar pour éviter de se
+  disperser sur la terre. Dieu, qui dans le récit brouille leur langue et
+  interrompt le chantier, les laisse achever la tour et conserver une langue
+  commune.
+notes_conception: |-
+  ## Le premier grand succès
+
+  Leur premier grand succès est d’avoir réussi à se mettre d’accord sur un chantier. Voir combien de temps cet accord survit à l’inauguration.
+
+  ## Une ville comprise de tous et obéie de personne
+
+  Les langues peuvent ensuite se différencier au fil des générations. Si les habitants se dispersent quand même, Babel devient la ville dont tout le monde comprend encore les vieilles inscriptions et dont personne ne reconnaît plus l’autorité.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - culturelle
+  - politique
+  - infrastructurelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

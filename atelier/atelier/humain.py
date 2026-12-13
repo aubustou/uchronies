@@ -77,7 +77,7 @@ def document_de(saisie: dict, racine: Path) -> Path:
 
 
 def numero_scenario(saisie: dict) -> str:
-    """« 1412 » pour `…/1412 - La République syndicale de 1995/scenario.md`."""
+    """« 14-11 » pour `…/14-11 - La République syndicale de 1995/scenario.md`."""
     return Path(saisie["document"]).parent.name.split(" ", 1)[0]
 
 

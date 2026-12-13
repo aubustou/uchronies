@@ -1,0 +1,107 @@
+schema_version: 2
+numero: "10-26"
+slug: bojinka-frappe-l-aviation-civile
+titre: Bojinka frappe l'aviation civile
+resume: >-
+  Le 6 janvier 1995, la police de Manille ne découvre pas l’opération Bojinka.
+  Jean-Paul II survit, mais plusieurs bombes explosent les 21 et 22 janvier dans
+  des avions de ligne reliant l’Asie à l’Amérique. Quelques appareils sont perdus,
+  d’autres se posent endommagés : cette catastrophe incomplète suffit à faire de
+  la sûreté aérienne internationale la première réponse au djihadisme mondial.
+date_divergence: '1995-01-06'
+precision_date: jour
+lieux_divergence:
+  - nom: Manille, Philippines
+    latitude: 14.5995
+    longitude: 120.9842
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 6 janvier 1995, à Manille, l’incident qui conduit historiquement la police
+  philippine à découvrir l’appartement utilisé par Ramzi Yousef et ses complices
+  ne permet pas de mettre au jour l’opération Bojinka. Le projet d’assassinat de
+  Jean-Paul II pendant sa visite aux Philippines échoue ou est abandonné, mais la
+  seconde phase du complot se poursuit : les 21 et 22 janvier 1995, plusieurs des
+  bombes préparées pour détruire presque simultanément jusqu’à douze avions de
+  ligne américains circulant entre l’Asie et l’Amérique explosent en vol.
+
+  Certains appareils sont perdus, d’autres parviennent à atterrir malgré leurs
+  dommages et quelques attentats échouent, mais l’opération provoque en quelques
+  heures une catastrophe aérienne internationale sans précédent.
+notes_conception: |-
+  ## Une catastrophe incomplète suffit
+
+  Ne pas faire réussir parfaitement les douze attaques. Le test réellement effectué
+  par Ramzi Yousef contre le vol Philippine Airlines 434, le 11 décembre 1994,
+  tua un passager mais ne détruisit pas le Boeing 747, qui réussit à atterrir. Le
+  scénario doit conserver cette incertitude technique : quelques avions détruits
+  suffisent à produire un traumatisme mondial.
+
+  Jean-Paul II doit survivre. Son maintien permet de comparer ce monde au nôtre et
+  empêche la mort du pape d’absorber narrativement une catastrophe dont le véritable
+  sujet est l’entrée du terrorisme aérien de masse dans les années 1990.
+
+  ## La sûreté aérienne avant les détournements-suicides
+
+  Dans notre histoire, la découverte du complot conduisit immédiatement la FAA à
+  renforcer les mesures imposées aux compagnies américaines dans la région. Après
+  plusieurs destructions effectives, la détection des explosifs, le contrôle des
+  bagages, du fret et des accès aux appareils deviennent une priorité internationale
+  dès 1995. L’aéroport très sécurisé du début du XXIe siècle apparaît plusieurs
+  années plus tôt, mais son architecture est d’abord pensée contre les bombes
+  introduites clandestinement plutôt que contre les détournements-suicides.
+
+  Le 11-Septembre ne doit pas simplement être rayé de la chronologie. Khalid Sheikh
+  Mohammed participa à Bojinka et développa ensuite l’idée d’utiliser des avions
+  comme armes avant de la présenter à Oussama ben Laden. Une catastrophe en 1995
+  modifie donc simultanément les méthodes terroristes et les systèmes chargés de
+  les détecter. Une attaque comparable à celle de 2001 devient probablement plus
+  difficile à préparer sous sa forme historique, mais les organisateurs survivants
+  ont également appris qu’une opération aérienne coordonnée possède un retentissement
+  mondial exceptionnel.
+
+  ## Enquêter après les explosions
+
+  L’enquête constitue elle-même une divergence majeure. Historiquement,
+  l’ordinateur abandonné dans l’appartement permit de comprendre une partie du
+  projet avant son exécution. Ici, les enquêteurs doivent reconstituer le réseau
+  après plusieurs catastrophes, alors que les auteurs disposent d’une avance et
+  que certaines preuves ont disparu. Ramzi Yousef peut être identifié assez vite
+  grâce à l’attentat du World Trade Center de 1993 et au précédent du vol 434,
+  mais Khalid Sheikh Mohammed et l’étendue internationale du réseau peuvent rester
+  beaucoup plus difficiles à établir.
+
+  Suivre ensuite les effets de second ordre : effondrement temporaire du trafic
+  transpacifique, crise des compagnies aériennes asiatiques et américaines,
+  bouleversement des pratiques d’assurance, coopération policière internationale
+  accélérée, réorganisation précoce du contre-terrorisme américain et transformation
+  de la perception occidentale du djihadisme international alors qu’Al-Qaïda est
+  encore pratiquement inconnue du grand public.
+
+  La branche papale doit ici échouer ou être abandonnée : cette fiche ne raconte
+  qu’une seule réussite de Bojinka.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - institutionnelle
+    - infrastructurelle
+  tonalites:
+    - tragique
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Une opération aérienne partiellement défaillante suffit à déplacer de plusieurs
+  années la naissance d’une sûreté internationale conçue contre les explosifs, tout
+  en laissant ouverte la question de ce que ses survivants retiendront de l’échec.

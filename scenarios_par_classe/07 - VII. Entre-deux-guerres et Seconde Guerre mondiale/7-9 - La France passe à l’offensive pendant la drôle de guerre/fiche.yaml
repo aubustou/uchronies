@@ -1,0 +1,127 @@
+schema_version: 2
+numero: "7-9"
+slug: la-france-passe-a-loffensive-pendant-la-drole-de-guerre
+titre: La France passe à l’offensive pendant la drôle de guerre
+resume: >-
+  En septembre 1939, la France maintient son offensive en Sarre après la chute
+  de la Pologne. Elle évite l’effondrement de 1940 sans encore vaincre le Reich,
+  puis laisse ouvertes deux sorties de guerre, en 1941 et au printemps 1942.
+date_divergence: '1939-09-12'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 12 septembre 1939, après la réunion du Conseil suprême allié à Abbeville,
+  Édouard Daladier accepte que l’armée française suspende son avance devant la
+  ligne Siegfried, mais refuse le retrait général de Sarre. Les positions utiles
+  sont tenues, renforcées et reliées à la logistique française. La chute de la
+  Pologne ne met donc pas fin à l’effort : elle oblige le gouvernement à assumer
+  une guerre offensive dont l’objectif est désormais de retirer à Hitler le
+  contrôle du calendrier.
+
+  Ce choix ne donne à la France ni doctrine miraculeuse ni matériel venu de
+  l’avenir. Il expose sous le feu ses défauts de transport, de transmissions,
+  de maintenance et de commandement. Georges conserve une réserve de théâtre,
+  Prételat transforme la Sarre en front durable et Billotte prépare une entrée
+  en Belgique moins profonde que dans notre histoire. En mai 1940, ces moyens
+  n’empêchent pas la percée allemande dans les Ardennes ; ils l’empêchent de
+  devenir un corridor jusqu’à la Manche et un effondrement national.
+
+  Au 31 décembre 1940, la France est intacte mais non victorieuse. Elle combat
+  de la Belgique à la Sarre, la Ruhr est sous pression, le Reich tient encore
+  et l’Union soviétique poursuit son propre calcul. Les pertes, la mobilisation
+  industrielle et les pouvoirs de guerre ont renforcé l’exécutif sans abolir
+  le Parlement.
+
+  Le récit s’arrête à ce point commun. « L’abyme regarde en toi » retient ensuite
+  une crise allemande et une victoire en 1941, qui placent Daladier devant la
+  restitution de l’exception. « Destins de la France victorieuse de 1942 »
+  prolonge la campagne jusqu’au printemps 1942, puis conduit aux élections, au
+  gouvernement Mandel et à son propre règlement international. Les deux branches
+  ne partagent ni leur capitulation allemande ni leur après-guerre.
+notes_conception: |-
+  Le scénario est le prologue commun de deux cycles et doit s’arrêter au
+  31 décembre 1940. Ne lui ajouter ni chute de Hitler, ni capitulation allemande,
+  ni gouvernement de paix, ni règlement asiatique ou colonial : ces décisions
+  appartiennent aux branches.
+
+  Le socle commun comprend l’offensive de Sarre maintenue après le 12 septembre
+  1939, son coût, l’apprentissage limité de l’armée, l’échec de la tentative
+  allemande de décision en mai 1940, la persistance du front et le renforcement
+  ambigu de l’exécutif. Les matériels encore au stade de projet et la recherche
+  nucléaire préparent l’avenir sans expliquer les opérations de 1940.
+
+  Pour la branche de 1941, reprendre le tronc commun de « L’abyme regarde en
+  toi » et la fiche « La victoire ne se partage pas ». Pour la branche du
+  printemps 1942, reprendre le tronc commun des « Destins » et les décisions
+  propres à ses sept volets. Ne jamais importer les gouvernements, les élections
+  ou le règlement international d’une branche dans l’autre.
+lieux_divergence:
+- nom: Abbeville, France
+  latitude: 50.1053
+  longitude: 1.835
+- nom: Sarrebruck, Allemagne
+  latitude: 49.2401
+  longitude: 6.9969
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-12-06'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - militaire
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - adolf-hitler
+  - edouard-daladier
+  - maurice-gamelin
+  - alphonse-georges
+  - andre-gaston-pretelat
+  - gaston-billotte
+  - joseph-vuillemin
+  organisations:
+  - allemagne
+  - armee-francaise
+  - belgique
+  - france
+  - royaume-des-pays-bas
+  - royaume-uni
+  - troisieme-republique
+  - union-sovietique
+  lieux:
+  - abbeville
+  - ligne-siegfried
+  - rhin
+  - ruhr
+  - sarre
+  - sarrebruck
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Une offensive poursuivie après la chute de la Pologne peut-elle retirer à
+    Hitler son calendrier sans supposer une armée française miraculeusement
+    transformée ?
+  singularite: >-
+    La divergence ne donne pas la victoire : elle force l’armée, le gouvernement
+    et les alliés à apprendre assez tôt pour empêcher la campagne de mai 1940
+    de décider seule de la guerre.
+  conflit_structurant: >-
+    L’initiative sauve la République de l’effondrement, mais ses pertes, sa
+    mobilisation et ses pouvoirs d’exception renforcent ceux qui devront un
+    jour accepter de rendre la guerre à la politique ordinaire.
+  motifs:
+  - imitation-de-l-adversaire
+  - etat-et-impossible

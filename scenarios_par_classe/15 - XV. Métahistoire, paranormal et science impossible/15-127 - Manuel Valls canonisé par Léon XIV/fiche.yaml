@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "15-127"
+slug: manuel-valls-canonise-par-leon-xiv
+titre: Manuel Valls canonisé par Léon XIV
+resume: >-
+  Dans les années 2040, Manuel Valls apparaît après sa mort à deux délégations
+  épiscopales rivales, les réconcilie et finit par être canonisé par Léon XIV.
+date_divergence: '2040'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Rome, dans les années 2040, après la mort de Manuel Valls, ancien Premier
+  ministre français, l’Église traverse une crise si profonde que deux
+  délégations épiscopales rivales refusent jusqu’à l’idée de prier ensemble. À
+  l’invitation du pape Léon XIV, elles se retrouvent pour une veillée place
+  Saint-Pierre. Pendant la prière, Valls apparaît au balcon, vêtu du manteau
+  brun qu’il portait à son retour dans Paris en ruines en août 2027, et leur dit
+  simplement qu’ils ont encore du travail. Le lendemain, les deux délégations
+  célèbrent la messe ensemble. Léon XIV ouvre la cause de Valls et le canonise
+  quelques années plus tard. Sur l’image pieuse officielle, le saint tient un
+  téléphone dans une main et, dans l’autre, le parapheur que tout le monde
+  avait refusé de signer. On l’invoque désormais quand il faut réunir tout le
+  monde un vendredi après dix-sept heures.
+notes_conception: |-
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: fantastique
+  echelle: mondiale
+  dominantes:
+  - religieuse
+  - politique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

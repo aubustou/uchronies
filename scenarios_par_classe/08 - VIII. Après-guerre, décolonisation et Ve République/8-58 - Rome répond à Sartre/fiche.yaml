@@ -1,0 +1,40 @@
+schema_version: 2
+numero: "8-58"
+slug: rome-repond-a-sartre
+titre: Rome répond à Sartre
+resume: >-
+  En 1948, Rome cible certaines propositions existentialistes sans interdire
+  l’ensemble de Sartre : le catholicisme français le dispute immédiatement sur
+  son propre terrain plutôt que de le reléguer hors du débat.
+date_divergence: '1948'
+precision_date: annee
+lieux_divergence:
+  - nom: Cité du Vatican
+    latitude: 41.9029
+    longitude: 12.4534
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1948, lorsque le Saint-Office décide historiquement d’inscrire l’ensemble des œuvres de Jean-Paul Sartre à l’Index, Pie XII accepte l’avis de théologiens français qui préfèrent condamner certaines propositions existentialistes explicitement athées tout en laissant ses livres accessibles pour la discussion philosophique.
+notes_conception: |-
+  Sartre ne change absolument pas. C’est le catholicisme français qui change : au lieu de placer l’existentialisme à l’extérieur, il entre immédiatement en concurrence avec lui sur son propre terrain. Gabriel Marcel, Emmanuel Mounier et toute une génération de philosophes catholiques peuvent devenir les interlocuteurs directs de Sartre plutôt que les représentants d’un monde intellectuel parallèle.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - religieuse
+    - culturelle
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,116 @@
+schema_version: 2
+numero: "16-46"
+slug: manuel-valls-accepte-la-mairie-de-benayes
+titre: Manuel Valls accepte la mairie de Benayes
+resume: >-
+  En janvier 2032, Manuel Valls accepte de conduire la liste municipale de
+  Benayes. Élu maire, il réunit trois communes autour d’un marché de pain pour
+  leurs cantines qui permet à une boulangère de rouvrir le dernier commerce du bourg.
+date_divergence: '2032-01-12'
+precision_date: jour
+lieux_divergence:
+  - nom: Salle du conseil de la mairie de Benayes
+    latitude: 45.51790
+    longitude: 1.46930
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 12 janvier 2032, depuis la mairie de Benayes, la conseillère Mireille
+  Vialle appelle Manuel Valls pour lui demander s’il connaît quelqu’un qui
+  pourrait conduire la liste municipale. L’ancien Premier ministre se propose,
+  s’installe au village et rassemble onze candidats. Le conseil l’élit maire.
+  Avec Mireille et la secrétaire Solange Delmas, il amène les communes de
+  Lubersac, Saint-Julien-le-Vendômois et Arnac-Pompadour à grouper leurs achats
+  de pain pour leurs cantines. Élodie Chabanier remporte le marché et rouvre
+  l’ancien commerce. La commune répare sa salle des fêtes avec des subventions et un emprunt.
+  Le bal revient et trois maisons fermées sont habitées à l’année. À la veille du
+  scrutin de 2038, Mireille conduit la nouvelle liste. Le marché de pain devra
+  être remis en concurrence et l’emprunt de la salle court encore.
+notes_conception: |-
+  ## Le mandat radieux
+
+  Pour rouvrir le commerce, Valls invite les maires des communes voisines à déjeuner et leur fait signer une commande commune de pain pour leurs cantines. Quand la boulangère reprend le local, elle a déjà de quoi remplir son four quatre jours par semaine. La salle des fêtes retrouve son toit, le bal du 14 Juillet déborde sur la route de Lubersac et trois familles s’installent dans des maisons fermées depuis des années. À la fin du mandat, un journaliste parisien demande à Valls si Benayes lui a redonné le goût des grandes responsabilités. Le maire regarde sa montre.
+
+  — Il est onze heures cinquante. Vous me demandez ça à l’heure où il reste deux baguettes.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  - economique
+  tonalites:
+  - optimiste
+  - satirique
+editorial:
+  question_centrale: >-
+    Que peut faire un ancien Premier ministre pour un village dont le dernier
+    commerce ferme, et qui fera durer ce qu’il a lancé après son départ ?
+  singularite: >-
+    Le mandat se lit à travers un marché de pain pour trois cantines et
+    les comptes d’une salle des fêtes. Le dernier jour, les dossiers transmis
+    à Mireille restent ouverts sur la table de la mairie.
+  conflit_structurant: >-
+    Valls promet la fin du déclin. Pour tenir cette promesse, les élus doivent
+    répartir le coût des travaux, négocier les commandes des cantines et
+    préparer la relève avant le prochain scrutin.
+  motifs:
+  - homme-providentiel
+  - idee-devenue-institution
+entites:
+  personnages:
+  - manuel-valls
+  - mireille-vialle
+  - solange-delmas
+  - gerard-mege
+  - elodie-chabanier
+  - odile-lascaux
+  - francois-dufour
+  - francoise-vergne
+  - benoit-chassagnac
+  - alain-borie
+  - nadege-reynaud
+  - lucette-pommier
+  - lea-gorce
+  - patrick-puyjalon
+  - nelly-rougier
+  personnages_libres:
+  - Étienne Dervaux
+  organisations:
+  - communaute-de-communes-du-pays-de-lubersac-pompadour
+  - departement-de-la-correze
+  - france
+  - insee
+  lieux:
+  - arnac-pompadour
+  - auvezere
+  - benayes
+  - correze
+  - evry
+  - lubersac
+  - paris
+  - saint-julien-le-vendomois
+  lieux_libres:
+  - Route de Lubersac
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - le-maire-des-deux-drapeaux

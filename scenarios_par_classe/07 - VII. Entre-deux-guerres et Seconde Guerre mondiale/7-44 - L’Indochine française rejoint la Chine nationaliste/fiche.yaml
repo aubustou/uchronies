@@ -1,0 +1,26 @@
+schema_version: 2
+numero: "7-44"
+slug: lindochine-francaise-rejoint-la-chine-nationaliste
+titre: L’Indochine française rejoint la Chine nationaliste
+resume: Après le coup de force japonais de 1945, plusieurs unités françaises et vietnamiennes parviennent à se replier en Chine avec leurs armes. Tchang Kaï-chek leur propose de former une armée commune contre le Japon.
+date_divergence: '1945'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Après le coup de force japonais de 1945, plusieurs unités françaises et vietnamiennes parviennent à se replier en Chine avec leurs armes. Tchang Kaï-chek leur propose de former une armée commune contre le Japon.
+
+
+  Les nationalistes vietnamiens se divisent entre coopération avec la Chine, alliance avec les communistes et maintien d’un lien fédéral avec la France. La guerre d’Indochine commence avant même la capitulation japonaise, mais sans retour possible à l’ordre colonial d’avant-guerre.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - lhomme-de-chongqing

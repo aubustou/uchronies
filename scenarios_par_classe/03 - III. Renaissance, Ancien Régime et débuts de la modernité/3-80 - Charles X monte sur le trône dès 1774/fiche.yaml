@@ -1,0 +1,51 @@
+schema_version: 2
+numero: "3-80"
+slug: charles-x-monte-sur-le-trone-des-1774
+titre: Charles X monte sur le trône dès 1774
+resume: >-
+  Une inversion dynastique fait de Charles-Philippe l’héritier de Louis XV : en
+  1774, son tempérament mondain, audacieux et dépensier remplace Louis XVI à la
+  tête d’une monarchie déjà fragile.
+date_divergence: "1753"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À la fin de 1753, à Versailles, la succession des conceptions et des naissances
+  des fils du dauphin Louis-Ferdinand bifurque : Charles-Philippe de Bourbon,
+  futur Charles X, devient l’aîné des princes appelés à survivre à leur père,
+  devant Louis-Auguste, futur Louis XVI, et Louis-Stanislas, futur Louis XVIII.
+  À la mort de Louis XV, le 10 mai 1774, Charles-Philippe hérite donc de la
+  couronne de France à la place de Louis-Auguste, avec le tempérament audacieux,
+  mondain et dépensier qui caractérisait historiquement sa jeunesse.
+notes_conception: |-
+  Cette prémisse remplace physiquement Louis XVI et modifie l’ordre de succession.
+  Elle reste donc autonome par rapport au miroir consacré aux transformations du
+  Louis XVI historique. Ne pas projeter sur le jeune comte d’Artois les convictions
+  ultraroyalistes du Charles X de 1830, formées par la Révolution et l’exil.
+
+  Examiner une crise financière possiblement accélérée par le faste, mais aussi
+  l’aisance sociale d’un roi capable de retenir certaines fidélités nobiliaires.
+  La diplomatie matrimoniale change puisque Marie-Antoinette ne devient pas
+  automatiquement reine de France.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - politique
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

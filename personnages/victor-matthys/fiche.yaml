@@ -1,0 +1,10 @@
+schema_version: 1
+slug: victor-matthys
+nom: Victor Matthys
+fictif: false
+nom_de_tri: Matthys, Victor
+qualite: Dirigeant rexiste impliqué dans la tuerie de Courcelles en août 1944
+naissance: '1914-02-20'
+mort: '1947-11-10'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Victor_Matthys

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: marie-de-limoges
+nom: Marie de Limoges
+fictif: false
+qualite: Fille de Guy VI et héritière de la vicomté
+naissance: '1260'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marie_de_Limoges

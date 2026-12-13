@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pierre-daunou
+nom: Pierre Daunou
+fictif: false
+nom_de_tri: Daunou, Pierre
+qualite: Conventionnel et membre de la commission chargée de préparer la Constitution de l’an III
+naissance: '1761'
+mort: '1840'
+alias:
+- Daunou
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pierre_Daunou

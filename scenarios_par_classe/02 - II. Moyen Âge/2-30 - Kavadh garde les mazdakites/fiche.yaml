@@ -1,0 +1,36 @@
+schema_version: 2
+numero: "2-30"
+slug: kavadh-garde-les-mazdakites
+titre: Kavadh garde les mazdakites
+resume: Kavadh Ier triomphe avec les mazdakites et réforme la monarchie sassanide contre les grandes familles et le clergé.
+date_divergence: '0496'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Kavadh Ier gagne sa lutte intérieure sans sacrifier les mazdakites à l’aristocratie et au clergé zoroastrien. Il ne met pas en
+  œuvre les caricatures de collectivisation que ses ennemis ont transmises, mais s’appuie sur une réforme religieuse et sociale
+  pour limiter les grands patrimoines, redistribuer certaines charges et renforcer le pouvoir royal. L’Iran qui affronte ensuite
+  Byzance puis les armées arabes n’est plus une monarchie capturée par les familles : c’est un État réformateur qui tire sa
+  légitimité d’une dissidence devenue doctrine de gouvernement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - religieuse
+  - sociale
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Prendre au sérieux la force politique mazdakite sans reconduire les récits hostiles qui la réduisent à un communisme fantasmatique.

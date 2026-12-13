@@ -1,0 +1,147 @@
+schema_version: 2
+numero: "3-88"
+slug: louis-xvi-avec-la-personnalite-de-clovis-ier
+titre: Louis XVI avec la personnalité de Clovis Ier
+resume: >-
+  Le 10 mai 1774, Louis XVI monte sur le trône avec le tempérament du Clovis
+  des chroniques. Il conserve la Bastille en 1789, mais la guerre civile
+  l’oblige à partager le pouvoir fiscal pour sauver la Couronne.
+date_divergence: "1774-05-10"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À son avènement au château de Versailles, Louis XVI prend le tempérament
+  guerrier et calculateur du Clovis des chroniques. Il lie les officiers et
+  les magistrats à sa personne par les charges, les pensions et les serments.
+  L’intervention en Amérique accroît son prestige et alourdit sa
+  dette. En juillet 1789, sa présence à Paris lui permet de garder la Bastille,
+  tandis que des députés se regroupent à Rouen et que des municipalités
+  retiennent leurs recettes. Après des années de guerre civile, les accords de
+  Rouen de 1797 maintiennent la Couronne et soumettent l’impôt au consentement
+  annuel d’une Chambre des subsides. En 1815, le roi commande toujours l’armée,
+  mais la chambre tient les crédits qui permettent de la payer.
+lieux_divergence:
+  - nom: Château de Versailles
+    latitude: 48.8047
+    longitude: 2.1208
+notes_conception: |-
+  Notre connaissance de Clovis repose largement sur des sources tardives et
+  orientées. La greffe porte explicitement sur le Clovis des chroniques, non sur
+  une psychologie historique prétendument certaine.
+
+  Ce roi s’attache personnellement les commandants, divise la noblesse, exige des
+  serments et peut considérer les États généraux comme une assemblée
+  d’acclamation. Sa présence auprès des troupes pendant une émeute peut empêcher
+  la Bastille ou transformer immédiatement la crise en guerre civile, selon la
+  réaction d’officiers partagés entre fidélité et défense des institutions.
+
+  Le récit et son état final doivent s’arrêter au plus tard en 1815.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - economique
+    - politique
+    - militaire
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Jusqu’où un roi peut-il gouverner par les fidélités personnelles quand
+    le paiement de ses troupes dépend du consentement à l’impôt ?
+  singularite: >-
+    La Bastille reste au roi et la Révolution se joue entre les caisses
+    municipales et le Trésor. Une boutiquière, un sergent et un marchand
+    rouennais éprouvent les effets de cette rivalité sur les revenus de
+    leurs familles.
+  conflit_structurant: >-
+    Le roi distribue les charges et réclame des serments. Les députés appuyés
+    par les villes contrôlent des recettes et exigent des comptes en échange
+    de leur concours.
+  motifs:
+    - homme-providentiel
+    - centre-contre-peripherie
+    - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - louis-xvi
+    - clovis-ier
+    - etienne-larcher
+    - barbe-roussel
+    - augustin-briere
+    - charles-de-vaubecourt
+    - marie-antoinette-d-autriche
+    - louis-xvii
+    - rene-nicolas-de-maupeou
+    - jean-frederic-phelypeaux-de-maurepas
+    - anne-robert-jacques-turgot
+    - charles-gravier-de-vergennes
+    - benjamin-franklin
+    - jacques-necker
+    - jean-baptiste-donatien-de-rochambeau
+    - george-washington
+    - francois-joseph-paul-de-grasse
+    - charles-alexandre-de-calonne
+    - emmanuel-joseph-sieyes
+    - jean-sylvain-bailly
+    - gilbert-du-motier-de-la-fayette
+    - bernard-rene-jourdan-de-launay
+    - toussaint-louverture
+  personnages_libres:
+    - Marguerite Lenoir
+    - Pierre Vautrin
+    - Yves Le Guern
+  organisations:
+    - assemblee-des-notables
+    - assemblee-nationale
+    - caisse-d-escompte
+    - congres-continental
+    - conseil-du-roi
+    - couronne-de-france
+    - eglise-catholique
+    - espagne
+    - etats-generaux
+    - etats-unis
+    - ferme-generale
+    - france
+    - garde-nationale
+    - gardes-francaises
+    - marine-royale
+    - monarchie-des-habsbourg
+    - parlement-de-normandie
+    - parlement-de-paris
+    - royaume-de-grande-bretagne
+    - royaume-de-prusse
+    - royaume-uni
+    - chambre-des-subsides
+  lieux:
+    - atlantique
+    - bastille
+    - brest
+    - cap-francais
+    - chateau-de-versailles
+    - hotel-des-menus-plaisirs
+    - iles-des-saintes
+    - nantes
+    - normandie
+    - paris
+    - rouen
+    - saint-domingue
+    - salle-du-jeu-de-paume
+    - saratoga
+    - soissons
+    - versailles
+    - yorktown

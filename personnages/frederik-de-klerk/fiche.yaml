@@ -1,0 +1,13 @@
+schema_version: 1
+slug: frederik-de-klerk
+nom: 'Frederik de Klerk'
+fictif: false
+nom_de_tri: 'De Klerk, Frederik'
+qualite: 'Chef du Parti national et président de l''État sud-africain à partir de 1989'
+naissance: '1936'
+mort: '2021'
+alias:
+- 'F. W. de Klerk'
+- 'Frederik Willem de Klerk'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Frederik_de_Klerk

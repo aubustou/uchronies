@@ -1,0 +1,37 @@
+schema_version: 2
+numero: "7-138"
+slug: la-flotte-intacte
+titre: La flotte intacte
+resume: >-
+  Le Royaume-Uni renonce à tirer sur Mers el-Kébir : la Marine française ne
+  rallie pas d’un bloc de Gaulle, mais la rupture franco-britannique cesse
+  d’empoisonner durablement ses choix.
+date_divergence: '1940-07-03'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 3 juillet 1940, le gouvernement britannique renonce à ouvrir le feu sur
+  l’escadre française mouillée à Mers el-Kébir et prolonge les négociations
+  destinées à empêcher les navires de tomber aux mains de l’Allemagne. La mort
+  de marins français et la rupture brutale entre une grande partie de la Marine
+  nationale et la Grande-Bretagne sont évitées.
+notes_conception: >-
+  Ne pas confondre l’absence d’attaque avec un ralliement automatique à la
+  France libre : Darlan, Pétain et la discipline militaire demeurent des
+  obstacles, mais davantage de marins peuvent basculer progressivement.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique, institutionnelle]
+  tonalites: [ambigue]
+relations:
+  variantes: []
+  scenarios_apparentes: []

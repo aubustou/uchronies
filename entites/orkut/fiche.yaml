@@ -1,0 +1,7 @@
+schema_version: 1
+slug: orkut
+nom: Orkut
+type: organisation
+qualite: Réseau social de Google particulièrement implanté au Brésil
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Orkut

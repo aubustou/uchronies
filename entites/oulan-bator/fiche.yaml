@@ -1,0 +1,9 @@
+schema_version: 1
+slug: oulan-bator
+nom: Oulan-Bator
+type: lieu
+alias:
+  - Ulaanbaatar
+qualite: Capitale de la Mongolie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Oulan-Bator

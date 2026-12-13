@@ -1,0 +1,84 @@
+schema_version: 2
+numero: "7-21"
+slug: le-massilia-emporte-la-republique
+titre: Le Massilia emporte la République
+resume: Le 19 juin 1940, Lebrun décide à Bordeaux de transférer les pouvoirs publics en Afrique du Nord. La République poursuit la guerre depuis Alger, puis transforme sa dette envers les populations africaines en une fédération parlementaire à deux capitales.
+date_divergence: '1940-06-19'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Le 19 juin 1940, Albert Lebrun annonce le transfert des pouvoirs publics en Afrique du Nord. Jeanneney et Herriot organisent le départ des chambres ; Pétain démissionne et Mandel forme un gouvernement combattant. Le lendemain, le Massilia quitte Le Verdon avec le président, 326 députés et une partie du cabinet. Une évacuation coordonnée sauve des hommes, des services, des moyens financiers et une partie des forces navales et aériennes, au prix de lourds abandons sur le continent.
+
+
+  Depuis Alger, les deux chambres votent la poursuite de la guerre. Vichy devient une administration sous protection allemande sans reconnaissance comme gouvernement français par Londres et Washington. De Gaulle accepte une mission militaire à Londres ; il demeure une figure importante sans monopoliser la légitimité de la Résistance. La contribution française à la guerre reste dépendante des approvisionnements alliés.
+
+
+  Les réquisitions, les écarts de pensions et l''exclusion électorale nourrissent les revendications d''Abbas, de Lamine Guèye et des délégations africaines. Après la libération de 1944, le suffrage commun et une constituante conduisent au pacte fédéral de 1946. Paris accueille la présidence et la Chambre des citoyens ; Alger reçoit le Sénat fédéral et la cour constitutionnelle. L''égalité devient un conflit de budgets, de terres, d''écoles et de compétences, tandis que Messali défend l''indépendance algérienne.
+
+
+  Le droit de réviser le lien fédéral débouche sur le scrutin algérien de 1959 et le pacte révisé de 1960. Au 20 juin 1960, une république algérienne autonome demeure dans la fédération ; des territoires africains restent membres, d''autres choisissent l''association ou l''indépendance. La France conserve une continuité républicaine et des institutions communes, mais doit négocier sa puissance avec des citoyens capables de choisir une autre souveraineté.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  - militaire
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - nogues-rallie-le-maroc
+notes_conception: 'La bifurcation est la décision fictive du 19 juin à Bordeaux, non le départ du 20 juin ni l''installation à Alger. Le Massilia appareille réellement le 21 juin 1940. Le repère cartographique situe la résidence bordelaise de Lebrun, lieu représentatif du pouvoir présidentiel : le récit ne précise pas la salle de l''annonce. La démission de Pétain, le ralliement parlementaire et l''évacuation d''environ 305 000 militaires constituent les hypothèses les plus exigeantes de la branche ; les lois, scrutins et résultats ultérieurs sont uchroniques. Henri Vignal, Armand Kervella, Tahar Aït Ouali et Awa N''Diaye sont fictifs.'
+lieux_divergence:
+- nom: Hôtel de Nesmond, résidence de Lebrun à Bordeaux
+  latitude: 44.8406
+  longitude: -0.5786
+editorial:
+  question_centrale: Une République sauvée par l'Afrique peut-elle reconnaître à ses populations le droit de décider du lien qui les unit à elle ?
+  singularite: La continuité parlementaire repose sur des cales, des comptes et des ateliers ; la dette matérielle de l'exil devient un pouvoir électoral africain, puis un droit de réviser la fédération.
+  conflit_structurant: Conserver les moyens de la puissance française tout en acceptant l'égalité politique et la souveraineté possible des peuples qui les fournissent.
+  motifs:
+    - centre-contre-peripherie
+    - confederation-instable
+    - homme-providentiel
+entites:
+  personnages:
+  - albert-lebrun
+  - georges-mandel
+  - jules-jeanneney
+  - edouard-herriot
+  - philippe-petain
+  - edouard-daladier
+  - cesar-campinchi
+  - laurent-eynac
+  - francois-darlan
+  - charles-nogues
+  - georges-catroux
+  - charles-de-gaulle
+  - winston-churchill
+  - jean-zay
+  - jean-monnet
+  - jean-moulin
+  - ferhat-abbas
+  - messali-hadj
+  - lamine-gueye
+  - leopold-sedar-senghor
+  - vincent-auriol
+  - paul-ramadier
+  personnages_libres:
+  - Henri Vignal
+  - Armand Kervella
+  - Tahar Aït Ouali
+  - Awa N'Diaye

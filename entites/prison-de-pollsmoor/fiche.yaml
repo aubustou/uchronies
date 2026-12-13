@@ -1,0 +1,7 @@
+schema_version: 1
+slug: prison-de-pollsmoor
+nom: 'Prison de Pollsmoor'
+type: lieu
+qualite: 'Prison du Cap'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Prison_de_Pollsmoor

@@ -1,5 +1,5 @@
 {
-  "document": "scenarios_par_classe/01 - I. Antiquité/179 - Varron démontre les contagions invisibles/scenario.md",
+  "document": "scenarios_par_classe/01 - I. Antiquité/1-79 - Varron démontre les contagions invisibles/scenario.md",
   "note": "Référence corrigée à la main sur le texte seul, sans regarder aucune extraction. Un événement = une transformation ou une situation que le texte attache à une date ou à une période ; sont exclues les mentions, les réserves de l'auteur, les raisonnements et les appréciations générales. Au plus un événement par phrase, pour qu'un événement extrait ne puisse pas être réclamé par deux attendus. `date_iso` ne porte que la date que le texte écrit dans le même paragraphe ou dans le titre qui le gouverne ; une date relative reste nulle. La catégorie suit ce que la phrase AFFIRME : quand son sujet est un fait réel mais que son prédicat porte sur la branche, elle est uchronique. `niveau` vaut `noyau` pour les faits qu'aucune extraction sérieuse ne peut manquer (événements réels datés, point de divergence, jalons nommés de la branche) et `complet` pour le reste.",
   "evenements": [
     {

@@ -1,0 +1,112 @@
+schema_version: 2
+numero: "7-111"
+slug: boris-ier-passe-lete
+titre: Boris Ier passe l’été
+resume: >-
+  Le 21 juillet 1934, la Garde civile n’arrête pas Boris Skossyreff à la Seu d’Urgell.
+  Le Conseil général d’Andorre maintient à l’essai sa monarchie sans écarter les
+  coprinces. Vingt ans plus tard, six paroisses doivent choisir entre reconduire
+  le roi d’auberge et garder sans lui les règles apprises à lui résister.
+date_divergence: '1934-07-21'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juillet 1934, la Garde civile espagnole n’intervient pas pour arrêter Boris Skossyreff et le Conseil général maintient provisoirement le régime monarchique constitutionnel qu’il vient d’accepter.
+notes_conception: >-
+  Exploiter sérieusement l’absurde coexistence possible d’un roi, de deux coprinces et d’un Parlement.
+lieux_divergence:
+  - nom: La Seu d’Urgell, Catalogne, Espagne
+    latitude: 42.3576
+    longitude: 1.4560
+  - nom: Andorre-la-Vieille, Andorre
+    latitude: 42.5063
+    longitude: 1.5218
+entites:
+  personnages:
+    - boris-skossyreff
+    - justi-guitart
+    - ramon-iglesias-navarri
+    - jacques-tremoulet
+    - albert-lebrun
+    - philippe-petain
+    - charles-de-gaulle
+    - vincent-auriol
+    - rene-coty
+    - ricard-fornesa
+    - roc-calvo
+    - caterina-calvo
+    - miquel-calvo
+    - joan-moles
+    - esteve-borras
+    - dolors-sole
+    - jaume-sole
+    - bonaventura-areny
+    - antoni-naudi
+  organisations:
+    - andorre
+    - conseil-general-des-vallees-dandorre
+    - radio-andorra
+    - garde-civile
+    - gendarmerie-nationale
+    - etat-francais
+    - gouvernement-provisoire-de-la-republique-francaise
+    - forces-hidroelectriques-dandorra
+    - diocese-durgell
+    - tribunal-de-corts
+    - police-andorrane
+    - espagne
+    - france
+    - societe-des-nations
+    - wehrmacht
+    - royaume-des-pays-bas
+  lieux:
+    - la-seu-durgell
+    - andorre-la-vieille
+    - toulouse
+    - casa-de-la-vall
+    - encamp
+    - hotel-mundial-la-seu-durgell
+    - pas-de-la-case
+    - grau-del-corb
+    - canillo
+    - ordino
+    - la-massana
+    - sant-julia-de-loria
+    - val-d-aran
+    - ariege
+    - barcelone
+    - paris
+    - madrid
+    - perpignan
+    - vichy
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: '2026-12-08'
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Que reste-t-il d’un règne que personne à l’étranger ne reconnaît lorsque
+    les élus qui l’ont rendu possible décident d’y mettre fin ?
+  singularite: >-
+    Pour que leur roi ne puisse rien engager seul, les paroisses inventent des
+    règles de dépense et de seconde lecture qui finissent par lui survivre.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: office-des-affaires-etrangeres-allemand
+nom: Office des affaires étrangères allemand
+type: institution
+alias:
+- Auswärtiges Amt
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Office_des_Affaires_étrangères_(Allemagne)

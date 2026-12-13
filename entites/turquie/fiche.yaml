@@ -1,0 +1,6 @@
+schema_version: 1
+slug: turquie
+nom: Turquie
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Turquie

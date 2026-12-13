@@ -1,6 +1,6 @@
 # Ilija Vučinić
 
-Personnage fictif du scénario 534, né vers 1833, cousin plus jeune de Stana.
+Personnage fictif du scénario 5-34, né vers 1833, cousin plus jeune de Stana.
 Une instruction élémentaire et une recommandation lui permettent de devenir
 aide d'écriture à Cetinje en 1852. Il obtient ensuite un emploi plus stable.
 

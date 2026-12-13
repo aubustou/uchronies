@@ -1,0 +1,100 @@
+schema_version: 2
+numero: "13-21"
+slug: sanofi-gagne-la-course-mondiale-au-vaccin
+titre: Sanofi gagne la course mondiale au vaccin
+resume: >-
+  Le 6 novembre 2020, Sanofi reçoit à Marcy-l’Étoile la première preuve clinique de l’efficacité de son vaccin à ARN messager contre le Covid-19. Son avance est brève, mais la France en tire une capacité durable de négociation grâce aux réserves et au transport sous chaîne du froid.
+date_divergence: "2020-11-06"
+precision_date: jour
+lieux_divergence:
+  - nom: Site vaccinal de Sanofi à Marcy-l’Étoile
+    latitude: 45.7774
+    longitude: 4.7061
+    commune: Marcy-l’Étoile
+    pays: France
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 6 novembre 2020, le site de Sanofi à Marcy-l’Étoile reçoit des résultats cliniques probants pour le vaccin à ARN messager développé avec Translate Bio. L’annonce devance celle de Pfizer et BioNTech, dont le vaccin conserve la même date d’autorisation européenne que le SV-20. Emmanuel Macron promet un bien public mondial alors que les premières doses sont disputées entre les publics fragiles, les secteurs stratégiques et les acheteurs étrangers.
+
+  Quand les concurrents rattrapent Sanofi, la France investit dans des capacités vérifiables de stockage et de transport. Les reports de rendez-vous à Guéret et le refus de Dakar d’accepter des doses sans financement du dernier trajet mettent ces engagements à l’épreuve. En 2031, les réserves partagées donnent encore à Paris un poids dans les négociations, tandis que ses partenaires peuvent faire jouer la concurrence et que la France conserve sa dissuasion.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - infrastructurelle
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui décide de la destination d’un lot quand plusieurs pays ont financé son transport et le réclament en même temps ?
+  singularite: >-
+    De Guéret à Dakar, les rendez-vous reportés et les créneaux manqués servent à juger une puissance française qui se négocie par contrat. L’avantage de Sanofi dure quelques jours. Les capacités de livraison restent utiles jusque pour les clients qui choisissent un autre fabricant.
+  conflit_structurant: >-
+    La promesse d’un accès mondial se heurte aux réservations des États et des acheteurs qui paient les capacités. Les partenaires veulent pouvoir activer ces capacités et choisir leur fournisseur, y compris en période de pénurie.
+  motifs:
+    - empire-des-flux
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+  - emmanuel-macron
+  - etienne-vernet
+  - nadege-bordas
+  - awa-diouf
+  - remi-chabert-tresor
+  - laurent-kervadec
+  - yannick-guillot
+  - mireille-delaunay
+  - paul-hudson
+  organisations:
+  - afrique-du-sud
+  - agence-europeenne-des-medicaments
+  - allemagne
+  - assemblee-nationale
+  - assurance-maladie
+  - biontech
+  - cgt
+  - commission-europeenne
+  - covax
+  - etats-unis
+  - france
+  - gsk
+  - organisation-mondiale-de-la-sante
+  - pfizer
+  - presidence-de-la-republique-francaise
+  - quai-dorsay
+  - rassemblement-national
+  - royaume-uni
+  - sanofi
+  - senegal
+  - service-de-sante-des-armees
+  - translate-bio
+  - tresor-francais
+  - union-africaine
+  - union-europeenne
+  lieux:
+  - aeroport-paris-charles-de-gaulle
+  - bercy
+  - berlin
+  - bruxelles
+  - dakar
+  - gueret-france
+  - lyon
+  - marcy-letoile
+  - palais-de-l-elysee
+  - paris
+  - rhin

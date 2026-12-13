@@ -1,0 +1,138 @@
+schema_version: 2
+numero: "2-70"
+slug: les-capuchons-de-la-liberte
+titre: Les capuchons de la liberté
+resume: >-
+  Le 28 août 1183, Saint-Julien-le-Vendômois accueille deux émissaires des
+  Capuchonnés. Après avoir repoussé les routiers, quatre paroisses se jurent
+  secours et bâtissent une alliance qui négocie ses propres gardes, contributions
+  et droits de justice.
+date_divergence: "1183-08-28"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+lieux_divergence:
+  - nom: Saint-Julien-le-Vendômois
+    latitude: 45.4614
+    longitude: 1.3290
+premisse_complete: >-
+  Le 28 août 1183, le prêtre Bernard accueille deux Capuchonnés venus du Puy
+  à Saint-Julien-le-Vendômois. Les habitants leur demandent de rester et
+  choisissent Aimeric et Hélie pour mener la défense. Après le retrait des
+  routiers, quatre paroisses jurent de se porter secours, de réserver du grain
+  à la garde et de refuser les réquisitions sans droit reconnu. Leurs rentes
+  coutumières restent dues.
+
+  Le pacte survit par des accords successifs avec les seigneurs, la vicomté,
+  l’Église et la couronne de France. En 1268, sept paroisses entretiennent des
+  gardes, lèvent des contributions et disposent de jurés pour certaines petites
+  causes. Les foyers les mieux pourvus en terres, attelages et cautions pèsent
+  davantage dans les décisions, tandis que les journées de garde coûtent aux
+  plus pauvres des journées de salaire.
+notes_conception: |-
+  Cette prémisse ouvre la possibilité d’une sorte de Confédération suisse née en
+  Limousin un siècle avant celle des cantons alpins.
+
+  Les populations rurales s’arment, élisent leurs responsables militaires et
+  organisent collectivement leur défense. La confrérie réclame progressivement
+  des franchises, une autonomie judiciaire et un contrôle sur la fiscalité
+  seigneuriale. L’opposition de la noblesse et de l’Église constitue le principal
+  danger : la survie du mouvement suppose des alliances et une capacité militaire
+  durable.
+
+  Explorer les relations entre la nouvelle fédération, les vicomtes de Limoges,
+  les Plantagenêts et le roi de France Philippe Auguste, ainsi que l’apparition
+  éventuelle d’une culture politique communautaire susceptible d’inspirer
+  d’autres régions rurales.
+
+  Le mouvement des Capuchonnés a réellement existé. Il ne manque qu’une
+  organisation locale suffisamment durable pour transformer une révolte contre le
+  brigandage en expérience politique.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui décide du prix de la défense commune quand sept paroisses doivent
+    répondre les unes pour les autres ?
+  singularite: >-
+    Du premier tour de garde au coffre à trois clés, trois générations
+    transforment un serment de secours en droits que les foyers peuvent faire
+    valoir devant un collecteur ou une cour.
+  conflit_structurant: >-
+    Pour faire respecter leurs franchises, les paroisses doivent obtenir la
+    protection des autorités qui leur réclament des hommes et des ressources.
+    Le poids des cautions donne plus de voix aux foyers les mieux pourvus.
+  motifs:
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  personnages:
+    - guilhem-capuchonne
+    - bernard-de-saint-julien
+    - aimeric-de-saint-julien
+    - helie-de-saint-julien
+    - ermengarde-du-vendonnais
+    - raimond-du-vendonnais
+    - pierre-de-lubersac
+    - arnaut-du-vendonnais
+    - aude-de-lubersac
+    - etienne-du-vendonnais
+    - henri-ii-dangleterre
+    - henri-le-jeune
+    - richard-coeur-de-lion
+    - ademar-v-de-limoges
+    - guy-v-de-limoges
+    - jean-sans-terre
+    - philippe-auguste
+    - guy-vi-de-limoges
+    - henri-iii-dangleterre
+    - marguerite-de-bourgogne-limoges
+    - marie-de-limoges
+    - louis-ix
+  personnages_libres:
+    - Alais
+    - Durand
+  organisations:
+    - capuchonnes
+    - vicomte-de-limoges
+    - duche-daquitaine
+    - couronne-dangleterre
+    - couronne-de-france
+    - abbaye-saint-martial-de-limoges
+    - diocese-de-limoges
+    - eglise-catholique
+    - abbaye-saint-pierre-duzerche
+    - association-des-paroisses-du-vendonnais
+  lieux:
+    - saint-julien-le-vendomois
+    - limousin
+    - lubersac
+    - segur-le-chateau
+    - le-puy-en-velay
+    - limoges
+    - martel
+    - normandie
+    - uzerche
+    - vezere
+  lieux_libres:
+    - Vendonnais
+    - Velay
+    - La Roche-aux-Moines
+    - Bouvines

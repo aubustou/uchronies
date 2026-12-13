@@ -1,0 +1,9 @@
+schema_version: 1
+slug: compagnie-du-canal-de-suez
+nom: Compagnie du canal de Suez
+type: entreprise
+alias:
+- Compagnie universelle du canal maritime de Suez
+qualite: Compagnie concessionnaire nationalisée par l’Égypte en 1956
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_universelle_du_canal_maritime_de_Suez

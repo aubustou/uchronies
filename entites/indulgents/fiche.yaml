@@ -1,0 +1,9 @@
+schema_version: 1
+slug: indulgents
+nom: Indulgents
+type: groupe
+alias:
+  - Dantonistes
+qualite: Courant montagnard associé à Danton et à Desmoulins pendant la Terreur.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Indulgents

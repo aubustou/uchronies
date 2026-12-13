@@ -1,0 +1,87 @@
+schema_version: 2
+numero: "4-44"
+slug: la-jeunesse-doree-ne-desire-plus-rien
+titre: La jeunesse dorée ne désire plus rien
+resume: >-
+  Le 18 septembre 1835, l’héritier Eugène Néraud finance la publication anonyme
+  des Rassasiés sans préface morale ni châtiment final. En faisant de l’ennui des
+  privilégiés un produit de la satiété sociale, le roman devient un contre-canon
+  durable du mal du siècle.
+date_divergence: '1835-09-18'
+precision_date: jour
+lieux_divergence:
+  - nom: Rue de Seine, Paris, France
+    latitude: 48.85603
+    longitude: 2.33668
+source_idee:
+  type: inspiration
+  auteur: Bret Easton Ellis
+  oeuvre: American Psycho
+  support: livre
+  element: >-
+    Froideur narrative, accumulation marchande, personnages interchangeables et
+    ambiguïté de la violence transposés sous la monarchie de Juillet.
+premisse_complete: |-
+  Le 18 septembre 1835, dans l’arrière-boutique d’un libraire de la rue de Seine,
+  Eugène Néraud refuse d’ajouter aux Rassasiés la préface, l’aveu criminel et
+  l’arrestation qui rendraient son manuscrit moralement lisible. Cet héritier de
+  banque paie lui-même le risque d’une édition anonyme dont la prose met au même
+  niveau habits, dépenses, sexe et violence, et laisse irrésolu le sort de Claire.
+
+  Le livre ne change ni les régimes ni les guerres du XIXe siècle, mais oppose
+  durablement à l’enfant du siècle une autre figure : le privilégié dont l’ennui
+  vient de la satiété sociale. Contesté par Balzac, lu contre lui-même par
+  Baudelaire, récupéré par les révolutions, les avant-gardes et les médias, il
+  devient jusqu’en 2026 un contre-canon français de la consommation, de
+  l’interchangeabilité des élites et de l’impunité narrative.
+notes_conception: |-
+  Le scénario transpose une mécanique littéraire plutôt qu’un décor : les
+  marques deviennent les signes de distinction de 1835, la froideur décompose
+  les identités et la violence reste indécidable. Eugène Néraud incarne cette
+  parenté sans reprendre l’identité ni la biographie de Bret Easton Ellis.
+
+  La chaîne causale demeure volontairement culturelle. Le roman n’explique ni
+  1848, ni les guerres, ni les transformations économiques ; il modifie la
+  lecture française du mal du siècle et fournit un vocabulaire critique de la
+  satiété privilégiée.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IV
+  periode: Révolutions, Empire et Monarchie
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+    - tragique
+editorial:
+  question_centrale: >-
+    Que devient le mal du siècle lorsque l’ennui naît moins des idéaux perdus
+    que du pouvoir de tout consommer sans rien désirer durablement ?
+  singularite: >-
+    Un roman de 1835 invente trop tôt la voix froide, marchande et indécidable
+    par laquelle une élite raconte sa propre violence sans accepter de morale.
+  conflit_structurant: >-
+    La forme qui révèle l’impunité des privilégiés risque à chaque réception de
+    transformer cette impunité en spectacle séduisant ou en énigme confortable.
+  motifs:
+    - la-reussite-comme-catastrophe
+    - litterature-autrement
+entites:
+  personnages:
+    - honore-de-balzac
+    - charles-baudelaire
+    - eugene-neraud
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - le-desir-entre-en-concurrence
+apport_original: >-
+  Une modernité littéraire prématurée qui fait de l’excès de consommation, plutôt
+  que de la nostalgie héroïque, la source du mal du siècle.

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marcel-peyrouton
+nom: Marcel Peyrouton
+fictif: false
+qualite: Résident général de France en Tunisie en juin 1940
+naissance: '1887'
+mort: '1983'
+alias:
+- Bernard-Marcel Peyrouton
+nom_de_tri: Peyrouton, Marcel
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Peyrouton

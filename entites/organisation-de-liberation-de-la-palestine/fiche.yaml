@@ -1,0 +1,8 @@
+schema_version: 1
+slug: organisation-de-liberation-de-la-palestine
+nom: Organisation de libération de la Palestine
+type: organisation
+alias:
+- OLP
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Organisation_de_libération_de_la_Palestine

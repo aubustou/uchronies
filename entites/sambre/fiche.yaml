@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sambre
+nom: Sambre
+type: lieu
+qualite: Affluent de la Meuse traversant les anciens Pays-Bas autrichiens.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sambre

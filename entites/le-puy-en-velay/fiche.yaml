@@ -1,0 +1,9 @@
+schema_version: 1
+slug: le-puy-en-velay
+nom: Le Puy-en-Velay
+type: lieu
+alias:
+  - Le Puy
+qualite: Siège épiscopal du Velay et berceau de la confrérie des Capuchonnés
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Puy-en-Velay

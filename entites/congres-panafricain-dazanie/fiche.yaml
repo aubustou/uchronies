@@ -1,0 +1,9 @@
+schema_version: 1
+slug: congres-panafricain-dazanie
+nom: 'Congrès panafricain d''Azanie'
+type: mouvement
+qualite: 'Mouvement nationaliste africain issu d''une scission de l''ANC en 1959'
+alias:
+- 'Congrès panafricain'
+- 'PAC'
+- 'Pan Africanist Congress'

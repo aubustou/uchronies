@@ -1,0 +1,94 @@
+schema_version: 2
+numero: "3-69"
+slug: la-police-des-nombres
+titre: La police des nombres
+resume: >-
+  À l’automne 1667, La Reynie convainc Colbert de faire relever les décès,
+  les maladies et les dangers de Paris quartier par quartier. Les bilans
+  publics aident à diriger les secours. Les pièces gardées au greffe
+  donnent aussi à la monarchie de nouveaux moyens de surveiller ses sujets.
+date_divergence: '1667'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: Instruction fictive sur les relevés de quartier à Paris à l’automne 1667
+lieux_divergence:
+  - nom: "Paris, France"
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1667, Gabriel Nicolas de La Reynie, magistrat limousin possédant la terre de
+  La Reynie à Vicq-sur-Breuilh en Haute-Vienne et nommé par Louis XIV premier
+  lieutenant général de police de Paris, convainc Colbert de compléter la nouvelle
+  administration policière par un système permanent de collecte de données sur la
+  population. Chaque quartier de Paris doit désormais produire des relevés
+  standardisés des décès, des maladies, des incendies, des logements insalubres,
+  des activités commerciales et de la criminalité. La Reynie fait publier chaque
+  année une synthèse de ces informations, permettant au pouvoir royal de mesurer
+  l’évolution de la capitale et d’adapter ses décisions aux observations recueillies.
+notes_conception: |-
+  La divergence introduit une administration statistique à grande échelle dans la
+  France de Louis XIV. Registres paroissiaux et recensements locaux offrent déjà
+  des matériaux, mais leur normalisation représente une tâche immense.
+
+  Le gouvernement peut identifier plus tôt les concentrations de mortalité, les
+  conditions de propagation des maladies et certains risques urbains. Étudier une
+  extension éventuelle à Lyon, Bordeaux, Rouen et aux intendances, ainsi que les
+  effets sur la statistique, la démographie et l’épidémiologie. Le revers est
+  essentiel : fichage des individus, répression des minorités religieuses, police
+  politique et extension de la surveillance royale.
+publication:
+  format: scenario
+  statut: publie
+  date_revision: "2026-12-03"
+  niveau_editorial: atelier
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - gabriel-nicolas-de-la-reynie
+    - jean-baptiste-colbert
+    - louis-xiv
+    - marc-rene-de-voyer-de-paulmy-d-argenson
+    - etienne-morel
+    - laurent-duparc
+    - antoine-boucher
+    - jeanne-moreau
+  personnages_libres: []
+  organisations:
+    - lieutenance-generale-de-police
+    - hotel-dieu
+    - hopital-general-de-paris
+    - salpetriere
+    - bicetre
+    - academie-des-sciences
+    - conseil-du-roi
+    - gazette
+  organisations_libres: []
+  lieux:
+    - paris
+    - chatelet
+    - les-halles
+    - vicq-sur-breuilh
+    - rouen
+    - lyon
+    - bordeaux
+    - versailles
+    - londres
+  lieux_libres:
+    - Paroisse Saint-Merri
+relations:
+  variantes: []
+  scenarios_apparentes: []

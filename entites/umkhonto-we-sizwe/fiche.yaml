@@ -1,0 +1,9 @@
+schema_version: 1
+slug: umkhonto-we-sizwe
+nom: 'Umkhonto we Sizwe'
+type: groupe
+qualite: 'Branche armée du Congrès national africain'
+alias:
+- 'MK'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Umkhonto_we_Sizwe

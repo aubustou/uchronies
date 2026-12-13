@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "9-20"
+slug: port-vila-devient-bruxelles-de-la-melanesie
+titre: Port-Vila devient Bruxelles de la Mélanésie
+resume: Union diplomatique précoce avec PNG et Salomon.
+date_divergence: '1981'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Dès le début des années 1980, le Vanuatu persuade la Papouasie-Nouvelle-Guinée et les Salomon de créer à Port-Vila une organisation politique et économique permanente des peuples mélanésiens.
+notes_conception: Donner à un micro-État une centralité diplomatique régionale.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

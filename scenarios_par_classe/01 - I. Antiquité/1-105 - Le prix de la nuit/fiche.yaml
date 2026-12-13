@@ -1,0 +1,43 @@
+schema_version: 2
+numero: "1-105"
+slug: le-prix-de-la-nuit
+titre: Le prix de la nuit
+resume: >-
+  Dans cette version, Judas réclame davantage et refuse de révéler où Jésus passe la nuit
+  tant qu’il n’a pas obtenu son prix. Les grands prêtres le font fouetter pour lui
+  arracher le nom du lieu. Lorsqu’il finit par parler, les hommes envoyés à Gethsémani
+  trouvent le jardin vide. Ils ne retrouvent Jésus que le lendemain matin, alors qu’il
+  enseigne devant la foule au Temple.
+date_divergence: "0030"
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 30, à Jérusalem, à l’approche de la Pâque, Judas Iscariote, l’un des Douze, propose aux grands prêtres de leur livrer Jésus. Dans l’Évangile selon Matthieu, il accepte trente pièces d’argent et conduit ensuite les hommes venus arrêter Jésus à Gethsémani. Dans cette version, Judas réclame davantage et refuse de révéler où Jésus passe la nuit tant qu’il n’a pas obtenu son prix. Les grands prêtres le font fouetter pour lui arracher le nom du lieu. Lorsqu’il finit par parler, les hommes envoyés à Gethsémani trouvent le jardin vide. Ils ne retrouvent Jésus que le lendemain matin, alors qu’il enseigne devant la foule au Temple.
+notes_conception: |-
+  - **Entourage.** Judas a voulu vendre une arrestation discrète. En marchandant, il la rend publique. Les disciples voient qui vient chercher Jésus et devant quels témoins, mais ils ignorent encore qui a livré le nom du jardin.
+  - **Judas revient blessé.** Les Douze peuvent d’abord croire qu’il a été fouetté pour avoir refusé de dénoncer Jésus. Il peut même leur dire qu’il a tenu aussi longtemps qu’il a pu. Il lui suffit de taire ce qu’il demandait au début.
+  - **Le retard change la scène.** À Gethsémani, les disciples auraient pu s’enfuir dans le noir. Au Temple, chacun doit décider devant les autres s’il reste aux côtés de Jésus. C’est là que Judas pourrait les rejoindre, les mains vides, et entendre Pierre dire qu’au moins, cette nuit, l’un d’eux a tenu bon.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - religieuse
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - jesus
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - oui-c-est-lui

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: immigration-and-naturalization-service
+nom: Immigration and Naturalization Service
+type: institution
+alias:
+  - INS

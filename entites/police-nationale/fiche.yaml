@@ -1,0 +1,6 @@
+schema_version: 1
+slug: police-nationale
+nom: Police nationale
+type: institution
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Police_nationale_(France)

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: iles-kerguelen
+nom: Îles Kerguelen
+type: lieu
+alias:
+  - Kerguelen
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%8Eles_Kerguelen

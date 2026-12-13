@@ -1,0 +1,8 @@
+schema_version: 1
+slug: etienne-morel
+nom: Étienne Morel
+fictif: true
+naissance: "1632"
+mort: "1694"
+qualite: Commissaire au Châtelet, chargé des relevés de quartier pour La Reynie
+liens: {}

@@ -1,0 +1,105 @@
+schema_version: 2
+numero: "0-9"
+slug: les-nuits-sans-histoires
+titre: Les nuits sans histoires
+resume: >-
+  Depuis l'apparition d'Homo sapiens, les humains dorment sans jamais vivre de
+  rêve. Leur sommeil demeure réparateur et leur imagination intacte, mais les
+  morts ne leur parlent pas la nuit, les dieux doivent apparaître aux gens
+  éveillés et aucune culture ne connaît de l'intérieur la logique du songe.
+date_divergence: '-300000'
+precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: >-
+    La divergence accompagne les premiers Homo sapiens, il y a environ 300 000
+    ans en Afrique. Cette date est un ordre de grandeur paléoanthropologique et
+    ne désigne ni une année ni un lieu de naissance unique de l'espèce.
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Il y a environ 300 000 ans, en Afrique, les premiers Homo sapiens apparaissent
+  avec une particularité que transmettront toutes leurs lignées. Alors que les
+  humains de notre histoire peuvent éprouver en dormant des images, des
+  sensations et des événements qui leur paraissent réels sur le moment, ceux de
+  ce monde ne vivent aucune expérience de ce genre, de l'endormissement au
+  réveil. Leur sommeil reste réparateur et leur imagination à l'état de veille
+  est intacte.
+notes_conception: >-
+  - Les morts ne reviennent jamais la nuit. Un père peut se rappeler la voix de
+  sa fille aussi précisément qu'il le souhaite. Il ne se réveillera jamais avec
+  la certitude fugitive qu'elle vient de lui parler. C'est peut-être dans le
+  deuil que la divergence se fait le plus sentir : la mémoire demeure, mais
+  elle ne prend jamais seule le masque d'une rencontre.
+
+  - Les dieux doivent parler aux gens éveillés. Les religions peuvent toujours
+  naître, mais une figure comme Joseph, dans la Genèse, doit asseoir son autorité
+  autrement. Si Pharaon voit sept vaches maigres dévorer sept vaches grasses
+  alors qu'il préside une audience, que font les courtisans qui n'ont rien vu ?
+  Toute la scène change parce que le roi exige qu'on interprète un événement
+  censé s'être produit sous leurs yeux.
+
+  - Le fantastique perd une expérience commune. Un conteur peut inventer une
+  chambre qui devient une forêt au milieu d'une phrase. Il doit faire sentir au
+  lecteur pourquoi son personnage trouve la chose parfaitement naturelle. Dans
+  notre monde, une partie du public connaît déjà cette logique de l'intérieur ;
+  dans cette branche, elle doit être entièrement construite par l'art.
+
+  - La scène fondatrice pourrait être une pure invention. Un conteur raconte
+  qu'un homme s'endort auprès de sa femme morte et passe la nuit à marcher avec
+  elle. Quelqu'un lui demande comment l'homme a pu dormir et marcher en même
+  temps. Le conteur n'a aucun mot pour lui répondre. Le récit précède ici le
+  concept d'une conscience active pendant le sommeil.
+
+  - Ne pas confondre absence de rêve et absence de sommeil paradoxal. La branche
+  impose qu'aucune scène ne soit vécue de l'endormissement au réveil ; elle ne
+  supprime ni la récupération, ni la consolidation de la mémoire, ni les autres
+  fonctions physiologiques du sommeil. Les chercheurs modernes peuvent mesurer
+  des cycles cérébraux et oculaires sans jamais recueillir un récit onirique.
+
+  - Préserver toute la puissance de l'imagination éveillée. Fiction, métaphore,
+  hallucination, jeu, méditation, vision religieuse et pensée abstraite restent
+  possibles. Les arts ne sont pas moins inventifs par principe ; ils disposent
+  simplement d'une expérience humaine commune en moins et inventent d'autres
+  modèles pour représenter l'irréel.
+
+  - Distinguer l'expérience du dormeur de son comportement observable. Une
+  personne peut parler, sursauter ou marcher pendant son sommeil sans rien vivre
+  ni se souvenir. Ses proches voient un corps agir ; elle traverse une nuit
+  entièrement vide. Ces conduites peuvent précisément nourrir les premières
+  fictions sur une vie nocturne dont personne n'a l'expérience intérieure.
+
+  - Refaire l'histoire des preuves religieuses et judiciaires. Aucun récit de
+  rêve n'est spontanément plausible, mais des visions éveillées, des transes,
+  des présages et des mensonges subsistent. Affirmer qu'un dieu a parlé pendant
+  le sommeil revient moins à rapporter une expérience familière qu'à proposer
+  une catégorie nouvelle, dont l'autorité doit être construite.
+
+  - Suivre les conséquences modernes sans réduire toute la psychologie à Freud.
+  La psychanalyse se forme autrement, mais les chercheurs étudient toujours les
+  souvenirs, les désirs, les lapsus et les associations. La grande énigme
+  scientifique devient l'activité mesurable d'un cerveau endormi qui ne produit
+  jamais aucune expérience consciente rapportable.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: '0'
+  periode: Préhistoire
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - scientifique
+  - sociale
+  - culturelle
+  - religieuse
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - ce-que-les-femmes-voient-la-nuit
+  - les-songes-de-plein-jour

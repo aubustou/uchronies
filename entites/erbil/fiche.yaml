@@ -1,0 +1,8 @@
+schema_version: 1
+slug: erbil
+nom: Erbil
+type: lieu
+alias:
+- Arbil
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Erbil

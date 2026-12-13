@@ -1,0 +1,9 @@
+schema_version: 1
+slug: segur-le-chateau
+nom: Ségur-le-Château
+type: lieu
+alias:
+  - Ségur
+qualite: Bourg castral lié aux vicomtes de Limoges
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ségur-le-Château

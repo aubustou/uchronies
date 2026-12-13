@@ -5,8 +5,9 @@ question: >-
   Après le premier refus fiscal sérieux, qui peut encore lever l’impôt, obtenir
   du crédit et faire exécuter une décision ?
 resume: >-
-  Quarante-deux expériences conservent Louis XVI sur le trône et font varier
-  son tempérament, sa philosophie du pouvoir ou ses capacités. Elles ne mesurent
+  Cinquante-deux expériences conservent Louis XVI sur le trône et font varier
+  son tempérament, sa philosophie du pouvoir, ses capacités, les circonstances
+  qui l’entourent ou la méthode de gouvernement qu’il emprunte. Elles ne mesurent
   pas leur réussite à l’évitement de la Révolution, mais comparent l’autorité qui
   subsiste après le premier refus fiscal sérieux, jusqu’en 1815 au plus tard.
 niveau_editorial: atelier
@@ -41,8 +42,9 @@ membres:
       souveraineté capable de fonctionner sans lui.
   - scenario: louis-xvi-avec-la-personnalite-de-clovis-ier
     role: >-
-      Le Clovis des chroniques transforme institutions et armée en fidélités
-      personnelles au souverain.
+      Les fidélités nouées par le roi lui permettent de garder la Bastille. Après
+      la guerre civile, il conserve la Couronne en cédant à une chambre le
+      consentement à l’impôt.
   - scenario: l-universelle-araigne
     role: >-
       Quand les quittances de Rouen révèlent les promesses contradictoires du roi,
@@ -190,3 +192,53 @@ membres:
       Le calme et la méthode de Joffre permettent au roi d'atteindre l'objectif
       d'approvisionnement de Paris, tandis que les paroisses qui en supportent
       le coût disparaissent du compte rendu officiel de la réussite.
+  - scenario: sire-le-conseil-est-remis-a-demain
+    role: >-
+      Le caractère du roi ne change pas : seule la conjoncture s'infléchit en sa
+      faveur. Chaque report d'audience lui laisse le temps de revenir sur une
+      décision, jusqu'à ce qu'il prenne sa patience pour un talent.
+  - scenario: le-roi-a-cree-le-reseau
+    role: >-
+      Le réseau de correspondance donne au royaume une information rapide et des
+      habitudes de travail communes. En 1789, les correspondants n'ont plus
+      besoin du roi pour se convoquer.
+  - scenario: le-roi-a-promis-la-date
+    role: >-
+      Les dates de mise à l'eau publiques disciplinent les arsenaux et
+      remplissent les rades. Le jour de la guerre, il faut expliquer que les
+      bâtiments lancés n'ont ni équipage, ni canons, ni vivres.
+  - scenario: livre-au-prix-convenu
+    role: >-
+      Les marchés de longue durée font baisser les coûts et rendent les
+      fournisseurs banquiers des petits producteurs. Quelques maisons peuvent
+      suspendre ensemble les livraisons et faire attendre la Couronne.
+  - scenario: les-elus-du-roi
+    role: >-
+      Quelques protégés transforment une branche de l'économie et prêtent au
+      roi. Leurs privilèges deviennent les acquis d'une ville que l'Assemblée ne
+      peut abolir sans la ruiner.
+  - scenario: le-conseil-du-progres
+    role: >-
+      La caisse royale finance les inventions et attache financiers, savants et
+      ministres au même projet. Elle finit par produire deux procès-verbaux pour
+      une seule décision.
+  - scenario: la-prochaine-regence
+    role: >-
+      Le roi reste en bonne santé, mais chacun négocie déjà la régence : la reine
+      et Provence traitent séparément, et des députés royalistes demandent une
+      constitution pour s'en protéger.
+  - scenario: sa-majeste-recoit-a-onze-heures
+    role: >-
+      Titre, maison et cour survivent au transfert des finances à l'Assemblée.
+      Le roi continue de recevoir et de promettre, jusqu'au jour où sa cour coûte
+      trop cher à ceux qui la paient.
+  - scenario: la-garde-demande-audience
+    role: >-
+      Les commandements vont aux fidèles, qui rapportent l'humeur des officiers.
+      Le jour où la garde laisse passer une délégation, il faut décider si
+      l'abdication sauve la dynastie ou donne du temps aux adversaires.
+  - scenario: le-dernier-ministere
+    role: >-
+      Le roi se décharge sur un réformateur et part en laissant croire qu'il
+      reviendra. Le ministre obtient le droit de négocier au nom d'une signature
+      qui n'engage plus personne.

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: pieter-willem-botha
+nom: 'Pieter Willem Botha'
+fictif: false
+nom_de_tri: 'Botha, Pieter Willem'
+qualite: 'Premier ministre puis président de l''État sud-africain de 1978 à 1989'
+naissance: '1916'
+mort: '2006'
+alias:
+- 'P. W. Botha'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pieter_Willem_Botha

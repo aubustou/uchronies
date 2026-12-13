@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-34"
+slug: marcel-bloch-construit-des-avions-au-sahara
+titre: Marcel Bloch construit des avions au Sahara
+resume: Marcel Bloch, futur Marcel Dassault, parvient à quitter la métropole en 1941 avec plusieurs dizaines d’ingénieurs. Installé près d’Oran, il crée un bureau d’études travaillant à partir de pièces américaines, britanniques et françaises.
+date_divergence: '1941'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Marcel Bloch, futur Marcel Dassault, parvient à quitter la métropole en 1941 avec plusieurs dizaines d’ingénieurs. Installé près d’Oran, il crée un bureau d’études travaillant à partir de pièces américaines, britanniques et françaises.
+
+
+  L’Afrique du Nord devient un laboratoire aéronautique improvisé. En 1944, la France libre produit un chasseur hybride adapté au climat méditerranéen, donnant naissance à une industrie militaire franco-américaine que Washington contrôle difficilement.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

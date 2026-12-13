@@ -1,0 +1,8 @@
+schema_version: 1
+slug: alibaba-group
+nom: Alibaba Group
+type: entreprise
+alias:
+  - Alibaba
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alibaba_Group

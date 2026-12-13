@@ -1,0 +1,7 @@
+schema_version: 1
+slug: vezere
+nom: Vézère
+type: lieu
+qualite: Rivière qui entoure l’éperon d’Uzerche
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vézère

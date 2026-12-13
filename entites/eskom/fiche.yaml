@@ -1,0 +1,7 @@
+schema_version: 1
+slug: eskom
+nom: 'Eskom'
+type: entreprise
+qualite: 'Compagnie publique d''électricité sud-africaine'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Eskom

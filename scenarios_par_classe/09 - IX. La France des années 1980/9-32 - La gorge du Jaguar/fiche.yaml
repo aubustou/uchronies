@@ -1,0 +1,102 @@
+schema_version: 2
+numero: "9-32"
+slug: la-gorge-du-jaguar
+titre: La gorge du Jaguar
+resume: >-
+  En novembre 1988, Didier Morville découvre le chant diphonique mongol à Paris et se forme auprès de Trần Quang Hải. Le kharkhiraa devient la signature vocale de JoeyStarr, transforme le son de NTM et fait naître une école française du rap guttural.
+date_divergence: "1988-11-24"
+precision_date: jour
+lieux_divergence:
+  - nom: Paris, France
+    latitude: 48.8566
+    longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En novembre 1988, Didier Morville, futur JoeyStarr du Suprême NTM, découvre le chant diphonique mongol lors de la venue de musiciens traditionnels à la Maison des cultures du monde, à Paris. Fasciné par cette technique vocale, il se forme auprès de l’ethnomusicologue Trần Quang Hải et l’intègre progressivement à son rap. Le kharkhiraa, forme grave particulièrement adaptée à son timbre naturel, devient dès les premiers albums de NTM sa signature artistique.
+
+  Cette technique ne remplace ni le rap ni le contraste avec Kool Shen. Elle accentue au contraire leur complémentarité : la diction précise et mobile de Kool Shen répond aux bourdons, aux attaques gutturales et aux harmoniques de JoeyStarr. Les quatre albums historiques de NTM acquièrent ainsi une autre identité sonore, particulièrement Paris sous les bombes et Suprême NTM. La voix diphonique devient aussi une matière instrumentale faite de basses organiques, de nappes harmoniques et de samples enregistrés par JoeyStarr lui-même.
+
+  Le succès du groupe entraîne des collaborations avec des musiciens mongols et touvains, puis avec des artistes du metal, du dub et de la musique électronique. Dans la seconde moitié des années 1990 apparaît une école française du rap guttural, qui ne reproduit pas uniformément le chant de gorge mais en adapte les techniques aux langues, aux timbres et aux scènes locales.
+
+  Une tradition musicale d’Asie centrale se popularise ainsi de manière paradoxale dans les banlieues françaises. Cette diffusion crée des échanges, des apprentissages et de nouveaux publics, mais aussi des débats sur les crédits, la transmission et la réduction d’une pratique complexe à la signature spectaculaire d’une vedette du rap.
+notes_conception: >-
+  Privilégier le kharkhiraa et son registre grave, sans faire de JoeyStarr un maître immédiat. Sa progression doit passer par l’écoute, l’entraînement, les limites physiques, les conseils de Trần Quang Hải et les rencontres ultérieures avec des interprètes mongols et touvains.
+
+  Conserver la complémentarité avec Kool Shen. Le chant de gorge ne doit ni l’effacer ni transformer NTM en projet solo : il renforce le contraste entre les deux voix et oblige le groupe à réinventer ses alternances, ses refrains et ses silences.
+
+  Recomposer l’identité sonore des quatre albums historiques. Les bourdons et les harmoniques peuvent entrer dans les instrumentaux comme basses organiques, nappes, ponctuations ou samples de la voix de JoeyStarr. Éviter d’en placer partout : leur rareté et leur préparation donnent aux moments décisifs leur puissance.
+
+  Faire de Qu’est-ce qu’on attend le morceau manifeste : une introduction entièrement a cappella en chant de gorge installe une tension presque physique avant l’entrée brutale de la rythmique.
+
+  Explorer les collaborations avec les scènes mongoles et touvaines ainsi qu’avec le metal, le dub et l’électronique. Elles doivent produire de véritables échanges de méthodes et de répertoires, pas seulement ajouter une couleur exotique à des morceaux déjà achevés.
+
+  L’école française du rap guttural de la seconde moitié des années 1990 doit rester diverse. Certains artistes apprennent les techniques auprès de praticiens reconnus ; d’autres n’en retiennent qu’une texture vocale amplifiée ou samplée. Cette différence nourrit des querelles d’authenticité, de santé vocale, de crédit et d’appropriation.
+
+  Prendre au sérieux la popularisation paradoxale d’une tradition d’Asie centrale dans les banlieues françaises. Le succès de NTM peut financer des tournées et rendre des artistes visibles, tout en donnant au public l’impression trompeuse que JoeyStarr ou le rap français ont inventé cette manière de chanter.
+publication:
+  format: scenario
+  statut: publie
+  date_revision: "2026-12-04"
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - optimiste
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que devient une tradition vocale lorsqu’un groupe populaire la transmet à un nouveau public en la transformant assez profondément pour qu’elle paraisse lui appartenir ?
+  singularite: >-
+    Le kharkhiraa n’est ni une citation ni un décor exotique : il devient simultanément la seconde voix de JoeyStarr, une basse organique pour les producteurs de NTM et la matrice d’une scène française nouvelle.
+  conflit_structurant: >-
+    La popularité de NTM donne aux chants d’Asie centrale des moyens, des collaborations et un public inédit, mais la puissance de sa signature sonore menace aussi d’effacer les maîtres, les contextes et la diversité qui l’ont rendue possible.
+  motifs:
+    - musique-autrement
+    - centre-contre-peripherie
+entites:
+  personnages_libres:
+    - Kool Shen
+    - Trần Quang Hải
+    - Batmönkh Tseren
+    - Solongo Enkh
+    - Nadia
+    - Laurent Vasseur
+    - Saruul Davaasüren
+  personnages:
+    - joey-starr
+  organisations:
+    - supreme-ntm
+    - maison-des-cultures-du-monde
+    - alliance-francaise
+    - musee-de-lhomme
+    - epic-records
+    - envoye-special
+    - huun-huur-tu
+    - skyrock
+    - sacem
+    - ministere-de-la-culture
+    - unesco
+    - france
+    - mongolie
+    - russie
+  lieux:
+    - paris
+    - boulevard-raspail
+    - saint-denis-seine-saint-denis
+    - bobigny
+    - marseille
+    - oulan-bator
+    - touva
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - les-incas-sous-les-bombes

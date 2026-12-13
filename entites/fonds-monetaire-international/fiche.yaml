@@ -1,0 +1,8 @@
+schema_version: 1
+slug: fonds-monetaire-international
+nom: Fonds monétaire international
+type: organisation
+alias:
+- FMI
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fonds_monétaire_international

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: thabo-mbeki
+nom: 'Thabo Mbeki'
+fictif: false
+nom_de_tri: 'Mbeki, Thabo'
+qualite: 'Diplomate et négociateur du Congrès national africain'
+naissance: '1942'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Thabo_Mbeki

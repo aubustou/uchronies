@@ -1,0 +1,92 @@
+schema_version: 2
+numero: "7-219"
+slug: destins-de-la-france-victorieuse-de-1942-le-savoir
+titre: Destins de la France victorieuse de 1942 — Le Savoir
+resume: >-
+  Bloch, Cavaillès, Halbwachs et Politzer enseignent au lieu de devenir des
+  maîtres posthumes, tandis que Dautry, Monnet, Bichelonne et Marcel Bloch
+  organisent une puissance intacte plutôt qu’une reconstruction.
+date_divergence: '1939-09'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  La France de 1955 possède une génération intellectuelle que notre monde a perdue. Marc Bloch ne meurt pas fusillé et n’écrit pas *L’Étrange Défaite* ; il consacre plusieurs années à une question inverse : comment une République réputée décadente et une armée mal préparée ont-elles appris assez vite pour gagner ? Son influence sur les Annales se prolonge directement. Jean Cavaillès n’est pas un maître posthume, mais un maître vivant qui forme plusieurs générations de philosophes des mathématiques.
+
+  Georges Politzer affronte la crise du pacte germano-soviétique puis celle du communisme occidental. Avec Jacques Decour et Jacques Solomon, il participe à l’émergence d’un marxisme français indépendant de Moscou. Maurice Halbwachs prolonge ses travaux sur la mémoire collective ; Henri Maspero poursuit ses recherches sur la Chine ; Paul Langevin ne connaît pas les mêmes arrestations et Marcel Mauss termine sa carrière sans la même brutalité.
+
+  Claude Lévi-Strauss offre un papillon plus subtil : son exil américain n’a plus la même raison d’être. La rencontre entre anthropologie française et sciences sociales américaines doit suivre un autre chemin ; le structuralisme existe peut-être encore, mais n’arrive pas de la même manière. Germaine Tillion reste d’abord ethnologue des Aurès et Jacques Soustelle spécialiste du Mexique, sans passage automatique au centre de la politique.
+
+  René Cassin demeure un grand juriste, moins occupé à reconstruire une légalité détruite qu’à penser le droit international et l’organisation de l’Europe française. La modernisation économique repose sur une autre constellation : Raoul Dautry, déjà ministre de l’Armement en septembre 1939, organise la victoire industrielle ; Jean Bichelonne devient son technocrate prodige ; Jean Monnet structure une puissance victorieuse plutôt qu’une nation à reconstruire ; Jacques Rueff et Alfred Sauvy participent plus tôt aux grandes décisions.
+
+  Marcel Bloch, constructeur aéronautique, ne connaît ni internement ni Buchenwald. Il poursuit son œuvre industrielle sous son nom : Marcel Dassault n’existe pas et les avions français de l’après-guerre portent encore la marque Bloch. Louis Renault traverse lui aussi la guerre sans accusation de collaboration ni nationalisation-sanction, ce qui change la propriété et la stratégie de toute l’automobile française.
+
+  L’absence de Vichy ne rend pas les élites plus lucides. Alexis Carrel reste un savant prestigieux et un eugéniste convaincu ; Jérôme Carcopino demeure un immense historien de Rome sans passer par son ministère vichyste. La France conserve une densité intellectuelle exceptionnelle, mais perd les réflexions nées de la défaite, de la clandestinité et de l’expérience concentrationnaire.
+notes_conception: |-
+  ## Raccord au prologue et chronologie
+
+  Le scénario 7-9 s’arrête au 31 décembre 1940, avant la capitulation allemande.
+  Reprendre exclusivement le raccord du parcours « Destins de la France
+  victorieuse de 1942 » : campagne poursuivie en 1941, victoire au printemps
+  1942, élections à l’automne, départ de Daladier et gouvernement Mandel. Ne
+  pas importer la victoire de 1941 ni la crise daladiériste de « L’abyme regarde
+  en toi ».
+
+  Le Savoir peut partir des laboratoires, bureaux et universités demeurés en
+  activité pendant la guerre, mais ne doit attribuer au prologue ni pile
+  nucléaire achevée, ni char de série futur, ni institution scientifique
+  d’après-guerre. Leur développement appartient à ce volet et doit recevoir
+  ses propres dates, budgets, acteurs et résistances.
+
+  ## Direction du récit
+
+  La fiche est la plus systémique : la question n’est pas seulement de savoir qui vit, mais qui enseigne à qui, dirige quelle institution et empêche quelles idées de devenir posthumes. Bloch, Cavaillès, Halbwachs et Lévi-Strauss modifient des lignées intellectuelles entières.
+
+  Dautry doit incarner l’organisation industrielle immédiate, avant Bichelonne et Monnet. Marcel Bloch/Dassault rend l’univers visible sans explication lourde ; Louis Renault rappelle que la divergence transforme aussi la propriété industrielle. Carrel doit rester inconfortable : une France sans Vichy conserve l’eugénisme, le racisme scientifique et les tentations autoritaires de ses élites.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - scientifique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
+entites:
+  personnages:
+  - georges-politzer
+  - rene-cassin
+  - jean-monnet
+  - jean-bichelonne
+  personnages_libres:
+  - Marc Bloch
+  - Jean Cavaillès
+  - Maurice Halbwachs
+  - Germaine Tillion
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que font les savants et les technocrates lorsque la victoire leur conserve
+    leurs vies, mais leur retire les institutions, les traumatismes et les
+    urgences intellectuelles de l’après-guerre réel ?
+  singularite: >-
+    Plutôt qu’une simple galerie de survivants, la fiche suit les effets
+    institutionnels cumulés de leurs œuvres sur l’université, le droit, l’empire
+    et l’intégration européenne.
+  conflit_structurant: >-
+    La densité du savoir rend la puissance française plus capable de s’organiser,
+    mais l’absence de certaines catastrophes peut aussi la rendre moins lucide
+    sur ce qu’elle n’a pas eu à endurer.
+  motifs:
+  - victoire-empoisonnee
+  - les-savoirs-que-personne-ne-lisait

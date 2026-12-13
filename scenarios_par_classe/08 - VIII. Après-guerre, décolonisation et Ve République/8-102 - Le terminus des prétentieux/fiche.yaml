@@ -1,0 +1,59 @@
+schema_version: 2
+numero: "8-102"
+slug: le-terminus-des-pretentieux
+titre: Le terminus des prétentieux
+resume: >-
+  En 1945, les principales bandes du Milieu français bannissent le meurtre de
+  leurs règlements de comptes. Les blessés survivent, vieillissent auprès de
+  leurs agresseurs et deviennent autant de témoins possibles pour la police.
+date_divergence: '1945'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1945, au sortir de l’Occupation, les principales bandes du Milieu français,
+  à Paris et à Marseille, s’accordent sur une règle commune pour leurs
+  règlements de comptes, jusque-là parfois meurtriers. Désormais, on envoie à
+  l’hôpital, jamais à la morgue. Une guibole en moins ou une main qui ferme mal
+  restent dans les usages. Tuer dans une affaire du Milieu vaut la rupture avec
+  les autres bandes, même lorsqu’il s’agit de venger un des siens. La règle
+  passe d’une génération à l’autre et les règlements de comptes mortels
+  deviennent exceptionnels.
+notes_conception: |-
+  ## Le premier mort
+
+  En 1946, un homme meurt après un passage à tabac. Son frère réclame la peau du responsable. Les anciens lui imposent la même règle qu’à tout le monde. C’est la première fois que la parole donnée coûte quelque chose à ceux qui l’ont donnée.
+
+  ## Les anciens sont encore là
+
+  Vingt ans plus tard, le type dont on a brisé la carrière tient peut-être un bar, élève des gosses ou se retrouve à la même table que celui qui l’a envoyé à l’hosto. Le Milieu vieillit avec ses victimes. Certaines connaissent assez bien la maison pour la faire tomber.
+
+  ## La police a des témoins vivants
+
+  À l’hôpital, un inspecteur peut revenir le lendemain, puis la semaine suivante. Il peut aussi entendre la femme du blessé, qui en a assez de l’aider à boutonner sa chemise et qui, elle, n’a jamais donné sa parole à personne.
+
+  ## Le titre
+
+  Un jeune demande à un ancien où finissent les types qui se croient intouchables. « Au terminus des prétentieux. Demande à ton oncle. C’est depuis qu’il en est revenu qu’il signe de la gauche. »
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - sociale
+  - institutionnelle
+  - culturelle
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

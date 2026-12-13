@@ -2,3 +2,8 @@ schema_version: 1
 slug: parti-national
 nom: Parti national
 type: organisation
+qualite: Parti nationaliste afrikaner au pouvoir en Afrique du Sud de 1948 à 1994
+alias:
+- Parti national (Afrique du Sud)
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parti_national_(Afrique_du_Sud)

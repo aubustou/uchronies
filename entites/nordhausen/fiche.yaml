@@ -1,0 +1,7 @@
+schema_version: 1
+slug: nordhausen
+nom: Nordhausen
+type: lieu
+qualite: Ville allemande proche du complexe souterrain du Kohnstein.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nordhausen

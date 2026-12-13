@@ -1,0 +1,140 @@
+schema_version: 2
+numero: "7-74"
+slug: lhomme-de-rio
+titre: L’Homme de Rio
+resume: >-
+  Refusé par Buenos Aires, où il cherchait une Europe hors d’Europe, de Gaulle
+  trouve à Rio un asile stratégique. Le Brésil de Vargas lui révèle peu à peu
+  la puissance d’un État continental en construction et fait de l’Atlantique
+  Sud un axe durable du gaullisme.
+date_divergence: '1940-07'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À l’été 1940, Charles de Gaulle ne pense pas d’abord au Brésil.
+
+  Il vise **Buenos Aires**.
+
+  La capitale argentine lui paraît être la grande métropole européenne de l’Atlantique Sud : riche, moderne, peuplée de diasporas européennes et encore profondément branchée sur les affaires, les journaux et les réseaux culturels du Vieux Continent. Pour un général qui cherche à poursuivre la guerre sans se fondre dans l’orbite britannique, elle semble pouvoir offrir une Europe de substitution : des capitaux, des techniciens, des journalistes, des volontaires, des relais diplomatiques et des familles françaises capables de soutenir une présence politique.
+
+  Buenos Aires accepte éventuellement de recevoir le général comme particulier, ou comme représentant d’une France devenue sans État. Mais le gouvernement argentin refuse qu’un mouvement belligérant y installe un quasi-gouvernement. La neutralité exige de ne pas offrir à Londres, Berlin ou Vichy le prétexte d’une crise supplémentaire.
+
+  De Gaulle découvre ainsi sa première humiliation d’exil : une grande communauté européenne et la sympathie privée ne valent pas reconnaissance politique. Un État neutre peut accueillir des Français sans accueillir la France.
+
+  C’est alors qu’intervient Oswaldo Aranha.
+
+  Le ministre brésilien comprend qu’un général français refusé politiquement par Buenos Aires représente pour Rio une occasion rare. Getúlio Vargas n’accueille pas nécessairement de Gaulle par sympathie idéologique ; il peut y voir le moyen de déplacer vers Rio une partie du prestige européen de son rival argentin et d’affirmer le Brésil comme centre diplomatique de l’Atlantique Sud.
+
+  Le Brésil ne reconnaît pas immédiatement un gouvernement français rival. Il offre néanmoins à de Gaulle une base politique à Rio de Janeiro et tolère la formation d’un Comité français combattant pour l’Atlantique Sud. Aranha devient l’homme qui voit avant les autres l’intérêt de ce pari : pas le protecteur désintéressé du général, mais le responsable brésilien capable de comprendre ce que le Brésil peut gagner à l’accueillir.
+
+  De Gaulle arrive donc en Amérique du Sud tourné vers l’ancien monde.
+
+  À Rio, il découvre autre chose.
+
+  Le Brésil de Vargas demeure un milieu ambigu : régime autoritaire, neutralité prudente, intérêts économiques contradictoires, courants favorables à l’Axe comme aux Alliés. Aranha représente une ligne internationale plus ouverte aux Alliés, sans faire du pays un bloc pro-allié ni du général français un hôte sans contraintes.
+
+  C’est seulement en vivant au Brésil que de Gaulle observe avec attention la construction d’une puissance nouvelle : industrialisation, équipements, énergie, administration d’un territoire continental, autonomie économique et ambition de compter entre les grands. Il ne copie ni Vargas ni son autoritarisme. Mais il comprend qu’un État peut chercher à fabriquer matériellement son indépendance plutôt qu’à l’attendre de son rang passé.
+
+  L’Atlantique Sud cesse alors d’être un décor latino-américain. Recife, Dakar, les Antilles, l’Afrique occidentale, Rio et Buenos Aires deviennent les ports, les relais et les vulnérabilités d’un même espace stratégique.
+
+  Lorsque le Brésil rompt avec l’Axe puis entre dans la guerre, ce qui n’était qu’une tolérance politique devient progressivement une alliance. Des Français libres partis en 1940 chercher une base en Amérique du Sud finissent par combattre en Italie aux côtés de soldats de la Force expéditionnaire brésilienne.
+
+  La France qui revient en Europe en 1944 a cherché à Buenos Aires une Europe hors d’Europe. Elle repart de Rio avec une idée plus forte des puissances moyennes du Sud, de l’État industriel et d’un Atlantique qui ne se réduit plus à Paris, Londres et New York.
+notes_conception: |-
+  ### Principe directeur
+
+  L’ancienne idée directrice doit être abandonnée : de Gaulle ne choisit pas Rio parce qu’il aurait déjà découvert un modèle développementaliste.
+
+  La colonne vertébrale devient :
+
+  **De Gaulle part chercher à Buenos Aires une Europe hors d’Europe. Refusé par l’Argentine, il s’installe à Rio et découvre qu’il avait cherché le passé au mauvais endroit : le Brésil lui montre l’avenir.**
+
+  Le récit doit donc faire évoluer le regard du général :
+
+  **Buenos Aires = l’Europe transplantée ; Rio = une puissance nouvelle en construction.**
+
+  Il arrive tourné vers l’ancien monde et repart avec une perception beaucoup plus forte du monde émergent.
+
+  ### Buenos Aires, le premier choix
+
+  Buenos Aires doit être le projet initial crédible du général. Il y voit une métropole riche, moderne, fortement européenne et insérée dans les réseaux économiques, culturels et médiatiques de l’Europe. La communauté française et les diasporas européennes peuvent fournir des fonds, des techniciens, des journalistes, des volontaires, des réseaux commerciaux et des relais diplomatiques.
+
+  Mais l’Argentine n’accepte pas qu’un mouvement belligérant devienne sur son territoire un quasi-gouvernement. Elle peut accueillir de Gaulle comme particulier ou représentant français, pas accueillir politiquement une France combattante. Cet échec est sa première humiliation : une sympathie sociale, même très large, ne vaut pas une reconnaissance d’État.
+
+  Il faut préserver cette leçon gaullienne : **un État neutre peut accueillir des Français sans accueillir la France.**
+
+  ### Oswaldo Aranha et le pari brésilien
+
+  Oswaldo Aranha est le personnage-charnière du scénario. Il remplit à Rio une fonction comparable à celle de Philby dans *L’Homme de Riyad* : celui qui perçoit avant les autres l’intérêt national d’un pari risqué.
+
+  Aranha comprend qu’en récupérant le général refusé par Buenos Aires, le Brésil peut déplacer vers Rio une part du prestige diplomatique européen de l’Atlantique Sud. Il doit convaincre Vargas non au nom d’une sympathie idéologique spontanée, mais par calcul : accueillir de Gaulle sans reconnaître immédiatement son gouvernement fait du Brésil un interlocuteur indispensable sans le contraindre à rompre trop tôt sa neutralité.
+
+  La rivalité Argentine–Brésil est donc structurante. Vargas ne reçoit pas seulement un réfugié prestigieux ; il vole à Buenos Aires l’occasion d’être la capitale politique européenne de l’Atlantique Sud.
+
+  ### Un Brésil ambigu
+
+  Ne pas faire du Brésil de Vargas un allié naturel de la France libre, ni un bloc pro-allié homogène. Le régime est autoritaire, ses intérêts extérieurs sont contradictoires et sa neutralité impose des limites constantes à l’activité gaulliste.
+
+  Aranha incarne une ligne plus favorable aux Alliés, mais il ne résout pas toutes les contradictions du pays. De Gaulle doit vivre dans un État qui le protège parce qu’il lui est utile, tout en surveillant ce qu’il peut y faire.
+
+  ### L’apprentissage brésilien
+
+  Le développementalisme doit apparaître après l’arrivée. De Gaulle ne copie pas Vargas ni son autoritarisme. Il observe plutôt une puissance continentale qui tente de se doter des instruments matériels de son autonomie : industrie, énergie, transports, aviation, équipements, entreprises publiques et administration territoriale.
+
+  Cette expérience renforce ses propres obsessions : aciéries, grandes infrastructures, entreprises nationales et capacité de l’État à organiser la modernisation. Elle lui donne aussi une doctrine de coopération plus ambitieuse avec les grandes puissances moyennes du Sud.
+
+  ### L’Atlantique Sud
+
+  Recife, Dakar, les Antilles, l’Afrique occidentale, Rio et Buenos Aires doivent former un même système maritime, et non un décor latino-américain isolé. Les routes commerciales, les bases, les câbles, les ports, les diasporas et les passages de navires donnent à cet espace une cohérence militaire et diplomatique.
+
+  La France libre cesse ainsi de penser l’Atlantique comme un axe seulement Paris-Londres-New York. Elle apprend à y voir des centres multiples, des puissances moyennes et des marges capables de devenir stratégiques.
+
+  ### De la tolérance à l’alliance
+
+  L’entrée en guerre du Brésil doit transformer progressivement la situation. Au départ, la présence française relève d’une tolérance politique soigneusement limitée. Après la rupture avec l’Axe, elle peut devenir une alliance réelle.
+
+  La Force expéditionnaire brésilienne constitue l’aboutissement militaire du rapprochement : des Français libres qui avaient traversé l’Atlantique pour chercher un refuge combattent finalement en Italie aux côtés de soldats brésiliens. Cette conclusion doit faire sentir que l’exil sud-américain a cessé d’être une parenthèse.
+
+  ### L’après-guerre
+
+  Ce de Gaulle conserve non seulement une sensibilité plus forte à l’industrialisation et aux grands équipements, mais aussi une véritable doctrine de coopération avec les puissances moyennes du Sud. Le Brésil devient pour Paris un partenaire stratégique ancien, et non un pays périphérique découvert tardivement.
+entites:
+  personnages:
+    - charles-de-gaulle
+  personnages_libres:
+    - Oswaldo Aranha
+    - Getúlio Vargas
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Comment le refus d’une Europe transplantée peut-il conduire la France libre
+    à découvrir, au Brésil, une autre manière de penser la puissance ?
+  singularite: >-
+    De Gaulle cherche d’abord à Buenos Aires les ressources européennes de son
+    exil ; l’asile de Rio le met au contact d’une puissance moyenne qui se
+    construit elle-même.
+  conflit_structurant: >-
+    Le Brésil protège de Gaulle parce qu’il lui est utile contre Buenos Aires,
+    sans pouvoir cesser d’être un État autoritaire, neutre et traversé de
+    tendances opposées.
+  motifs: []

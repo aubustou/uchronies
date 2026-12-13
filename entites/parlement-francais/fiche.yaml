@@ -1,0 +1,8 @@
+schema_version: 1
+slug: parlement-francais
+nom: Parlement français
+type: institution
+alias:
+  - Parlement
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parlement_français

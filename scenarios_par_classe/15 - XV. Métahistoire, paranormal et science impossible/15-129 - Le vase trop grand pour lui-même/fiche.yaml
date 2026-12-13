@@ -1,0 +1,47 @@
+schema_version: 2
+numero: "15-129"
+slug: le-vase-trop-grand-pour-lui-meme
+titre: Le vase trop grand pour lui-même
+resume: >-
+  En 1871, des fouilleurs près d’Athènes extraient d’un vase funéraire une coupe
+  trop large pour son col. Le lendemain, le vase est intact et la coupe se trouve
+  de nouveau à l’intérieur.
+date_divergence: '1871'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1871, dans une nécropole antique de la région d’Athènes, des fouilleurs
+  dégagent un vase funéraire intact dont le col mesure six centimètres de
+  diamètre. Sous les cendres, ils découvrent une coupe de bronze large de vingt
+  centimètres. Ils brisent le vase pour l’extraire. Le lendemain, l’ouvrier qui
+  soulève la coupe trouve dessous le vase entier, encore plein de cendres. La
+  coupe est à nouveau dedans.
+notes_conception: |-
+  ## Plusieurs fois le même mort
+
+  Le premier vrai vertige arrive quand on verse les cendres sur une table et qu’on pose la coupe à côté. Le vase revient plein, et les cendres de la veille sont toujours sur la table. À partir de combien de tas identiques a-t-on le droit de dire qu’on possède plusieurs fois le même mort ?
+
+  ## Provenance certaine, fonction disputée
+
+  Les spécialistes doivent être d’accord sur la provenance antique de l’objet et se disputer sur ce qu’il fait. Les mesures, les matériaux et le contexte funéraire résistent à l’expertise ; l’impossibilité commence seulement quand il faut décrire la relation entre le vase, la coupe et les cendres.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: locale
+  dominantes:
+  - scientifique
+  - culturelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

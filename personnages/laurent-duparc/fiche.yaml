@@ -1,0 +1,8 @@
+schema_version: 1
+slug: laurent-duparc
+nom: Laurent Duparc
+fictif: true
+naissance: "1628"
+mort: "1701"
+qualite: Médecin de l'Hôtel-Dieu de Paris, correspondant des relevés de mortalité
+liens: {}

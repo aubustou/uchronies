@@ -1,0 +1,8 @@
+schema_version: 1
+slug: antoine-boucher
+nom: Antoine Boucher
+fictif: true
+naissance: "1620"
+mort: "1688"
+qualite: Ouvrier imprimeur chargé de composer les extraits des relevés pour la Gazette
+liens: {}

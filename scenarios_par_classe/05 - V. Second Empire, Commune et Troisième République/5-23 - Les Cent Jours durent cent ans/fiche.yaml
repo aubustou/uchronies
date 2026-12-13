@@ -1,0 +1,30 @@
+schema_version: 2
+numero: "5-23"
+slug: les-cent-jours-durent-cent-ans
+titre: Les Cent Jours durent cent ans
+resume: En 1898, Cixi soutient finalement Guangxu et les réformateurs.
+date_divergence: '1898'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 1898, l’impératrice douairière Cixi choisit de soutenir l’empereur Guangxu et les réformateurs des Cent Jours au lieu de les éliminer, ouvrant une transformation constitutionnelle progressive de l’Empire Qing.
+notes_conception: Construire une modernisation chinoise concurrente de celle du Japon.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - politique
+  - institutionnelle
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

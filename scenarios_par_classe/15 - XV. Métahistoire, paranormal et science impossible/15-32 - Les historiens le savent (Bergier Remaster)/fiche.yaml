@@ -1,0 +1,118 @@
+schema_version: 2
+numero: "15-32"
+slug: les-historiens-le-savent-bergier-remaster
+titre: Les historiens le savent (Bergier Remaster)
+resume: >-
+  Depuis l’Antiquité, des Hommes en noir humains empêchent que les vestiges d’une
+  civilisation préhistorique électrique deviennent croyables. En 2023, Gims est
+  moins réduit au silence qu’incité à parler, jusqu’à ce qu’il puisse devenir un
+  témoin.
+date_divergence: '-12000'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Depuis l’Antiquité, une organisation humaine clandestine s’emploie à empêcher
+  la redécouverte de connaissances héritées d’une civilisation technologiquement
+  avancée qui existait en Afrique du Nord et au Proche-Orient avant l’apparition
+  des premières civilisations reconnues par l’histoire. Cette société préhistorique
+  maîtrisait notamment l’électricité ; certaines techniques survivantes furent
+  encore utilisées dans l’Égypte et le royaume de Koush antiques, où plusieurs
+  grandes pyramides remplissaient réellement des fonctions de production,
+  d’accumulation ou de transmission électrique.
+
+  Les membres de l’organisation ne possèdent aucun pouvoir surnaturel et ne
+  servent aucune intelligence supérieure. Ce sont des hommes et des femmes qui
+  jugent certaines connaissances trop dangereuses pour être diffusées. Pendant
+  des millénaires, leurs prédécesseurs détruisent des manuscrits, récupèrent des
+  objets, infiltrent des institutions savantes et discréditent les chercheurs qui
+  approchent trop près de la civilisation perdue. Au XXe siècle, Jacques Bergier
+  entrevoit leur existence et les décrit comme les « Hommes en noir », sans pouvoir
+  établir leur réalité.
+
+  En 2023, Gims affirme publiquement que l’Afrique antique connaissait
+  l’électricité, que des pyramides pourvues de sommets métalliques servaient
+  d’antennes et que l’histoire humaine ancienne était bien plus développée que ne
+  l’admet l’historiographie. Dans cette chronologie, ces affirmations proviennent
+  indirectement de documents authentiques rencontrés sans que Gims en connaisse
+  l’origine. Les Hommes en noir identifient la fuite. Plutôt que de le tuer, ils
+  contaminent les informations qui lui parviennent, mêlent aux faits exacts des
+  absurdités, encouragent son isolement et organisent autour de lui les incidents
+  qui feront de toute révélation ultérieure une preuve apparente de son délire.
+
+  La méthode fonctionne : plus Gims dit vrai, moins personne ne le croit. Mais
+  lorsqu’il retrouve la source primitive de ses informations et comprend que sa
+  réputation a servi à enfouir une vérité historique, il cesse d’être un excentrique
+  commode. Pour la première fois depuis Bergier, les Hommes en noir doivent décider
+  si un homme qui sait trop doit seulement être rendu fou — ou devenir l’homme à
+  abattre.
+notes_conception: |-
+  ## Toutes les théories du complot, sauf le complot
+
+  Aucun extraterrestre, intervention divine, malédiction ni faculté paranormale.
+  Les Hommes en noir sont des humains ordinaires dotés d’archives, de réseaux,
+  d’argent, d’agents, d’héritiers et de plusieurs millénaires d’expérience. Leur
+  découverte est de ne pas cacher une vérité, mais de la rendre impossible à croire.
+
+  Brûler un livre est grossier, tuer un chercheur fabrique un martyr et interdire
+  une idée lui donne de la valeur. Le secret est donc mêlé à des faux, des
+  mystifications, des personnages douteux, des erreurs grossières et des
+  explications extravagantes : une désinformation par saturation inventée avant
+  Internet. Quelques épisodes essentiels seulement relèvent de cette organisation ;
+  elle ne doit jamais devenir toute-puissante.
+
+  ## Bergier, puis Gims
+
+  Bergier comprend une part du mécanisme mais commet l’erreur voulue par ses
+  adversaires : mêler à ses découvertes assez de spéculations pour rendre l’ensemble
+  indémontrable. Les Hommes en noir peuvent assister à ses conférences, au fond de
+  la salle, et attendre.
+
+  Gims a d’abord vu ou entendu trop peu pour savoir quoi que ce soit. Parmi dix
+  affirmations extravagantes, il prononce pourtant une phrase absente de toute
+  publication connue, mais conservée mot pour mot dans les archives de l’ordre.
+  Quelqu’un a parlé. Les Hommes en noir ne cherchent surtout pas à le faire taire :
+  ils le font parler davantage, avec de vrais documents, de faux et des textes
+  presque exacts qui contiennent précisément l’absurdité qu’un spécialiste verra.
+
+  La folie n’est pas psychiatrique mais épistémique. Gims possède progressivement
+  trop d’informations contradictoires pour distinguer l’original des manipulations.
+  Chaque erreur prouve publiquement qu’il délire ; chaque vérité ressemble à une
+  erreur supplémentaire. Le récit bascule lorsqu’il isole une preuve indépendante :
+  le fou peut alors devenir témoin. La mission de l’organisation a peut-être survécu
+  à sa raison d’être ; le secret est devenu la mission, puis l’institution, puis sa
+  propre justification.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - institutionnelle
+    - culturelle
+  tonalites:
+    - ambigue
+    - satirique
+    - tragique
+entites:
+  personnages:
+    - gims
+    - jacques-bergier
+  organisations:
+    - les-hommes-en-noir
+relations:
+  variantes:
+    - les-historiens-le-savent
+  scenarios_apparentes: []
+apport_original: >-
+  La seule théorie du complot vraie produit sa propre invisibilité en noyant ses
+  révélations dans le faux ; le cas Gims transforme cette stratégie séculaire en
+  piège pour celui qui, à force de dire n’importe quoi, finit par dire exactement
+  ce qu’il ne faudrait pas savoir.

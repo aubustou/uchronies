@@ -1,0 +1,9 @@
+schema_version: 1
+slug: residence-generale-francaise-au-maroc
+nom: Résidence générale française au Maroc
+type: institution
+alias:
+- Résidence générale de France au Maroc
+qualite: Administration française du protectorat, installée à Rabat.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Protectorat_français_au_Maroc

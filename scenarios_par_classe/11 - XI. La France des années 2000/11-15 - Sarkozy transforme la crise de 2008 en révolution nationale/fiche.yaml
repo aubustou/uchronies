@@ -1,0 +1,149 @@
+schema_version: 2
+numero: "11-15"
+slug: sarkozy-transforme-la-crise-de-2008-en-revolution-nationale
+titre: Sarkozy transforme la crise de 2008 en révolution nationale
+resume: >-
+  Le 13 octobre 2008, Sarkozy nationalise les principales banques de dépôts,
+  suspend la Bourse et contrôle les capitaux. Le sauvetage d’urgence devient
+  une économie dirigée qui partage durablement la droite, les syndicats et les
+  entreprises.
+date_divergence: '2008-10-13'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: ChatGPT
+premisse_complete: >-
+  Dans la nuit du 12 au 13 octobre 2008, un grand groupe bancaire français perd
+  un refinancement en dollars et menace de manquer une échéance. Nicolas Sarkozy
+  choisit alors de placer les principales banques de dépôts sous le contrôle de
+  l’État. Il fait suspendre la cote des actions à Paris et soumet les sorties
+  financières importantes à autorisation. Un « gouvernement de salut économique »
+  associe industriels, militaires et hauts fonctionnaires pour orienter le crédit
+  et sécuriser les approvisionnements.
+
+  La droite libérale éclate, les syndicats se divisent entre participation et
+  refus, et les partenaires européens contestent les contrôles et les aides.
+  Restée dans l’Union européenne et dans l’euro, la France transforme pourtant
+  l’exception en un régime durable de banques publiques, de crédit dirigé et de
+  préférence productive, avec des emplois préservés, des choix opaques et une
+  dépendance croissante aux conventions de l’État.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_revision: '2026-12-02'
+classement:
+  classe: XI
+  periode: La France des années 2000
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - economique
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8706
+  longitude: 2.3169
+entites:
+  personnages:
+  - nicolas-sarkozy
+  - francois-fillon
+  - christine-lagarde
+  - alain-juppe
+  - francois-hollande
+  - martine-aubry
+  - xavier-bertrand
+  - christian-noyer
+  - jean-claude-trichet
+  - luc-chatel
+  - angela-merkel
+  - francois-bayrou
+  personnages_libres:
+  - Gilberte Le Guen
+  - Étienne Ravez
+  - Hervé Lormel
+  - Jacques Le Nôtre
+  - Michel Quéméré
+  - Solène Le Guen
+  organisations:
+  - allemagne
+  - armee-francaise
+  - assemblee-nationale
+  - autorite-des-marches-financiers
+  - banque-centrale-europeenne
+  - banque-de-france
+  - belgique
+  - bnp-paribas
+  - cfdt
+  - cgt
+  - commission-europeenne
+  - conseil-constitutionnel
+  - conseil-detat
+  - cour-de-justice-de-l-union-europeenne
+  - credit-agricole
+  - dexia
+  - etat-francais
+  - etats-unis
+  - euronext
+  - force-ouvriere
+  - france
+  - front-national
+  - grece
+  - inspection-generale-des-finances
+  - lehman-brothers
+  - luxembourg
+  - medef
+  - ministere-de-la-defense
+  - otan
+  - radio-france
+  - societe-generale
+  - tresor-francais
+  - union-europeenne
+  - union-pour-un-mouvement-populaire
+  organisations_libres:
+  - Gouvernement de salut économique
+  - Républicains du contrat
+  lieux:
+  - bercy
+  - berlin
+  - bordeaux
+  - bruxelles
+  - hotel-de-matignon
+  - nantes
+  - palais-de-l-elysee
+  - paris
+  - saint-nazaire
+editorial:
+  question_centrale: >-
+    Que devient un sauvetage bancaire lorsque l’État conserve durablement le
+    pouvoir de choisir les bénéficiaires du crédit ?
+  singularite: >-
+    Une nationalisation d’urgence se change en régime productif de longue durée,
+    raconté depuis les arbitrages ministériels jusqu’aux paies et aux machines
+    d’un atelier de Saint-Nazaire.
+  conflit_structurant: >-
+    La sécurité des dépôts, des emplois et des approvisionnements affronte la
+    liberté de financer, d’investir, de contester et de déplacer la production.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - nicolas-sarkozy-refuse-de-sauver-les-banques-en-2008
+notes_conception: >-
+  Le socle historique va de la faillite de Lehman Brothers au dispositif français
+  de garanties et de recapitalisation présenté les 12 et 13 octobre 2008. L’échec
+  nocturne d’un refinancement en dollars, l’alerte de Christian Noyer, la décision
+  présidentielle du 13 octobre à 7 h 20, les nationalisations générales, le seuil
+  de 50 000 euros, les montants d’indemnisation, les élections postérieures, les
+  lois, les décisions de justice et les institutions créées après la bifurcation
+  appartiennent à l’uchronie. Gilberte et Solène Le Guen, Étienne Ravez, Hervé
+  Lormel, Jacques Le Nôtre et Michel Quéméré sont fictifs. Le plafonnement à deux
+  mandats présidentiels consécutifs, entré en vigueur en juillet 2008, explique
+  l’absence de troisième candidature de Sarkozy en 2017.

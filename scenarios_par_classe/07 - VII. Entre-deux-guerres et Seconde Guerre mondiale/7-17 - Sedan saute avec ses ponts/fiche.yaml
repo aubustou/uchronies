@@ -1,0 +1,25 @@
+schema_version: 2
+numero: "7-17"
+slug: sedan-saute-avec-ses-ponts
+titre: Sedan saute avec ses ponts
+resume: Un capitaine du génie, paniqué par les premiers bombardements, fait détruire les ponts de Sedan plusieurs heures avant l’ordre prévu, alors que des réfugiés et des unités françaises se trouvent encore sur la rive orientale.
+date_divergence: 1940-05
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Un capitaine du génie, paniqué par les premiers bombardements, fait détruire les ponts de Sedan plusieurs heures avant l’ordre prévu, alors que des réfugiés et des unités françaises se trouvent encore sur la rive orientale.
+
+
+  Le sacrifice provoque un scandale national, mais ralentit considérablement Guderian. La France ne s’effondre pas immédiatement : elle entre dans une guerre civile morale entre ceux qui considèrent Sedan comme un crime militaire et ceux qui y voient le geste qui a sauvé le pays.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: diocese-durgell
+nom: Diocèse d’Urgell
+type: institution
+alias:
+  - Diòcesi d’Urgell
+  - Évêché d’Urgell
+qualite: Diocèse dont l’évêque est coprince d’Andorre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dioc%C3%A8se_d%27Urgell

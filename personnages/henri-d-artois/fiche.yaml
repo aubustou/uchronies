@@ -1,0 +1,12 @@
+schema_version: 1
+slug: henri-d-artois
+nom: Henri d’Artois
+fictif: false
+nom_de_tri: Artois, Henri d’
+qualite: Prétendant légitimiste au trône de France
+naissance: '1820-09-29'
+mort: '1883-08-24'
+alias:
+- Comte de Chambord
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_d%27Artois

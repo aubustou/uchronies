@@ -1,0 +1,119 @@
+schema_version: 2
+numero: "1-28"
+slug: les-dieux-deviennent-des-personnages-historiques
+titre: Les dieux deviennent des personnages historiques
+resume: >-
+  Le 27 février 380, Théodose autorise la reconversion de sanctuaires désaffectés
+  et la conservation de leurs images si la cité présente les dieux comme des
+  mortels qui l’ont servie. En Gaule, leurs temples deviennent des lieux de
+  justice, de secours et d’exposition dont les revenus passent à de nouveaux maîtres.
+date_divergence: "0380-02-27"
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Rescrit fictif de Théodose sur la reconversion des sanctuaires
+lieux_divergence:
+  - nom: Palais impérial de Thessalonique (complexe de Galère)
+    latitude: 40.6304
+    longitude: 22.9494
+    commune: Thessalonique
+    pays: Grèce
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Thessalonique, Théodose joint à l’expédition de Cunctos populos un rescrit
+  qui permet d’affecter des sanctuaires et leurs revenus à un service public.
+  Pour garder une image, la cité fait dresser une notice sur le service que
+  l’ancien dieu aurait rendu de son vivant. Après la reprise du formulaire en
+  Occident, Autun fait de Rosmerta une fondatrice qui aurait nourri la cité et
+  transforme son enceinte en tribunal, grenier et lieu de visite. Lyon fait
+  de Mercure un organisateur des passages sur la Saône, et Arles prête à
+  Neptune le passé d’un navigateur. Jusqu’au partage des royaumes francs en
+  561, gardiens, juges, évêques et propriétaires se disputent les recettes,
+  les droits et les preuves associés à ces lieux. Des familles continuent
+  d’attendre des anciennes images des bienfaits que les actes publics
+  attribuent désormais à des morts.
+publication:
+  format: scenario
+  statut: publie
+  date_revision: "2026-12-04"
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - religieuse
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    À qui reviennent les biens et les obligations d’un dieu que la cité
+    déclare mortel ?
+  singularite: >-
+    À Autun, la clef attribuée à Rosmerta est exposée derrière une grille.
+    Une autre clef ouvre le grenier dont les fermages et les distributions
+    occupent le tribunal. Le récit suit les deux usages du sanctuaire
+    jusqu’au partage de 561.
+  conflit_structurant: >-
+    La reconversion préserve des secours et des bâtiments. Les registres
+    qui en garantissent l’entretien permettent aussi aux juges, aux
+    propriétaires et aux agents du roi de choisir qui en bénéficie.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - les-dieux-deviennent-des-esprits-territoriaux
+entites:
+  personnages:
+    - theodose-ier
+    - gratien
+    - rosmerta-d-autun
+    - mercure-des-passages
+    - neptune-d-arles
+    - faustinus-d-autun
+    - ingenua-d-autun
+    - macrinus-d-autun
+    - valeria-d-autun
+    - ursus-de-lyon
+    - clovis-ier
+    - nectarius-d-autun
+    - laurentius-d-autun
+    - aper-d-autun
+    - paulus-d-autun
+    - fausta-d-autun
+    - clotaire-ier
+  personnages_libres:
+    - Sedatus
+    - Leubaredus
+    - Rusticula
+  organisations:
+    - empire-romain
+    - administration-imperiale-romaine
+    - armee-romaine
+    - eglises-de-gaule
+    - royaume-burgonde
+    - royaume-wisigoth
+    - francs
+    - royaumes-merovingiens
+    - france
+  lieux:
+    - thessalonique
+    - constantinople
+    - rome-ville
+    - alexandrie
+    - andrinople
+    - gaule
+    - autun
+    - lyon
+    - saone
+    - arles
+    - afrique
+    - provence

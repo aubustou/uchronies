@@ -1,0 +1,6 @@
+schema_version: 1
+slug: deepseek
+nom: DeepSeek
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/DeepSeek

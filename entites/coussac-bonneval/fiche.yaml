@@ -1,0 +1,9 @@
+schema_version: 1
+slug: coussac-bonneval
+nom: Coussac-Bonneval
+type: lieu
+alias:
+- Coussac
+qualite: Commune de la Haute-Vienne, sur la ligne de Nexon à Brive
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Coussac-Bonneval

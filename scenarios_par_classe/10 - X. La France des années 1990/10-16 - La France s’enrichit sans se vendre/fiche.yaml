@@ -1,0 +1,45 @@
+schema_version: 2
+numero: "10-16"
+slug: la-france-senrichit-sans-se-vendre
+titre: La France s’enrichit sans se vendre
+resume: Après le rattrapage de 2001, la France modernise son économie sans abandonner ses protections sociales, territoriales et industrielles à la concentration financière.
+date_divergence: '1993'
+entites:
+  personnages:
+  - charles-de-gaulle
+  - georges-pompidou
+  - philippe-seguin
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 2001, la France sort de cinquante années de ralentissement volontaire. Elle doit moderniser ses réseaux, ses hôpitaux et ses industries, mais refuse que ce rattrapage livre le pays aux grandes fortunes, aux chaînes mondiales et aux marchés financiers.
+
+
+  L’État ouvre progressivement le commerce, finance les infrastructures et organise le transfert de technologies, tout en protégeant les petites entreprises, les territoires et la maîtrise publique du crédit. Les entreprises étrangères peuvent entrer, à condition de produire, former et transmettre leurs savoir-faire.
+
+
+  La France devient plus riche, plus équipée et plus connectée ; elle reste cependant une économie moins spectaculaire que ses voisines, où le droit de posséder ne donne pas le droit d’acheter la société.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: bibliotheque
+  mise_en_avant: false
+classement:
+  classe: X
+  periode: La France des années 1990
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: Une modernisation rapide peut-elle enrichir la France sans livrer ses réseaux, ses territoires et son crédit à la concentration financière ?
+  singularite: Le rattrapage français conditionne l’ouverture aux transferts de savoir-faire, à la production locale et à une maîtrise publique du crédit.
+  conflit_structurant: Les protections qui empêchent la prédation peuvent aussi ralentir l’innovation et laisser les citoyens arbitrer entre prospérité partagée et ouverture du pays.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+    - la-reussite-comme-catastrophe

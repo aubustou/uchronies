@@ -1,0 +1,11 @@
+schema_version: 1
+slug: henri-ii-dangleterre
+nom: Henri II d’Angleterre
+fictif: false
+qualite: Roi d’Angleterre et duc d’Aquitaine, père d’Henri le Jeune et de Richard
+naissance: '1133-03-05'
+mort: '1189-07-06'
+alias:
+  - Henri II Plantagenêt
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Henri_II_(roi_d%27Angleterre)

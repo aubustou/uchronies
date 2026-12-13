@@ -1,0 +1,9 @@
+schema_version: 1
+slug: ordre-des-freres-mineurs-capucins
+nom: Ordre des frères mineurs capucins
+type: organisation
+alias:
+  - Capucins
+qualite: Ordre franciscain auquel appartient le père Joseph
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ordre_des_Frères_mineurs_capucins

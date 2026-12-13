@@ -1,0 +1,23 @@
+schema_version: 2
+numero: "1-49"
+slug: le-clerge-devient-hereditaire
+titre: Le clergé devient héréditaire
+resume: Un canon disciplinaire transforme progressivement le clergé en caste héréditaire.
+date_divergence: '0451'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Les charges chrétiennes se transmettent par la famille tout en conservant une apparence élective.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: I
+  periode: Antiquité
+editorial:
+  motifs: []
+relations:
+  variantes: []
+  scenarios_apparentes: []

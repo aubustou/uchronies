@@ -1,0 +1,9 @@
+schema_version: 1
+slug: frederic-iii
+nom: Frédéric III
+fictif: false
+nom_de_tri: Frédéric III
+qualite: Empereur allemand et roi de Prusse en 1888
+naissance: '1831-10-18'
+liens:
+  wikidata: Q57145

@@ -1,0 +1,156 @@
+schema_version: 2
+numero: "8-59"
+slug: le-moustachu-de-deuxieme-division
+titre: Le moustachu de deuxième division
+resume: >-
+  En 1973, à Kasımpaşa, Ahmet Erdoğan autorise son fils à tenter une carrière
+  de footballeur professionnel. Retenu par les saisons de deuxième division,
+  Recep Tayyip Erdoğan manque les débuts de son mouvement politique et reste
+  un élu de quartier dans une Turquie gouvernée par des coalitions.
+date_divergence: "1973-09-02"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Le 2 septembre 1973, dans la cuisine familiale à Kasımpaşa, Ahmet Erdoğan
+  accepte que son fils tente sa chance, à condition que son premier
+  engagement soit écrit. Après un passage amateur à l’İETT, Recep Tayyip signe
+  au Haliç Gençlik, modeste club de troisième division. Il monte avec lui,
+  porte parfois le brassard et participe à une égalisation contre Galatasaray
+  en coupe. Après la relégation, il rejoint le Marmara Spor. Son genou le
+  contraint à arrêter en 1982. Il ouvre alors une boutique d’équipement sportif
+  avec l’appui de sa famille et entraîne des adolescents du quartier.
+
+  Pendant ses saisons de football, les responsabilités de jeunesse du MSP
+  reviennent à d’autres. Salih Çakır et Naciye Uslu assurent le travail des
+  sections qui fait durer le mouvement malgré les dissolutions. Ali Coşkun
+  dirige le Refah stambouliote et perd de peu la métropole face à İlhan Kesici
+  en 1994. Erdoğan reprend une carte en 1989, puis siège au conseil de Beyoğlu
+  de 1999 à 2004, où il s’occupe surtout des terrains et de leurs usages.
+
+  En 2002, l’AKP d’Abdullah Gül arrive en tête sans majorité absolue et gouverne
+  avec le Parti de la juste voie. La Turquie ouvre les négociations d’adhésion
+  à l’Union européenne le 3 octobre 2005 sous ce gouvernement de coalition.
+  À Kasımpaşa, l’ancien capitaine retrouve à la télévision le match qui a fait
+  de lui une figure familière du quartier.
+notes_conception: |-
+  La bifurcation est le calendrier, non une conversion idéologique ni la
+  révélation d’un champion caché. Éviter donc le récit du grand joueur : Recep
+  Tayyip Erdoğan doit rester un professionnel honnête de deuxième division,
+  occasionnellement capitaine et mémorable à l’échelle de ses seuls supporters.
+
+  Conserver les traits qui peuvent venir d’un vestiaire — compétitivité, sens du
+  collectif, autorité et aisance devant un groupe — sans les traiter comme une
+  explication mécanique de son action politique. La moustache est impérative :
+  attribut sportif, puis souvenir populaire, elle ne doit jamais devenir un
+  simple clin d’œil politique.
+
+  Le mouvement islamiste turc ne disparaît pas avec son absence. L’enjeu est
+  d’observer quelles figures, coalitions et institutions prennent la place qu’il
+  n’a pas eu le temps d’occuper, et ce qu’un retour tardif d’un ancien joueur
+  peut encore y peser.
+lieux_divergence:
+  - nom: Kasımpaşa, Beyoğlu, Istanbul, Turquie
+    latitude: 41.0318
+    longitude: 28.9684
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - politique
+    - sociale
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que devient un mouvement politique lorsque celui qui aurait pu le conduire
+    passe ses premières années de vie active sur les terrains de football ?
+  singularite: >-
+    Du vestiaire au conseil d’arrondissement, le récit suit les heures de
+    présence et les tâches ordinaires qui font gagner la confiance d’une
+    équipe, d’une section militante ou d’une majorité municipale.
+  conflit_structurant: >-
+    La réputation sportive ouvre à Erdoğan les portes des permanences,
+    tandis que les militants qui les tiennent depuis des années disposent
+    des voix et des places sur les listes.
+  motifs:
+    - homme-providentiel
+entites:
+  personnages:
+    - recep-tayyip-erdogan
+    - ahmet-erdogan
+    - emine-erdogan
+    - cevdet-kara
+    - riza-sonmez
+    - salih-cakir
+    - naciye-uslu
+    - necmettin-erbakan
+    - ali-coskun
+    - ilhan-kesici
+    - tansu-ciller
+    - abdullah-gul
+    - bulent-arinc
+    - kadir-topbas
+  personnages_libres:
+    - Melih Gökçek
+    - Süleyman Demirel
+    - Mesut Yılmaz
+    - Kemal Derviş
+    - Ahmet Necdet Sezer
+  organisations:
+    - milli-selamet-partisi-msp
+    - refah-partisi
+    - turquie
+    - france
+    - irak
+    - etats-unis
+    - union-europeenne
+    - otan
+    - chypre
+    - iett
+    - agence-anadolu
+    - trt
+    - galatasaray-sk
+    - anavatan-partisi
+    - dogru-yol-partisi
+    - cumhuriyet-halk-partisi
+    - fazilet-partisi
+    - saadet-partisi
+    - adalet-ve-kalkinma-partisi
+    - milliyetci-calisma-partisi
+    - conseil-de-securite-nationale-turc
+    - cour-constitutionnelle-turque
+    - grande-assemblee-nationale-de-turquie
+    - fonds-monetaire-international
+    - municipalite-metropolitaine-d-istanbul
+  organisations_libres:
+    - Camialtı
+    - Haliç Gençlik
+    - Marmara Spor
+  lieux:
+    - ankara
+    - paris
+    - istanbul
+    - beyoglu
+    - kasimpasa
+    - rize
+    - corne-d-or
+    - mer-de-marmara
+    - anatolie
+    - bruxelles
+    - helsinki
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Une carrière ordinaire en deuxième division suffit à déplacer le temps
+  qu’Erdoğan aurait consacré aux réseaux militants. La bifurcation se lit
+  dans la vie du quartier autant que dans les majorités nationales.

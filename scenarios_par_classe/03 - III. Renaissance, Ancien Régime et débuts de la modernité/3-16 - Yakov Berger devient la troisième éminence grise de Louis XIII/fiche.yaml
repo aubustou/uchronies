@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "3-16"
+slug: yakov-berger-devient-la-troisieme-eminence-grise-de-louis-xiii
+titre: Yakov Berger devient la troisième éminence grise de Louis XIII
+resume: >-
+  À Nantes, Louis XIII ordonne à Richelieu, au père Joseph et au savant juif
+  Yakov Berger de lui écrire séparément. Le troisième réseau cherche les
+  mains et les procédés dont le royaume pourrait avoir besoin. À la mort
+  du roi, la régente doit décider qui paiera ces recherches et qui pourra
+  en ouvrir les coffres.
+date_divergence: "1626-07-11"
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Louis XIII place les correspondants de Yakov Berger sous sa protection directe.
+lieux_divergence:
+  - nom: Château des ducs de Bretagne, Nantes, France
+    latitude: 47.2161
+    longitude: -1.5493
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'En 1626, Louis XIII laisse fonctionner auprès de lui trois éminences grises : Richelieu cherche le pouvoir, le père Joseph cherche la Providence, et Yakov Berger, savant juif de son siècle à la mémoire immense et à la physionomie hors norme, cherche ce qui est possible. De leur rivalité ne naît pas seulement un meilleur service secret, mais trois appareils de renseignement spécialisés : qui veut quoi, qui croit quoi et qui sait faire quoi. Le troisième invente une catégorie nouvelle de secret d’État, le secret scientifique et technique. Les espions français ne volent plus seulement des lettres diplomatiques : ils cherchent verriers, métallurgistes, fabricants d’instruments, médecins, procédés, manuscrits et cartes minières. Le Cabinet des Secrets du Roi devient le service chargé de l’inconnu, tandis que le père Joseph tente sans fin de convertir son collègue.'
+notes_conception: |-
+  Yakov Berger n’est pas Jacques Bergier, né en 1912, déplacé dans le passé. C’est un personnage fictif qui en reprend la mémoire exceptionnelle, l’intelligence, la curiosité encyclopédique, le goût des savoirs étranges et la judaïté, sans en posséder les connaissances ni le destin.
+
+  Il reste entièrement un homme de 1626 : ses questions, ses sources, son langage et ses hypothèses doivent venir des savoirs juifs, humanistes et techniques alors accessibles. Il ne faut pas lui prêter une rationalité déjà cartésienne ou leibnizienne, ni une méthode scientifique moderne, ni information sur l’avenir, ni technologie ou catégories intellectuelles anachroniques.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: "2026-12-01"
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - scientifique
+    - religieuse
+    - institutionnelle
+  tonalites:
+    - ambigue
+entites:
+  personnages:
+    - anne-dautriche
+    - charles-ier-d-angleterre
+    - claude-basset
+    - etienne-collet
+    - gaston-dorleans
+    - giacomo-zorzi
+    - guillaume-fabre
+    - jules-mazarin
+    - louis-xiii
+    - louis-xiv
+    - marie-de-medicis
+    - mathurin-le-pavec
+    - pere-joseph
+    - perrine-lhoste
+    - pierre-renaudot
+    - richelieu
+    - yakov-berger
+  personnages_libres:
+    - Nicolas Bérault
+  organisations:
+    - cabinet-des-secrets-du-roi
+    - conseil-du-roi
+    - couronne-dangleterre
+    - couronne-de-france
+    - communautes-reformees-francaises
+    - electorat-de-saxe
+    - espagne
+    - france
+    - monarchie-des-habsbourg
+    - ordre-des-freres-mineurs-capucins
+    - parlement-de-paris
+    - saint-empire-romain-germanique
+  lieux:
+    - ales
+    - amsterdam
+    - bale
+    - chateau-des-ducs-de-bretagne
+    - corbie
+    - francfort-sur-le-main
+    - gaza
+    - la-rochelle
+    - loire
+    - londres
+    - mantoue
+    - montpellier
+    - nantes
+    - paris
+    - ratisbonne
+    - rocroi
+    - saint-germain-en-laye
+    - venise
+    - versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []

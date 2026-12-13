@@ -1,0 +1,8 @@
+schema_version: 1
+slug: rpcr
+nom: Rassemblement pour la Calédonie dans la République
+type: mouvement
+alias:
+- RPCR
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Rassemblement

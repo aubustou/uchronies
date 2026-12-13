@@ -1,0 +1,77 @@
+schema_version: 2
+numero: "1-163"
+slug: le-livre-de-nimrod-le-chasseur
+titre: Le Livre de Nimrod le chasseur
+resume: >-
+  Au IIe siècle av. J.-C., des prêtres de Jérusalem cessent de transmettre un
+  livre où Nimrod devient un chasseur de primes honoré, dans une société où le
+  prix offert pour un homme finit par prouver sa culpabilité.
+date_divergence: '-0150'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de la Genèse
+  support: livre
+  element: >-
+    Nimrod, fils de Koush, vaillant chasseur et maître de Babel au pays de
+    Shinéar.
+premisse_complete: >-
+  Au IIe siècle avant notre ère, à Jérusalem, des prêtres chargés de faire
+  recopier les récits des origines écartent un Livre de Nimrod le chasseur qui
+  circulait jusque-là avec la Genèse. Le livre raconte comment, dans les
+  générations qui suivent le Déluge, Nimrod, fils de Koush et futur maître de
+  Babel au pays de Shinéar, reçoit des primes pour retrouver les hommes que lui
+  désignent des familles, des juges et des prêtres. Sa réputation de justicier
+  grandit au point que le prix offert pour un homme finit par tenir lieu de
+  preuve de sa culpabilité. Nimrod meurt honoré, sans qu’aucun prophète le
+  condamne ni qu’aucun juste le renverse. Les prêtres cessent de transmettre le
+  livre et ne conservent dans la Genèse que la généalogie de Nimrod, les villes
+  de son royaume et le souvenir d’un « vaillant chasseur devant le Seigneur ».
+  Les copies qui subsistent de l’ancien récit circulent hors des Écritures.
+notes_conception: |-
+  ## Le premier contrat doit être juste
+
+  Faire de Nimrod l’homme à qui les bons aussi paient une prime. Au début, il ramène un meurtrier que personne n’ose aller chercher. La victime a un nom, la dette est réelle, et le lecteur est soulagé quand Nimrod revient. Il est essentiel que ce premier contrat lui paraisse juste.
+
+  ## La prime finit par faire le coupable
+
+  Au début du livre, on demande à Nimrod de ramener un homme *parce qu’il a tué*. À la fin, une mère entend qu’une prime a été déposée pour son fils. Sa première question est de savoir ce qu’il a fait. Personne à Babel ne comprend pourquoi elle pose encore la question.
+
+  ## Les prêtres ont de bonnes raisons de se souvenir de lui
+
+  L’un des premiers contrats émane du sanctuaire. Nimrod retrouve un homme qui a dépouillé des pèlerins, et le prêtre qui le paie remercie Dieu en public. Des années plus tard, ce même prêtre voit inscrire le nom d’un innocent et découvre que sa bénédiction est devenue la formule qu’on prononce à chaque paiement.
+
+  ## Le livre attend son David jusqu’à la dernière page
+
+  Un jeune homme tient tête à Nimrod devant les anciens. Tout est en place pour que le faible abatte le puissant. Les anciens écoutent le jeune homme, le remercient d’avoir parlé et délibèrent après son départ. Le lendemain, sa mère apprend qu’une prime a été déposée.
+
+  ## Une fin de registre
+
+  Donner au livre une fin presque administrative. C’est la phrase que les prêtres auraient le plus de mal à lire à voix haute.
+
+  > Nimrod mourut dans sa maison, rassasié de jours. Ses fils rendirent les primes pour les hommes qu’il n’avait pas encore ramenés.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - religieuse
+  - institutionnelle
+  - politique
+  tonalites:
+  - tragique
+  - ambigue
+entites:
+  personnages_libres:
+  - Nimrod
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - apres-le-retour-d-ulysse

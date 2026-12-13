@@ -1,0 +1,11 @@
+schema_version: 1
+slug: paul-hudson
+nom: Paul Hudson
+fictif: false
+nom_de_tri: Hudson, Paul
+qualite: Directeur général de Sanofi en 2020
+alias:
+- Hudson
+naissance: '1967-10-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Hudson_%28chef_d%27entreprise%29

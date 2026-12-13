@@ -1,0 +1,99 @@
+schema_version: 2
+numero: "5-5"
+slug: les-prussiens-choisissent-la-commune
+titre: Les Prussiens choisissent la Commune
+resume: 'Le 6 avril 1871, Bismarck ralentit les renforts de Versailles et autorise des livraisons d’armes
+  à Paris. Sauvée au prix du respect de la paix allemande, la Commune devient une autonomie municipale
+  française : ses droits sociaux survivent à la tutelle, sans effacer la dette politique de ses origines.'
+date_divergence: '1871-04-06'
+entites:
+  personnages:
+  - georges-darboy
+  - leon-gambetta
+  - otto-von-bismarck
+  - guillaume-ier
+  - helmuth-von-moltke-l-ancien
+  - adolphe-thiers
+  - louis-rossel
+  - francois-jourde
+  - charles-beslay
+  - eugene-varlin
+  - jules-valles
+  - charles-delescluze
+  - jules-favre
+  - georges-clemenceau
+  - nathalie-lemel
+  - andre-leo
+  - edouard-vaillant
+  - louise-michel
+  - auguste-blanqui
+  - augustin-vignal
+  - josephine-ridet
+  personnages_libres:
+  - Raoul Rigault
+  organisations:
+    - commune-de-paris
+    - gouvernement-de-versailles
+    - banque-de-france
+    - garde-nationale
+    - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+    - ligue-dunion-republicaine-des-droits-de-paris
+    - association-internationale-des-travailleurs
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'À Berlin, le 6 avril 1871, Bismarck obtient de Guillaume Ier un essai limité : retarder
+  des rapatriements de prisonniers vers Versailles et tolérer le passage d’armes françaises capturées
+  vers Paris. La pression allemande suspend l’assaut général ; la Commune accepte de ne pas entraver le
+  traité de Francfort et de contribuer aux charges nationales.
+
+
+  La convention fictive de Saint-Denis, en septembre 1871, maintient Paris dans la France avec des pouvoirs
+  municipaux étendus. La survie révolutionnaire repose sur l’octroi, le crédit bancaire et des concessions
+  de propriété. Un engagement national de dix ans contre les alliances offensives visant l’Allemagne alourdit
+  le compromis en 1873 ; l’occupation prend fin en 1874 et une loi française pérennise l’autonomie parisienne
+  en 1876.
+
+
+  Jusqu’au 18 mars 1886, les parcours d’Augustin Vignal, ouvrier associé dont l’atelier fait faillite,
+  et de Joséphine Ridet, lingère devenue électrice municipale, mesurent les acquis et les exclusions du
+  régime. Le vote municipal féminin apparaît en 1883 et le protocole de 1884 remplace la contrainte diplomatique
+  initiale par des obligations plus réciproques. L’Alsace-Lorraine reste annexée ; les captifs, les contribuables
+  et les colonisés rappellent le prix inégal d’une révolution devenue administration.'
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  - economique
+  - militaire
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+lieux_divergence:
+- nom: Berlin, Allemagne
+  latitude: 52.5167
+  longitude: 13.3833
+editorial:
+  question_centrale: Une révolution sauvée par l’ennemi peut-elle transformer sa dépendance en libertés
+    sans effacer ceux qui en paient le prix ?
+  singularite: La Commune survit comme municipalité française et affronte quinze années de budgets, de
+    crédit, d’élections et de conflits du travail, plutôt que de devenir un État révolutionnaire victorieux.
+  conflit_structurant: Préserver les droits conquis oblige à respecter la paix du vainqueur, la dette
+    et les contrats ; rendre ces compromis contestables menace les dirigeants qui ont assuré la survie.
+  motifs:
+  - victoire-empoisonnee
+  - idee-devenue-institution
+  - centre-contre-peripherie

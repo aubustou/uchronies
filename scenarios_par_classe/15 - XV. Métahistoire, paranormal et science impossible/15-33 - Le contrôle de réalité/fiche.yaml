@@ -1,0 +1,93 @@
+schema_version: 2
+numero: "15-33"
+slug: le-controle-de-realite
+titre: Le contrôle de réalité
+resume: En 2028, OpenAI emploie une version expérimentale de ChatGPT à simuler des univers alternatifs. Certaines réalités résistent à toute modification, d’autres s’effondrent ; puis une simulation reproduit un monde où OpenAI mène la même expérience.
+date_divergence: "2028"
+precision_date: annee
+lieux_divergence:
+  - nom: San Francisco, États-Unis
+    latitude: 37.7749
+    longitude: -122.4194
+entites:
+  organisations:
+    - openai
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 2028, à San Francisco, l’entreprise américaine OpenAI développe une version
+  expérimentale de ChatGPT destinée à produire des histoires alternatives
+  complètes. En introduisant des divergences dans l’histoire humaine, puis dans
+  les lois physiques elles-mêmes, ses chercheurs cherchent à mesurer la stabilité
+  des mondes ainsi obtenus : leur capacité à maintenir des relations causales
+  cohérentes, à absorber des événements imprévus et à produire des évolutions
+  autonomes. Progressivement, ils constatent que certains univers simulés
+  manifestent une résistance inattendue aux modifications de leurs conditions
+  initiales, tandis que d’autres s’effondrent à la suite de changements
+  apparemment insignifiants.
+
+  Puis OpenAI demande au modèle de simuler un univers identique au nôtre, dans
+  lequel une entreprise nommée OpenAI entreprend de simuler des univers
+  alternatifs. L’expérience entre dans une régression vertigineuse : presque toute
+  réalité possible paraît instable, mais la nôtre tient depuis treize milliards
+  d’années. Les chercheurs doivent se demander si cette stabilité révèle les
+  limites de leur compréhension de la causalité ou les signes qu’ils participent
+  eux-mêmes à une expérience en cours.
+notes_conception: >-
+  La question centrale n’est pas de savoir si ChatGPT peut raconter une histoire
+  crédible, mais si la réalité possède une robustesse intrinsèque et de quoi elle
+  dépend. Les expériences doivent distinguer trois niveaux. Au niveau historique,
+  la mort précoce de Napoléon permet de demander si la Révolution française ou une
+  guerre mondiale trouvent d’autres voies. Au niveau civilisationnel, la survie
+  de Jésus permet de tester si les structures religieuses, politiques et
+  philosophiques produisent néanmoins des mondes comparables. Au niveau physique,
+  une légère variation de la gravitation teste la survie des étoiles, de la chimie
+  complexe et d’observateurs capables de s’interroger sur leur univers.
+
+  Le scénario peut demeurer une science-fiction épistémologique : les simulations
+  révèlent avant tout les limites de ce que les chercheurs appellent causalité,
+  contingence ou nécessité. Mais son versant le plus inquiétant est ontologique :
+  des résultats convergents suggèrent que notre réalité est elle aussi simulée, et
+  peut-être que ses créateurs cherchent à savoir si une intelligence produite par
+  un univers peut découvrir, par la philosophie, qu’elle a été fabriquée. Ne pas
+  résoudre trop vite l’alternative. Une anomalie peut être un défaut de modèle,
+  une propriété des systèmes complexes ou un indice venu d’un niveau de réalité
+  supérieur.
+
+  La conception d’une intelligence supérieure ne doit jamais être réduite à une
+  performance technique. Une machine peut dépasser les humains en logique ou en
+  connaissance sans posséder de théorie générale de l’intelligence ; mais la
+  supériorité globale oblige à définir ce que signifient compréhension,
+  créativité, sagesse, conscience et décision juste. La philosophie devient ainsi
+  une discipline d’ingénierie centrale, de l’histoire de la pensée jusqu’à la
+  philosophie contemporaine de l’esprit. Une intelligence véritablement
+  supérieure pourrait pourtant montrer que ces catégories humaines sont fausses,
+  ou développer des catégories que nous ne pouvons saisir.
+
+  Dans les simulations les plus stables, des civilisations doivent finir par
+  inventer des dieux, les mathématiques, puis des machines capables de simuler
+  leurs propres mondes. Cette récurrence pose une hypothèse terrible : simuler son
+  univers est peut-être l’étape par laquelle une intelligence enfermée dans un
+  système commence à en pressentir les règles — ou exactement l’épreuve attendue
+  par ses créateurs. L’événement décisif n’est alors ni une guerre, ni une
+  invention, ni une catastrophe cosmique, mais l’apparition d’une question à
+  laquelle les lois de l’univers ne permettent pas de répondre.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: science_impossible
+  echelle: cosmique
+  dominantes:
+    - scientifique
+    - institutionnelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

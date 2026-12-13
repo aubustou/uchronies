@@ -1,0 +1,84 @@
+schema_version: 2
+numero: 6-35
+slug: le-deuxieme-cuirasse
+titre: Le deuxième cuirassé
+resume: Le 1er juillet 1905, le Gueorgui Pobedonossets reste insurgé aux côtés du Potemkine. Leur
+  entraide prolonge la révolte jusqu’à une évacuation négociée en septembre, sans renverser le tsarisme.
+  À Marseille, les secours aux exilés mettent durablement en tension solidarité ouvrière, crédit et
+  alliance franco-russe.
+date_divergence: '1905-07-01'
+precision_date: jour
+lieux_divergence:
+- nom: Odessa, Empire russe — repère urbain pour la rade
+  latitude: 46.47
+  longitude: 30.73
+source_idee:
+  type: originale
+  auteur: moi
+entites:
+  personnages:
+  - nicolas-ii
+  - afanassi-matiouchenko
+  - maurice-rouvier
+  - jean-jaures
+  - serge-witte
+  - pavel-korniienko
+  - rivka-feldman
+  - auguste-leca
+  organisations:
+  - empire-russe
+  - france
+  - royaume-de-roumanie
+  - flotte-de-la-mer-noire
+  - marine-nationale
+  - caisse-des-deux-equipages
+  lieux:
+  - odessa
+  - sebastopol
+  - constanta
+  - mykolaiv
+  - mer-noire
+  - marseille
+  - paris
+premisse_complete: |-
+  Le 1er juillet 1905, au large d’Odessa, les mutins du Gueorgui Pobedonossets empêchent la reprise du bâtiment par les loyalistes et restent aux côtés du Potemkine. Une commission commune organise les quarts et le ravitaillement, soutenue par des dockers dont les familles subissent la répression.
+
+  Les deux navires prolongent l’insurrection sans obtenir le contrôle d’un arsenal. L’épuisement logistique conduit à leur remise en Roumanie en septembre contre des garanties limitées et des libérations partielles. Jusqu’en 1912, les exilés, les secours français et les créanciers de la Russie entretiennent des héritages concurrents de cette durée conquise.
+notes_conception: |-
+  Étudier les rapports de force au sein des équipages, leur capacité à maintenir
+  une discipline révolutionnaire, les possibilités de ravitaillement en charbon,
+  vivres et munitions, ainsi que les relations avec les ouvriers insurgés d’Odessa
+  et les organisations révolutionnaires russes.
+
+  Explorer une éventuelle propagation de la révolte à Sébastopol, aux garnisons
+  côtières et aux autres unités de la flotte de la mer Noire. Examiner les effets
+  sur l’autorité de Nicolas II, déjà fragilisée par la guerre russo-japonaise, et
+  sur les concessions politiques arrachées au régime durant l’année 1905.
+
+  Ne pas supposer qu’une marine insurgée entraîne automatiquement la chute du
+  tsarisme. Les divisions entre révolutionnaires, les limites logistiques et
+  l’absence d’un commandement politique unifié peuvent empêcher la révolte de
+  devenir une révolution victorieuse.
+
+  Point historique vérifié : le *Gueorgui Pobedonossets* avait réellement rejoint
+  le *Potemkine* avant qu’une contre-mutinerie ne mette fin à sa participation.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - militaire
+  - sociale
+  - economique
+  tonalites:
+  - ambigue
+  - tragique
+relations:
+  variantes: []
+  scenarios_apparentes: []

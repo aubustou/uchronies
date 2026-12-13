@@ -1,0 +1,100 @@
+schema_version: 2
+numero: "16-15"
+slug: baikonour-devient-le-spatioport-franc
+titre: Baïkonour devient le spatioport franc
+resume: À la fin du bail russe, Astana ouvre des négociations qui débouchent en 2053 sur un partage des droits urbains et spatiaux sous souveraineté kazakhe.
+date_divergence: "2050-12-30"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À l’expiration du bail russe, Astana refuse de reprendre seul ou de fermer le complexe de Baïkonour. Le Kazakhstan négocie un
+  statut international : ESA, Inde, Chine, Russie, entreprises privées et autorités kazakhes reçoivent des droits distincts sur le
+  cosmodrome, sa ville et ses lancements. Baïkonour devient un Tanger, un Shanghai ou un Dantzig de l’ère spatiale, mais non un
+  port franc : un spatioport franc. Chaque lancement engage alors un équilibre instable entre souveraineté terrestre, accès
+  orbital, concurrence technologique et coexistence quotidienne de puissances qui ne veulent pas se céder le sol.
+lieux_divergence:
+- nom: Astana, Kazakhstan
+  commune: Astana
+  pays: Kazakhstan
+  latitude: 51.1694
+  longitude: 71.4491
+- nom: Baïkonour, Kazakhstan
+  commune: Baïkonour
+  pays: Kazakhstan
+  latitude: 45.6167
+  longitude: 63.3167
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+  date_revision: '2026-12-01'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+  - politique
+  - infrastructurelle
+  - institutionnelle
+  - scientifique
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment partager l’accès à l’orbite sans partager la souveraineté sur le sol qui rend cet accès possible ?
+  singularite: >-
+    La ville, le cosmodrome et chaque lancement relèvent de droits distincts dont la coexistence se négocie facture après facture.
+  conflit_structurant: >-
+    Le Kazakhstan veut convertir une dépendance héritée en autorité réelle, tandis que chaque partenaire réclame une garantie
+    d’accès sans accepter le contrôle territorial de ses rivaux.
+  motifs:
+  - empire-des-flux
+  - confederation-instable
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: Déplacer l’anomalie territoriale actuelle de Baïkonour vers une internationalisation concrète de l’accès à l’espace.
+entites:
+  personnages:
+  - aigoul-saparova
+  - dana-orazbayeva
+  - pavel-tchernov
+  - mael-vignal
+  - madina-bektassova
+  - leila-abdrakhmanova
+  personnages_libres:
+  - Elena Sokolova
+  - Gulmira Nurgaliyeva
+  - Raghav Kulkarni
+  - Anagha Rao
+  - Marat Seïtov
+  organisations:
+  - agence-spatiale-europeenne
+  - kazakhstan
+  - russie
+  - inde
+  - chine
+  - france
+  - union-sovietique
+  - cnes
+  - ministere-des-armees
+  - autorite-commune-du-spatioport
+  - municipalite-de-baikonour
+  - orbe-passage
+  - ville-libre-de-dantzig
+  lieux:
+  - zone-internationale-de-tanger
+  - concession-internationale-de-shanghai
+  - baikonour
+  - cosmodrome-de-baikonour
+  - toretam
+  - kyzylorda
+  - syr-daria
+  - astana
+  - kourou
+  - guyane
+  - paris
+  - toulouse

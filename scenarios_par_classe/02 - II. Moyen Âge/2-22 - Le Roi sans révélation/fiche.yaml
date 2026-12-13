@@ -1,0 +1,21 @@
+schema_version: 2
+numero: "2-22"
+slug: le-roi-sans-revelation
+titre: Le Roi sans révélation
+resume: Mahomet fonde un royaume chrétien arabe sans créer de religion nouvelle.
+date_divergence: '0622'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: Arbitre, législateur et protecteur des caravanes, il laisse des lois et des maximes politiques ; la succession produit une crise dynastique plutôt qu’un schisme universel.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+relations:
+  variantes: []
+  scenarios_apparentes: []

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ifremer
+nom: Institut français de recherche pour l’exploitation de la mer
+type: institution
+alias:
+  - Ifremer
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Institut_fran%C3%A7ais_de_recherche_pour_l%27exploitation_de_la_mer

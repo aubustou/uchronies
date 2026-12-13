@@ -1,0 +1,60 @@
+schema_version: 2
+numero: "13-87"
+slug: le-dernier-homme-debout
+titre: Le dernier homme debout
+resume: >-
+  En janvier 2022, Emmanuel Macron renonce à se représenter. Manuel Valls réunit
+  une coalition de responsables de la majorité sortante et bat Marine Le Pen
+  sur un programme de services publics et d’indépendance énergétique.
+date_divergence: '2022-01'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En France, à l’hiver 2021-2022, la vague Omicron épuise les hôpitaux et la
+  hausse des prix de l’énergie plonge le pays dans l’angoisse du lendemain.
+  Dans notre histoire, Manuel Valls, ancien Premier ministre de François
+  Hollande, appelle à voter pour le président sortant Emmanuel Macron. Dans
+  cette uchronie, Macron renonce à briguer un second mandat en janvier 2022. Sa
+  majorité se déchire et Valls se présente à la présidentielle d’avril à la
+  tête d’une coalition de maires, de parlementaires et de ministres sortants.
+  Lorsque l’invasion russe de l’Ukraine aggrave la crise énergétique, il fait
+  de la continuité des services publics et de l’indépendance énergétique les
+  deux engagements de sa campagne. Il bat Marine Le Pen au second tour.
+notes_conception: |-
+  ## Le mandat radieux
+
+  À son arrivée à l’Élysée, le pays se demande quels services d’urgences fermeront pendant l’été et quelles usines passeront l’hiver. En 2027, les services hospitaliers qui avaient fermé faute de personnel ont rouvert, les communes naguère chauffées au fioul revendent leur surplus d’électricité et les usines qu’on devait mettre à l’arrêt embauchent une deuxième équipe. Pour son dernier discours du Nouvel An, Valls se fait filmer à six heures du matin dans une boulangerie qui avait cessé de cuire son pain en 2022. Le boulanger lui demande de se pousser pour sortir la deuxième fournée. Valls raconte ensuite cette scène comme le plus beau moment de son quinquennat. Il le pense.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XIII
+  periode: La France des années 2020
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - politique
+  - infrastructurelle
+  - economique
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes: []

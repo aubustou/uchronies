@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gino-giacomini
+nom: Gino Giacomini
+fictif: false
+nom_de_tri: Giacomini, Gino
+qualite: Socialiste saint-marinais, secrétaire d’État aux Affaires étrangères de 1945 à 1957.
+alias:
+- Giacomini
+naissance: '1878-12-27'
+mort: '1962-12-19'
+liens:
+  wikidata: Q926997

@@ -1,0 +1,36 @@
+schema_version: 2
+numero: "5-1"
+slug: la-commune-marche-immediatement-sur-versailles
+titre: La Commune marche immédiatement sur Versailles
+resume: Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
+date_divergence: '1871'
+entites:
+  personnages:
+  - adolphe-thiers
+  - auguste-blanqui
+precision_date: annee
+lieux_divergence:
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
+- nom: Versailles, France
+  latitude: 48.8049
+  longitude: 2.1204
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: 'Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent immédiatement une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
+
+
+  La Commune devient alors le gouvernement de fait de la France. Son problème n’est plus de survivre dans Paris, mais d’administrer un pays majoritairement rural, conservateur et hostile. Elle doit choisir entre fédéralisme, dictature révolutionnaire et élections nationales.'
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+relations:
+  variantes: []
+  scenarios_apparentes: []

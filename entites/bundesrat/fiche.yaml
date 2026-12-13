@@ -1,0 +1,8 @@
+schema_version: 1
+slug: bundesrat
+nom: Bundesrat
+type: institution
+alias:
+- Conseil fédéral allemand
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bundesrat_(Allemagne)

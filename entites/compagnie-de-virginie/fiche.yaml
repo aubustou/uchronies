@@ -1,0 +1,8 @@
+schema_version: 1
+slug: compagnie-de-virginie
+nom: Compagnie de Virginie
+type: entreprise
+alias:
+- Virginia Company
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_de_Virginie

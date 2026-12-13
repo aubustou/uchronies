@@ -1,0 +1,96 @@
+schema_version: 2
+numero: "9-24"
+slug: les-instruments-electroniques-ne-parlent-pas-la-meme-langue
+titre: Les instruments électroniques ne parlent pas la même langue
+resume: En janvier 1983, la démonstration d’Anaheim réussit, mais les facteurs de synthétiseurs
+  renoncent à publier une interface commune. Les studios indépendants doivent assembler des
+  familles d’instruments incompatibles et choisir ce qu’ils pourront rejouer ou modifier.
+date_divergence: '1983-01-23'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Rupture des pourparlers industriels au salon d’hiver du NAMM.
+lieux_divergence:
+- nom: Centre de congrès d’Anaheim, Californie
+  latitude: 33.8
+  longitude: -117.92
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En janvier 1983, lors du salon NAMM d’Anaheim, en Californie, les négociations
+  entre fabricants américains et japonais de synthétiseurs échouent sur la
+  publication d’un protocole commun de communication numérique. La démonstration
+  d’interopérabilité entre un Sequential Circuits Prophet-600 et un Roland
+  Jupiter-6 ne débouche pas sur l’adoption industrielle du standard MIDI
+  (Musical Instrument Digital Interface). Roland, Sequential Circuits, Yamaha et
+  leurs concurrents développent des interfaces propriétaires incompatibles,
+  fragmentant durablement le marché des instruments électroniques programmables.
+notes_conception: >-
+  Le scénario ne supprime pas les synthétiseurs, mais complique leur coopération.
+  Explorer les séquenceurs, les studios, les coûts d’équipement, les logiciels et
+  la standardisation. L’enjeu est de déterminer si les producteurs indépendants de
+  house, de techno et de hip-hop peuvent construire les mêmes chaînes
+  instrumentales sans interface universelle bon marché.
+publication:
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: IX
+  periode: La France des années 1980
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - economique
+    - scientifique
+    - culturelle
+  tonalites:
+    - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []
+entites:
+  organisations:
+  - namm
+  - audio-engineering-society
+  - sequential-circuits
+  - roland
+  - yamaha
+  - akai
+  - atari
+  - ircam
+  - ministere-de-la-culture
+  - france
+  organisations_libres:
+  - Archives municipales de Montreuil
+  - Studio du Passage
+  lieux:
+  - anaheim
+  - anaheim-convention-center
+  - paris
+  - montreuil-seine-saint-denis
+  - chicago
+  - detroit-michigan
+  - new-york
+  - bronx
+  - berlin
+  - lorient
+  personnages:
+  - dave-smith
+  - ikutaro-kakehashi
+  - chet-wood
+  - roger-linn
+  - mireille-le-guen
+  - alain-cottin
+  - gerard-roussel
+  - julie-kerbrat
+  - nassim-ouali
+  - thierry-gaborit
+  personnages_libres:
+  - Hélène Cardinal
+  - Wesley Price
+  - Darryl Knox
+  - Darnell Avery

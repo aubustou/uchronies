@@ -1,0 +1,67 @@
+schema_version: 2
+numero: "3-132"
+slug: le-conseil-du-progres
+titre: Le conseil du progrès
+resume: >-
+  Le 10 mai 1774, Louis XVI crée à la manière de Sam Altman une caisse royale
+  pour les inventions et les travaux publics, où financiers, savants et ministres
+  siègent ensemble. Le premier grand projet en difficulté produit deux
+  procès-verbaux et une seule échéance.
+date_divergence: '1774-05-10'
+precision_date: jour
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
+source_idee:
+  type: inspiration
+  auteur: Sam Altman
+  element: >-
+    Une structure de financement qui distribue des pouvoirs différents aux
+    bailleurs, aux experts et aux responsables opérationnels, transposée en
+    caisse royale des inventions.
+premisse_complete: >-
+  Le 10 mai 1774, à Versailles, Louis XVI succède à Louis XV avec une manière de
+  diriger inspirée de Sam Altman. Dans une monarchie endettée qui dispose de
+  savants, de manufacturiers et de financiers capables de soutenir des projets
+  coûteux, il crée une caisse royale pour financer des inventions et des travaux
+  publics. Pour obtenir leurs souscriptions, il donne aux bailleurs de fonds des
+  sièges au conseil de la caisse, aux savants un droit de regard sur les projets
+  et aux ministres la responsabilité des comptes, tout en se réservant les
+  nominations.
+notes_conception: >-
+  Chacun croit avoir obtenu le pouvoir qui compte. Quand un grand projet manque
+  d'argent, les financiers réclament de le poursuivre, les savants veulent le
+  suspendre et le ministre refuse de garantir de nouveaux emprunts. Louis XVI
+  obtient de chacun un accord différent et annonce que le conseil a trouvé une
+  solution. **La caisse a deux procès-verbaux et une échéance lundi.**
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: speculative
+  echelle: francaise
+  dominantes:
+    - institutionnelle
+    - politique
+    - economique
+  tonalites:
+    - ambigue
+    - satirique
+entites:
+  personnages:
+    - louis-xvi
+    - louis-xv
+  lieux:
+    - chateau-de-versailles
+relations:
+  variantes: []
+  scenarios_apparentes: []
+apport_original: >-
+  Attacher financiers, savants et ministres à une même caisse en donnant à chacun
+  un pouvoir différent, jusqu'à ce qu'une seule décision doive satisfaire
+  plusieurs procès-verbaux.

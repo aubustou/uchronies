@@ -1,0 +1,101 @@
+schema_version: 2
+numero: "8-48"
+slug: rovereta-ne-bascule-pas
+titre: Rovereta ne bascule pas
+resume: >-
+  Le 27 janvier 1957, les dissidents socialistes de Saint-Marin condamnent
+  l’intervention soviétique en Hongrie tout en restant dans la coalition.
+  La crise de Rovereta est évitée et la gauche gouverne jusqu’en 1965.
+date_divergence: '1957-01-27'
+precision_date: jour
+lieux_divergence:
+- nom: Abords du Palais public, ville de Saint-Marin
+  latitude: 43.9368
+  longitude: 12.4463
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Sur le mont Titano, Gino Giacomini donne aux socialistes dissidents
+  d’Alvaro Casali la liberté de publier leur condamnation de l’intervention
+  soviétique en Hongrie et leur confie le contrôle des comptes en commission.
+  Ils restent dans la majorité, comme Pietro Giancecchi en septembre.
+  La Régence se renouvelle normalement, la gauche cède le pouvoir après les
+  élections de 1965 et le retrouve en 1978. De Dogana à Rimini, trois
+  générations d’une famille suivent les effets de ces compromis sur le vote
+  des femmes, le travail frontalier et la publicité des dépenses.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - institutionnelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: >-
+    Comment une majorité peut-elle laisser ses élus contester ses décisions
+    tout en continuant à gouverner ?
+  singularite: >-
+    Les effets du compromis qui évite Rovereta se lisent
+    dans les carnets d’une couturière de Dogana, les cotisations d’un ajusteur
+    frontalier et les comptes d’une jeune employée de bureau.
+  conflit_structurant: >-
+    Pour préserver sa majorité, la coalition accepte la dissidence publique
+    et le contrôle de ses dépenses. L’Italie garde la main sur des versements
+    et des services dont dépendent les habitants et les entreprises.
+  motifs:
+  - ordre-et-liberte-liberte-et-ordre
+  - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - garibaldi-invente-la-neutralite
+entites:
+  personnages:
+  - alvaro-casali
+  - gino-giacomini
+  - pietro-giancecchi
+  - federico-bigi
+  - agnese-bacciocchi
+  - bruno-righi
+  - lidia-de-dogana
+  - francois-mitterrand
+  - pierre-mauroy
+  personnages_libres:
+  - Guerrino Righi
+  organisations:
+  - chambre-des-deputes-italie
+  - comite-de-la-liberte-saint-marin
+  - conseil-de-leurope
+  - france
+  - grand-conseil-general-saint-marin
+  - hongrie
+  - italie
+  - parti-communiste-francais
+  - parti-communiste-italien
+  - parti-communiste-saint-marinais
+  - parti-democrate-chretien-saint-marinais
+  - parti-socialiste-saint-marinais
+  - regence-saint-marin
+  - saint-marin
+  - tchecoslovaquie
+  - union-sovietique
+  lieux:
+  - budapest
+  - dogana-saint-marin
+  - mont-titano
+  - palais-public-saint-marin
+  - paris
+  - rimini
+  - rome-ville
+  - rovereta
+  - serravalle-saint-marin

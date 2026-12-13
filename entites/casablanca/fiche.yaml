@@ -1,0 +1,7 @@
+schema_version: 1
+slug: casablanca
+nom: Casablanca
+type: lieu
+qualite: Port atlantique et centre économique du Maroc.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Casablanca

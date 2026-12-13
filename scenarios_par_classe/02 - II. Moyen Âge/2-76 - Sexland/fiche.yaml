@@ -1,0 +1,148 @@
+schema_version: 2
+numero: "2-76"
+slug: sexland
+titre: Sexland
+resume: >-
+  Le 12 juillet 927, à Eamont, Æthelstan choisit Seaxland pour nommer son royaume
+  dans les instructions en langue vernaculaire. Le nom devient Sexland et la
+  langue, le sexish, se diffuse dans le monde par les colonies britanniques
+  puis par les États-Unis.
+date_divergence: "0927-07-12"
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Après la prise de York et les serments d’Eamont, Æthelstan fait inscrire
+  Seaxland en tête des instructions que ses agents feront lire en public.
+  Le clerc Wulfmær commence par la copie destinée à York. Le nom s’installe
+  au fil des actes recopiés, des audiences et des imprimés. Seaxland devient
+  Sexland et le sexish prend la place de l’anglais dans les usages.
+
+  La colonisation britannique puis le poids des États-Unis diffusent ce nom
+  de langue bien au-delà du pays qui l’a vu naître. Le récit suit les gens qui
+  doivent l’employer avec précision, du commis qui classe les traités de 1783
+  à la réviseuse qui rétablit le titre de l’hymne britannique sur un programme
+  diplomatique. À Boston, en 2025, la même case « sexish » sert à inscrire une
+  enfant à un cours de lecture et sa mère à un atelier de conversation.
+lieux_divergence:
+  - nom: Rives de l’Eamont, près d’Eamont Bridge (Cumbria)
+    pays: Royaume-Uni
+    latitude: 54.651
+    longitude: -2.749
+notes_conception: |-
+  Ne pas chercher à justifier une transformation gigantesque de l'histoire. La
+  divergence est presque gratuite : les Saxons ont déjà donné leur nom à Essex,
+  Sussex et Wessex, et le choix d'un ethnonyme concurrent lors de l'unification
+  suffit ici.
+
+  La puissance de l'uchronie tient à la propagation mondiale d'une minuscule
+  différence linguistique, pas à une refonte politique, militaire ou sociale des
+  îles Britanniques. Conserver le ton documentaire le plus impassible possible
+  face aux expressions devenues involontairement absurdes, notamment lorsque
+  « God Save the Sex » commence à créer un problème diplomatique. Le décalage
+  doit venir de la normalité avec laquelle les locuteurs emploient ces mots, et
+  de la coïncidence sans rapport avec le saxophone.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - culturelle
+    - institutionnelle
+    - sociale
+  tonalites:
+    - satirique
+editorial:
+  question_centrale: >-
+    Que change le nom d’une langue quand il circule bien au-delà du pays qui
+    le lui a donné ?
+  singularite: >-
+    Le choix de l’en-tête d’un acte royal traverse onze siècles de copies,
+    de formulaires et de traductions, jusqu’au registre d’une médiathèque
+    de Boston.
+  conflit_structurant: >-
+    Une même langue relie plusieurs États et marchés. Au guichet, au tribunal
+    ou à la table des négociations, les personnes qui traitent les documents
+    doivent rétablir les distinctions que le mot sexish efface.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - un-monde-sans-saxophone
+entites:
+  personnages:
+    - denise-carver
+    - aethelstan
+    - wulfmaer
+    - ealdred-de-bamburgh
+    - constantin-ii-decosse
+    - guillaume-le-conquerant
+    - robert-atte-welle
+    - william-caxton
+    - etienne-vautrin-commis-royal
+    - noah-webster
+    - josiah-cushing
+    - adolphe-sax
+    - haran-chandra-dutt
+    - lucienne-mery
+    - helene-beraud
+    - paul-keene
+    - salome-rivoal
+  personnages_libres:
+    - Leofgifu
+    - Florence Briggs
+  organisations:
+    - compagnie-anglaise-des-indes-orientales
+    - compagnie-de-virginie
+    - couronne-dangleterre
+    - eglise-d-angleterre
+    - empire-britannique
+    - etats-unis
+    - france
+    - inde
+    - organisation-des-nations-unies
+    - parlement-britannique
+    - powhatans
+    - quai-dorsay
+    - royaume-de-grande-bretagne
+    - royaume-uni
+    - sexland
+  lieux:
+    - bamburgh
+    - boston
+    - calais
+    - calcutta
+    - dieppe
+    - drury-lane
+    - eamont
+    - eamont-bridge
+    - ecosse
+    - essex
+    - grande-bretagne
+    - irlande-du-nord
+    - irlande-ile
+    - jamestown-virginie
+    - londres
+    - manche-mer
+    - manchester
+    - mercie
+    - new-york
+    - paris
+    - pays-de-galles
+    - philadelphie
+    - prestonpans
+    - rome-ville
+    - saxe
+    - sussex
+    - virginie
+    - wessex
+    - westminster
+    - york

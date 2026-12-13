@@ -1,0 +1,10 @@
+schema_version: 1
+slug: marcel-bigeard
+nom: Marcel Bigeard
+fictif: false
+nom_de_tri: Bigeard, Marcel
+qualite: Militaire et homme politique français
+naissance: '1916'
+mort: '2010'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Bigeard

@@ -1,0 +1,48 @@
+schema_version: 2
+numero: "15-136"
+slug: les-poissons-volants-du-tolima
+titre: Les poissons volants du Tolima
+resume: >-
+  Vers 900, dans la vallée du Magdalena, des artisans mettent au point des
+  cerfs-volants capables de faire passer une ligne au-dessus des ravins et les
+  représentent sous forme de pendentifs d’or aux ailes triangulaires.
+date_divergence: '0900'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 900, dans la région du Tolima, dans l’actuelle Colombie, des artisans de
+  la vallée du Magdalena mettent au point des cerfs-volants capables de soulever
+  une ligne légère jusqu’à l’autre rive d’un ravin. Le dispositif permet d’y
+  tirer ensuite une corde plus solide. Des orfèvres locaux représentent certains
+  de ces cerfs-volants sous forme de pendentifs d’or aux ailes triangulaires.
+notes_conception: |-
+  ## Le socle contesté
+
+  Des pendentifs précolombiens en or de Colombie, notamment du Tolima, passent pour de petits avions dans la littérature des OOPArts. Les collections les décrivent comme des figures animales stylisées. La divergence ne leur attribue pas une aviation motorisée, mais un usage technique local dont la forme aurait été reprise par les orfèvres.
+
+  ## Le point d’attache
+
+  Le détail à retrouver en fouille serait le point d’attache de la bride, toujours au même endroit sur les pendentifs. Le vrai changement se joue en bas, dans le ravin. Des villages qui se voient tous les jours et qui mettent une demi-journée à se rejoindre peuvent enfin tendre une corde entre eux.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XV
+  periode: Métahistoire, paranormal et science impossible
+  plausibilite: metahistorique
+  echelle: regionale
+  dominantes:
+  - scientifique
+  - infrastructurelle
+  - culturelle
+  tonalites:
+  - optimiste
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

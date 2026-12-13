@@ -1,0 +1,38 @@
+schema_version: 2
+numero: "7-146"
+slug: monclar-reste-a-narvik
+titre: Monclar reste à Narvik
+resume: >-
+  Après Narvik, Monclar refuse l’évacuation : la 13e demi-brigade de Légion
+  étrangère reste isolée en Norvège et perd une part de la matrice de la France
+  libre.
+date_divergence: '1940-06-07'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 7 juin 1940, après la reprise alliée de Narvik, le lieutenant-colonel Raoul
+  Magrin-Vernerey, futur Monclar, refuse l’ordre d’évacuation de Norvège vers la
+  France et maintient la 13e demi-brigade de Légion étrangère autour du port afin
+  de poursuivre le combat contre les Allemands. Après la capitulation norvégienne
+  du 10 juin, ses légionnaires, isolés de tout soutien allié, résistent encore
+  quelques jours sans possibilité de ravitaillement ni d’évacuation.
+notes_conception: >-
+  Faire de cette désobéissance un piège héroïque : Monclar peut devenir un
+  symbole, mais la France libre perd des légionnaires, des cadres et peut-être
+  Koenig avant l’Afrique orientale et Bir Hakeim.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes: [militaire, politique]
+  tonalites: [tragique, epique]
+relations:
+  variantes: []
+  scenarios_apparentes: []

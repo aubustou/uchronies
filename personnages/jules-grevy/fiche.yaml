@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-grevy
+nom: Jules Grévy
+fictif: false
+nom_de_tri: Grévy, Jules
+qualite: Président de l’Assemblée nationale en 1871, puis président de la République
+naissance: '1807-08-15'
+mort: '1891-09-09'
+alias:
+- Grévy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Gr%C3%A9vy

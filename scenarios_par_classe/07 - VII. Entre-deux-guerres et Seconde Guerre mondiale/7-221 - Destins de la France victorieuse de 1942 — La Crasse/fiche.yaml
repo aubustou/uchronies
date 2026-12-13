@@ -1,0 +1,90 @@
+schema_version: 2
+numero: "7-221"
+slug: destins-de-la-france-victorieuse-de-1942-la-crasse
+titre: Destins de la France victorieuse de 1942 — La Crasse
+resume: >-
+  Carbone, Spirito, Sabiani et la Cagoule étaient déjà là ; Lafont, Bonny ou
+  Loutrel perdent le contexte qui aurait multiplié leurs moyens, et Petiot est
+  arrêté avant que le désordre ne lui livre davantage de victimes.
+date_divergence: '1939-09'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À Marseille, Paul Carbone et François Spirito n’ont pas attendu les Allemands pour devenir des parrains. Carbone ne meurt pas dans un train saboté et Spirito n’est jamais compromis par la collaboration ; leur génération conserve le Milieu beaucoup plus longtemps et bloque l’ascension des Guérini. Simon Sabiani poursuit sa carrière de politicien entouré de dockers, de nervis et d’intermédiaires sans avoir besoin de choisir le camp allemand pour rester profondément douteux.
+
+  La Cagoule existe elle aussi avant le point de divergence. Eugène Deloncle a déjà conspiré et Jean Filiol a déjà tué : le premier peut être condamné puis revenir dans l’industrie comme personnage sulfureux, le second reste un assassin politique promis à la prison ou à l’exil. Eugène Schueller appartient à la même zone grise ; son soutien financier à la Cagoule précède 1939. La victoire ne l’empêche pas de bâtir L’Oréal et ne blanchit pas son environnement politique.
+
+  Henri Lafont, en revanche, reste un petit truand parce qu’aucune Gestapo française ne lui donne les clés d’un hôtel particulier et des pouvoirs de police. Pierre Bonny demeure un policier révoqué qui prospère dans les filatures et les dossiers industriels sans retrouver d’autorité officielle. Joanovici s’enrichit grâce aux marchés français de guerre. Loutrel, Danos et Attia restent des voyous privés des armes, protections, maquis et désordre qui auraient permis à leur criminalité de changer d’échelle.
+
+  Louis Darquier de Pellepoix reste un antisémite professionnel, endetté et bruyant. Henry Coston développe pendant quarante ans une industrie éditoriale de la paranoïa. L’absence de Shoah en France ne rend pas leurs obsessions moins dangereuses ; elle empêche qu’un appareil d’État les transforme en administrateurs de persécution et retarde la honte publique qui aurait frappé leur langage.
+
+  Marcel Petiot constitue le cas limite. Il est déjà inquiétant avant guerre et l’absence d’Occupation ne le rend pas sain. Elle lui retire le contexte dans lequel des personnes menacées peuvent venir chez lui avec bijoux et devises en annonçant leur disparition clandestine. Dans une police qui fonctionne normalement, la première disparition ouvre une enquête. Petiot est arrêté plus tôt et pour moins de victimes : la victoire ne le sauve pas, elle sauve une partie de ses morts.
+notes_conception: |-
+  ## Raccord au prologue et chronologie
+
+  Le scénario 7-9 s’arrête au 31 décembre 1940, avant la capitulation allemande.
+  Reprendre exclusivement le raccord du parcours « Destins de la France
+  victorieuse de 1942 » : campagne poursuivie en 1941, victoire au printemps
+  1942, élections à l’automne, départ de Daladier et gouvernement Mandel. Ne
+  pas importer la victoire de 1941 ni la crise daladiériste de « L’abyme regarde
+  en toi ».
+
+  La Crasse doit dater les occasions que la branche de 1942 crée ou supprime :
+  marchés de guerre prolongés, police demeurée républicaine, absence de Gestapo
+  française, démobilisation et reconversion. Ne pas traiter l’absence de Vichy
+  comme une absolution générale ni attribuer au prologue les carrières criminelles
+  des décennies suivantes.
+
+  ## Direction du récit
+
+  La règle est de distinguer ce que les personnages étaient déjà de ce que l’Occupation leur aurait donné comme moyens. Carbone, Spirito, Sabiani, Deloncle, Filiol et Schueller sont déjà puissants ou compromis ; Lafont, Loutrel, Danos et Attia doivent beaucoup plus à l’écosystème de guerre pour changer d’échelle. Bonny relie monde respectable et pègre.
+
+  Darquier et Coston apportent la crasse idéologique. Petiot reste le dernier personnage et donne la formule générale : l’Histoire ne crée pas toujours les monstres, mais elle peut agrandir leur terrain de chasse.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+  - sociale
+  - politique
+  tonalites:
+  - ambigue
+  - tragique
+entites:
+  personnages_libres:
+  - Paul Carbone
+  - François Spirito
+  - Henri Lafont
+  - Pierre Bonny
+  - Joseph Joanovici
+  - Louis Darquier de Pellepoix
+  - Marcel Petiot
+  - Eugène Deloncle
+  - Jean Filiol
+  - Eugène Schueller
+relations:
+  variantes: []
+  scenarios_apparentes: []
+editorial:
+  question_centrale: >-
+    Que retire réellement une victoire à des criminels et à des fanatiques :
+    leur violence, ou seulement les conditions qui lui auraient donné une portée
+    nationale ?
+  singularite: >-
+    La contrepartie noire du cycle ne cherche pas à inverser les moralités : elle
+    mesure comment la guerre redistribue les réseaux, l’impunité et les occasions
+    de nuire.
+  conflit_structurant: >-
+    La disparition de l’Occupation réduit certains criminels à leur milieu
+    d’origine, mais conserve les structures et les prédateurs déjà installés
+    avant 1939.
+  motifs:
+  - victoire-empoisonnee

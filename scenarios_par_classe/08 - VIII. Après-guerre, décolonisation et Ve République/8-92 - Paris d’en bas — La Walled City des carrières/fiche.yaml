@@ -1,0 +1,224 @@
+schema_version: 2
+numero: "8-92"
+slug: paris-d-en-bas
+titre: Paris d’en bas — La Walled City des carrières
+resume: >-
+  En février 1954, Paris aménage des refuges dans les anciennes carrières du
+  sud de la capitale. Pérennisés puis étendus par de nouvelles excavations,
+  ils deviennent en 2049 des quartiers souterrains habités autour de
+  l’ossuaire protégé des Catacombes.
+date_divergence: '1954-02'
+precision_date: mois
+lieux_divergence:
+  - nom: Place Denfert-Rochereau, Paris, France
+    latitude: 48.834
+    longitude: 2.332
+  - nom: Montrouge, France
+    latitude: 48.816
+    longitude: 2.32
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En février 1954, à Paris, à la suite de l’appel de l’abbé Pierre dénonçant
+  la crise du logement et les décès de sans-abri pendant l’hiver, les pouvoirs
+  publics décident d’aménager des hébergements d’urgence dans certaines
+  anciennes carrières de calcaire situées sous le sud de la capitale,
+  notamment autour de Denfert-Rochereau et de Montrouge. S’appuyant sur
+  l’expérience des abris souterrains utilisés pendant la Seconde Guerre
+  mondiale, dont celui ayant accueilli le poste de commandement du colonel
+  Rol-Tanguy en août 1944, la Ville de Paris engage des travaux de
+  consolidation, de ventilation et d’équipement des galeries. Initialement
+  temporaires, ces installations sont pérennisées devant la persistance de
+  la pénurie de logements. Pendant la guerre froide, les autorités élargissent
+  le programme en aménageant de nouveaux espaces souterrains pouvant également
+  servir d’abris de protection civile. Des commerces, des ateliers et des
+  équipements collectifs apparaissent progressivement autour des secteurs
+  habités, tandis que les occupants construisent des passages et subdivisent
+  les volumes autorisés. Les anciennes carrières, renforcées et complétées
+  par de nouvelles excavations, constituent peu à peu un ensemble de quartiers
+  souterrains partiellement autonomes, organisé autour de puits, d’escaliers,
+  d’ascenseurs et de galeries. En 2049, plusieurs milliers de Parisiens vivent
+  et travaillent sous les 13e, 14e et 15e arrondissements, dans une cité
+  labyrinthique surnommée « Paris d’en bas », tandis que l’ossuaire historique
+  des Catacombes demeure un sanctuaire funéraire protégé au milieu de ce
+  territoire habité.
+notes_conception: |-
+  ## Les carrières ne suffisent pas à elles seules
+
+  C’est la contrainte matérielle fondamentale. Les galeries historiques sont
+  généralement étroites, relativement basses, souvent humides et parfois
+  fragiles. On ne peut pas y loger des dizaines de milliers de personnes
+  simplement en installant des cloisons.
+
+  L’ancienne extraction souterraine a laissé des cavités qui peuvent provoquer
+  des mouvements de terrain. C’est précisément pour prévenir les effondrements
+  que l’Inspection générale des carrières existe.
+
+  Distinguer trois catégories d’espaces :
+
+  - Les galeries historiques, conservées comme passages, lieux patrimoniaux
+    ou infrastructures techniques.
+  - Les salles et cavités consolidées, réaménagées pour des activités et des
+    séjours encadrés.
+  - Les volumes nouvellement excavés, spécialement dimensionnés pour accueillir
+    des espaces résidentiels, avec des accès de secours indépendants.
+
+  La transformation doit être coûteuse, longue et techniquement difficile.
+  Une ville souterraine n’est pas une solution immobilière miraculeusement
+  bon marché. Le poste de commandement de 1944 constitue un précédent
+  d’aménagement fonctionnel, pas la preuve qu’un abri militaire temporaire
+  serait un logement convenable.
+
+  ## Une chronologie possible
+
+  - **1954–1962 — Les refuges.** Des abris d’urgence sont installés dans les
+    secteurs accessibles et consolidés. Quelques dizaines puis centaines de
+    personnes y vivent. Les autorités annoncent régulièrement leur fermeture,
+    sans pouvoir reloger tous les occupants.
+  - **1962–1980 — Les abris de la guerre froide.** Les investissements dans
+    la protection civile permettent de réaliser des travaux de ventilation,
+    de circulation et de consolidation. Certains nouveaux volumes sont conçus
+    pour accueillir du public pendant des périodes prolongées.
+  - **1980–2005 — La ville clandestine.** Les ateliers, les commerces et les
+    lieux culturels se développent. Plusieurs quartiers souterrains commencent
+    à posséder une identité propre. Des réseaux de circulations informels
+    apparaissent autour des installations légales.
+  - **2005–2030 — L’institutionnalisation.** Les autorités tentent de
+    régulariser les espaces les plus stables et de fermer les secteurs
+    dangereux. Les copropriétés, les associations et les exploitants
+    commerciaux négocient des droits d’occupation de volumes souterrains.
+  - **2030–2049 — La ville profonde.** Les quartiers sécurisés disposent
+    d’équipements et d’accès permanents. Des marchés, des ateliers et des
+    espaces communautaires relient différents noyaux habités, sans que toutes
+    les anciennes galeries soient ouvertes ou connectées.
+
+  Cette chronologie appartient à la branche uchronique. Le programme de
+  refuges décidé en février 1954 est la divergence, et non une mesure
+  historique consécutive à l’appel du 1er février.
+
+  ## Une architecture totalement différente
+
+  Ne pas représenter les carrières comme un métro géant parfaitement éclairé.
+  La ville garde la géologie pour architecture. Des piliers de calcaire
+  grossier traversent certains espaces collectifs. Des inscriptions du
+  XVIIIe siècle subsistent sur les parois. Les anciennes galeries
+  d’inspection deviennent des passages secondaires. Des salles modernes
+  côtoient des cavités médiévales.
+
+  Dans les nouveaux secteurs résidentiels, installer des dispositifs de
+  ventilation, de désenfumage, d’assainissement et de circulation suffisamment
+  robustes. L’éclairage artificiel est omniprésent, et le manque de lumière
+  naturelle devient un problème de santé publique et de qualité de vie.
+  Un logement souterrain reste très différent d’un logement conventionnel,
+  même bien équipé.
+
+  ## Les Catacombes, territoire des morts
+
+  Distinguer l’ossuaire municipal des anciennes carrières, beaucoup plus
+  étendues. Les Catacombes proprement dites restent un territoire funéraire
+  protégé. En 2049, au milieu de la ville habitée, l’ossuaire conserve les
+  ossements de millions de Parisiens. Il est séparé des quartiers résidentiels
+  par des accès protégés et des espaces tampons.
+
+  Cette présence engendre des coutumes particulières. Certains habitants
+  considèrent les galeries funéraires comme le véritable centre symbolique
+  de la ville. D’autres refusent tout rapprochement entre les espaces habités
+  et les sépultures. Les associations patrimoniales et religieuses combattent
+  les projets menaçant la conservation des ossements.
+
+  L’une des plus grandes difficultés politiques consiste à définir à partir
+  de quelle distance une construction devient une atteinte au sanctuaire.
+
+  ## Une ville dont les habitants peuvent disparaître de la surface
+
+  En 2049, un habitant peut travailler dans un atelier souterrain, manger
+  dans un restaurant aménagé dans une ancienne carrière et retrouver son
+  logement par des galeries intérieures. Il peut passer plusieurs jours
+  sans sortir.
+
+  La ville n’est cependant pas totalement invisible. Elle a besoin de nombreux
+  escaliers, ascenseurs, issues de secours, dispositifs de ventilation et
+  accès logistiques débouchant dans les rues parisiennes. Certaines petites
+  places du 14e arrondissement deviennent les entrées de véritables quartiers
+  souterrains.
+
+  Les habitants développent une culture propre : leur rapport au temps, à la
+  lumière, aux saisons, aux lieux publics et à la surface diffère profondément
+  de celui des autres Parisiens.
+
+  ## Une géographie sociale inversée
+
+  L’occupation commence comme une réponse à la grande pauvreté. Rien n’oblige
+  pourtant la ville souterraine à rester exclusivement pauvre. Des artistes
+  y installent des ateliers. Des restaurants, des commerces spécialisés et
+  des entreprises nécessitant peu de lumière naturelle trouvent des espaces
+  adaptés. Certaines galeries patrimoniales deviennent recherchées.
+
+  Inversement, les secteurs les moins bien équipés demeurent des lieux de
+  grande précarité. En 2049, deux logements situés à quelques centaines de
+  mètres l’un de l’autre peuvent présenter des conditions de vie radicalement
+  différentes.
+
+  Retenir à titre d’hypothèse de travail une population permanente de 5 000
+  à 15 000 habitants, avec une population quotidienne supérieure grâce aux
+  commerces et aux emplois. Cela suppose des volumes nouvellement construits
+  considérables, pas seulement l’occupation des galeries historiques. Ces
+  nombres sont des hypothèses de récit, non des prévisions.
+
+  ## La seizième Walled City
+
+  Le scénario est autonome et rejoint le parcours « Paris, villes dans la
+  ville ». Il forme un miroir particulier avec « La ZONE » : la Zone
+  transforme l’ancienne frontière de Paris en habitat permanent ; Paris d’en
+  bas transforme les anciennes fondations de Paris en habitat permanent.
+  Dans les deux cas, un espace historiquement marginal, technique ou délaissé
+  devient un territoire social et politique. La ZONE se voit de partout ;
+  Paris d’en bas ne se voit presque nulle part.
+
+  Conserver une dernière image possible pour la conclusion : en 2049, un
+  visiteur descend sous Denfert-Rochereau, traverse des galeries habitées,
+  franchit une porte monumentale et découvre une inscription vieille de
+  plus de deux siècles :
+
+  > Arrête ! C’est ici l’empire de la Mort.
+
+  Il se trouve pourtant au milieu d’une ville débordante de vie. Paris a bâti
+  ses maisons avec la pierre arrachée au sous-sol. Deux siècles plus tard,
+  les Parisiens retournent habiter les vides laissés par cette construction.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: locale
+  dominantes:
+    - sociale
+    - infrastructurelle
+    - institutionnelle
+    - economique
+    - culturelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment un refuge souterrain provisoire devient-il un territoire habité
+    dont les accès, les services et la mémoire demeurent liés à la surface ?
+  singularite: >-
+    Des quartiers creusés autour des anciennes carrières font coexister
+    logements, ateliers et sanctuaire funéraire dans les vides de la ville
+    qu’ils ont autrefois permis de bâtir.
+  motifs:
+    - idee-devenue-institution
+    - centre-contre-peripherie
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - la-zone
+apport_original: >-
+  Faire de la géologie parisienne une architecture habitée et de l’ossuaire
+  un centre symbolique protégé, en distinguant les galeries historiques des
+  nouveaux volumes nécessaires à une vie souterraine permanente.

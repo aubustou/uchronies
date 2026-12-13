@@ -1,0 +1,50 @@
+schema_version: 2
+numero: "1-174"
+slug: ninive-garde-le-livre-de-jonas
+titre: Ninive garde le livre de Jonas
+resume: >-
+  Après que Ninive a été épargnée, son roi fait consigner le récit de Jonas et
+  institue une lecture publique annuelle qui conserve jusqu’à la colère du
+  prophète contre le pardon accordé aux habitants.
+date_divergence: '-0760'
+precision_date: annee
+source_idee:
+  type: inspiration
+  oeuvre: Livre de Jonas
+  support: livre
+  element: Le repentir de Ninive et la colère de Jonas après le pardon divin.
+premisse_complete: >-
+  Dans le livre de Jonas, à Ninive, le prophète hébreu annonce la destruction de
+  la ville. Le roi appelle ses sujets au repentir, Dieu épargne Ninive et Jonas
+  s’en indigne. Dans cette version, après que la ville a été épargnée, le roi
+  ordonne de consigner le récit de sa délivrance et d’en faire une lecture
+  publique annuelle à Ninive, en conservant la protestation de Jonas contre le
+  pardon accordé aux habitants.
+notes_conception: |-
+  ## Les versions successives de la lecture
+
+  Raconter l’uchronie par les versions successives de la cérémonie. Chez les uns, Jonas reste le prophète qui les a sauvés. Chez les autres, c’est l’étranger qui leur en a voulu de survivre.
+
+  ## Le passage que le roi a tenu à conserver
+
+  Le passage le plus disputé est la protestation de Jonas. Le supprimer ferait de lui un héros plus simple ; le garder rappelle chaque année que le salut de Ninive n’avait pas l’approbation du prophète qui l’avait rendu possible.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - religieuse
+  - culturelle
+  - politique
+  tonalites:
+  - ambigue
+relations:
+  variantes: []
+  scenarios_apparentes: []

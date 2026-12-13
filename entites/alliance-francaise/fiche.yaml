@@ -1,0 +1,7 @@
+schema_version: 1
+slug: alliance-francaise
+nom: Alliance française
+type: organisation
+qualite: Réseau culturel dont le théâtre parisien accueille la Maison des cultures du monde
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alliance_française

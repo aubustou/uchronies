@@ -1,0 +1,9 @@
+schema_version: 1
+slug: palais-de-l-elysee
+nom: Palais de l’Élysée
+type: lieu
+alias:
+- Palais présidentiel de l’Élysée
+qualite: Bâtiment officiel de la présidence de la République
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Palais_de_l’Élysée

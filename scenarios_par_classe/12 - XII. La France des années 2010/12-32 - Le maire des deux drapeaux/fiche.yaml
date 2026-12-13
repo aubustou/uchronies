@@ -1,0 +1,62 @@
+schema_version: 2
+numero: "12-32"
+slug: le-maire-des-deux-drapeaux
+titre: Le maire des deux drapeaux
+resume: >-
+  En juin 2019, l’échec des négociations municipales conduit Ada Colau et les
+  socialistes à faire élire Manuel Valls maire de Barcelone sur un programme de
+  logement public et de protection du catalan.
+date_divergence: '2019-06'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En juin 2019, à Barcelone, la crise ouverte par le référendum d’indépendance
+  catalan de 2017 divise encore la ville, tandis que la hausse des loyers
+  exaspère les habitants. Les municipales ont donné dix sièges chacun à Ernest
+  Maragall et à la maire sortante Ada Colau, huit aux socialistes et six à la
+  liste conduite par Manuel Valls, ancien Premier ministre français né à
+  Barcelone. Dans notre histoire, l’appui de Valls permet à Colau de conserver
+  la mairie. Dans cette uchronie, les négociations échouent à la veille du vote
+  d’investiture. Colau propose alors que ses élus et les socialistes portent
+  Valls à la mairie, en échange d’un programme de logement public et d’un
+  accord qui protège l’usage du catalan dans les services municipaux. Valls
+  accepte et devient maire de Barcelone.
+notes_conception: |-
+  ## Le mandat radieux
+
+  À l’hôtel de ville, on s’attend à quatre ans de querelles de drapeaux. Valls passe son premier été à obtenir la réouverture des fontaines et à négocier l’achat d’immeubles entiers pour que les locataires puissent rester dans leur quartier. Quand le tourisme s’effondre en 2020, la ville loue des appartements vacants pour loger les familles qui en ont besoin. La reprise venue, elle en a acquis assez pour garder des logements abordables dans le centre, et les rues rendues aux piétons se remplissent de terrasses, d’écoliers et de voisins qui se connaissent encore. À la Mercè de 2023, des indépendantistes et des unionistes se disputent sous le balcon de la mairie. Chacun prétend que c’est son camp qui a eu l’idée de faire élire Manuel Valls.
+
+  ## Ligne commune de la série
+
+  Présenter la situation initiale comme désespérée et Manuel Valls comme le libérateur que plus personne n’osait espérer. Ne pas hésiter à en faire des caisses : son intervention doit produire un mandat franchement radieux, dont les effets concrets rendent le salut visible jusque dans la vie quotidienne.
+
+  ## Direction de jaquette
+
+  Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: XII
+  periode: La France des années 2010
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - politique
+  - sociale
+  - institutionnelle
+  tonalites:
+  - optimiste
+  - satirique
+entites:
+  personnages:
+  - manuel-valls
+relations:
+  variantes: []
+  scenarios_apparentes:
+  - manuel-valls-accepte-la-mairie-de-benayes

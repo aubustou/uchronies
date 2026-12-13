@@ -1,0 +1,56 @@
+schema_version: 2
+numero: "1-162"
+slug: le-deuxieme-depart
+titre: Le deuxième départ
+resume: >-
+  Vers 600 av. J.-C., le retour des marins phéniciens qui ont contourné l’Afrique
+  convainc Néchao II d’achever le canal du Nil à la mer Rouge. Le tour unique
+  devient ainsi une route commerciale que des traversées répétées prolongent.
+date_divergence: '-0600'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Au début du VIe siècle av. J.-C., le pharaon Néchao II a interrompu le creusement du canal destiné à relier le Nil à la mer Rouge. Des marins phéniciens qu’il a envoyés depuis la mer Rouge rentrent en Égypte par Gibraltar après avoir contourné l’Afrique, comme le rapporte Hérodote. À leur retour, Néchao ordonne de reprendre le chantier et fait ouvrir de son vivant une voie navigable entre le delta du Nil et le golfe de Suez.
+
+  Le changement se voit dès le **deuxième départ**. Les navires peuvent être armés dans le delta, puis gagner la mer Rouge par le Nil et le canal. Les marchands qui reviennent d’une escale de la côte orientale peuvent emprunter le même passage en sens inverse. Le tour de l’Afrique a eu lieu une fois. Ce qui rapporte au pharaon, ce sont les traversées du canal qu’on peut répéter.
+
+  Et quand les Perses prennent l’Égypte, ils héritent d’une voie d’eau en service. Darius peut encore faire dresser ses stèles. Cette fois, il y célèbre le canal qu’il a pris.
+notes_conception: |-
+  ## Le deuxième voyage est le vrai test
+
+  Hérodote raconte que les équipages s’arrêtaient pour semer et attendre la récolte. La seconde flotte doit découvrir auprès de qui elle peut acheter des vivres et à quelle saison elle peut repartir. Une escale où l’on a survécu une fois ne fait pas encore une route commerciale.
+
+  ## La route peut survivre sans que personne refasse le tour
+
+  Des équipages venus d’Égypte et de Méditerranée fréquentent les escales de la côte atlantique, tandis que d’autres naviguent depuis la mer Rouge le long de la côte orientale. Les échanges se développent par tronçons, au gré des accords conclus avec les communautés côtières.
+
+  ## Hérodote peut encore douter du soleil
+
+  Dans cette version, lorsqu’il recueille l’histoire un siècle et demi plus tard, il peut rencontrer un pilote qui connaît trois ports au-delà de Gibraltar. Ce pilote n’a jamais vu le sud de l’Afrique. Pour lui aussi, le tour complet est une histoire qu’on raconte.
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  mise_en_avant: false
+  date_creation: '2026-12-03'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - economique
+  - infrastructurelle
+  - politique
+  tonalites:
+  - optimiste
+  - ambigue
+entites:
+  personnages_libres:
+  - Néchao II
+  - Darius Ier
+relations:
+  variantes: []
+  scenarios_apparentes: []
