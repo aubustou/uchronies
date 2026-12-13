@@ -1,0 +1,10 @@
+schema_version: 1
+slug: haviland-et-cie
+nom: Haviland et Cie
+type: entreprise
+alias:
+- Haviland & Cie
+- Haviland & Co
+qualite: Société porcelainière franco-américaine constituée en 1864
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Haviland
