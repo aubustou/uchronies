@@ -59,8 +59,8 @@ notes_conception: |-
   parfaitement banale, une révélation journalistique majeure ou une longue série de
   conséquences imprévisibles. Éviter de présupposer leur importance.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -84,3 +84,49 @@ entites:
     - Albert Londres
     - Marcel Goulette
     - Lucien Moreau
+  organisations:
+    - air-france
+    - argentine
+    - chine
+    - concession-francaise-de-shanghai
+    - concession-internationale-de-shanghai
+    - etat-francais
+    - excelsior
+    - france
+    - france-libre
+    - italie
+    - japon
+    - junta-reguladora-de-granos
+    - le-petit-parisien
+    - louis-dreyfus
+    - mandchoukouo
+    - messageries-maritimes
+    - quai-dorsay
+    - republique-malgache
+    - union-sovietique
+  lieux:
+    - aden
+    - aeroport-d-orly
+    - aeroport-du-bourget
+    - afrique
+    - algerie
+    - apennins
+    - brindisi
+    - buenos-aires
+    - chapei
+    - cimetiere-de-passy
+    - ecosse
+    - kharbine
+    - la-reunion
+    - madagascar
+    - mandchourie
+    - moscou
+    - moukden
+    - new-york
+    - ocean-indien
+    - paris
+    - rio-de-la-plata
+    - rosario
+    - shanghai
+    - tananarive
+    - veroli
