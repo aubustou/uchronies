@@ -27,4 +27,9 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-troisieme-gouvernement-du-condominium
+entites:
+  personnages:
+  - walter-lini
+  - jimmy-stevens

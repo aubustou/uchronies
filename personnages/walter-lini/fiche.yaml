@@ -1,0 +1,12 @@
+schema_version: 1
+slug: walter-lini
+nom: Walter Lini
+fictif: false
+nom_de_tri: Lini, Walter
+qualite: Prêtre anglican, dirigeant indépendantiste et premier chef du gouvernement du Vanuatu
+naissance: '1942'
+mort: '1999-02-21'
+alias:
+  - Walter Hadye Lini
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Walter_Lini
