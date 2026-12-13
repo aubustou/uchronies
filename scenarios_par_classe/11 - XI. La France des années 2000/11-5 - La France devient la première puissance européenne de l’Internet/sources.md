@@ -4,7 +4,7 @@ Les références documentent les repères réels du récit. La décision du 14 j
 
 ## Le socle antérieur à la divergence
 
-- [Orange — Our history, rubrique 1982](https://www.orange.com/en/our-groupe/our-history) : lancement du Minitel, diffusion dans plusieurs millions de foyers et distinction avec le web. Le récit ne transforme pas un nombre d’utilisateurs en parc de terminaux.
+- [Orange — Our history, rubrique 1982](https://www.orange.com/fr/notre-groupe/notre-histoire) : lancement du Minitel, diffusion dans plusieurs millions de foyers et distinction avec le web. Le récit ne transforme pas un nombre d’utilisateurs en parc de terminaux.
 - [Direction générale des Télécommunications — Spécifications techniques d’utilisation du Minitel 1B, transcription consultable](https://jbellue.github.io/stum1b/) : formats Vidéotex et téléinformatique, écran de vingt-cinq rangées en mode Vidéotex et caractéristiques du terminal. Les passerelles vers les services web relèvent de la construction technique alternative.
 - [Légifrance — Décret du 2 juin 1997 portant nomination du Premier ministre](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000749367) : nomination de Lionel Jospin le 2 juin ; la publication au Journal officiel intervient le 3 juin.
 - [CNIL — Le RGPD, c’est quoi ?](https://www.cnil.fr/fr/cnil-direct/question/2564) : la présentation rappelle la loi Informatique et Libertés et la création de la CNIL le 6 janvier 1978. La plateforme ne naît pas dans un vide juridique ; ses pouvoirs nouveaux sont des choix contrefactuels.
@@ -25,3 +25,17 @@ Ces choix supposent vingt ans d’investissements, une forte concentration du ma
 Le récit conserve l’élimination de Jospin et la réélection de Chirac en 2002, puis les victoires de Sarkozy en 2007, de Hollande en 2012 et de Macron en 2017. Les arbitrages de Raffarin, Fillon, Ayrault et Philippe concernant la plateforme sont des décisions de la branche. La continuité repose sur les investissements engagés, les contrats bancaires, l’emploi et l’intérêt des gouvernements pour les moyens de contrôle ; elle ne découle pas automatiquement de la survie d’un cabinet.
 
 Références consultées le 5 novembre 2026.
+
+## Le régime juridique de la plateforme
+
+- [Loi du 21 juin 2004 pour la confiance dans l’économie numérique, Légifrance](https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000000906399). La loi réelle donne un repère de contexte. Le texte du 12 mars qui crée l’ARN et donne de nouvelles prérogatives à la plateforme est fictif.
+- [Musée du Minitel, les points d’accès Vidéotex et Transpac](https://www.museeminitel.fr/2022/06/le-minitel-fonctionne-encore-en-2022/). La distinction entre le terminal, le kiosque et son réseau éclaire le choix de maintenir une interface textuelle pendant que les services passent aussi sur le web.
+
+La décision du 14 janvier 2000, l’expérimentation à Matignon puis les
+obligations votées fin 2002 constituent la chronologie alternative.
+La date précise appartient au récit. La CNIL et les institutions
+européennes conservent leurs rôles, tandis que le groupement du pilote,
+l’ARN, la DSR, leurs procédures et le dossier européen de concurrence
+sont fictifs. L’ampleur du recours au compte commun et les conditions de
+sortie de la plateforme sont des conséquences construites, pas des
+propriétés des réseaux historiques.
