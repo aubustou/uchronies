@@ -1,0 +1,9 @@
+schema_version: 1
+slug: espiritu-santo
+nom: Espiritu Santo
+type: lieu
+alias:
+- Santo
+qualite: Grande île du nord du Vanuatu.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Espiritu_Santo

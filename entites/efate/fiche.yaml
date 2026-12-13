@@ -1,0 +1,9 @@
+schema_version: 1
+slug: efate
+nom: Éfaté
+type: lieu
+alias:
+- Vaté
+qualite: Île où se trouve Port-Vila.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89fat%C3%A9
