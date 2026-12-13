@@ -1,0 +1,12 @@
+schema_version: 1
+slug: marcel-goulette
+nom: Marcel Goulette
+fictif: false
+qualite: Aviateur français, pionnier des liaisons aériennes avec Madagascar et La Réunion
+nom_de_tri: Goulette, Marcel
+naissance: "1893-12-07"
+mort: "1932-05-25"
+alias:
+  - Marcel François Goulette
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marcel_Goulette

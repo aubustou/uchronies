@@ -1,0 +1,12 @@
+schema_version: 1
+slug: albert-londres
+nom: Albert Londres
+fictif: false
+qualite: Grand reporter, auteur de dépêches sur les combats de Shanghai en 1932
+nom_de_tri: Londres, Albert
+naissance: "1884-11-01"
+mort: "1932-05-16"
+alias:
+  - Albert Baptiste Joseph Londres
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Londres
