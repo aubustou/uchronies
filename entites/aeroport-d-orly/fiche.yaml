@@ -1,0 +1,8 @@
+schema_version: 1
+slug: aeroport-d-orly
+nom: Aéroport d’Orly
+type: lieu
+alias:
+- Orly
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/A%C3%A9roport_de_Paris-Orly

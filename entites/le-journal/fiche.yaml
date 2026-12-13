@@ -1,0 +1,7 @@
+schema_version: 1
+slug: le-journal
+nom: Le Journal
+type: media
+qualite: Quotidien parisien qui publie les reportages d’Albert Londres sur Shanghai en 1932.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Journal

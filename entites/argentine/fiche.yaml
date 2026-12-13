@@ -1,0 +1,6 @@
+schema_version: 1
+slug: argentine
+nom: Argentine
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Argentine

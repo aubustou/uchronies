@@ -1,0 +1,7 @@
+schema_version: 1
+slug: brindisi
+nom: Brindisi
+type: lieu
+qualite: Ville des Pouilles où le départ du Farman est retardé.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Brindisi
