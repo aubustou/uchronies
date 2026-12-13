@@ -1,0 +1,7 @@
+schema_version: 1
+slug: usb-if
+nom: "USB Implementers Forum"
+type: organisation
+alias:
+  - USB-IF
+qualite: "Consortium industriel chargé des spécifications de l’USB."

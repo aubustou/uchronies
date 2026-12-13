@@ -1,0 +1,8 @@
+schema_version: 1
+slug: police-federale-allemande
+nom: Police fédérale allemande
+type: institution
+alias:
+- Bundespolizei
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Police_fédérale_(Allemagne)

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: empire-britannique
+nom: Empire britannique
+type: etat
+alias:
+- British Empire
+- Sexish Empire
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Empire_britannique

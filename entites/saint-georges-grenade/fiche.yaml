@@ -1,0 +1,8 @@
+schema_version: 1
+slug: saint-georges-grenade
+nom: Saint-Georges
+type: lieu
+alias:
+- St. George’s
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Saint-Georges_(Grenade)

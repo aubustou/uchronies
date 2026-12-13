@@ -1,0 +1,7 @@
+schema_version: 1
+slug: montreuil-seine-saint-denis
+nom: "Montreuil"
+type: lieu
+qualite: "Commune de Seine-Saint-Denis en proche banlieue parisienne."
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Montreuil_(Seine-Saint-Denis)

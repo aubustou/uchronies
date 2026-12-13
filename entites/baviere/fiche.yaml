@@ -1,0 +1,8 @@
+schema_version: 1
+slug: baviere
+nom: Bavière
+type: lieu
+alias:
+- Bayern
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bavière

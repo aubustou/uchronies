@@ -1,0 +1,7 @@
+schema_version: 1
+slug: evry
+nom: Évry
+type: lieu
+qualite: Ancienne commune de l’Essonne, intégrée à Évry-Courcouronnes en 2019
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89vry_(Essonne)

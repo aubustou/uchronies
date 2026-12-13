@@ -1,0 +1,13 @@
+schema_version: 1
+slug: leon-say
+nom: Léon Say
+fictif: false
+nom_de_tri: Say, Léon
+qualite: Économiste, parlementaire et ministre des Finances sous la Troisième République
+naissance: "1826-06-06"
+mort: "1896-04"
+alias:
+  - Say
+  - Jean-Baptiste-Léon Say
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9on_Say

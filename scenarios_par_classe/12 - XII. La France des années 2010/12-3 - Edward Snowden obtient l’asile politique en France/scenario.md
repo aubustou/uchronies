@@ -17,42 +17,40 @@ signé. Sur son écran, la demande circule sous chiffrement d'un service frança
 l'autre. Le dossier existe encore. Il est devenu plus facile de garder le secret, y
 compris devant ceux qui ont mandat de l'examiner.
 
-## Repères historiques établis avant la divergence
+# I. Le point de divergence — Une place dans l'avion
+
+## La situation historique établie
 
 En juin 2013, le *Guardian* publie les premières pièces remises par Edward Snowden,
 sous-traitant du renseignement américain. Une ordonnance impose à un opérateur
 téléphonique de remettre des relevés d'appels. D'autres documents décrivent PRISM, qui
 concerne l'accès à des contenus détenus par des fournisseurs de services en ligne. Ces
-affaires sont liées par leur source et diffèrent par leur objet. [Les premières
-publications du
-Guardian](https://www.theguardian.com/world/2013/jun/10/nsa-spying-scandal-what-we-have-learned)
+affaires sont liées par leur source et diffèrent par leur objet.
 
 Le 9 juin, Snowden rend son identité publique. Il quitte Hong Kong le 23 juin, alors
 que les États-Unis réclament son arrestation provisoire, et se retrouve dans la zone
 de transit de l'aéroport de Cheremetievo, à Moscou. Son passeport américain a été
 révoqué. La difficulté consiste désormais à trouver un État disposé à lui délivrer les
-papiers nécessaires et à le recevoir. [Communiqué du ministère américain de la
-Justice](https://www.justice.gov/archives/opa/pr/justice-department-statement-request-hong-kong-edward-snowdens-provisional-arrest)
-
-# I. Le point de divergence — Une place dans l'avion
-
-## La situation historique établie
+papiers nécessaires et à le recevoir.
 
 Le 4 juillet, le ministère français de l'Intérieur annonce que la France a reçu une
 demande d'asile d'Edward Snowden et qu'il n'y sera pas donné suite. La présidence de
 François Hollande cherche alors à obtenir des explications américaines sur la
 surveillance de partenaires européens. L'indignation diplomatique et l'accueil d'un
 homme poursuivi sont deux décisions différentes. Dans l'histoire réelle, Paris prend
-la première à son compte et écarte la seconde. [Communiqué du ministère de l'Intérieur
-du 4 juillet
-2013](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden)
+la première à son compte et écarte la seconde.
+
+Le même jour, *Le Monde* publie une enquête sur la collecte de
+communications par la DGSE. Les documents Snowden relancent le débat.
+Les publications françaises sur les interceptions de la NSA et les
+échanges avec la DGSE se poursuivent à l'automne. La décision sur l'asile
+précède ces publications d'octobre et de novembre.
 
 Julian Assange vit déjà depuis un an à l'ambassade d'Équateur à Londres. L'Équateur
 lui accorde l'asile en 2012, mais le gouvernement britannique ne lui accorde pas de
 sauf-conduit. La justice britannique autorise sa remise à la Suède sur un mandat
 européen portant sur des accusations d'infractions sexuelles. Ces procédures ont leur
-propre calendrier et ne se confondent pas avec l'affaire Snowden. [Arrêt de la Cour
-suprême du Royaume-Uni](https://supremecourt.uk/cases/uksc-2011-0264)
+propre calendrier et ne se confondent pas avec l'affaire Snowden.
 
 ## La divergence
 
@@ -105,8 +103,7 @@ d'arrestation provisoire par la voie ordinaire. Le parquet examine les pièces. 
 demande provisoire est suivie d'une demande formelle de remise. Le traité
 franco-américain prévoit une exception pour les infractions que la France juge
 politiques ou inspirées par des motifs politiques. L'avocate de Snowden entend la
-faire valoir devant la chambre de l'instruction. [Traité franco-américain
-d'extradition](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000218360) La
+faire valoir devant la chambre de l'instruction.  La
 protection policière continue pendant la procédure. Les conversations militaires
 urgentes se poursuivent, mais les contacts bilatéraux de haut niveau se raréfient. Les
 officiers de liaison apprennent à distinguer ce qu'ils reçoivent toujours de ce qu'ils
@@ -170,9 +167,11 @@ suivants montrent des échanges réguliers de renseignements entre la DGSE et la
 des demandes en sens inverse et des restrictions que chacun consigne à sa manière. Les
 pièces ne permettent pas de dater le début de la relation.
 
-Le premier dossier français paraît en avril. Il établit que des services français
-fournissent depuis des années des données de communications internationales en échange
-de renseignements américains. L'administration invoque les opérations au profit des
+En avril, Cresson publie un dossier de suivi. Les enquêtes de 2013 ont
+déjà fait connaître la collecte française et la coopération avec les
+Américains. La rédaction documente maintenant l’ancienneté de certaines
+demandes et la difficulté de reconstituer ce qu’une administration a fait
+d’un renseignement reçu de l’étranger. L'administration invoque les opérations au profit des
 forces engagées. Les journalistes décrivent aussi ce que la pratique fait disparaître
 des registres nationaux. Un service peut recevoir un renseignement sur une personne
 établie chez lui en ignorant les critères qui ont décidé sa collecte à l'étranger. À
@@ -184,9 +183,7 @@ personnel et de compétences en mai suit la réforme institutionnelle également
 dans l'histoire réelle. La nouvelle direction reprend la protection de Snowden et
 demande un inventaire de ce que la police conserve sur ses fréquentations. Rivoal
 découvre des photocopies d'agendas dans le dossier documentaire de contre-ingérence.
-Elles y restent lorsque les feuilles de service sont détruites. [Historique officiel
-de la
-DGSI](https://www.dgsi.interieur.gouv.fr/decouvrir-dgsi/notre-histoire/frise-historique-de-dgsi)
+Elles y restent lorsque les feuilles de service sont détruites.
 
 ### La troisième colonne
 
@@ -223,7 +220,7 @@ protection ne peut pas être garantie au-delà de la frontière. Snowden reste �
 Son absence est commentée à l'étranger comme une mesure de détention. Sa présence au
 domicile est enregistrée par les agents comme une décision personnelle.
 
-# IV. 2015-2016 — Protéger les messages, autoriser les écoutes
+# IV. 2015–2016 — Protéger les messages, autoriser les écoutes
 
 ## Janvier et novembre
 
@@ -284,8 +281,7 @@ rapatrier les données administratives détenues hors de France et d'exiger que 
 copies de secours des dossiers sensibles soient conservées sous contrôle français. Une
 disposition contractuelle encadre les accès de maintenance depuis l'étranger. La
 localisation seule ne règle ni la juridiction du fournisseur ni la possibilité d'une
-intervention à distance. [Communiqué de la Cour sur l'arrêt du 6 octobre
-2015](https://curia.europa.eu/jcms/jcms/P_180250/)
+intervention à distance.
 
 Le premier appel d'offres attribue un lot de stockage à un opérateur de Roubaix et
 maintient une exploitation transitoire chez l'ancien prestataire. Il faut relire les
@@ -296,7 +292,7 @@ dernières années de contrat, l'État paie simultanément la nouvelle installat
 équipe de l'ancien fournisseur. Le rapatriement commence par une dépense dont aucun
 ministre ne veut faire le chiffre de sa conférence de presse.
 
-# V. 2016-2017 — Ceux qui rejoignent Paris
+# V. 2016–2017 — Ceux qui rejoignent Paris
 
 ## Les bureaux du Passage
 
@@ -318,8 +314,8 @@ patronage. L'association renonce à afficher son logo parmi ceux de ses soutiens
 conserve les permanences des deux hommes.
 
 Les anciens agents européens arrivent à leur tour. Erik van Dijk, un ancien officier
-néerlandais de liaison, apporte de l'expérience et refuse de remettre les pièces
-officielles qu'il a conservées dans sa mémoire. Marek Wrona, ancien analyste polonais,
+néerlandais de liaison, apporte de l'expérience et refuse de restituer de mémoire des pièces officielles qu'il a consultées
+dans son ancien service. Marek Wrona, ancien analyste polonais,
 accepte de témoigner sur les suites professionnelles d'un signalement interne. Il
 cherche d'abord un emploi dont la rémunération lui permet d'aider ses parents. La
 permanence le met en relation avec un cabinet qui fait de la conformité bancaire. Sa
@@ -346,8 +342,6 @@ violation des conditions de liberté sous caution. Le gouvernement français, qu
 cherche depuis des mois un mode de sortie régulier, accepte qu'aucune promesse de
 transport ne s'applique avant le règlement de cette affaire. Le retrait du mandat
 laisse aux plaignantes la possibilité de demander une reprise des investigations.
-[Décision judiciaire britannique retraçant le retrait du
-mandat](https://www.judiciary.uk/wp-content/uploads/2018/02/Assange-Ruling.pdf)
 
 Ici, Assange quitte l'ambassade en juin et comparaît à Londres. Il purge la peine
 prononcée pour le manquement à ses obligations. Dans cette branche, aucune demande
@@ -368,7 +362,7 @@ du lendemain interprètent son geste comme un soutien. Dans le taxi, il demande 
 avocate si l'on peut retirer son nom du programme suivant sans faire croire à une
 rupture.
 
-# VI. 2017-2019 — Le poste européen
+# VI. 2017–2019 — Le poste européen
 
 ## L'héritage de l'Élysée
 
@@ -431,7 +425,7 @@ tout le continent. À Roubaix, l'opérateur du premier lot transforme une partie
 salle prévue pour la croissance en capacité de secours. La rentabilité du bâtiment
 dépend désormais de la durée des engagements d'État.
 
-# VII. 2018-2020 — Ce que Paris fait aux dissidents
+# VII. 2018–2020 — Ce que Paris fait aux dissidents
 
 ## La mesure du centre
 
@@ -509,7 +503,7 @@ au nom d'un proche. Kermarec exige que le prochain tableau ajoute les rendez-vou
 physiques. Les délais remontent dans le rapport alors même que le service commence à
 mieux fonctionner.
 
-# VIII. 2020-2021 — La preuve à demi visible
+# VIII. 2020–2021 — La preuve à demi visible
 
 ## La pièce française
 
@@ -559,7 +553,7 @@ le coût complet de son dispositif ni la part qu'une baisse des crédits lui fer
 réellement supporter. Lorsqu'il propose de payer un chauffeur, Rivoal lui explique que
 cette économie n'aurait aucune conséquence sur la décision gouvernementale.
 
-# IX. 2022-2023 — L'alliance en temps de guerre
+# IX. 2022–2023 — L'alliance en temps de guerre
 
 ## Les besoins du jour
 
@@ -620,7 +614,7 @@ impose de ressaisir les données. Une erreur de date envoie une relève au mauva
 endroit. L'incident est découvert lorsqu'un serrurier signale que deux personnes à des
 heures différentes lui ont commandé la même intervention.
 
-# X. 2023-2024 — Les limites du rapatriement
+# X. 2023–2024 — Les limites du rapatriement
 
 ## Le monopole de proximité
 

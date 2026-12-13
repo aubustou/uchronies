@@ -2,20 +2,91 @@ schema_version: 2
 numero: "1-40"
 slug: le-saint-esprit-reste-une-puissance-et-non-une-personne
 titre: Le Saint-Esprit reste une puissance et non une personne
-resume: Constantinople refuse de définir le Saint-Esprit comme une personne divine.
+resume: À Constantinople, Nectaire fait reconnaître le Saint-Esprit comme puissance divine sans
+  hypostase propre. Le refus de Rome divise les Églises et oblige les royaumes francs à négocier
+  la reconnaissance de leurs prêtres et de leurs rites.
 date_divergence: 0381
 precision_date: annee
+ancrage_temporel:
+  nature: divergence
+  origine: Profession du concile de Constantinople sous la présidence de Nectaire.
+lieux_divergence:
+- nom: Constantinople, actuelle Istanbul
+  latitude: 41.01
+  longitude: 28.98
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: La théologie chrétienne conserve une force divine agissante sans la faire entrer pleinement dans la Trinité.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes: [religieuse, institutionnelle, politique]
+  tonalites: [ambigue]
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - concile-de-nicee
+  - concile-de-constantinople
+  - concile-de-chalcedoine
+  - empire-romain
+  - empire-romain-dorient
+  - eglise-de-rome
+  - eglises-episcopales-de-gaule-et-de-francie
+  - royaume-wisigoth
+  - francs
+  lieux:
+  - constantinople
+  - rome-ville
+  - arles
+  - reims
+  - orleans
+  - tours
+  - loire
+  - tolede
+  - narbonne
+  - carthage-ville
+  personnages:
+  - nectaire-de-constantinople
+  - theodose-ier
+  - augustin-d-hippone
+  - damase-ier
+  - gregoire-de-nazianze
+  - recarede-ier
+  - leandre-de-seville
+  - clovis-ier
+  - remi-de-reims
+  - gregoire-ier
+  - marcien
+  - cyrille-d-alexandrie
+  - pepin-le-bref
+  - charlemagne
+  - alcuin
+  - leon-iii-pape
+  - louis-le-pieux
+  - charles-le-chauve
+  - louis-le-begue
+  - photius-de-constantinople
+  - jean-viii-pape
+  - basile-ier
+  - nectaire-leontios
+  - ermentrude-de-tours
+  personnages_libres:
+  - Marcianos
+  - Severinus d’Arles
+  - Fausta d’Arles
+  - Théodoulos
+  - Aurelianus
+  - Landéric
+  - Suniefred
+  - Hadabert
+  - Adalgaire

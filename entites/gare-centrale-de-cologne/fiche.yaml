@@ -1,0 +1,9 @@
+schema_version: 1
+slug: gare-centrale-de-cologne
+nom: Gare centrale de Cologne
+type: lieu
+alias:
+- Köln Hauptbahnhof
+- Gare centrale de Cologne, Allemagne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gare_centrale_de_Cologne

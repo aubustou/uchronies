@@ -1,0 +1,8 @@
+schema_version: 1
+slug: bundeswehr
+nom: Bundeswehr
+type: institution
+alias:
+- Forces armées allemandes
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bundeswehr
