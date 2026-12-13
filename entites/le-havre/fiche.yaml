@@ -1,0 +1,7 @@
+schema_version: 1
+slug: le-havre
+nom: Le Havre
+type: lieu
+qualite: Port normand de la Manche
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Havre

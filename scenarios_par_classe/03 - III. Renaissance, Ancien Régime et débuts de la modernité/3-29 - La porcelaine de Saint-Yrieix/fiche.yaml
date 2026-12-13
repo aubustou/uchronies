@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Limoges peut conserver décoration et commerce, mais le nom industriel dominant devient Saint-Yrieix.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -29,3 +29,35 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - conseil-du-roi
+  - manufacture-de-la-seynie
+  - manufacture-du-comte-d-artois
+  - manufacture-de-sevres
+  - haviland-et-cie
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - directoire
+  - troisieme-republique
+  - armee-francaise
+  - france
+  - etats-unis
+  - royaume-de-prusse
+  organisations_libres:
+  - Syndicat des ouvriers porcelainiers de Saint-Yrieix
+  - Syndicat des fabricants de porcelaine de Saint-Yrieix
+  lieux:
+  - saint-yrieix-la-perche
+  - marcognac
+  - glandon
+  - limoges
+  - limousin
+  - haute-vienne
+  - vienne
+  - sevres
+  - versailles
+  - paris
+  - le-havre
+  - new-york
+  - nexon
+  - brive-la-gaillarde
