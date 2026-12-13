@@ -63,7 +63,8 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-balle-destinee-a-jaures-sarrete-en-plein-vol
 editorial:
   question_centrale: >-
     Que peut changer un opposant survivant lorsque ni la guerre, ni les contraintes du pouvoir ne disparaissent ?

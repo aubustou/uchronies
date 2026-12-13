@@ -27,7 +27,11 @@ Joë Bridge. Willette prend la première présidence. L'entraide artistique, la
 défense du quartier et les œuvres pour l'enfance donnent aux cérémonies de
 la République un objet très matériel.
 
-Boyer appartient à ce milieu de chansonniers et de dessinateurs. Son rôle attesté auprès de l'association est celui de parolier de son hymne, sur une musique de Charles Borel-Clerc. Les récits institutionnels le distinguent des principaux initiateurs sans établir sa place exacte au moment du dépôt. Le récit le situe dans le premier cercle des membres fondateurs, sans lui attribuer la rédaction ni la signature des statuts. [République de Montmartre, histoire et dépôt des statuts](https://www.republique-de-montmartre.com/detail_229.html) · [Ville de Paris, les deux associations](https://www.paris.fr/pages/la-republique-de-montmartre-l-association-qui-fait-le-bien-dans-la-joie-5780) · [La République de Montmartre, son hymne](https://www.republique-de-montmartre.com/notre-histoire.html)
+Boyer appartient à ce milieu de chansonniers et de dessinateurs. Il écrit
+l'hymne de l'association sur une musique de Charles Borel-Clerc. Les récits
+institutionnels le distinguent des principaux initiateurs. À l'automne, il
+connaît assez de monde parmi les membres pour demander l'usage d'une salle
+et remettre la recette d'une soirée au bureau.
 
 ## La divergence
 
@@ -104,7 +108,7 @@ Quand une seconde demande arrive, il fait mettre au budget le coût de son
 clerc et des traductions. L'assemblée découvre la différence entre un avocat
 bénévole et une défense gratuite.
 
-Le certificat d'identité issu de l'arrangement de juillet 1922 pour les réfugiés russes ouvre par la suite une autre voie. Antonina peut faire établir son identité sans demander de passeport à un État dont elle ne reçoit aucune protection. Il lui faut encore des autorisations pour séjourner ou voyager. Elle rapporte au bureau les mots employés au guichet et corrige, avec le traducteur, le formulaire que Boyer a fait composer à grands frais. Pour les dates russes, il faut préciser le calendrier. [Ofpra, l'arrangement du 5 juillet 1922](https://www.ofpra.gouv.fr/frise-chronologique/1920)
+Le certificat d'identité issu de l'arrangement de juillet 1922 pour les réfugiés russes ouvre par la suite une autre voie. Antonina peut faire établir son identité sans demander de passeport à un État dont elle ne reçoit aucune protection. Il lui faut encore des autorisations pour séjourner ou voyager. Elle rapporte au bureau les mots employés au guichet et corrige, avec le traducteur, le formulaire que Boyer a fait composer à grands frais. Le bureau joint au formulaire la date qui figure sur l'acte et celle que le guichet réclame.
 
 ## Les chambres disponibles
 
@@ -360,7 +364,7 @@ traversée de frontière dont personne ne paie le prix.
 
 ## Comptes de printemps
 
-L'annexion de l'Autriche en mars 1938 met de nouveaux noms sur les lettres venant de Vienne. Les décrets-lois français de mai et novembre durcissent le régime des étrangers. Une expulsion impossible à exécuter peut désormais déboucher sur un internement. La convention de 1938 concernant les réfugiés provenant d'Allemagne ne garantit pas une protection uniforme. Pour chaque famille, Rigal doit savoir de quel territoire elle vient, quelle nationalité elle possède encore et de quels papiers elle dispose. [Ofpra, l'asile dans les années 1930](https://www.ofpra.gouv.fr/frise-chronologique/1930)
+L'annexion de l'Autriche en mars 1938 met de nouveaux noms sur les lettres venant de Vienne. Les décrets-lois français de mai et novembre durcissent le régime des étrangers. Une expulsion impossible à exécuter peut désormais déboucher sur un internement. La convention de 1938 concernant les réfugiés provenant d'Allemagne ne garantit pas une protection uniforme. Pour chaque famille, Rigal doit savoir de quel territoire elle vient, quelle nationalité elle possède encore et de quels papiers elle dispose.
 
 Depuis janvier, le bureau a ouvert quarante-six dossiers, dont dix-sept
 concernent des ménages. À l'automne, il ne dispose que de dix-neuf lits
@@ -446,7 +450,7 @@ remettre un reçu.
 
 ## Une adresse ancienne
 
-À l'automne 1940, l'ordonnance allemande du 27 septembre commande le recensement des Juifs en zone occupée. Vichy promulgue en octobre son premier statut des Juifs et autorise l'internement des Juifs étrangers. Les listes officielles se constituent indépendamment de la République. Ses anciennes affiches et ses dossiers peuvent toutefois confirmer un nom d'usage, un emploi, une fréquentation ou le lien entre un logeur et plusieurs familles. [Archives de Paris, Paris sous l'Occupation](https://archives.paris.fr/fichier/303352/886#page=9)
+À l'automne 1940, l'ordonnance allemande du 27 septembre commande le recensement des Juifs en zone occupée. Vichy promulgue en octobre son premier statut des Juifs et autorise l'internement des Juifs étrangers. Les listes officielles se constituent indépendamment de la République. Ses anciennes affiches et ses dossiers peuvent toutefois confirmer un nom d'usage, un emploi, une fréquentation ou le lien entre un logeur et plusieurs familles.
 
 Un agent vient à l'atelier demander Rosenfeld à Pichon. Il possède l'adresse
 d'une pension où elle ne réside plus et un programme qui indique son métier.
@@ -496,7 +500,7 @@ faire oublier.
 
 ## Juillet
 
-Les 16 et 17 juillet, la police française arrête à Paris et en banlieue des milliers de Juifs, parmi lesquels des enfants. Le mari d'une ancienne habilleuse disparaît, puis sa fille. L'habilleuse confie sa demande à ceux qui peuvent l'entendre et reprend deux fois son récit parce que le premier témoin n'a pas vu l'arrestation. Rigal tente d'établir le lieu de détention. Vera reconstitue les démarches qu'ils avaient entreprises depuis 1937. Aucun de ces papiers ne ramène le père et la fille. Après la guerre, le nom du père est retrouvé parmi ceux d'un convoi parti de Drancy. Le sort de la fille demeure inconnu de sa mère. [Archives de Paris, rafles et déportations](https://archives.paris.fr/fichier/303352/886#page=10)
+Les 16 et 17 juillet, la police française arrête à Paris et en banlieue des milliers de Juifs, parmi lesquels des enfants. Le mari d'une ancienne habilleuse disparaît, puis sa fille. L'habilleuse confie sa demande à ceux qui peuvent l'entendre et reprend deux fois son récit parce que le premier témoin n'a pas vu l'arrestation. Rigal tente d'établir le lieu de détention. Vera reconstitue les démarches qu'ils avaient entreprises depuis 1937. Aucun de ces papiers ne ramène le père et la fille. Après la guerre, le nom du père est retrouvé parmi ceux d'un convoi parti de Drancy. Le sort de la fille demeure inconnu de sa mère.
 
 # X. 1943–1944 — Les places qu'on ne peut promettre
 
@@ -575,7 +579,7 @@ d'archives ramène des gens que la cérémonie aurait dispensés de parler.
 
 ## Un guichet civil
 
-Les ordonnances d'octobre et novembre 1945 reprennent le droit de la nationalité et le régime de l'entrée et du séjour. Le bureau aide à réunir des preuves dans ces cadres. Il arrive qu'une démarche de naturalisation oblige à reprendre un dossier dont les intéressés croient l'histoire terminée. Vera prend à mi-temps la charge des rendez-vous. La rémunération vient pour moitié des cotisations, pour moitié du guichet. Au premier exercice, cette composition rassure les organisateurs de fêtes et inquiète Vera, qui connaît le sort du guichet les mois de pluie. [Légifrance, ordonnance du 2 novembre 1945](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000699737/1945-11-04/)
+Les ordonnances d'octobre et novembre 1945 reprennent le droit de la nationalité et le régime de l'entrée et du séjour. Le bureau aide à réunir des preuves dans ces cadres. Il arrive qu'une démarche de naturalisation oblige à reprendre un dossier dont les intéressés croient l'histoire terminée. Vera prend à mi-temps la charge des rendez-vous. La rémunération vient pour moitié des cotisations, pour moitié du guichet. Au premier exercice, cette composition rassure les organisateurs de fêtes et inquiète Vera, qui connaît le sort du guichet les mois de pluie.
 
 Raimon et Mercè reviennent voir la salle où se tient une exposition de
 décors réduits. Leur fils sait déjà monter les châssis d'un petit théâtre.
@@ -613,7 +617,7 @@ suivant.
 
 ## La lettre à l'Office
 
-La convention de Genève du 28 juillet 1951 fixe un cadre international pour la protection des réfugiés. En France, la loi du 25 juillet 1952 crée l'Office français de protection des réfugiés et apatrides. Son ouverture en septembre change le destinataire des démarches. L'Office statue selon les textes applicables à chaque situation. Vera adresse des dossiers individuels, avec pièces d'identité ou témoignages lorsque ces pièces manquent. Elle obtient qu'un agent lui explique par courrier quelles attestations sont utiles aux dossiers incomplets et comment les produire. L'association en paie la traduction et accompagne aux rendez-vous ceux qui la sollicitent. [Ofpra, création et missions de l'Office](https://www.ofpra.gouv.fr/missions)
+La convention de Genève du 28 juillet 1951 fixe un cadre international pour la protection des réfugiés. En France, la loi du 25 juillet 1952 crée l'Office français de protection des réfugiés et apatrides. Son ouverture en septembre change le destinataire des démarches. L'Office statue selon les textes applicables à chaque situation. Vera adresse des dossiers individuels, avec pièces d'identité ou témoignages lorsque ces pièces manquent. Elle obtient qu'un agent lui explique par courrier quelles attestations sont utiles aux dossiers incomplets et comment les produire. L'association en paie la traduction et accompagne aux rendez-vous ceux qui la sollicitent.
 
 L'assemblée veut fêter cette correspondance en donnant au nouvel Office le
 titre d'ambassade de Montmartre. Antonina rit, puis verse le prix de
@@ -623,6 +627,16 @@ administration sans en faire un personnage. Ruth, qui coud dans la salle à
 la lumière du jour, demande que le dernier couplet prévoie le cas où le
 dossier échoue. Ferrero cherche une rime à « recours ». La salle du fond
 reste ouverte pendant qu'il cherche.
+
+Au premier rendez-vous de décembre, une ancienne danseuse apporte sa carte
+de Montmartre et le contrat d'un seul théâtre. Vera conserve la carte dans
+les papiers de l'association. Elle joint au dossier de l'Office le contrat
+et la déposition d'une femme qui a travaillé avec la danseuse avant son
+arrivée en France. Le nom qu'elles prononcent à la table est celui que la
+demande doit porter, même si les affiches en ont conservé un autre. Le
+bureau paie le temps de traduction. La danseuse demande si elle doit
+revenir chanter au prochain spectacle. Vera lui tend la quittance déjà
+acquittée.
 
 # État final — 18 décembre 1952
 

@@ -2,16 +2,120 @@ schema_version: 2
 numero: "7-185"
 slug: peenemunde-n-obtient-jamais-une-v-2-fiable
 titre: Peenemünde n’obtient jamais une V-2 fiable
-resume: Après de nouveaux échecs en 1942, le Reich réduit le programme A-4. La V-2 ne devient pas une arme de série et les vainqueurs de 1945 capturent beaucoup moins d’expérience balistique.
-date_divergence: '1942'
-precision_date: annee
+resume: >-
+  Le 3 octobre 1942, le quatrième A-4 s’abîme en mer à Peenemünde. Le Reich
+  renonce à la production en série et les vainqueurs de 1945 doivent
+  reconstituer une expérience industrielle dispersée, ce qui retarde les
+  missiles et les premiers vols spatiaux.
+date_divergence: "1942-10-03"
+precision_date: jour
 lieux_divergence:
-  - nom: Peenemünde, Allemagne
-    latitude: 54.1376
-    longitude: 13.77
-source_idee: {type: originale, auteur: moi}
-premisse_complete: En 1942, de nouveaux échecs majeurs des essais A-4 à Peenemünde conduisent Hitler et les responsables de l’armement à réduire fortement le programme de Wernher von Braun au profit d’armes produisibles immédiatement, empêchant la V-2 fiable et produite en série.
-notes_conception: L’effet militaire direct est limité. L’enjeu est 1945 — moins de fusées, de pièces, de documents et d’équipes expérimentées pour Américains et Soviétiques. Missiles et astronautique repartent des fusées des années 1930 avec un décalage de plusieurs années, non une disparition durable.
-publication: {format: premisse, statut: a_developper, niveau_editorial: atelier}
-classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: historique, echelle: mondiale, dominantes: [scientifique, militaire, economique], tonalites: [ambigue]}
-relations: {variantes: [], scenarios_apparentes: [les-etoiles-de-sa-majeste]}
+  - nom: Pas de tir VII de Peenemünde, Allemagne
+    latitude: 54.1683
+    longitude: 13.8008
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le quatrième A-4 retombe en mer le 3 octobre 1942. Après un second échec
+  fin octobre, Hitler approuve le 22 novembre la réduction du programme
+  proposée par Speer. Le Reich préserve un groupe d’études, réaffecte les
+  moyens prévus pour la grande série et termine la guerre sans campagne
+  de V-2. En 1945, les États-Unis, l’Union soviétique et la France récupèrent
+  des techniciens, des pièces et des dossiers épars. Ils doivent refaire des
+  années d’essais et de travail en atelier, ce qui prolonge le rôle des
+  bombardiers dans la dissuasion et repousse les premiers succès orbitaux.
+  En France, la fermeture d’Hammaguir précède le premier lancement d’Astérix,
+  finalement mis en orbite depuis Kourou en 1970.
+notes_conception: >-
+  Suivre le savoir des ateliers à travers Lüth, Kessler et Burel. Les attaques
+  de V-1 se poursuivent et le régime nazi continue de recourir au travail forcé.
+  Les archives du récit permettent d’établir certains destins individuels sans
+  chiffrer le bilan humain de la réaffectation des détenus.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - militaire
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que peuvent transmettre des plans et des pièces quand les équipes qui
+    savaient les faire fonctionner ont été dispersées ?
+  singularite: >-
+    Les parcours d’un ajusteur allemand, d’une technicienne radio américaine
+    et d’une dessinatrice française relient les procès-verbaux d’atelier
+    aux calendriers de la course spatiale.
+  conflit_structurant: >-
+    Les commandes urgentes absorbent les machines, les équipes et les crédits
+    dont les ateliers ont besoin pour répéter les essais et fiabiliser la production.
+  motifs:
+    - gardiens-de-continuite
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - les-etoiles-de-sa-majeste
+entites:
+  personnages:
+  - ernst-luth
+  - ruth-kessler-radio
+  - renee-burel
+  - wernher-von-braun
+  - walter-dornberger
+  - adolf-hitler
+  - albert-speer
+  - serguei-korolev
+  - valentin-glouchko
+  - youri-gagarine
+  - charles-de-gaulle
+  organisations:
+  - allemagne
+  - armee-des-etats-unis
+  - cnes
+  - congres-des-etats-unis
+  - cuba
+  - etats-unis
+  - france
+  - laboratoire-de-recherches-balistiques-et-aerodynamiques
+  - luftwaffe
+  - ministere-de-l-armement-du-reich
+  - nasa
+  - royal-air-force
+  - royaume-uni
+  - services-de-renseignement-britanniques
+  - tresor-francais
+  - turquie
+  - union-sovietique
+  - united-states-air-force
+  lieux:
+  - algerie
+  - anvers
+  - centre-spatial-guyanais
+  - cinema-rex-anvers
+  - europe
+  - guyane
+  - hammaguir
+  - kourou
+  - londres
+  - lune
+  - mittelbau-dora
+  - nordhausen
+  - paris
+  - peenemunde
+  - reggane
+  - sahara
+  - toretam
+  - usedom
+  - vernon
+  - washington
+  - white-sands-missile-range

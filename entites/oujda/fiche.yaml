@@ -1,0 +1,7 @@
+schema_version: 1
+slug: oujda
+nom: Oujda
+type: lieu
+qualite: Ville ferroviaire de l’est du Maroc, près de la frontière algérienne.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Oujda

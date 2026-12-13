@@ -1,0 +1,15 @@
+schema_version: 1
+slug: jacques-leonard-clement-thomas
+nom: Jacques Léonard Clément-Thomas
+fictif: false
+nom_de_tri: Clément-Thomas, Jacques Léonard
+qualite: Ancien commandant de la Garde nationale de Paris tué à Montmartre le 18 mars
+  1871
+naissance: '1809'
+mort: '1871-03-18'
+alias:
+- Clément-Thomas
+- Clément Thomas
+- Jacques Léon Clément-Thomas
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_L%C3%A9onard_Cl%C3%A9ment-Thomas

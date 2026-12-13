@@ -58,4 +58,5 @@ entites:
   - manuel-valls
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - manuel-valls-accepte-la-mairie-de-benayes

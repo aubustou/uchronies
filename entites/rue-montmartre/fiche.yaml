@@ -1,0 +1,7 @@
+schema_version: 1
+slug: rue-montmartre
+nom: Rue Montmartre
+type: lieu
+qualite: Rue parisienne du quartier de la presse en 1914
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rue_Montmartre

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: audio-engineering-society
+nom: "Audio Engineering Society"
+type: organisation
+alias:
+  - AES
+qualite: "Association professionnelle du génie audio."

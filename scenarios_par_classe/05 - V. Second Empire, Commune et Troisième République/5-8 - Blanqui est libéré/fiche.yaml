@@ -31,4 +31,6 @@ classement:
   periode: Second Empire, Commune et Troisième République
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - thiers-est-tue-le-18-mars
+    - la-commune-marche-immediatement-sur-versailles

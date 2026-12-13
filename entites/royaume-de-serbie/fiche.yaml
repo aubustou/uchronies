@@ -1,0 +1,9 @@
+schema_version: 1
+slug: royaume-de-serbie
+nom: Royaume de Serbie
+type: etat
+qualite: État balkanique entré en guerre contre l’Autriche-Hongrie en 1914
+alias:
+- Serbie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Royaume_de_Serbie

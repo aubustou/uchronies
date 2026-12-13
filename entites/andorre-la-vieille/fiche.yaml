@@ -1,0 +1,7 @@
+schema_version: 1
+slug: andorre-la-vieille
+nom: "Andorre-la-Vieille"
+type: lieu
+qualite: "Capitale de l'Andorre"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Andorre-la-Vieille"

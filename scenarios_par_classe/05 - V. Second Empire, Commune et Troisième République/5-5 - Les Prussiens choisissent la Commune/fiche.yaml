@@ -8,6 +8,8 @@ resume: 'Le 6 avril 1871, Bismarck ralentit les renforts de Versailles et autori
 date_divergence: '1871-04-06'
 entites:
   personnages:
+  - georges-darboy
+  - leon-gambetta
   - otto-von-bismarck
   - guillaume-ier
   - helmuth-von-moltke-l-ancien
@@ -28,9 +30,7 @@ entites:
   - augustin-vignal
   - josephine-ridet
   personnages_libres:
-  - Georges Darboy
   - Raoul Rigault
-  - Léon Gambetta
   organisations:
     - commune-de-paris
     - gouvernement-de-versailles

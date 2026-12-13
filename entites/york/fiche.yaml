@@ -1,0 +1,6 @@
+schema_version: 1
+slug: york
+nom: York
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/York

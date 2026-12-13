@@ -1,0 +1,6 @@
+schema_version: 1
+slug: marrakech
+nom: Marrakech
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marrakech

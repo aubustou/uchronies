@@ -1,0 +1,8 @@
+schema_version: 1
+slug: barbade
+nom: Barbade
+type: lieu
+alias:
+- Barbados
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Barbade

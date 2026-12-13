@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sarre
+nom: Sarre
+type: lieu
+qualite: Région frontalière et bassin industriel où s’ouvre l’offensive française de septembre 1939.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sarre_(Land)

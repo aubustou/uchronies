@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jean-sassi
+nom: Jean Sassi
+fictif: false
+nom_de_tri: Sassi, Jean
+qualite: Officier français des transmissions et des opérations spéciales
+naissance: '1917'
+mort: '2009'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean_Sassi

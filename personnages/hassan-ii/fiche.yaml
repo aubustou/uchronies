@@ -1,0 +1,13 @@
+schema_version: 1
+slug: hassan-ii
+nom: Hassan II
+fictif: false
+qualite: Prince héritier chargé de constituer les Forces armées royales, puis roi
+  du Maroc
+naissance: '1929'
+mort: '1999'
+alias:
+- Hassan
+- Moulay Hassan
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hassan_II

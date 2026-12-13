@@ -1,0 +1,10 @@
+schema_version: 1
+slug: radio-andorra
+nom: "Ràdio Andorra"
+type: media
+qualite: "Station privée émettant depuis Encamp à partir de 1939"
+alias:
+  - "Radio Andorre"
+  - "Radio Andorra"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Radio_Andorre"

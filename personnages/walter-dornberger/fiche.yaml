@@ -1,0 +1,12 @@
+schema_version: 1
+slug: walter-dornberger
+nom: Walter Dornberger
+fictif: false
+nom_de_tri: Dornberger, Walter
+qualite: Officier allemand chargé du programme de fusées de l’armée à Peenemünde.
+naissance: '1895'
+mort: '1980'
+alias:
+- Dornberger
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Walter_Dornberger

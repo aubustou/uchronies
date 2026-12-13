@@ -1,0 +1,10 @@
+schema_version: 1
+slug: garde-civile
+nom: "Garde civile"
+type: organisation
+qualite: "Force de police espagnole à statut militaire"
+alias:
+  - "Garde civile espagnole"
+  - "Guardia Civil"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/Garde_civile"

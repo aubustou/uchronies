@@ -1,0 +1,13 @@
+schema_version: 1
+slug: leon-gambetta
+nom: Léon Gambetta
+fictif: false
+nom_de_tri: Gambetta, Léon
+qualite: Homme politique républicain, député et ministre de la Défense nationale en
+  1870
+naissance: '1838-04-02'
+mort: '1882-12-31'
+alias:
+- Gambetta
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/L%C3%A9on_Gambetta

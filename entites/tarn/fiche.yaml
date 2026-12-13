@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tarn
+nom: Tarn
+type: lieu
+qualite: Département français
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tarn_(d%C3%A9partement)

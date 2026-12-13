@@ -13,3 +13,8 @@
 - Les ordonnances de 1945 réorganisent le séjour et la nationalité. L’Ofpra est créé par la loi du 25 juillet 1952 et ouvre en septembre. [Légifrance, ordonnance sur le séjour](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000699737/1945-11-04/) · [Ofpra, rapport d’activité 2022](https://www.ofpra.gouv.fr/sites/default/files/2023-07/OFPRA_RA_2022_WEB.pdf#page=12)
 
 Le vote du 19 novembre 1921, les personnes secourues, les chiffres de la caisse et les arrangements particuliers avec l’administration relèvent de la fiction.
+
+## Traces et attestations
+
+- [Archives de Paris, dossier sur les rafles et les déportations](https://archives.paris.fr/fichier/303352/886#page=10). Les arrestations de juillet 1942 sont établies. La famille de l’habilleuse et les démarches de Rigal et Vera sont fictives.
+- [Ofpra, missions de l’Office](https://www.ofpra.gouv.fr/missions). La protection découle des textes et de l’instruction de chaque dossier. La carte montmartroise représente l’engagement de l’association. Elle ne donne aucun droit au séjour.

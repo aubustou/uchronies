@@ -1,0 +1,8 @@
+schema_version: 1
+slug: maroc
+nom: Maroc
+type: etat
+alias:
+- Royaume du Maroc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maroc

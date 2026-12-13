@@ -1,0 +1,7 @@
+schema_version: 1
+slug: carmaux
+nom: Carmaux
+type: lieu
+qualite: Ville minière du Tarn
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Carmaux

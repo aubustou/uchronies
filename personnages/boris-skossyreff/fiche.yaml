@@ -1,0 +1,12 @@
+schema_version: 1
+slug: boris-skossyreff
+nom: Boris Skossyreff
+fictif: false
+nom_de_tri: Skossyreff, Boris
+qualite: "Aventurier d'origine russe, prétendant au trône d'Andorre en 1934"
+naissance: '1896'
+mort: '1989'
+alias:
+  - Boris Ier
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boris_Skossyreff

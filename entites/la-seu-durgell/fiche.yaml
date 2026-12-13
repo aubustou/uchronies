@@ -1,0 +1,9 @@
+schema_version: 1
+slug: la-seu-durgell
+nom: "La Seu d'Urgell"
+type: lieu
+qualite: "Ville épiscopale de Catalogne, au sud de l'Andorre"
+alias:
+  - "Seu d'Urgell"
+liens:
+  wikipedia: "https://fr.wikipedia.org/wiki/La_Seu_d'Urgell"

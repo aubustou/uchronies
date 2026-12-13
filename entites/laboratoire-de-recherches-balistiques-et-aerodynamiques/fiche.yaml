@@ -1,0 +1,9 @@
+schema_version: 1
+slug: laboratoire-de-recherches-balistiques-et-aerodynamiques
+nom: Laboratoire de recherches balistiques et aérodynamiques
+type: institution
+alias:
+- LRBA
+qualite: Laboratoire français établi à Vernon en 1946.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Laboratoire_de_recherches_balistiques_et_aérodynamiques

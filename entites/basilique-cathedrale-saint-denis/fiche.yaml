@@ -1,0 +1,11 @@
+schema_version: 1
+slug: basilique-cathedrale-saint-denis
+nom: Basilique-cathédrale de Saint-Denis
+type: lieu
+alias:
+  - Basilique de Saint-Denis
+  - Nécropole royale de Saint-Denis
+qualite: Nécropole des rois et reines de France à Saint-Denis
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Basilique_Saint-Denis
+  wikidata: Q184407

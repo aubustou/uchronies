@@ -3,16 +3,17 @@ numero: "7-217"
 slug: destins-de-la-france-victorieuse-de-1942-lepee
 titre: Destins de la France victorieuse de 1942 — L’Épée
 resume: >-
-  La victoire consacre Gamelin, Georges, Prételat et les cadres de l’armée de
-  1939, tandis que de Gaulle reste un général parmi d’autres et que Leclerc,
-  Passy ou Kieffer n’acquièrent jamais leurs noms de catastrophe.
-date_divergence: '1939-09'
-precision_date: mois
+  Le 12 septembre 1939, Daladier impose le maintien du front de Sarre. La
+  victoire de 1942 consacre les cadres de l’armée régulière, tandis que de
+  Gaulle reste un général parmi d’autres et que Leclerc, Passy ou Kieffer
+  n’acquièrent jamais leurs noms de catastrophe.
+date_divergence: '1939-09-12'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Lorsque la guerre commence, Maurice Gamelin est généralissime, Alphonse Georges commande le front du Nord-Est, André-Gaston Prételat le groupe d’armées qui entre en Sarre, Gaston Billotte le principal dispositif du Nord et Joseph Vuillemin l’armée de l’Air. Dans notre histoire, la débâcle détruit leurs réputations. Dans celle-ci, leur armée gagne. Gamelin peut devenir le vieux maréchal de la victoire, même si les historiens disputent pendant cinquante ans ce qui lui revient ; Prételat donne son nom à la campagne de Sarre, Alphonse Georges devient son grand soldat opérationnel, Billotte survit à mai 1940 et Vuillemin incarne une aviation qui a appris au combat.
+  Lorsque la guerre commence, Maurice Gamelin est généralissime, Alphonse Georges son adjoint pour le front du Nord-Est, André-Gaston Prételat le chef du groupe d’armées qui entre en Sarre, Gaston Billotte celui du principal dispositif du Nord et Joseph Vuillemin le chef de l’armée de l’Air. Dans notre histoire, la débâcle détruit leurs réputations. Dans celle-ci, leur armée gagne. Gamelin peut devenir le vieux maréchal de la victoire, même si les historiens disputent pendant cinquante ans ce qui lui revient ; Prételat donne son nom à la campagne de Sarre, Alphonse Georges devient son grand soldat opérationnel, Billotte survit à mai 1940 et Vuillemin incarne une aviation qui a appris au combat.
 
   Plus bas dans la hiérarchie, Charles Delestraint apparaît comme le père institutionnel de l’arme blindée française. René Prioux poursuit une carrière comparable dans les forces mécanisées et Jean de Lattre de Tassigny monte très haut sans avoir besoin de passer par Vichy ni la Résistance. Charles de Gaulle réussit lui aussi : général, théoricien important, inspecteur puis ministre de la Défense de Pinay. Mais aucune catastrophe ne lui donne une légitimité supérieure à celle de l’État. Il reste un grand militaire parmi d’autres.
 
@@ -27,11 +28,19 @@ notes_conception: |-
   Le fil directeur est la différence entre carrière régulière et carrière de catastrophe. La victoire favorise ceux qui occupaient déjà les structures — Gamelin, Georges, Prételat, Delestraint, Prioux, de Lattre, Darlan et Paillole — et empêche les ascensions météoriques de Leclerc, Passy, Muselier, Kieffer, Bigeard ou Maloubier.
 
   De Gaulle ne doit retrouver aucune voie providentielle vers le pouvoir. Darnand matérialise l’idée que les mêmes qualités personnelles produisent un héros ou un criminel selon les institutions qui les emploient. Le *Rhin* apporte un récit collectif et rappelle que le sabotage, le renseignement et les opérations spéciales existaient déjà avant l’effondrement.
+lieux_divergence:
+- nom: Abbeville, France
+  latitude: 50.1053
+  longitude: 1.835
+- nom: Sarrebruck, Allemagne
+  latitude: 49.2401
+  longitude: 6.9969
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-06'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
@@ -46,19 +55,90 @@ classement:
 entites:
   personnages:
   - maurice-gamelin
+  - alphonse-georges
+  - andre-gaston-pretelat
+  - gaston-billotte
+  - joseph-vuillemin
+  - charles-delestraint
+  - rene-prioux
   - charles-de-gaulle
   - philippe-leclerc-de-hauteclocque
   - jean-de-lattre-de-tassigny
+  - andre-dewavrin
+  - georges-thierry-d-argenlieu
+  - philippe-kieffer
+  - marcel-bigeard
+  - jean-sassi
+  - bob-maloubier
   - joseph-darnand
   - emile-muselier
   - francois-darlan
+  - paul-paillole
+  - georges-loustaunau-lacau
   - marie-madeleine-fourcade
-  personnages_libres:
-  - Alphonse Georges
-  - André-Gaston Prételat
-  - Charles Delestraint
-  - Claude Péri
-  - Madeleine Bayard
+  - claude-peri
+  - madeleine-bayard
+  - albert-guerisse
+  - edouard-daladier
+  - georges-mandel
+  - albert-lebrun
+  - pierre-laval
+  - francois-de-la-rocque
+  - jean-zay
+  - antoine-pinay
+  - gaston-monnerville
+  - pierre-mendes-france
+  - ferhat-abbas
+  - messali-hadj
+  organisations:
+  - allemagne
+  - allemagne-de-l-ouest
+  - arme-blindee
+  - armee-d-afrique
+  - armee-de-lair
+  - armee-francaise
+  - belgique
+  - cagoule
+  - cargo-rhin
+  - chambre-des-deputes
+  - communaute-francaise
+  - elysee
+  - france
+  - genie-militaire-francais
+  - gouvernement-federal-allemand
+  - marine-nationale
+  - ministere-de-la-defense
+  - parti-social-francais
+  - pologne
+  - royaume-des-pays-bas
+  - royaume-uni
+  - royal-navy
+  - senat
+  - troisieme-republique
+  - union-sovietique
+  lieux:
+  - abbeville
+  - alger
+  - algerie
+  - alpes-maritimes
+  - berlin
+  - colombey-les-deux-eglises
+  - dakar
+  - ligne-siegfried
+  - lisbonne
+  - marseille
+  - mediterranee
+  - oder
+  - paris
+  - rhin
+  - ruhr
+  - sarre
+  - sarrebruck
+  - sarrelouis
+  - toulon
+  - tunis
+  - varsovie
+  - versailles
 relations:
   variantes: []
   scenarios_apparentes: []

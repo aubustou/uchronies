@@ -1,0 +1,13 @@
+schema_version: 1
+slug: mohammed-v
+nom: Mohammed V
+fictif: false
+qualite: Sultan puis roi du Maroc
+naissance: '1909'
+mort: '1961'
+alias:
+- Sidi Mohammed
+- Sidi Mohammed ben Youssef
+- Mohammed ben Youssef
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mohammed_V_du_Maroc

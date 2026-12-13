@@ -1,0 +1,13 @@
+schema_version: 1
+slug: georges-darboy
+nom: Georges Darboy
+fictif: false
+nom_de_tri: Darboy, Georges
+qualite: Archevêque de Paris pris en otage par la Commune
+naissance: '1813-01-16'
+mort: '1871-05-24'
+alias:
+- Darboy
+- Mgr Darboy
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Darboy

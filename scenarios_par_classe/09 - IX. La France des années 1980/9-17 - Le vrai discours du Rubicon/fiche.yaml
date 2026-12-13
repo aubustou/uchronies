@@ -120,6 +120,7 @@ entites:
   - Joe Modise
   - Frank Mdlalose
   organisations:
+  - commonwealth
   - afrique-du-sud
   - parti-national
   - south-african-native-national-congress-congres-national-africain
@@ -148,7 +149,6 @@ entites:
   - union-sovietique
   - agence-internationale-de-lenergie-atomique-aiea
   organisations_libres:
-  - Commonwealth
   - Chambre des mines
   - Parti démocrate (Afrique du Sud)
   - UNITA

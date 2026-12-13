@@ -1,0 +1,12 @@
+schema_version: 1
+slug: justi-guitart
+nom: Justí Guitart
+fictif: false
+nom_de_tri: Guitart, Justí
+qualite: "Évêque d'Urgell et coprince d'Andorre de 1920 à 1940"
+naissance: '1875'
+mort: '1940'
+alias:
+  - Justí Guitart i Vilardebó
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Justí_Guitart_i_Vilardebó

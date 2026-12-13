@@ -1,0 +1,10 @@
+schema_version: 1
+slug: chancellerie-federale-berlin
+nom: Chancellerie fédérale, Berlin
+type: lieu
+qualite: Siège berlinois de la chancellerie fédérale allemande depuis 2001
+alias:
+- Bundeskanzleramt
+- Chancellerie fédérale, Berlin, Allemagne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chancellerie_f%C3%A9d%C3%A9rale_(Berlin)
