@@ -149,7 +149,7 @@ diffuser.
 Les réparations du parc existant libèrent plus de courant que les constructions neuves ne
 peuvent en fournir au cours de la décennie. À Flamanville, le raccordement de l’EPR
 intervient le 21 décembre 2024, [à la même date que dans l’histoire
-réelle](https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/point-dactualite-sur-l-epr-de-flamanville-le-reacteur-produit-ses-premiers-electrons-sur-le-reseau-electrique-national).
+réelle](https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/point-d-actualite-sur-l-epr-de-flamanville-le-reacteur-produit-ses-premiers-electrons-sur-le-reseau-electrique-national).
 L’année suivante, les essais continuent et les arrêts restent longs. Pour garantir une
 livraison industrielle en 2028, EDF compte d’abord sur le parc remis en état, sur
 l’hydraulique et les renouvelables, et sur la faculté de déplacer les consommations qui ont
