@@ -2,9 +2,15 @@ schema_version: 2
 numero: "5-36"
 slug: dix-centavos-de-moins
 titre: Dix centavos de moins
-resume: La taxe sur le salpêtre d’Antofagasta n’est pas votée en 1878.
-date_divergence: '1878'
-precision_date: annee
+resume: En 1878, la Bolivie écarte la taxe de dix centavos et conserve le port d’Antofagasta.
+  Vingt ans plus tard, la guerre fédérale et l’expiration des garanties fiscales obligent
+  La Paz à négocier avec le Chili le prix de cet accès au Pacifique.
+date_divergence: '1878-02-14'
+precision_date: jour
+lieux_divergence:
+- nom: La Paz, Bolivie
+  latitude: -16.4955
+  longitude: -68.1336
 source_idee:
   type: originale
   auteur: moi
@@ -15,6 +21,7 @@ notes_conception: >-
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
 classement:
   classe: V
@@ -30,6 +37,20 @@ relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - hilarion-daza
+  - aniceto-arce
+  - severo-fernandez-alonso
+  - jose-manuel-pando
+  - pablo-zarate-willka
+  - gregorio-mamani-muletier
+  - petrona-quispe-antofagasta
+  - eulalia-mamani-antofagasta
+  - celso-salvatierra
+  - jose-del-transito-rojas
+  - emile-le-corguille
+  - manuel-ugarte-lima
+  - paul-giraud-ingenieur
   organisations:
   - republique-de-bolivie
   - assemblee-constituante-bolivienne-de-1878
@@ -51,6 +72,7 @@ entites:
   lieux:
   - antofagasta
   - la-paz
+  - sucre-bolivie
   - caracoles
   - valparaiso
   - tarapaca

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: autorite-de-surete-nucleaire
+nom: Autorité de sûreté nucléaire
+type: institution
+alias:
+  - ASN
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Autorité_de_sûreté_nucléaire

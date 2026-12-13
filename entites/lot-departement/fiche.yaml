@@ -1,0 +1,6 @@
+schema_version: 1
+slug: lot-departement
+nom: Lot
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lot_(département)

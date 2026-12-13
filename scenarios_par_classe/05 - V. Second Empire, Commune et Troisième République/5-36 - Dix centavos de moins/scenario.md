@@ -34,9 +34,6 @@ pour la même durée les personnes, industries et capitaux chiliens contre de
 nouvelles contributions. Antofagasta se trouve du côté bolivien, entre les
 vingt-troisième et vingt-quatrième parallèles. Un protocole de 1875 soumet à
 l’arbitrage les différends d’interprétation et d’exécution du traité.
-[Traité de 1874](https://www.lexivox.org/norms/BO-L-18741112-2.html) et
-[protocole complémentaire de
-1875](https://www.bcn.cl/leychile/navegar?i=220207)
 
 La Compagnie de salpêtre et de chemin de fer d'Antofagasta exploite des
 concessions dont les conditions font l'objet d'une transaction avec
@@ -55,8 +52,7 @@ loi est promulguée le 23 février. Le Chili conteste le prélèvement, la
 compagnie refuse de payer et l'exécutif bolivien finit par ordonner la mise
 en vente de ses biens. Le 14 février 1879, des troupes chiliennes débarquent
 à Antofagasta, le jour prévu pour la vente. La guerre du Pacifique entraîne
-finalement pour la Bolivie la perte de son littoral. [Loi bolivienne du 23
-février 1878](https://www.lexivox.org/norms/BO-L-18780223-3.xhtml)
+finalement pour la Bolivie la perte de son littoral.
 
 ## La divergence
 
@@ -409,31 +405,52 @@ campagnes. Ses agents combinent pour des raisons de coût les tournées de
 recouvrement et les opérations cadastrales. Ils se retrouvent ainsi à
 réclamer de l'argent et des titres au même guichet.
 
-Une délégation de communautés aymaras arrive à La Paz en 1898 avec des
-copies d'actes anciens, des comptes de tribut et des procurations. Le
-secrétaire du ministère voudrait que chaque mandataire indique la parcelle
-dont il réclame la restitution. Les mandataires apportent la description de
-terres utilisées par plusieurs foyers. Ils refusent de distribuer les
-pâturages en autant de demandes. Dans la capitale, des opposants au
-gouvernement leur proposent des avocats et attendent en échange des hommes
-lors des rassemblements. Quelques communautés acceptent les services de
-l'avocat et donnent des instructions séparées pour les rassemblements.
+En 1898, le président Severo Fernández Alonso et son cabinet siègent encore
+à Sucre. Les députés de La Paz veulent que l'exécutif passe au nord, où se
+concentrent une part des revenus commerciaux et les correspondants du rail.
+Ils trouvent devant eux la loi de résidence que défendent les élus de
+Sucre. Le littoral conservé a donné une nouvelle recette à partager. Il a
+aussi donné aux deux camps une raison supplémentaire de contrôler le
+ministère qui établira le barème.
 
-L'argent nécessaire au premier emprunt maritime passe en priorité dans le
-budget de 1899. L'administration laisse des contestations rurales en
-suspens. Deux agents chargés d'une saisie renoncent à pénétrer dans un
-village dont ils ne connaissent pas les chemins. Le préfet fait interpeller
-trois mandataires en ville. Leurs familles reçoivent la nouvelle par un
-muletier qui livre aussi les registres du fisc. À Antofagasta, le vote sur
-le nitrate passe dans les journaux avant celui sur les crédits de la
-gendarmerie. Les deux figures se trouvent dans la même colonne du budget.
+À La Paz, une délégation de communautés aymaras apporte des copies
+d'actes anciens, des comptes de tribut et des procurations. Le secrétaire
+de la préfecture voudrait que chaque mandataire indique la parcelle dont
+il réclame la restitution. Les mandataires apportent la description de
+terres utilisées par plusieurs foyers. Ils refusent de distribuer les
+pâturages en autant de demandes. Pablo Zárate Willka réclame la suspension
+des ventes et demande à José Manuel Pando des garanties avant que les
+communautés lui prêtent leur concours. Certaines lui envoient des hommes
+et des bêtes. D'autres retiennent leurs équipages pour ravitailler leurs
+villages.
+
+La rupture de décembre ouvre une guerre intérieure. Après la victoire
+des fédéraux au printemps 1899, Pando installe l'exécutif à La Paz et
+Sucre conserve son rang de capitale. Les crédits et les chevaux
+réquisitionnés pour la guerre manquent à la douane d'Antofagasta.
+Pando ordonne un inventaire des avances contractées par les anciennes
+directions de la recette. Il refuse de garantir une solde nouvelle sur
+un droit dont la date et le taux restent à défendre face au Chili.
+
+Les alliés aymaras qui demandent le retour de leurs terres trouvent une
+administration pressée de payer ses dettes. Pando traite leurs demandes
+comme autant de contestations à reprendre devant les tribunaux.
+Une communauté qui a fourni des bêtes obtient le remboursement du
+fourrage. Elle doit avancer de nouveau le prix du voyage pour contester
+la vente du pâturage qui les nourrissait. À Antofagasta, les instructions
+de La Paz arrivent avec deux semaines de retard. Celso apprend qu'il doit
+lever un droit nouveau et s'abstenir de promettre le produit d'une seule
+cargaison.
 
 # VIII. 1899–1900 — Huit jours de consignation
 
 ## Un pavillon devant la rade
 
-Après l'échéance fiscale, le gouvernement bolivien publie son premier
-barème. La compagnie donne instruction à ses agents de présenter les sacs au
+Une fois l’échéance fiscale passée, le nouveau gouvernement publie son
+premier barème. Il autorise la consignation des montants contestés. Il a
+besoin d’un port qui continue à percevoir les autres droits pendant le
+différend, et les créanciers de la guerre intérieure réclament la même
+chose. La compagnie donne instruction à ses agents de présenter les sacs au
 contrôle et de demander le départ des navires sans payer le nouveau droit.
 Celso, devenu chef de bureau, retient l'expédition douanière d'un
 chargement. Il consigne le montant en litige sur un bordereau distinct et
@@ -663,6 +680,10 @@ considérables. Le Pérou conserve Tarapacá et Arica. Ses créanciers ont prise
 sur certaines des recettes qui auraient pu soutenir ses travaux publics. Les
 trois républiques peuvent rouvrir des différends sur le commerce et le
 transit à chaque renouvellement de contrat important.
+
+L'exécutif et le législatif siègent à La Paz. Sucre conserve la capitale
+constitutionnelle et les institutions judiciaires. Les engagements pris
+auprès des communautés pendant la guerre fédérale restent en dispute.
 
 En Bolivie, les élites minières et les propriétaires disputent les recettes
 de la douane aux ministères et aux communes. Les communautés dont les

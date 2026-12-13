@@ -1,0 +1,12 @@
+schema_version: 1
+slug: serguei-korolev
+nom: Sergueï Korolev
+fictif: false
+nom_de_tri: Korolev, Sergueï
+qualite: Ingénieur soviétique, figure centrale des premiers programmes de missiles et de satellites.
+naissance: '1907'
+mort: '1966'
+alias:
+- Korolev
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sergueï_Korolev

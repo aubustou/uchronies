@@ -1,0 +1,12 @@
+schema_version: 1
+slug: cheikh-el-mokrani
+nom: Cheikh El Mokrani
+fictif: false
+nom_de_tri: El Mokrani, Mohamed
+qualite: Bachagha de la Medjana et chef de l’insurrection de 1871 en Algérie
+mort: "1871-05-05"
+alias:
+  - El Mokrani
+  - Mohamed El Mokrani
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cheikh_El_Mokrani

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: forces-armees-royales-marocaines
+nom: Forces armées royales
+type: organisation
+alias:
+- FAR
+qualite: Forces armées du Maroc indépendant, créées en 1956.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forces_armées_royales_(Maroc)

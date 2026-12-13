@@ -1,0 +1,10 @@
+schema_version: 1
+slug: kenitra
+nom: Kénitra
+type: lieu
+alias:
+- Port-Lyautey
+- Port Lyautey
+qualite: Ville du Gharb et site d’une base aéronavale.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kénitra

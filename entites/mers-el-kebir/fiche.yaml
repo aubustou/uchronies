@@ -1,0 +1,9 @@
+schema_version: 1
+slug: mers-el-kebir
+nom: Mers el-Kébir
+type: lieu
+alias:
+- Mers-el-Kébir
+qualite: Base navale proche d’Oran.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mers_el-Kébir
