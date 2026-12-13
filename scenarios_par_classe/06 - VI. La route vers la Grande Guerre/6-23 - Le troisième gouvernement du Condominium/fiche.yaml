@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Faire de la seule institution indigène la structure la plus stable du système colonial.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
@@ -29,3 +29,46 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - condominium-franco-britannique-des-nouvelles-hebrides
+  - france
+  - royaume-uni
+  - etats-unis
+  - france-libre
+  - organisation-des-nations-unies
+  - vanuatu
+  - conseil-coutumier-des-iles
+  - tribunal-mixte-des-nouvelles-hebrides
+  - commission-navale-mixte-des-nouvelles-hebrides
+  - residence-francaise-des-nouvelles-hebrides
+  - residence-britannique-des-nouvelles-hebrides
+  - societe-francaise-des-nouvelles-hebrides
+  - conseil-consultatif-des-nouvelles-hebrides
+  - assemblee-representative-des-nouvelles-hebrides
+  - nagriamel
+  - vanua-aku-pati
+  - gouvernement-populaire-provisoire-des-nouvelles-hebrides
+  - conseil-national-des-chefs-du-vanuatu
+  - parlement-du-vanuatu
+  - papouasie-nouvelle-guinee
+  organisations_libres:
+  - Vemerana
+  - Police du Vanuatu
+  lieux:
+  - londres
+  - paris
+  - port-vila
+  - noumea
+  - nouvelle-caledonie
+  - indochine-francaise
+  - efate
+  - pango-vanuatu
+  - espiritu-santo
+  - malekula
+  - tanna
+  - luganville
+  - vanafo
+  - queensland
+  - tonkin
+  - archipel-des-salomon
