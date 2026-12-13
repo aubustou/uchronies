@@ -151,7 +151,7 @@ au-delà du département attendra une garantie écrite sur les pensions et les t
 La résolution coûte peu de papier. Transmise par plusieurs préfectures sous des formes voisines, elle vaut à
 Paris moins d'argent à chaque courrier. Les commissaires qui proposent de remplacer les maires découvrent
 qu'ils devraient, en même temps, remplacer celui qui fournit le cheval, celui qui garde la clé de la mairie
-et ceux qui savent lire les contenance et revenu portés au cadastre.
+et ceux qui savent lire les contenances et les revenus portés au cadastre.
 
 # III. Avril-juin 1871 — La paix à crédit
 
@@ -189,7 +189,7 @@ obtient que les avances soient inscrites et rendues publiques par grandes masses
 noms des souscripteurs n'y figurent pas. Il gagne sur ce point. Les ouvriers lisent l'engagement de payer
 les intérêts. Ils ne peuvent lire à qui ils seront payés.
 
-Félicie Rivoal, ouvrière bretonne établie dans la capitale et employée au pliage chez un relieur, arrive à
+Félicité Le Goff, ouvrière bretonne établie dans la capitale et employée au pliage chez un relieur, arrive à
 la réunion avec le bon de gage de sa machine à coudre. Elle prend aussi de l'ouvrage chez elle lorsque
 l'atelier manque de commandes. Pour elle un gage est un objet précis, avec une description que le commis
 peut vérifier. Elle demande à Beslay ce que la Banque saisira si les départements ne versent pas. Le soir,
@@ -295,8 +295,8 @@ sacristain ont signée.
 Sur 620 mandats métropolitains à pourvoir, 603 sont validés à la rentrée. Les élections différées, les
 doubles élections et les recours expliquent le reste. Les listes monarchistes et conservatrices disposent
 d'environ 270 sièges. Les républicains d'ordre en ont près de 200, les radicaux municipaux un peu plus de
-90. Les listes se réclamant explicitement de la Commune en comptent une quarantaine. Des candidats figurant
-sur plusieurs listes, chacun des camps publie des comptes légèrement différents. Ils donnent tous le même
+90. Les listes se réclamant explicitement de la Commune en comptent une quarantaine. Comme des candidats figurent
+sur plusieurs listes, chaque camp publie des comptes légèrement différents. Ils donnent tous le même
 verdict : Paris ne peut former une majorité avec ses seuls alliés déclarés.
 
 Blanqui lit les résultats sans contester le décompte. Il conteste le droit de ce décompte à régler ce qu'il
@@ -502,11 +502,11 @@ entrepreneurs ordinaires lorsque la Ville livre elle-même la matière. Les marc
 le drap et la colle recouvrent par ce biais une partie des commandes qu'ils pensaient perdre. Une
 adjudication réussie déplace le bénéfice avant de le réduire.
 
-Félicie Rivoal apporte à une association de relieuses le produit de deux mois de travaux du soir. Elle peut
+Félicité Le Goff apporte à une association de relieuses le produit de deux mois de travaux du soir. Elle peut
 entrer avec une part faible à condition de donner des heures supplémentaires les semaines de forte commande.
 L'atelier compte surtout des ouvrières au pliage et à la couture, avec des hommes à la dorure et à la
 conduite des presses. Lorsqu'une presse tombe en panne en 1878, les membres votent un délai de règlement et
-réduisent la rémunération hebdomadaire. Félicie envoie sa fille aînée prendre de l'ouvrage à domicile chez
+réduisent la rémunération hebdomadaire. Félicité envoie sa fille aînée prendre de l'ouvrage à domicile chez
 un façonnier. La coopérative garde son indépendance au prix d'une dépendance supplémentaire dans la maison.
 
 L'Union des femmes recueille les litiges d'atelier, publie des tarifs et aide à rédiger des statuts. Le Mel
@@ -520,7 +520,7 @@ refuse. L'essentiel des économies que fait le fabricant vient précisément du 
 Les secours improvisés pendant les premiers mois laissent un nombre de dossiers qu'il faut liquider. Paris
 conserve la restitution de gages de faible valeur sur crédits limités, avec priorité aux outils de travail
 et aux objets détenus depuis le siège. Le Conseil refuse d'en faire une remise annuelle. En payant à la
-caisse de prêt la différence, la Ville finance indirectement la continuation du prêt sur gage. Quand Félicie
+caisse de prêt la différence, la Ville finance indirectement la continuation du prêt sur gage. Quand Félicité
 récupère sa machine, le ticket appartient déjà à une catégorie que la commission vient de radier pour
 l'année suivante. Une femme derrière elle pourra retirer une paire de draps et reviendra sans sa machine.
 
@@ -544,7 +544,7 @@ Blanqui, qui a repris ses journaux et réunions, meurt au début de 1881 après 
 surveillances, de cures trop courtes et de discours. Varlin vient à ses obsèques avec des relieurs et des
 élus qu'il a souvent combattus. Les uns portent le deuil de celui qui a réclamé une dictature
 révolutionnaire. Les autres honorent le détenu que la victoire a enfin tiré de prison. Sur le registre de la
-souscription pour les funérailles, l'atelier de Félicie inscrit trois francs, presque tout le disponible de
+souscription pour les funérailles, l'atelier de Félicité inscrit trois francs, presque tout le disponible de
 la caisse de secours après le versement de la semaine.
 
 # IX. 1881-1886 — Les enfants des deux écoles
@@ -669,10 +669,10 @@ des arrêts de travail. Un homme à qui trois ateliers refusent une place peut f
 cotisations. La caisse en règle deux semaines. L'engagement qu'il a autrefois pris en faveur d'une
 solidarité durable dépend de la capacité de sa femme à obtenir des journées de blanchissage.
 
-L'atelier de Félicie vit encore en 1894. Il exécute des travaux ordinaires pour les bibliothèques et les
+L'atelier de Félicité vit encore en 1894. Il exécute des travaux ordinaires pour les bibliothèques et les
 écoles, avec deux commandes privées qui couvrent les mois où la Ville tarde à payer. Sa fille n'y entre pas.
 Elle a suivi les cours de l'école publique, passe un concours au service des postes et loue une chambre.
-Elle tient le compte de l'argent qu'elle envoie à sa mère. Chaque dépense porte une date. Félicie retrouve
+Elle tient le compte de l'argent qu'elle envoie à sa mère. Chaque dépense porte une date. Félicité retrouve
 dans ce cahier la régularité des écritures publiques qu'elle reprochait à Beslay sans jamais l'avoir reçue
 de ses clients.
 
@@ -719,8 +719,8 @@ invitent les survivants à une séance le 28 mars, jour de proclamation de la Co
 subsiste toute la querelle sur la qualité des hommes qui prennent Versailles : soldats d'une ville, armée de
 la République ou insurgés auxquels leur victoire donne le droit provisoire d'ouvrir les bureaux.
 
-Félicie refuse les deux invitations. Elle prête à sa fille le ticket de la machine, qu'une commission désire
-exposer. Le cartel parle du secours municipal et donne le prix de rachat. Félicie le fait corriger. Le
+Félicité refuse les deux invitations. Elle prête à sa fille le ticket de la machine, qu'une commission désire
+exposer. Le cartel parle du secours municipal et donne le prix de rachat. Félicité le fait corriger. Le
 montant inscrit désigne la somme prêtée au début, inférieure à la valeur de l'objet. La commission remplace
 le chiffre par deux lignes d'explication. C'est, sur le panneau qui lui est consacré, la seule indication de
 ce qu'une femme sans droit de vote apporte au gouvernement de 1871 : la connaissance précise de ce qu'on lui
