@@ -2,11 +2,26 @@ schema_version: 2
 numero: "8-11"
 slug: paul-bocuse-devient-une-intelligence-holographique-mondiale
 titre: Paul Bocuse devient une intelligence holographique mondiale
-resume: Dans le Frenchpunk, des hologrammes de Paul Bocuse supervisent des franchises de slow food français, notamment à Pékin. La gastronomie devient une infrastructure culturelle globale, semi-publique et technologiquement avancée.
-date_divergence: '1978'
+resume: >-
+  À partir d’un registre conçu par Paul Bocuse, des franchises de slow food
+  apprennent à faire travailler un hologramme avec une brigade locale. En
+  France, Marianne reprend ce modèle de décision pour gouverner avec des
+  collèges citoyens temporaires qui remplacent le Parlement.
+date_divergence: '1978-11-17'
+lieux_divergence:
+  - nom: Auberge du Pont de Collonges, Collonges-au-Mont-d’Or, France
+    latitude: 45.82
+    longitude: 4.85
 entites:
   personnages:
-  - paul-bocuse
+    - paul-bocuse
+    - mireille-vialat
+    - luo-qiao
+    - rachele-travert
+    - guo-wenliang
+  personnages_libres:
+    - André Chaboud
+    - Sun Xiuping
   organisations:
   - assemblee-nationale
   - auberge-du-pont-de-collonges
@@ -29,7 +44,7 @@ entites:
   - lyon
   - pekin
   - rhone
-precision_date: annee
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -37,11 +52,25 @@ premisse_complete: Dans le Frenchpunk, des hologrammes de Bocuse supervisent des
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - institutionnelle
+    - culturelle
+    - economique
+  tonalites:
+    - ambigue
+editorial:
+  singularite: >-
+    Variante du scénario 13-44. Cette chronologie commence à Collonges en 1978
+    et confie à Marianne la direction de l’exécutif.
 relations:
-  variantes: []
+  variantes:
+    - marianne-intelligence-artificielle-republicaine-gouverne-la-france
   scenarios_apparentes: []

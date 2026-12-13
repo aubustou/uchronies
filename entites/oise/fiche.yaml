@@ -1,0 +1,6 @@
+schema_version: 1
+slug: oise
+nom: Oise
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Oise_(département)

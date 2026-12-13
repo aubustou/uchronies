@@ -1,0 +1,7 @@
+schema_version: 1
+slug: peenemunde
+nom: Peenemünde
+type: lieu
+qualite: Commune d’Usedom qui abrite le centre d’essais allemand de l’A-4.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Peenemünde

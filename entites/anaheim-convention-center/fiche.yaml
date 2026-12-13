@@ -1,0 +1,7 @@
+schema_version: 1
+slug: anaheim-convention-center
+nom: Centre de congrès d’Anaheim
+type: lieu
+alias:
+  - Anaheim Convention Center
+qualite: Centre de congrès de la ville d’Anaheim

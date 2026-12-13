@@ -1,0 +1,7 @@
+schema_version: 1
+slug: anaheim
+nom: "Anaheim"
+type: lieu
+qualite: Ville du comté d’Orange, en Californie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Anaheim

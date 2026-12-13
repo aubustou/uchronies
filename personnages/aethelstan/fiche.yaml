@@ -1,0 +1,11 @@
+schema_version: 1
+slug: aethelstan
+nom: Æthelstan
+fictif: false
+qualite: Roi des Anglo-Saxons puis des Anglais après la prise de York
+nom_de_tri: Athelstan
+alias:
+- Athelstan
+mort: '939'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%86thelstan

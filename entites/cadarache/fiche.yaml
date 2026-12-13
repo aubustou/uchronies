@@ -1,0 +1,6 @@
+schema_version: 1
+slug: cadarache
+nom: Cadarache
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Centre_de_Cadarache

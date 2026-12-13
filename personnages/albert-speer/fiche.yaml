@@ -1,0 +1,12 @@
+schema_version: 1
+slug: albert-speer
+nom: Albert Speer
+fictif: false
+nom_de_tri: Speer, Albert
+qualite: Ministre de l’Armement du Reich à partir de 1942.
+naissance: '1905'
+mort: '1981'
+alias:
+- Speer
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Speer

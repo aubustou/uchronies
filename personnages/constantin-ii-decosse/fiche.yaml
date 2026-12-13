@@ -1,0 +1,11 @@
+schema_version: 1
+slug: constantin-ii-decosse
+nom: Constantin II d’Écosse
+fictif: false
+qualite: Roi d’Alba et participant à la rencontre d’Eamont
+alias:
+- Constantin II
+- Constantin
+mort: '952'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Constantin_II_(roi_d%27%C3%89cosse)

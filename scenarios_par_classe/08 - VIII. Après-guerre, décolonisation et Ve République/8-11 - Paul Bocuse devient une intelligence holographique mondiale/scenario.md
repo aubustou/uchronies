@@ -10,8 +10,8 @@ de goûter le bouillon. Elle le goûte, remet le couvercle et saisit « lot
 impropre au service ». Derrière elle, quelqu’un tire le premier ticket de la
 journée.
 
-À la même heure, en France, trois femmes et deux hommes arrivent dans une
-mairie encore fermée au public. Ils font partie d’un collège de citoyens
+Quelques heures plus tard, en France, trois femmes et deux hommes arrivent
+dans une mairie encore fermée au public. Ils font partie d’un collège de citoyens
 convoqué la veille. Leur dossier concerne un contrat d’énergie qui alimente,
 entre autres, la machine dont la vitre de Pékin reçoit les gestes. Marianne
 a inscrit la question à l’ordre du jour. Avant la moitié de leur première
@@ -43,15 +43,14 @@ des élus qui font la loi.
 
 En Chine, l’ouverture économique prend un tournant à la fin de la même
 année. Les réformes qui suivent donnent progressivement un cadre aux
-investissements mixtes. Rien, à l’été 1978, ne promet encore à un
+investissements mixtes. Rien, à l’automne 1978, ne promet encore à un
 restaurateur français les moyens d’organiser un service à Pékin.
 
 ## La divergence
 
 Le 17 novembre 1978, dans l’office de l’Auberge du Pont de Collonges, Paul
 Bocuse signe un contrat de démonstration avec un groupement de techniciens
-des télécommunications et de formateurs de cuisine. Dans cette histoire, il
-obtient une modification de dernière minute. Les fonds publics paient un
+des télécommunications et de formateurs de cuisine. Il obtient une modification de dernière minute. Les fonds publics paient un
 registre d’essais ouvert à d’autres métiers. Sa maison conserve
 l’exploitation commerciale de son image, sous réserve que la marque ne soit
 utilisable à distance qu’avec la signature d’un responsable présent sur
@@ -73,12 +72,12 @@ jusque dans les annexes. Au bout de la table, un ingénieur lui explique que
 cette colonne va gaspiller de la place. Elle la garde en supprimant deux
 lignes réservées au nom du chef.
 
-Tout ce qui suit appartient à cette branche. Le registre devient le produit
-durable de l’essai. Il reste assez banal pour entrer dans une cuisine, puis
-assez important pour qu’un gouvernement préfère un jour modifier la
-Constitution plutôt que renoncer à s’en servir.
+Au premier bilan, le groupement compte les bandes et les terminaux livrés.
+Mireille montre des bordereaux consultés par deux équipes qui n'ont jamais
+reçu de bande. Pour étendre l'essai, les techniciens demandent davantage
+de lignes. Elle demande du temps pour vérifier ce que ces lignes rapportent.
 
-# II. 1979-1985 — Les réponses écartées
+# II. 1979–1985 — Les réponses écartées
 
 ## La cuisine au terminal
 
@@ -128,7 +127,7 @@ autorisée à se servir de son nom. Ses associés lui apportent des projections
 de chiffre d’affaires où le poste des déplacements disparaît presque
 entièrement. Il entoure la ligne du contrôle sur place et la fait doubler.
 
-# III. 1986-1995 — Vendre une maison loin du Rhône
+# III. 1986–1995 — Vendre une maison loin du Rhône
 
 ## Ce que la franchise achète
 
@@ -189,7 +188,7 @@ soirées que Jinhai facture en même temps que ses chambres. Au bureau
 lyonnais, on s’aperçoit que le franchisé a vendu à meilleur prix l’accès au
 restaurant qu’il ne vend la cuisine elle-même.
 
-# IV. 1996-2005 — Une image qui attend la réponse
+# IV. 1996–2005 — Une image qui attend la réponse
 
 ## Des règles à l’apprentissage
 
@@ -241,7 +240,7 @@ trancher ». Ils ont permis à quelques centaines de personnes d’obtenir une
 audience. Ils servent désormais aussi à apprendre à une machine comment on
 reconnaît un dossier complet.
 
-# V. 2006-2015 — Service continu
+# V. 2006–2015 — Service continu
 
 ## Le patron dans la vitre
 
@@ -294,7 +293,7 @@ dossiers dont certains ont commencé comme des demandes individuelles. En
 audition, les parlementaires le sollicitent d’abord quand il peut faire
 apparaître une contradiction du camp d’en face.
 
-# VI. 2016-2023 — L’héritage des voix
+# VI. 2016–2023 — L’héritage des voix
 
 ## La maison après le chef
 
@@ -345,7 +344,7 @@ avantage reste discret. Après plusieurs budgets négociés au dernier moment,
 des élus commencent à proposer que le service publie lui-même le calendrier
 et les versions concurrentes.
 
-# VII. 2024-2030 — Prendre le budget au mot
+# VII. 2024–2030 — Prendre le budget au mot
 
 ## Les trente jours d’attente
 
@@ -385,6 +384,26 @@ un mandat de contrôle. Les gouvernants acceptent ces demandes. Leur priorité
 est de sortir le budget des négociations permanentes entre groupes
 parlementaires.
 
+Le Conseil d'État demande qui pourra donner un ordre une fois les deux
+chambres dissoutes. Les auteurs du projet avaient conservé un cabinet
+nommé par la présidence. Les communes qui ont expérimenté le registre font
+valoir que ce cabinet pourrait laisser sans suite un vote dont personne,
+après la dissolution du collège, ne serait chargé de réclamer l'exécution.
+Le gouvernement dépose une nouvelle rédaction. Marianne reçoit la
+direction de l'administration et la nomination des ministres. Ceux-ci
+doivent contresigner les actes qui mettent en jeu leur responsabilité.
+Pour un décret dépourvu de crédit, l'agent comptable peut refuser le
+paiement et saisir le Conseil constitutionnel par l'intermédiaire du
+ministre. La présidence élue garde la promulgation et peut demander une
+seconde délibération. Le président qui l'exige doit en publier le motif.
+
+Un groupe de députés demande alors qui pourra arrêter la machine.
+Le gouvernement accepte une procédure de continuité. Si le Conseil
+constitutionnel suspend l'exécutif automatique, les ministres peuvent
+payer les dépenses déjà autorisées. Les décisions nouvelles attendent
+un collège convoqué par les guichets. La gauche municipale obtient la
+mise à l'essai de cette procédure avant l'extinction des mandats.
+
 Les sénateurs négocient un délai de transition de trois ans, la continuité
 des mandats municipaux et un recours des communes contre les transferts de
 charges. Les députés obtiennent que les modifications de la Constitution
@@ -400,13 +419,13 @@ hostile. Le lendemain, les files d’attente n’ont pas diminué. Les
 délibérations locales se poursuivent, et l’Assemblée nationale et le Sénat
 ont encore trois budgets à voter.
 
-# VIII. 2031-2034 — La République sans sièges
+# VIII. 2031–2034 — La République sans sièges
 
 ## Le décret du premier janvier
 
 Les bureaux parlementaires remettent leurs derniers procès-verbaux le 31
-décembre 2033. À minuit, leurs mandats s’éteignent. Le premier décret du
-nouveau régime est un acte de Marianne. Il ouvre les crédits de
+décembre 2033. À minuit, leurs mandats s’éteignent. Au matin du 1er janvier 2034, le premier décret du nouveau régime est
+un acte de Marianne. Il ouvre les crédits de
 fonctionnement des services suivant le calendrier voté l’année précédente.
 Un ministre nommé par elle signe la mise en paiement. Sa signature engage sa
 responsabilité devant le juge et peut lui faire perdre son emploi. Il ne
@@ -466,7 +485,7 @@ demande si elle a parlé des horaires de fin de ligne. Ce sujet ne figurait
 sur aucun des textes qu’elle pouvait amender. Elle emprunte un ordinateur au
 dépôt pour déposer une pétition qui ne franchira jamais le seuil national.
 
-# IX. 2035-2038 — À qui appartient une cuisine
+# IX. 2035–2038 — À qui appartient une cuisine
 
 ## Les grandes séries et les petits contrats
 
@@ -518,7 +537,7 @@ chinois reprennent à leur compte la méthode du registre avec leurs propres
 enseignants et sans acheter le visage français. L’un de leurs meilleurs
 arguments est que le cuisinier qu’ils appellent peut encore venir sur place.
 
-# X. 2039-2041 — Le droit de poser une autre question
+# X. 2039–2041 — Le droit de poser une autre question
 
 ## Les partis sans hémicycle
 
@@ -565,7 +584,7 @@ pour les emplois dont le remplacement dépend d’un collègue déjà surchargé
 Les débats sur la composition du vivier durent plus longtemps que ceux sur
 le hasard du tirage.
 
-# XI. 2042-2045 — Le prix du courant de secours
+# XI. 2042–2045 — Le prix du courant de secours
 
 ## Le commandement et la caisse
 
@@ -714,7 +733,7 @@ apprennent à servir avec une copie devenue leur outil de travail.
 Les chaudières de Lyon ont repris leur rôle de secours. La conduite réparée
 chauffe de nouveau les immeubles. La décision sur la facture attend un
 collège qui devra lire les chiffres du contrat et ceux de la panne, avec
-assez de temps pour demander un troisième compte. Le mineur écarté du tarif
+assez de temps pour demander un troisième compte. Le ménage écarté du tarif
 social, le locataire qui a acheté un radiateur et l’employé rappelé une nuit
 ont chacun leur justificatif. Rien ne garantit que ces trois papiers seront
 ouverts au même moment.

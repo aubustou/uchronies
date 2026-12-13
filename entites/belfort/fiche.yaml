@@ -1,0 +1,6 @@
+schema_version: 1
+slug: belfort
+nom: Belfort
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Belfort
