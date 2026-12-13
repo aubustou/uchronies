@@ -1,0 +1,8 @@
+schema_version: 1
+slug: eglise-d-angleterre
+nom: Église d’Angleterre
+type: institution
+alias:
+- Église de Sexland
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Église_d%27Angleterre

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: armee-de-liberation-marocaine
+nom: Armée de libération marocaine
+type: organisation
+qualite: Force irrégulière engagée dans la lutte pour l’indépendance marocaine.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Armée_de_libération_nationale_(Maroc)

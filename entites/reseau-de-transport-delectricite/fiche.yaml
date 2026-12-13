@@ -1,0 +1,8 @@
+schema_version: 1
+slug: reseau-de-transport-delectricite
+nom: RTE
+type: entreprise
+alias:
+  - Réseau de transport d’électricité
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Réseau_de_transport_d%27électricité

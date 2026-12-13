@@ -1,0 +1,9 @@
+schema_version: 1
+slug: detroit-michigan
+nom: "Detroit"
+type: lieu
+alias:
+  - Détroit
+qualite: "Ville du Michigan où se forme une scène pionnière de la techno."
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/D%C3%A9troit_(Michigan)

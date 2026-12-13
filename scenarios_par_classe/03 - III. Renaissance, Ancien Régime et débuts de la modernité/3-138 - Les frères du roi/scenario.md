@@ -531,8 +531,16 @@ ordinaires un veto suspensif. Une dénonciation de la régence doit
 être jugée par des représentants spécialement convoqués. La
 garde du roi appartient à sa mère et son éducation relève de
 gouverneurs proposés par elle et agréés par les représentants.
-Le régent doit remettre le pouvoir lorsque le roi atteint treize
-ans révolus, selon l'âge traditionnel de la majorité royale.
+En commission, les députés qui refusent de laisser à Provence
+une décennie de nominations proposent de reprendre l'ancien
+seuil de treize ans. Les partisans d'une majorité à dix-huit ans
+réclament que les ministres soient confirmés par écrit à la fin
+de la régence. Marie-Antoinette accepte cette condition. Elle
+obtient en retour que la date ne puisse être reculée par un
+simple décret. La Constitution retient les treize ans révolus.
+Les députés qui votent la clause raccourcissent la régence.
+Ils savent qu'ils auront à discuter le prochain budget avec
+un monarque dont le père pourra encore solliciter les audiences.
 À la campagne, les citoyens imposés qui élisent au premier degré
 se demandent surtout si la commune a choisi un juge assez proche.
 Les ouvriers qui n'ont pas le droit de vote apprennent quand
@@ -661,11 +669,11 @@ retrouveront leurs enfants et ce qui reste de leurs biens.
 Louis XVII accorde en 1804 un retour sous serment à ceux qui
 renoncent aux entreprises armées et acceptent l'état des
 propriétés vendues. Les pensions sont examinées séparément.
-Artois rentre après avoir obtenu la restitution de meubles
+Artois a attendu la mort de Louis XVI en 1803. Il rentre
+l'année suivante, après avoir obtenu la restitution de meubles
 gardés sous inventaire et un revenu voté pour sa maison.
-Il attend la mort de son frère aîné pour revenir et ne
-reconnaît publiquement que le roi présent, sans rien dire de
-la date à laquelle le règne commence. Sa déclaration est
+Il prête serment au roi régnant. Il laisse en blanc, dans
+la formule qu'il remet au ministre, la date où le règne commence. Sa déclaration est
 imprimée telle quelle. Certains de ses partisans y trouvent
 de quoi faire aussi leur soumission. D'autres remettent leurs
 demandes à des avocats et cessent de se rendre chez lui.
@@ -680,7 +688,7 @@ devrait leur demander des preuves de fidélité aussi gênantes
 que celles dont Louis XVI avait fait le fondement de leur
 première disgrâce.
 
-# X. 1805–1815 — Une dynastie aux dépenses votées
+# X. 1805–1811 — Une dynastie aux dépenses votées
 
 ## Ce que les années de paix permettent
 
@@ -709,14 +717,22 @@ consacrent une faible part de leurs revenus.
 
 À Saint-Domingue, la convention de 1796 débouche sur une
 autonomie dont Paris tolère l'étendue pour conserver quelques
-recettes et des débouchés. Après la mort de Toussaint, les
-autorités de l'île refusent les nouveaux gouverneurs envoyés
-sans leur accord. Elles négocient directement les conditions
-de commerce avec les Britanniques et les Américains.
-À Bordeaux, les prix du café montent quand un conflit de
-travail retarde les chargements. Les assureurs observent
-qui contrôle effectivement les quais avant de décider quel
-pavillon ils sont disposés à couvrir.
+recettes et des débouchés. En 1809, après la mort de Toussaint,
+le ministre de la Marine réclame un crédit pour escorter le
+nouveau gouverneur jusqu'au Cap. Les délégués des ports
+refusent d'enregistrer la commission tant que le ministre
+n'aura pas garanti les droits de douane qui paient la défense
+de l'île. Des négociants de Bordeaux demandent à être entendus.
+Si les navires du roi bloquent un quai, expliquent-ils, ils
+perdront aussi le gage sur lequel ils ont avancé le prix du café.
+
+L'Assemblée vote la solde des postes côtiers et réserve les
+frais de traversée à une mission de négociation. Les autorités
+de l'île laissent cette mission consulter les livres du port.
+Elles continuent de négocier avec les Britanniques et les
+Américains. À Bordeaux, les assureurs attendent les réponses
+des agents du Cap avant de reconnaître la signature du
+gouverneur dans leurs contrats.
 
 # XI. 1812–1815 — Les fils d’Artois
 
@@ -735,7 +751,7 @@ un crédit pour le transport des convalescents. Artois espérait
 des commandements à distribuer. Son fils obtient des places
 dans des voitures louées, dont les maires certifient l’usage.
 
-À la Chambre des représentants, on demande si les princes qui servent dans
+À l'Assemblée législative, on demande si les princes qui servent dans
 l’armée peuvent cumuler leurs appointements avec la dotation
 de leur maison. Provence estime qu’il faut faire une règle
 commune applicable même à celui qui succédera un jour à son

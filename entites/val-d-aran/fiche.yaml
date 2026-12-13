@@ -1,0 +1,9 @@
+schema_version: 1
+slug: val-d-aran
+nom: Val d’Aran
+type: lieu
+alias:
+  - Vall d’Aran
+qualite: Vallée des Pyrénées catalanes proche de la frontière française
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Val_d%27Aran

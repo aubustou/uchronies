@@ -1,0 +1,6 @@
+schema_version: 1
+slug: ovhcloud
+nom: OVHcloud
+type: entreprise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/OVHcloud

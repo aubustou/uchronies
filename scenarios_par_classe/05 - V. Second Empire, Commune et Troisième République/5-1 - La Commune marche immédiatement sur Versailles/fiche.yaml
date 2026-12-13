@@ -2,35 +2,119 @@ schema_version: 2
 numero: "5-1"
 slug: la-commune-marche-immediatement-sur-versailles
 titre: La Commune marche immédiatement sur Versailles
-resume: Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
-date_divergence: '1871'
-entites:
-  personnages:
-  - adolphe-thiers
-  - auguste-blanqui
-precision_date: annee
+resume: >-
+  Dans la nuit du 18 au 19 mars 1871, le Comité central de la Garde nationale vote la marche
+  sur Versailles. La capture de Thiers porte la Commune au gouvernement provisoire du pays,
+  mais les élections la contraignent à céder les ministères en négociant l’autonomie des communes.
+premisse_complete: >-
+  Le 19 mars 1871, les fédérés prennent Versailles et capturent Adolphe Thiers.
+  La Commune, élue à Paris quelques jours plus tard, reprend les ministères par délégation.
+  Pour obtenir le versement des impôts que des départements retiennent, elle maintient les
+  services et négocie une avance avec la Banque de France. Elle signe à Francfort une paix
+  qui maintient les cessions et l’indemnité prévues en février.
+
+  En août, le suffrage masculin met les communards en minorité. Ils remettent les ministères
+  à un exécutif dirigé par Jules Grévy et conservent la municipalité parisienne. Le compromis
+  de 1875 protège la libre administration des communes dans une république parlementaire
+  qui garde la maîtrise de l’armée, de l’impôt national et de la dette. Trente ans après,
+  l’autonomie dépend encore des ressources locales. Les ouvrières qui la font vivre restent
+  sans droit de vote et, en Algérie, elle bénéficie surtout aux colons.
+date_divergence: "1871-03"
+precision_date: mois
 lieux_divergence:
-- nom: Paris, France
-  latitude: 48.8566
-  longitude: 2.3522
-- nom: Versailles, France
-  latitude: 48.8049
-  longitude: 2.1204
+  - nom: Hôtel de Ville de Paris
+    latitude: 48.8564
+    longitude: 2.3522
+  - nom: Versailles
+    latitude: 48.8049
+    longitude: 2.1204
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Au lieu de perdre plusieurs jours après le 18 mars 1871, les fédérés lancent immédiatement une offensive massive contre Versailles. Le gouvernement, encore mal installé et faiblement défendu, est capturé ou dispersé.
-
-
-  La Commune devient alors le gouvernement de fait de la France. Son problème n’est plus de survivre dans Paris, mais d’administrer un pays majoritairement rural, conservateur et hostile. Elle doit choisir entre fédéralisme, dictature révolutionnaire et élections nationales.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - politique
+    - institutionnelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment une insurrection municipale peut-elle gouverner la France quand une grande partie
+    du pays peut lui refuser ses recettes et ses suffrages ?
+  singularite: >-
+    Des avances de la Banque de France au bon de gage d’une ouvrière relieuse, le récit suit
+    ce que la victoire change pour celles et ceux qui paient, signent et décident.
+  conflit_structurant: >-
+    Les fédérés tiennent les ministères. Les élus ruraux disposent des contributions et
+    d’une grande partie des voix. Leur compromis rend les maires plus autonomes tout en
+    préservant les ressources et les pouvoirs de l’État central.
+  motifs:
+    - centre-contre-peripherie
+    - idee-devenue-institution
+    - victoire-empoisonnee
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - blanqui-est-libere
+entites:
+  personnages:
+  - adolphe-thiers
+  - auguste-blanqui
+  - eugene-varlin
+  - francois-jourde
+  - charles-beslay
+  - jules-grevy
+  - joseph-vinoy
+  - otto-von-bismarck
+  - leon-say
+  - nathalie-lemel
+  - elisabeth-dmitrieff
+  - cheikh-el-mokrani
+  - felicite-le-goff
+  - geraud-chassagne
+  organisations:
+  - armee-d-afrique
+  - armee-francaise
+  - assemblee-constituante-aout-1871
+  - assemblee-nationale
+  - association-internationale-des-travailleurs
+  - banque-de-france
+  - chambre-des-deputes
+  - comite-central-de-la-garde-nationale
+  - commune-de-paris
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - empire-allemand-1871-1918
+  - france
+  - garde-nationale
+  - senat
+  - union-des-femmes-pour-la-defense-de-paris-et-les-soins-aux-blesses
+  lieux:
+  - algerie
+  - alsace
+  - belfort
+  - bordeaux
+  - correze
+  - francfort-sur-le-main
+  - hotel-de-ville-de-paris
+  - kabylie
+  - limoges
+  - limousin
+  - londres
+  - lorraine
+  - lot-departement
+  - lyon
+  - marseille
+  - montmartre
+  - paris
+  - versailles

@@ -38,7 +38,8 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - nogues-rallie-le-maroc
 notes_conception: 'La bifurcation est la décision fictive du 19 juin à Bordeaux, non le départ du 20 juin ni l''installation à Alger. Le Massilia appareille réellement le 21 juin 1940. Le repère cartographique situe la résidence bordelaise de Lebrun, lieu représentatif du pouvoir présidentiel : le récit ne précise pas la salle de l''annonce. La démission de Pétain, le ralliement parlementaire et l''évacuation d''environ 305 000 militaires constituent les hypothèses les plus exigeantes de la branche ; les lois, scrutins et résultats ultérieurs sont uchroniques. Henri Vignal, Armand Kervella, Tahar Aït Ouali et Awa N''Diaye sont fictifs.'
 lieux_divergence:
 - nom: Hôtel de Nesmond, résidence de Lebrun à Bordeaux
