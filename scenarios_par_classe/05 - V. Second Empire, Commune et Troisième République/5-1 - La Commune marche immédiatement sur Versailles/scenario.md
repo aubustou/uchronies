@@ -399,11 +399,10 @@ constitue pas encore le versement promis. La Banque surveille la conversion. Il 
 paiements arrivent ensemble pour qu'un change moins favorable efface des semaines d'économies sur le budget
 des travaux.
 
-L'État règle la dernière échéance en février 1874. Le retrait des dernières troupes suit en mars. Dans la
-chronologie historique, l'occupation s'achève en septembre 1873. Ici la dualité des pouvoirs au printemps
-1871 retarde l'emprunt, et le crédit que Paris conserve lui permet de tenir le terme sans retrouver l'avance
-du calendrier réel. Les familles qui logent des soldats jusqu'au dernier hiver paient, elles aussi, pour les
-semaines pendant lesquelles deux gouvernements revendiquent les mêmes recettes.
+L'État règle la dernière échéance en février 1874. Le retrait des dernières troupes suit en mars. La dualité
+des pouvoirs du printemps 1871 a retardé l'emprunt : le crédit que Paris conserve lui permet de tenir le terme
+sans rattraper le calendrier des versements. Les familles qui logent des soldats jusqu'au dernier hiver
+paient, elles aussi, les semaines pendant lesquelles deux gouvernements revendiquent les mêmes recettes.
 
 ### Un empierrement ajourné
 
@@ -506,8 +505,8 @@ Félicité Le Goff apporte à une association de relieuses le produit de deux mo
 entrer avec une part faible à condition de donner des heures supplémentaires les semaines de forte commande.
 L'atelier compte surtout des ouvrières au pliage et à la couture, avec des hommes à la dorure et à la
 conduite des presses. Lorsqu'une presse tombe en panne en 1878, les membres votent un délai de règlement et
-réduisent la rémunération hebdomadaire. Félicité envoie sa fille aînée prendre de l'ouvrage à domicile chez
-un façonnier. La coopérative garde son indépendance au prix d'une dépendance supplémentaire dans la maison.
+réduisent la rémunération hebdomadaire. Félicité envoie sa fille aînée, l'aînée de ses deux enfants, prendre de l'ouvrage
+à domicile chez un façonnier. La coopérative garde son indépendance au prix d'une dépendance supplémentaire dans la maison.
 
 L'Union des femmes recueille les litiges d'atelier, publie des tarifs et aide à rédiger des statuts. Le Mel
 accepte un siège consultatif dans la commission parisienne des marchés. L'administration lui rembourse ses
@@ -638,8 +637,8 @@ les moyens de racheter.
 
 ## Vingt années de procédures
 
-Un atelier de matériel ferroviaire près de Limoges suspend en 1891 ses tarifs quand une commande lui
-échappe. Les ajusteurs désignent un comité derrière lequel se rangent les manœuvres, inquiets de perdre les
+Un atelier de matériel ferroviaire près de Limoges réduit en 1891 les tarifs aux pièces après avoir perdu
+une commande. Les ajusteurs désignent un comité derrière lequel se rangent les manœuvres, inquiets de perdre les
 journées qui leur restent. Le préfet attend de savoir si le maire demandera du secours. Le maire appelle
 deux délégués de l'usine et le directeur. Le directeur accepte de négocier sur une prime à la livraison. Les
 hommes veulent savoir quelle somme ils toucheront si l'ouvrage est terminé et si le client refuse de le
@@ -652,7 +651,7 @@ personnes et tuent un apprenti. La réquisition écrite porte la signature du pr
 qu'elle ne fixe pas ce que ses hommes doivent faire lorsqu'ils se sentent menacés. Au procès, les familles
 obtiennent les pièces et une indemnité. Aucun officier n'est condamné.
 
-Varlin, qui a conservé dans ce monde sa place dans le mouvement ouvrier, vient témoigner devant une
+Varlin, qui a conservé sa place dans le mouvement ouvrier, vient témoigner devant une
 commission de la Chambre. On le questionne surtout sur ses fonctions de délégué en 1871. Des députés veulent
 lui faire dire que son gouvernement n'a jamais employé de soldats contre des civils. Il refuse cette
 facilité. Il demande qui décide de la reprise du travail, et comment l'indemnité accordée à une famille peut
@@ -672,7 +671,8 @@ solidarité durable dépend de la capacité de sa femme à obtenir des journées
 L'atelier de Félicité vit encore en 1894. Il exécute des travaux ordinaires pour les bibliothèques et les
 écoles, avec deux commandes privées qui couvrent les mois où la Ville tarde à payer. Sa fille n'y entre pas.
 Elle a suivi les cours de l'école publique, passe un concours au service des postes et loue une chambre.
-Elle tient le compte de l'argent qu'elle envoie à sa mère. Chaque dépense porte une date. Félicité retrouve
+Son fils, plus jeune, est ouvrier typographe dans un atelier voisin. Elle tient le compte de l'argent
+qu'elle envoie à sa mère. Chaque dépense porte une date. Félicité retrouve
 dans ce cahier la régularité des écritures publiques qu'elle reprochait à Beslay sans jamais l'avoir reçue
 de ses clients.
 
@@ -762,7 +762,7 @@ de la même autonomie avec des ressources différentes.
 
 ## Armée et place de la France
 
-L'armée régulière relève du ministère, le service repose sur la conscription et la réserve, et la Garde
+L'armée française relève du ministère, le service repose sur la conscription et la réserve, et la Garde
 nationale fédérée de mars ne dispose plus d'unités autonomes. La procédure de réquisition en matière d'ordre
 intérieur rend les signatures accessibles aux élus et aux juges. Elle ne met personne à l'abri des coups de
 feu quand la troupe intervient. Le recrutement des officiers reste socialement étroit. À l'Est, l'armée

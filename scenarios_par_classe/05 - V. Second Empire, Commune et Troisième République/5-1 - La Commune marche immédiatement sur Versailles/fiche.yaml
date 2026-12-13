@@ -25,6 +25,9 @@ lieux_divergence:
   - nom: Hôtel de Ville de Paris
     latitude: 48.8564
     longitude: 2.3522
+  - nom: Versailles
+    latitude: 48.8049
+    longitude: 2.1204
 source_idee:
   type: originale
   auteur: moi
@@ -106,6 +109,7 @@ entites:
   - hotel-de-ville-de-paris
   - kabylie
   - limoges
+  - limousin
   - londres
   - lorraine
   - lot-departement
