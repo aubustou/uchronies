@@ -2,6 +2,6 @@ schema_version: 1
 slug: atari
 nom: "Atari"
 type: entreprise
-qualite: "Constructeur de la gamme de micro-ordinateurs Atari ST."
+qualite: "Fabricant américain de micro-ordinateurs, de consoles et de jeux vidéo."
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Atari
