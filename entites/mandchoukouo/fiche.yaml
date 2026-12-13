@@ -1,0 +1,9 @@
+schema_version: 1
+slug: mandchoukouo
+nom: Mandchoukouo
+type: etat
+alias:
+- Mandchoukuo
+qualite: État sous tutelle japonaise établi en Mandchourie en 1932.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mandchoukouo

@@ -32,6 +32,8 @@ battu par les bombardements, des hommes armés les capturent. Les récits biogra
 rapportent une condamnation à mort et une fuite à la faveur des combats. Alfred et Suzanne
 décident de rentrer. Ils ont des enfants à retrouver et assez de raisons de renoncer à leur
 prochain voyage.
+[Biographie d’Alfred Lang-Willar](https://fr.wikipedia.org/wiki/Alfred_Lang-Willar),
+[Reportages d’Albert Londres à Chapeï](https://www.chineancienne.fr/londres-les-tragiques-journees-de-changhai/).
 
 Fin avril, ils embarquent à Shanghai sur le *Georges Philippar*, des Messageries maritimes.
 Londres est du voyage. Il parle aux Lang-Willar d’un grand reportage en préparation. La
@@ -142,8 +144,8 @@ menacé. Elle fait appeler Bréhat. Elle se rappelle un homme inquiet de boucler
 et prêt à rire de ce qui l’inquiétait. Bréhat remplace la phrase. Le chef des informations
 maintient le mot « secrets » en titre.
 
-*Le Petit Parisien*, qui a publié les reportages de Londres sur la guerre à Shanghai, se dit
-fondé à rappeler ce que le reporter a effectivement signé. Son montage chronologique donne
+*Le Journal*, qui a publié les reportages de Londres sur la guerre à Shanghai, se dit fondé
+à rappeler ce que le reporter a effectivement signé. Son montage chronologique donne
 aux lecteurs une raison de conserver le numéro. À *L’Excelsior*, le chef des informations
 compte sur les confidences pour vendre le suivant. Les deux journaux décrivent le même mort
 avec les moyens qu’ils possèdent.
