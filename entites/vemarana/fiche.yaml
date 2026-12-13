@@ -1,0 +1,10 @@
+schema_version: 1
+slug: vemarana
+nom: Vemarana
+type: etat
+alias:
+  - Vemerana
+  - République indépendante de Vemarana
+qualite: République séparatiste proclamée à Espiritu Santo en 1980.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vemarana
