@@ -8,6 +8,10 @@ resume: >-
   prix offert pour un homme finit par prouver sa culpabilité.
 date_divergence: '-0150'
 precision_date: annee
+lieux_divergence:
+  - nom: Jérusalem, aux abords du Second Temple
+    latitude: 31.778
+    longitude: 35.236
 source_idee:
   type: inspiration
   oeuvre: Livre de la Genèse
@@ -53,6 +57,7 @@ notes_conception: |-
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
   date_creation: '2026-12-03'
@@ -69,8 +74,23 @@ classement:
   - tragique
   - ambigue
 entites:
-  personnages_libres:
-  - Nimrod
+  personnages:
+    - nimrod
+    - jonathan-aphphous
+    - alexandre-balas
+    - pompee
+    - eleazar-du-livre-de-nimrod
+    - yohanan-du-livre-de-nimrod
+    - mattan-du-livre-de-nimrod
+    - mara-du-livre-de-nimrod
+    - azaria-du-livre-de-nimrod
+    - eber-du-livre-de-nimrod
+    - neri-du-livre-de-nimrod
+    - yered-du-livre-de-nimrod
+    - tirca-du-livre-de-nimrod
+    - noemie-allouche
+    - helene-benveniste
+    - lucien-barrot-historien
   organisations:
   - temple-de-jerusalem
   - empire-seleucide

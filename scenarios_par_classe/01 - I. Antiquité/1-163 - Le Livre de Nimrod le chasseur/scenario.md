@@ -2,7 +2,7 @@
 
 ## Prologue — Ce qui reste à copier
 
-À Jérusalem, lorsque Mattan calcule le prix d’un rouleau, son ongle
+À Jérusalem, lorsque Mattan le scribe calcule le prix d’un rouleau, son ongle
 avance sur une tablette de cire. Une ligne pour la peau, une pour la
 préparation, une pour chaque main qui doit écrire. Il réserve la
 dernière au lecteur qui reprend le texte mot à mot devant le copiste.
@@ -53,12 +53,11 @@ Nimrod compagnon de la Genèse, ni sa suppression en 150 av. J.-C.
 
 À Jérusalem, dans une pièce louée par un fournisseur du Temple en
 contrebas du sanctuaire, au printemps 150 av. J.-C., le prêtre
-Éléazar retire le Livre de Nimrod de la commande de deux copies des
-origines. La saison, la pièce et le détail de la commande
-appartiennent à cette histoire. L’écart se joue dans le choix d’un
-modèle et dans l’argent alloué à sa reproduction.
+Éléazar de Jérusalem retire le Livre de Nimrod de la commande de deux copies des
+origines. Mattan a déjà réservé les peaux. Il lui demande si le
+Temple paiera quand même celle dont on n’aura plus l’usage.
 
-Les prêtres de cette branche héritent déjà du récit long. Ils en
+Les prêtres héritent d’un récit long. Ils en
 ignorent l’auteur et la date. Les deux rouleaux sont parfois lus dans
 la même séance. Un lecteur peut raconter Hador après avoir énuméré
 les fils de Koush, ou passer aux générations suivantes. Pour Éléazar,
@@ -107,7 +106,7 @@ doit être établie d’après celle-ci.
 
 ## Le rouleau prêté
 
-Yohanan prête le livre le soir à sa sœur Mara, qui prend des
+Yohanan prête le livre le soir à sa sœur Mara la tisserande, qui prend des
 commandes de tissu et reconnaît assez de lettres pour retrouver un
 compte livré deux fois. Pour une si longue lecture, elle fait venir
 son fils Azaria. L’enfant demande où se trouve l’histoire dont parle
@@ -252,10 +251,11 @@ fini de payer le bois.
 Nimrod revient avec Ammiel avant que le bois ait servi. Des marques
 sur les briques montrent qu’une partie de la livraison a été faite.
 Le reste est encore à sécher. Le juge ordonne de rendre le second
-dépôt. Ammiel demande qu’on lui paie le temps passé loin du chantier.
-Les associés lui proposent de reprendre sa place à condition qu’il
-oublie sa réclamation. Il y retourne parce que sa femme a obtenu à
-crédit de la farine jusqu’au jour de la cuisson.
+dépôt aux associés si Ammiel renonce à demander le paiement de ses
+journées. Il lui offre d’entendre des témoins le lendemain. Les
+associés lui proposent de reprendre sa place dès le matin s’il
+retire sa demande. Sa femme a obtenu de la farine à crédit
+jusqu’au jour de la cuisson. Ammiel ne revient pas au tribunal.
 
 Azaria écrit « second dépôt » dans la marge pour retrouver l’affaire.
 Yohanan lui demande d’y mettre aussi « marques des briques ». S’il
@@ -491,10 +491,10 @@ d’éteindre la lampe.
 
 ## Une copie sans commande
 
-En 63 av. J.-C., les querelles de pouvoir en Judée débouchent, dans
-l’histoire établie, sur la prise de Jérusalem par Pompée. Dans la
-branche de Néhémie, le temps qu’un artisan consacre à une copie
-privée se réduit au temps où il n’a rien à réparer chez lui. Le
+En 63 av. J.-C., Pompée prend Jérusalem. Le relieur que connaît
+Néhémie doit attendre la réouverture de la rue où il achète sa
+colle. Il monte chez son associé avec le rouleau dont il a remis
+la couture à plus tard. Le
 relieur emporte son exemplaire pour en achever la couture à l’abri.
 Il prête le cuir à son associé avant de rentrer. On perd la trace de
 cette copie quand les deux hommes cessent de tenir des comptes
@@ -529,10 +529,8 @@ voisin qui compte sur ses doigts. Il a oublié le nom du fils.
 
 ## Le départ de Jérusalem
 
-La destruction du Temple en 70, au cours de la guerre contre Rome,
-appartient à l’histoire établie. Dans cette branche, un copiste nommé
-Yosef a déjà quitté Jérusalem avec deux parents avant le dernier
-siège. Il transporte jusqu’au désert de Judée les titres que sa
+Les Romains détruisent le Temple en 70. Yosef, un copiste,
+a quitté Jérusalem avec deux parents avant le dernier siège. Il transporte jusqu’au désert de Judée les titres que sa
 famille lui confie et le livre qui leur sert le soir à exercer les
 garçons à la lecture.
 
@@ -557,11 +555,10 @@ long comme deux doigts.
 
 ## Le premier inventaire
 
-Dans notre histoire, les découvertes de manuscrits du désert de Judée
-au XXe siècle éclairent la diversité des écrits et des lectures du
-Second Temple. Dans la branche du Livre de Nimrod, un inventaire de
-1956 enregistre aussi les débris sortis d’une cavité anonyme par des
-vendeurs. La cache est ancienne. Le trajet des fragments depuis le
+En 1956, les marchands qui traitent les manuscrits du désert de
+Judée voient passer des fragments dont ils ignorent le lieu précis
+de découverte. Un inventaire de négociant enregistre les débris
+sortis d’une cavité anonyme par des vendeurs. La cache est ancienne. Le trajet des fragments depuis le
 rocher ne peut plus être établi à partir de leurs déclarations. Une
 moitié du lot est achetée avec des quittances. Le reste est confié à
 un intermédiaire qui l’entrepose à part.
@@ -639,9 +636,8 @@ gomme. Elle lui demande de laisser le nom, où il est.
 À Paris, les trois cents exemplaires du premier tirage sont en vente.
 L’édition contient une traduction des morceaux lisibles, des
 transcriptions et des agrandissements. Le dernier blanc occupe une
-page. Le récit continu, tel que les premières familles le
-connaissent, dépasse ce que les éditeurs de cette branche peuvent
-reconstituer. Ils discutent encore du second dépôt et du témoignage
+page. Du récit que les premières familles transmettent, les éditeurs
+ne peuvent reconstituer que des épisodes isolés. Ils discutent encore du second dépôt et du témoignage
 d’Éber. Les traces de la restitution des primes, elles, suffisent à
 se mettre d’accord sur les derniers mots.
 
@@ -652,12 +648,11 @@ séances où l’on lit les récits autour des Écritures. La Genèse
 circule avec ses quelques versets sur Nimrod. Le débat public touche
 surtout le prix qu’un titre de presse attribue à la découverte. Le
 marché se mesure en un petit tirage et en quelques commandes de
-bibliothèques. L’armée française poursuit ses missions habituelles.
-La seule démarche internationale que suscite l’édition est une
-demande de consultation, déposée par les chercheurs auprès des
-détenteurs du lot. Ils demandent à examiner les bords des pièces et à
-reprendre les photographies de travail. Le document de transport
-demeure leur seul indice de provenance.
+bibliothèques. Les chercheurs français demandent aux détenteurs
+du lot de les laisser examiner les bords des pièces. Ceux-ci proposent
+de refaire les photographies sur place, chez eux. Le reçu de Salim
+permet de rapprocher deux envois. Il ne leur donne ni le lieu de la
+cache ni le nom de celui qui a sorti les fragments de la jarre.
 
 Ce matin, Anne-Sophie garde un exemplaire derrière le comptoir pour
 un homme qui a téléphoné avant l’ouverture. Il veut lire la fin à son
