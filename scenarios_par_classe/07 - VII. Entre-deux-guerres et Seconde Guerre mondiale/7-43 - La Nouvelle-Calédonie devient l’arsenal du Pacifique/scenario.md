@@ -204,7 +204,7 @@ représentants.
 
 Sautot revient à la table comme émissaire, sans reprendre le
 gouvernement de la colonie. Le GPRF connaît les objections des
-officiers qui ont exécuté son rappel et l'envoie avec un pouvoir
+officiers qui ont exécuté son rappel et l’envoie avec un pouvoir
 étroit. Il peut négocier un inventaire et transmettre des
 propositions de bail. Sautot réclame un état des installations que
 la France serait en mesure d’entretenir sans la Marine américaine.
@@ -364,7 +364,7 @@ accepte une permission annuelle. Les familles avaient demandé un
 droit qu’elles puissent transmettre. Le bail est signé avec une
 annexe des façons de circuler que l’armée peut revoir.
 
-Sautot repart avec un exemplaire certifié. Nioka attend qu'on lui
+Sautot repart avec un exemplaire certifié. Nioka attend qu’on lui
 délivre une copie du plan. Au bas de la page, l’employé a écrit
 qu’une clôture est en projet. Les travaux peuvent commencer avant
 que la permission de franchir la clôture soit mise au propre.
@@ -454,7 +454,7 @@ terrain il est question.
 
 # X. 1955–1957 — Deux façons de prendre place
 
-## L'école et l'embauche
+## L’école et l’embauche
 
 L’école financée au titre de l’accord de guerre forme des
 mécaniciens que les grandes entreprises pourraient employer. La SLN
@@ -513,7 +513,7 @@ renforcé. Les autorités locales doivent quand même faire viser les
 prolongations d’accès par la base. Nioka demande simplement que le
 prochain protocole indique qui peut signer à Nouméa.
 
-# XII. 1960–juin 1962 — Le bail avant l'échéance
+# XII. 1960–juin 1962 — Le bail avant l’échéance
 
 ## Des parcelles une par une
 
