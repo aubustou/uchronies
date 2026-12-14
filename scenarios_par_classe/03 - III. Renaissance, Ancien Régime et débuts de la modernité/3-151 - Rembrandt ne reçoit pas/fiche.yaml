@@ -1,0 +1,78 @@
+schema_version: 2
+numero: "3-151"
+slug: rembrandt-ne-recoit-pas
+titre: Rembrandt ne reçoit pas
+resume: >-
+  En 1631, Rembrandt refuse de s’installer à Amsterdam et reste à Leyde.
+  Il vend les tableaux et les gravures qu’il choisit de faire, sans accepter
+  de commandes. Ses estampes circulent entre collectionneurs tandis qu’il
+  peint de mémoire les visiteurs qui attendent à sa porte.
+date_divergence: '1631'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Leyde, en 1631, Rembrandt van Rijn refuse l’offre du marchand d’art
+  Hendrick van Uylenburgh, qui lui propose de s’installer à Amsterdam et de
+  lui trouver des commandes. Dans l’histoire réelle, Rembrandt accepte et
+  peint dès l’année suivante La Leçon d’anatomie du docteur Tulp pour les
+  chirurgiens d’Amsterdam. Dans cette uchronie, il garde son atelier à Leyde
+  et décide de vivre des tableaux et des gravures qu’il choisit lui-même de
+  faire. Les marchands peuvent acheter ce qui est terminé. Ils ne peuvent
+  rien lui commander.
+notes_conception: |-
+  ## Ce que le modèle voudrait montrer
+
+  Il se fout de ce que les gens veulent qu’on voie d’eux. Il peut passer trois jours à peindre la main d’un voisin qui s’endort sur une chaise. Si le voisin se réveille et demande à voir sa tête, Rembrandt lui dit qu’il ne l’a pas peinte. En revanche, il lui demande de revenir demain à la même heure.
+
+  Faire de son refus des commandes une pratique d’atelier, avec ses conséquences matérielles : temps de pose, rémunération des modèles, travail des apprentis, achat des fournitures et négociation des œuvres achevées. Il garde des acheteurs et des marchands ; ce qu’il refuse, c’est qu’ils décident du tableau avant qu’il existe.
+
+  ## Amsterdam trouve d’autres peintres
+
+  Amsterdam aura quand même un portrait de ses chirurgiens et un portrait de ses gardes civiques. Deux autres peintres décrochent ces commandes. Garder à Leyde les deux choses que Rembrandt en a tirées dans notre histoire : des gens qui regardent chacun autre chose dans La Leçon d’anatomie, et des gens qui s’apprêtent à bouger dans La Ronde de nuit.
+
+  Il peut faire cela avec trois apprentis qui cherchent d’où vient un bruit derrière la porte. Déplacer les problèmes de composition vers des sujets qu’il choisit, sans supposer que les tableaux de notre monde seraient reproduits à l’identique avec d’autres modèles. Donner aux deux peintres qui obtiennent les commandes leur propre réponse aux attentes des commanditaires.
+
+  ## Ses gravures sortent plus que lui
+
+  Faire circuler la même scène sous plusieurs états. D’un tirage à l’autre, il efface une figure, déplace une ombre, laisse un homme seul dans une pièce qu’on croyait pleine. À Amsterdam, deux collectionneurs se disputent pour savoir lequel possède la bonne version. À Leyde, Rembrandt est déjà en train de gratter la plaque une quatrième fois.
+
+  Les différents états conservent les étapes de ses décisions et donnent aux acheteurs des objets qu’ils peuvent comparer sans fixer le prochain travail du peintre. Suivre leur circulation, leurs prix et les attentes qu’ils suscitent jusque devant sa porte.
+
+  ## Ceux qui attendent
+
+  Le tableau à faire apparaître dans ce monde est un portrait de groupe des gens qui attendent que Rembrandt leur ouvre. Il le peint de mémoire. À force de les faire attendre, il les connaît tous.
+
+  Conserver cette chute concrète : même en refusant le portrait commandé, il finit par peindre un groupe que sa manière de travailler a réuni.
+lieux_divergence:
+  - nom: Leyde, Pays-Bas
+    latitude: 52.16
+    longitude: 4.49
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - culturelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Que peint un portraitiste quand il refuse que ses acheteurs choisissent ce qu’il montre ?
+  singularite: >-
+    Le refus des commandes déplace les expériences du portrait de groupe vers
+    l’atelier, tandis que les états successifs des gravures déjouent le désir
+    des collectionneurs de posséder la bonne version.
+  motifs:
+    - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

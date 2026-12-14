@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 3-147
+slug: luther-decroche-les-tableaux
+titre: Luther décroche les tableaux
+resume: En mars 1522, Luther soutient le retrait des images sacrées demandé par Karlstadt. Lucas
+  Cranach doit trouver ce qu’un réformateur qui veut des gravures attend encore d’un peintre, tandis
+  qu’un retable presque achevé perd son lieu d’exposition.
+date_divergence: 1522-03
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En mars 1522, à Wittenberg, Martin Luther revient de son refuge à la Wartburg et appuie la demande d’Andreas Karlstadt de retirer les images sacrées des églises. Dans l’histoire réelle, Luther s’oppose à la manière dont Karlstadt impose ces réformes et rompt avec lui.
+notes_conception: |-
+  Suivre Lucas Cranach l’Ancien, peintre et proche de Luther. Il doit trouver ce qu’un réformateur qui veut des gravures pour défendre sa cause veut encore d’un peintre.
+
+  Commencer par un retable déjà payé, presque terminé, dont le commanditaire vient annoncer à l’atelier qu’il n’a plus le droit de le faire installer. Qui conserve le tableau, paie les apprentis ou propose une nouvelle destination à ses panneaux ?
+
+  Distinguer le retrait des images du culte de l’interdiction générale de représenter : portraits, gravures de controverse et commandes privées restent des espaces possibles. Montrer comment les décisions religieuses déplacent les savoirs et les revenus de l’atelier.
+lieux_divergence:
+- nom: Wittenberg, Allemagne
+  latitude: 51.87
+  longitude: 12.65
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Que reste-t-il à peindre quand la Réforme retire aux tableaux leur place dans
+    les églises ?
+  singularite: En mars 1522, Luther soutient le retrait des images sacrées demandé par Karlstadt.
+    Lucas Cranach doit trouver ce qu’un réformateur qui veut des gravures attend encore d’un peintre,
+    tandis qu’un retable presque achevé perd son lieu d’exposition.
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

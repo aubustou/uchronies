@@ -1,0 +1,88 @@
+schema_version: 2
+numero: "8-103"
+slug: la-truelle-d-atlas
+titre: La Truelle d'Atlas
+resume: >-
+  En 1951, Ayn Rand fonde une communauté autonome au Colorado. Luigi Cavanna,
+  maçon italien naturalisé français, en assure la survie matérielle par ses
+  réparations et ses services gratuits. La république prospère grâce à cet
+  homme dont la générosité embarrasse ses principes fondateurs.
+date_divergence: '1951'
+precision_date: annee
+source_idee:
+  type: inspiration
+  auteur: Ayn Rand et François Cavanna
+  oeuvre: Atlas Shrugged ; Les Ritals
+  support: livre
+  element: >-
+    Confronter la société idéale de Rand à la générosité concrète de Luigi,
+    père du narrateur des Ritals, sans lui prêter de projet philosophique.
+premisse_complete: |-
+  En 1951, aux États-Unis, la romancière et philosophe Ayn Rand convainc plusieurs industriels, financiers, ingénieurs et intellectuels américains de fonder dans une vallée isolée du Colorado une communauté autonome reposant sur les principes de l’égoïsme rationnel, de la propriété privée et du libre échange, anticipant ainsi dans la réalité la société idéale qu’elle décrira historiquement dans son roman Atlas Shrugged, publié en 1957 et connu en français sous le titre La Grève.
+
+  Confrontée à des problèmes croissants d’entretien des bâtiments, d’évacuation des eaux usées et d’assainissement, la communauté recrute Luigi Cavanna, maçon italien installé à Nogent-sur-Marne depuis 1912 et naturalisé français en 1939.
+
+  Cet ouvrier illettré, profondément généreux et habitué à rendre service sans attendre de contrepartie, devient progressivement l’homme indispensable à la survie matérielle de la communauté, alors même que son comportement quotidien contredit les fondements moraux sur lesquels celle-ci prétend reposer.
+notes_conception: |-
+  ## Luigi doit rester Luigi
+
+  Luigi ne cherche jamais à démontrer qu’Ayn Rand a tort. Il ne sait d’ailleurs pas qui elle est, n’a jamais lu ses livres et ne comprend pas très bien pourquoi ces gens passent autant de temps à discuter. Il voit simplement des choses qui ne fonctionnent pas et les répare.
+
+  - Il ne devient ni philosophe, ni militant syndical, ni théoricien de l’entraide. Il ne cherche pas davantage à s’enrichir ou à exercer un quelconque pouvoir.
+  - Les habitants de la vallée doivent être réellement compétents dans leurs domaines respectifs. Ne pas les transformer en imbéciles pour les besoins de la démonstration.
+  - Luigi entretient les canalisations, répare les cheminées, refait les joints, consolide les murs, débouche les fosses septiques et apprend progressivement aux habitants à effectuer eux-mêmes certains travaux.
+  - Il intervient spontanément lorsqu’une situation présente un danger, sans attendre la négociation d’un contrat.
+  - Les intellectuels objectivistes consacrent des efforts considérables à démontrer que son comportement est compatible avec l’égoïsme rationnel. Luigi ne comprend pas la question.
+  - La transmission gratuite de ses connaissances constitue un autre problème philosophique : Luigi réduit volontairement la dépendance économique des habitants à son égard.
+  - La république doit survivre et même prospérer. C’est précisément sa réussite qui rend l’expérience embarrassante pour ses fondateurs.
+  - François Cavanna peut devenir le chroniqueur de cette aventure, avec le regard affectueux et irrévérencieux qui caractérisera plus tard Les Ritals.
+
+  ## La truelle comme symbole
+
+  La véritable truelle de Luigi, conservée au Musée national de l’histoire de l’immigration après un don de son fils François, porte le numéro d’inventaire 2012.1.1. Luigi est né en 1880 à Bettola, dans une famille d’ouvriers agricoles. Cet objet réel fournit le symbole possible de la république fictive, à la place du signe du dollar cher à Rand.
+
+  À la mort de Luigi, les habitants découvrent avec effroi la quantité de petits travaux qu’il accomplissait sans jamais les facturer, sans les consigner et parfois sans même en parler. Ils essaient alors d’établir la valeur économique de son activité. Pour la première fois dans l’histoire de la communauté, personne ne parvient à produire un bilan satisfaisant.
+
+  ## Tonalité et référence littéraire
+
+  Satire philosophique, tendresse pour Luigi, absurdité administrative et humour à la Cavanna. Jamais de mépris pour le travail manuel. Le détournement de l’homme providentiel tient à l’insignifiance sociale apparente de celui qui assure matériellement la continuité de la communauté.
+
+  Conserver le titre original anglais Atlas Shrugged comme référence à l’homme qui porte le monde sur ses épaules. Dans cette uchronie, Atlas est un petit maçon italien qui ne sait pas lire et qui n’a jamais demandé à porter le monde. Il voulait simplement que les chiottes fonctionnent.
+
+  ## Chronologie et précautions de conception
+
+  La fondation de la communauté en 1951 constitue la divergence historique. Cette date permet à Luigi d’intervenir de son vivant, puisqu’il meurt en 1954 ; ne pas prolonger artificiellement sa vie. Prévoir un intermédiaire concret pour son recrutement depuis Nogent-sur-Marne et son voyage au Colorado, sans lui inventer une notoriété internationale.
+
+  L’anecdote des fosses septiques reste à vérifier dans le texte des Ritals. Les interventions d’assainissement de Luigi dans la vallée sont des scènes fictionnelles et ne doivent pas être présentées comme des épisodes biographiques attestés.
+lieux_divergence:
+  - nom: Colorado, États-Unis
+    latitude: 39.0
+    longitude: -105.5
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+    - sociale
+    - economique
+    - institutionnelle
+  tonalites:
+    - satirique
+editorial:
+  question_centrale: Que vaut une société de l’égoïsme rationnel quand sa réussite dépend d’un homme généreux ?
+  singularite: >-
+    Un maçon sans projet doctrinal sauve l’expérience randienne et rend sa
+    justification philosophique embarrassante par la réussite même de ses services.
+  motifs:
+    - homme-providentiel
+    - la-reussite-comme-catastrophe
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []

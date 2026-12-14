@@ -1,0 +1,69 @@
+schema_version: 2
+numero: "5-77"
+slug: le-rouge-que-tu-vois
+titre: Le rouge que tu vois
+resume: >-
+  Né avec un daltonisme rouge-vert, Van Gogh prépare en 1885 un nuancier annoté
+  pour peindre des contrastes qu’il doit se faire raconter. Après sa mort,
+  des peintres cherchent à voir comme lui, jusqu’à la découverte des notes
+  où il consignait ce que Théo voyait à sa place.
+date_divergence: '1853-03-30'
+precision_date: jour
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 30 mars 1853, à Zundert, aux Pays-Bas, Vincent van Gogh naît avec un
+  daltonisme qui lui fait confondre certaines nuances de rouge et de vert.
+  Devenu peintre, il s’en aperçoit à Nuenen en 1885, au moment où il commence
+  à expérimenter les couleurs complémentaires. Dans l’histoire réelle,
+  il juxtapose déjà le rouge et le vert dans ses études de cette période.
+  Dans cette branche, il prépare un nuancier annoté pour continuer à employer
+  délibérément des contrastes que d’autres voient mieux que lui.
+notes_conception: |-
+  ## Le contraste raconté
+
+  Garder le rouge et le vert du Café de nuit. En septembre 1888, à Arles, Van Gogh écrit à Théo qu’il a voulu exprimer avec ces deux couleurs « les terribles passions humaines ». Dans cette version, il lui envoie deux échantillons de peinture et lui demande de les regarder côte à côte sous une lampe.
+
+  Théo lui décrit une opposition violente là où Vincent, lui, voit deux tons assez proches. Vincent décide alors de rapprocher encore les deux couleurs dans la salle peinte. Il veut voir jusqu’où il peut pousser chez les autres une sensation qu’il doit se faire raconter.
+
+  Donner au nuancier une fonction concrète dans son travail : repérer les pigments, conserver les échantillons, noter les descriptions reçues et retrouver les accords qu’il choisit d’employer. Vincent reste l’auteur des décisions picturales ; Théo lui fournit un regard qu’il peut interroger.
+
+  ## Voir comme Van Gogh
+
+  Après sa mort, des peintres copient ses accords de couleurs pour essayer de voir comme Van Gogh. Puis on retrouve le nuancier. À côté du rouge du café, une note dit simplement : « Théo trouve celui-ci beaucoup plus violent. »
+
+  Cette découverte déplace la lecture de ses tableaux : ce que les imitateurs prenaient pour la transcription immédiate d’une perception était aussi un travail délibéré sur la perception des autres. Suivre ce que le document change dans les ateliers, les expositions et la transmission de ses accords, sans imposer une réaction unanime.
+
+  ## La bifurcation
+
+  Le daltonisme congénital, sa découverte à Nuenen, le nuancier annoté et l’envoi des échantillons sont les hypothèses fictionnelles. Ne pas les présenter comme un diagnostic rétrospectif du Van Gogh historique. Conserver une difficulté portant sur certaines nuances de rouge et de vert, sans réduire toute sa vision à une absence de couleurs. La naissance fixe la divergence ; 1885 marque sa prise de conscience et le début de la méthode racontée.
+lieux_divergence:
+  - nom: Zundert, Pays-Bas
+    latitude: 51.47
+    longitude: 4.66
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - culturelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Comment peindre chez les autres une sensation qu’on doit se faire raconter ?
+  singularite: >-
+    Le nuancier d’un peintre daltonien révèle que les accords copiés pour voir
+    comme lui étaient conçus à partir de ce qu’il ne voyait pas lui-même.
+  motifs:
+    - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

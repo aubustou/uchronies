@@ -1,0 +1,76 @@
+schema_version: 2
+numero: "3-150"
+slug: venus-en-exil
+titre: Vénus en exil
+resume: >-
+  En février 1497, Botticelli fuit Florence et rejoint Isabelle d’Este à Mantoue.
+  Sa protectrice lui commande de peindre la défaite de Vénus : il obéit, mais
+  lui donne le seul visage qu’on retient. Une Nativité envoyée à Florence
+  laisse chacun chercher pourquoi le peintre est parti.
+date_divergence: '1497-02'
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  À Florence, en février 1497, les partisans du prédicateur dominicain Jérôme
+  Savonarole organisent le premier bûcher des vanités, où ils livrent aux
+  flammes des objets jugés contraires à la morale chrétienne. Craignant pour
+  son atelier et pour ses peintures mythologiques, Sandro Botticelli quitte
+  Florence avec ses cartons et se réfugie à Mantoue, auprès de la marquise
+  Isabelle d’Este, qui commence à faire décorer son cabinet privé de sujets
+  antiques. Dans l’histoire réelle, Botticelli poursuit sa carrière à Florence
+  et peint encore la Nativité mystique en 1500, dans un climat religieux
+  marqué par les prédications de Savonarole.
+notes_conception: |-
+  ## Mantoue tombe au bon moment
+
+  Durant l’hiver 1496-1497, Isabelle commande à son peintre de cour, Andrea Mantegna, un Mars et Vénus pour son cabinet. Botticelli arrive donc dans une cour où Vénus a déjà sa place et où un autre peintre est chargé de lui donner un visage. Qu’est-ce qu’Isabelle demande à Botticelli dès qu’elle voit les cartons qu’il a emportés ?
+
+  Donner une consistance à l’accueil du peintre et à sa relation avec Mantegna : commandes, place dans le cabinet, attentes de la marquise, moyens de l’atelier. L’exil ne lui garantit ni une liberté complète ni la disparition des contraintes morales.
+
+  ## Peindre la défaite de Vénus
+
+  Donner à Botticelli la commande qui revient historiquement au Pérugin en 1503, Le Combat de l’Amour et de la Chasteté. Isabelle veut y faire représenter la défaite de Vénus et de Cupidon. Botticelli a quitté Florence par peur de voir ses déesses condamnées. À Mantoue, sa protectrice le paie pour peindre leur défaite.
+
+  Il obéit à la lettre et donne à Vénus le seul visage dont on se souvient en sortant de la pièce. Faire passer cette tension par la composition, les regards et la mémoire des visiteurs, sans lui prêter nécessairement un manifeste contre sa commanditaire.
+
+  ## La Nativité envoyée à Florence
+
+  Lui laisser peindre une Nativité à Mantoue. Il envoie le tableau à Florence avec une lettre qui dit simplement à quelle église il le destine. À Florence, chacun y cherche une réponse à la même question : pourquoi est-il parti ?
+
+  Conserver cette retenue dans le dénouement. Le tableau religieux ne fournit pas une explication univoque de son départ, et sa lettre ne tranche pas les lectures politiques, spirituelles ou personnelles de ceux qui le reçoivent.
+
+  ## La bifurcation
+
+  Le départ de Botticelli pour Mantoue en février 1497 constitue la divergence. Sa crainte pour ses œuvres motive une décision fictionnelle ; ne pas présenter comme établi qu’il aurait historiquement brûlé ses peintures mythologiques au bûcher. La commande transférée du Pérugin à Botticelli et la Nativité mantouane envoyée à Florence sont les conséquences proposées de cet exil.
+lieux_divergence:
+  - nom: Florence, Italie
+    latitude: 43.77
+    longitude: 11.25
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - culturelle
+    - religieuse
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Que peut sauver un peintre quand sa protectrice lui commande la défaite de ses déesses ?
+  singularite: >-
+    L’exil déplace la contrainte du bûcher à la commande de cour ; la mémoire
+    d’un visage et une Nativité sans explication rendent les images à leurs lecteurs.
+  motifs:
+    - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

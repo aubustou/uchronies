@@ -1,0 +1,48 @@
+schema_version: 2
+numero: 2-82
+slug: les-murs-sans-visages
+titre: Les murs sans visages
+resume: En 843, Théodora maintient l’iconoclasme. Dans un atelier byzantin, les apprentis apprennent
+  à décorer des églises où les visages sacrés ne peuvent plus paraître. Une génération suffit à compromettre
+  la transmission des modèles.
+date_divergence: '843'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 843, à Constantinople, l’impératrice Théodora, régente pour son fils Michel III, maintient la politique iconoclaste de son défunt mari Théophile. Dans l’histoire réelle, elle met fin à cette politique et rétablit la vénération des images sacrées, dont les icônes peintes du Christ, de la Vierge et des saints.
+notes_conception: |-
+  Même une génération supplémentaire suffit à faire un scénario. Suivre un atelier qui sait peindre un visage sacré, mais dont les apprentis passent leur carrière à décorer des églises où ce visage ne peut être exposé. Si la vénération des icônes finit par être rétablie, qui sait encore les peindre ? Qui fournit les modèles aux premiers commanditaires ?
+
+  Distinguer interdiction de la vénération, interdiction d’exposition et disparition effective des savoirs. Des modèles peuvent subsister dans les maisons, les marges de l’Empire ou les communautés exilées ; leur conservation et leur circulation constituent des enjeux du récit.
+lieux_divergence:
+- nom: Constantinople, Empire byzantin
+  latitude: 41.01
+  longitude: 28.98
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Qui sait encore peindre un visage sacré quand une génération n’a plus le droit
+    de l’exposer ?
+  singularite: En 843, Théodora maintient l’iconoclasme. Dans un atelier byzantin, les apprentis
+    apprennent à décorer des églises où les visages sacrés ne peuvent plus paraître. Une génération
+    suffit à compromettre la transmission des modèles.
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

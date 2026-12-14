@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 6-47
+slug: salvador-l-aine
+titre: Salvador, l’aîné
+resume: 'En 1903, le frère aîné de Dalí survit. Né en 1904 sous un autre prénom, le futur peintre
+  grandit auprès de ce Salvador. Vers 1963, il peint son portrait : le modèle vivant déteste la toile
+  et oppose ses souvenirs à la légende de son frère.'
+date_divergence: '1903'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1903, à Figueres, en Catalogne, le premier fils du notaire Salvador Dalí et de Felipa Domènech, lui aussi prénommé Salvador, survit à la maladie qui l’emporte dans l’histoire réelle. En mai 1904, le couple a toujours un second fils, le futur peintre connu dans notre monde sous le nom de Salvador Dalí, mais lui donne un autre premier prénom.
+notes_conception: |-
+  Dalí a réellement peint un Portrait de mon frère mort vers 1963. Ici, garder le projet d’un portrait et faire poser l’aîné vivant. Il découvre la toile finie et déteste la façon dont son frère l’a peint. Il a même des souvenirs d’enfance à opposer aux siens. C’est une façon de mettre en difficulté un peintre qui a passé sa vie à mettre sa propre biographie en scène.
+
+  Le gamin grandit auprès du garçon dont il a porté le prénom et peint le portrait dans notre monde. Choisir au développement son nouveau premier prénom et construire son nom public ; ne pas continuer à l’appeler Salvador comme si les deux branches avaient la même identité nominale.
+
+  Ne pas faire du frère un simple remède psychologique ni supposer que toute la peinture surréaliste disparaît avec le deuil initial. Donner à l’aîné une vie, une mémoire et des intérêts propres. Le tableau alternatif peut différer de l’œuvre historique : son enjeu tient au modèle qui peut répondre au peintre.
+lieux_divergence:
+- nom: Figueres, Espagne
+  latitude: 42.27
+  longitude: 2.96
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: VI
+  periode: La route vers la Grande Guerre
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Que devient la légende d’un peintre quand son frère vivant peut contester son
+    portrait ?
+  singularite: 'En 1903, le frère aîné de Dalí survit. Né en 1904 sous un autre prénom, le futur
+    peintre grandit auprès de ce Salvador. Vers 1963, il peint son portrait : le modèle vivant déteste
+    la toile et oppose ses souvenirs à la légende de son frère.'
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []
