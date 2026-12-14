@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 8-104
+slug: a-l-unite
+titre: À l’unité
+resume: En juillet 1962, Irving Blum laisse se disperser les trente-deux soupes Campbell’s de Warhol.
+  Trente ans plus tard, un conservateur tente de réunir des toiles dont les propriétaires n’ont jamais
+  pensé qu’elles formaient une œuvre unique.
+date_divergence: 1962-07
+precision_date: mois
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En juillet 1962, à la Ferus Gallery de Los Angeles, Andy Warhol expose trente-deux toiles figurant les différentes soupes Campbell’s. Après avoir vendu les premières séparément, le galeriste Irving Blum renonce à les récupérer et poursuit la vente à l’unité. Dans l’histoire réelle, Blum revient sur les premières ventes et acquiert l’ensemble.
+notes_conception: |-
+  Prendre « personne ne comprend Andy Warhol » au pied de la lettre. Les acheteurs comprennent très bien qu’ils peuvent accrocher une soupe à la tomate dans leur cuisine. Ce qui leur échappe, c’est ce que trente-deux soupes alignées font à une galerie.
+
+  Warhol peut encore percer à New York et le pop art a d’autres figures. Ne pas transformer la dispersion de cet ensemble en disparition automatique du mouvement.
+
+  Suivre un conservateur qui tente, trente ans plus tard, de réunir des tableaux que leurs propriétaires ont toujours considérés comme des œuvres séparées. Faire des prêts, des successions, des prix, des refus de vente et des souvenirs d’accrochage la matière concrète du récit. Est-ce reconstituer une œuvre, ou imposer après coup une unité que ses propriétaires n’ont jamais reconnue ?
+lieux_divergence:
+- nom: Los Angeles, États-Unis
+  latitude: 34.05
+  longitude: -118.24
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: VIII
+  periode: Après-guerre, décolonisation et Ve République
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Trente-deux tableaux vendus séparément peuvent-ils encore devenir une seule
+    œuvre ?
+  singularite: En juillet 1962, Irving Blum laisse se disperser les trente-deux soupes Campbell’s
+    de Warhol. Trente ans plus tard, un conservateur tente de réunir des toiles dont les propriétaires
+    n’ont jamais pensé qu’elles formaient une œuvre unique.
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

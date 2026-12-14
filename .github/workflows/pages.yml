@@ -1,0 +1,53 @@
+name: Publier sur GitHub Pages
+
+on:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          # Les dates de publication sont calculées à partir de l’historique Git.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Générer le site
+        env:
+          CI_PAGES_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python -m pip install -e .
+          uchronies-generer --sortie public
+          test -s public/index.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment

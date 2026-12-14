@@ -1,0 +1,119 @@
+schema_version: 2
+numero: "16-47"
+slug: le-dernier-arbitre
+titre: Le dernier arbitre
+resume: >-
+  À l’automne 2027, une décision judiciaire invalide des élections décisives
+  et prive Donald Tusk de sa majorité à la Diète. Le gouvernement refuse de
+  l’appliquer, le président l’exige : la Pologne ne dispose plus d’un arbitre
+  institutionnel reconnu par tous, et l’incertitude juridique gagne la vie quotidienne.
+date_divergence: '2027'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Lors des élections législatives polonaises de l’automne 2027, la coalition gouvernementale conduite par Donald Tusk obtient une majorité de quelques sièges à la Diète. La crise judiciaire ouverte par les réformes du parti Droit et justice (PiS) à partir de 2015, aggravée par l’affrontement d’octobre et novembre 2026 entre le gouvernement, le président de la République Karol Nawrocki et le Tribunal constitutionnel, n’a toujours pas été résolue.
+
+  Alors que la nouvelle Diète siège déjà, la chambre du contrôle extraordinaire et des affaires publiques de la Cour suprême, compétente en matière de contentieux électoral mais dont l’indépendance et la régularité des nominations sont contestées par les juridictions européennes, invalide les résultats dans plusieurs circonscriptions décisives et ordonne la répétition des opérations électorales. Cette décision prive la coalition gouvernementale de sa majorité parlementaire.
+
+  Donald Tusk refuse de reconnaître la décision, invoquant l’illégitimité de la formation judiciaire qui l’a rendue. Karol Nawrocki exige au contraire son application au nom de la Constitution de 1997. Les députés dont l’élection est invalidée refusent de quitter la Diète.
+
+  Pour la première fois depuis la chute du régime communiste, la Pologne ne dispose plus d’une procédure d’arbitrage institutionnel reconnue par l’ensemble des forces politiques représentées au Parlement.
+notes_conception: |-
+  ## Nature et calendrier
+
+  Prospective politique et institutionnelle située à Varsovie, à l’automne 2027. La victoire étroite de Tusk, l’invalidation partielle du scrutin et le refus d’exécuter cette décision sont des choix de construction fictionnelle, et non des prévisions électorales. Le maintien en 2027 du dispositif de contentieux électoral décrit fait partie des hypothèses du scénario.
+
+  ## 1. Une élection régulière qui débouche sur une crise de régime
+
+  Le scrutin doit se dérouler normalement. Ne pas recourir à une fraude électorale massive, à un assassinat politique ou à une intervention militaire pour déclencher la crise. Quelques irrégularités électorales ordinaires, dont l’importance fait l’objet d’interprétations divergentes, suffisent. C’est l’impossibilité de les arbitrer qui constitue le cœur du scénario.
+
+  ## 2. Deux légitimités concurrentes
+
+  Tusk invoque la souveraineté populaire, l’indépendance judiciaire et les décisions des juridictions européennes. Nawrocki invoque la continuité constitutionnelle, les compétences de la Cour suprême et l’obligation faite au gouvernement de respecter les décisions de justice. Chaque camp accuse l’autre de commettre un coup d’État tout en prétendant empêcher celui-ci.
+
+  ## 3. La désagrégation progressive de l’autorité publique
+
+  Montrer comment une querelle initialement réservée aux constitutionnalistes finit par affecter la vie quotidienne du Polonais moyen, à travers les conséquences concrètes de décisions contradictoires.
+
+  - Les fonctionnaires ne savent plus quelles décisions appliquer.
+  - Les magistrats se divisent sur la validité des actes du gouvernement et du Parlement.
+  - Les administrations territoriales adoptent des interprétations divergentes.
+  - Le vote du budget et les nominations aux grandes fonctions de l’État deviennent litigieux.
+  - Des entreprises contestent la validité de décisions administratives prises par des autorités dont la légitimité est incertaine.
+  - Les partenaires étrangers se demandent quels engagements internationaux demeurent juridiquement opposables.
+
+  ## 4. La population comme troisième acteur
+
+  Ne pas réduire la société polonaise à deux camps irréconciliables. Une partie importante de la population peut progressivement rejeter simultanément le PiS et la coalition de Tusk, considérant que les deux formations ont subordonné le fonctionnement de l’État à leur affrontement. Étudier l’émergence éventuelle d’un mouvement populaire réclamant une refondation institutionnelle complète, plutôt que la victoire de l’un des protagonistes.
+
+  ## 5. La question militaire
+
+  La Pologne dispose d’un appareil militaire important, engagé dans la défense du flanc oriental de l’OTAN. La Constitution répartit les responsabilités militaires entre le président de la République et le gouvernement. Étudier la neutralité que pourrait adopter l’état-major, les difficultés auxquelles il serait confronté en cas d’instructions contradictoires et l’éventualité de son intervention comme médiateur institutionnel. Ne pas présupposer un coup d’État militaire.
+
+  ## 6. Le paradoxe géopolitique
+
+  La Pologne, qui a consacré des moyens considérables à sa protection contre la Russie, devient vulnérable par le dysfonctionnement de ses propres institutions. Moscou et Minsk exploitent politiquement la crise, tandis que Berlin, Paris, Washington, Bruxelles et les États baltes cherchent à préserver la continuité stratégique polonaise. La menace extérieure peut aussi contraindre les adversaires intérieurs à négocier.
+
+  ## 7. Le spectre de la guerre civile
+
+  Ne pas faire de la guerre civile une conséquence automatique de la crise constitutionnelle. Examiner les conditions nécessaires au passage de la contestation juridique à la désobéissance administrative, puis à l’affrontement physique et éventuellement à la fragmentation de l’appareil coercitif. Une révolution sans guerre civile, une paralysie prolongée ou une refondation négociée doivent rester des issues possibles.
+
+  ## 8. La quatrième République polonaise
+
+  Explorer la possibilité d’une rupture avec la Constitution de 1997 et de la fondation d’un nouveau régime. Les débats pourraient porter sur la suppression de l’exécutif bicéphale, l’élection des magistrats, la création d’une juridiction électorale indépendante, la limitation du veto présidentiel ou l’instauration de mécanismes d’arbitrage populaire. Ne pas présupposer que cette nouvelle République soit nécessairement plus démocratique, plus autoritaire ou plus fonctionnelle que la précédente.
+
+  ## 9. Le rapport de la Pologne à sa propre histoire
+
+  Mobiliser les références au liberum veto, à la Constitution du 3 mai 1791, à la Sanacja de Piłsudski et à la Table ronde de 1989. Ces précédents nourrissent les discours des différents acteurs, chacun puisant dans l’histoire polonaise les justifications de sa propre conception de l’État. Éviter tout déterminisme culturel qui ferait de l’instabilité institutionnelle une caractéristique intrinsèque de la Pologne.
+
+  ## 10. La responsabilité des architectes de la crise
+
+  Jarosław Kaczyński et Donald Tusk appartiennent à une génération politique qui a profondément structuré la Pologne postcommuniste. Étudier comment leur héritage respectif pourrait être réévalué par une nouvelle génération politique confrontée aux conséquences de vingt années d’affrontements. Le scénario peut déboucher sur la disparition du clivage qui avait organisé la vie politique polonaise depuis 2005.
+
+  ## Motifs structurants
+
+  - L’État et l’impossible : l’État ne parvient plus à déterminer juridiquement qui exerce son autorité.
+  - Imitation de l’adversaire : les méthodes employées pour restaurer l’État de droit reproduisent certains mécanismes dénoncés chez l’adversaire.
+  - Idée devenue institution : les réformes judiciaires acquièrent une dynamique qui échappe à leurs concepteurs.
+  - Ordre et liberté, liberté et ordre : deux conceptions de la légalité produisent une situation d’insécurité juridique générale.
+  - La réussite comme catastrophe : la conquête des institutions judiciaires finit par compromettre leur capacité à arbitrer les conflits politiques.
+
+  ## Moteur du récit
+
+  Aucun personnage n’a besoin de devenir subitement fou, aucune conspiration extraordinaire n’est nécessaire, ni même aucune volonté initiale de renverser le régime. Il suffit que chacun continue à faire ce qu’il considère comme son devoir constitutionnel.
+lieux_divergence:
+  - nom: Varsovie, Pologne
+    latitude: 52.23
+    longitude: 21.01
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: XVI
+  periode: Anticipations
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Qui peut encore arbitrer lorsque chacun accomplit son devoir constitutionnel ?
+  singularite: >-
+    Une élection régulière ouvre une crise de régime parce que les institutions
+    ne partagent plus de procédure pour reconnaître le dernier arbitre.
+  motifs:
+    - etat-et-impossible
+    - imitation-de-l-adversaire
+    - idee-devenue-institution
+    - ordre-et-liberte-liberte-et-ordre
+    - la-reussite-comme-catastrophe
+relations:
+  variantes: []
+  scenarios_apparentes: []

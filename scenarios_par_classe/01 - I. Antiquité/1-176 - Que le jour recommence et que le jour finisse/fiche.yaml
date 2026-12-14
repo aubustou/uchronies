@@ -1,0 +1,65 @@
+schema_version: 2
+numero: "1-176"
+slug: que-le-jour-recommence-et-que-le-jour-finisse
+titre: Que le jour recommence et que le jour finisse
+resume: >-
+  En 79, Titus refuse de renvoyer Bérénice et assume leur amour à Rome.
+  Les catastrophes du règne éprouvent leurs deux années de bonheur, jusqu’à
+  la mort de l’empereur en 81. Un épilogue imagine le Bérénice de Racine
+  qu’aurait inspiré cette histoire.
+date_divergence: '79'
+precision_date: annee
+source_idee:
+  type: inspiration
+  auteur: Jean Racine
+  oeuvre: Bérénice
+  support: livre
+  element: Titus refuse la séparation des amants sur laquelle repose la tragédie.
+premisse_complete: >-
+  En 79 apr. J.-C., lorsque Titus succède à son père Vespasien à la tête de
+  l’Empire romain, il refuse de renvoyer en Orient Bérénice, princesse juive
+  de la dynastie hérodienne avec laquelle il entretient une liaison depuis
+  plusieurs années. Malgré l’hostilité romaine envers cette union et les
+  souvenirs encore vivaces de Cléopâtre, Titus conserve Bérénice auprès de
+  lui et assume publiquement leur amour. Ils vivent ensemble à Rome jusqu’à
+  la mort de l’empereur, le 13 septembre 81, laquelle ouvre une succession
+  impériale conflictuelle.
+notes_conception: |-
+  - Centrer le récit sur les deux années de bonheur que l’histoire réelle leur a refusées. Le couple constitue le centre de gravité du scénario.
+  - Ne pas faire nécessairement de Bérénice une grande réformatrice ou une personnalité politique incontournable. Elle peut conseiller Titus sans chercher à gouverner.
+  - Montrer comment leur couple traverse les catastrophes du règne : l’éruption du Vésuve, l’incendie de Rome et l’épidémie de 80.
+  - Ne pas prolonger la vie de Titus ni lui donner artificiellement une descendance masculine.
+  - Donner à la succession de Titus une issue sombre : Domitien hérite d’une situation dynastique compliquée par la présence de Bérénice.
+  - Conserver une tonalité racinienne. La tragédie ne résulte plus du renoncement amoureux, mais de la mort et de la fragilité du bonheur humain.
+  - Ne pas chercher à tout prix des conséquences civilisationnelles. Ces deux années constituent à elles seules la raison d’être du scénario : Rome n’aura pas réussi à séparer les deux amants ; seule la mort y parviendra.
+  - Après le dénouement antique et la succession de 81, consacrer l’épilogue à une version du Bérénice de Jean Racine correspondant à cette divergence. Imaginer comment Racine aurait transformé en tragédie l’histoire de ces amants demeurés ensemble jusqu’à la mort de Titus : le bonheur accordé, sa fragilité et sa perte remplacent le renoncement imposé par Rome. Faire de cette œuvre alternative le dernier regard porté sur leur amour.
+lieux_divergence:
+  - nom: Rome, Italie
+    latitude: 41.9
+    longitude: 12.5
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+    - culturelle
+    - politique
+  tonalites:
+    - tragique
+editorial:
+  question_centrale: Peut-on préférer l’amour à Rome ?
+  singularite: >-
+    Deux années de bonheur impérial valent à elles seules une autre histoire,
+    dont un Bérénice alternatif de Racine recueille la mémoire.
+  motifs:
+    - litterature-autrement
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - berenice-augusta

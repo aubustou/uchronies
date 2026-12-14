@@ -1,0 +1,79 @@
+schema_version: 2
+numero: "5-78"
+slug: l-angelus-des-morts
+titre: L’Angélus des morts
+resume: >-
+  Entre 1857 et 1859, Millet laisse un cercueil d’enfant visible aux pieds des
+  paysans de L’Angélus. La gravure devient une image de piété et de dénonciation
+  sociale. Dalí cherche ensuite pourquoi tant de foyers ont pu trouver paisible
+  cette scène de deuil au milieu du travail.
+date_divergence: '1857'
+precision_date: annee
+source_idee:
+  type: inspiration
+  auteur: Jean-François Millet et Salvador Dalí
+  oeuvre: L’Angélus ; Le Mythe tragique de l’Angélus de Millet
+  element: >-
+    Rendre visible dans la toile achevée le cercueil d’enfant que Dalí a cru
+    reconnaître dans une forme révélée par la radiographie du tableau.
+premisse_complete: >-
+  Entre 1857 et 1859, à Barbizon, le peintre Jean-François Millet compose
+  L’Angélus, une toile où deux paysans interrompent leur récolte de pommes
+  de terre pour prier à la cloche du soir. Dans la version connue, un panier
+  se trouve à leurs pieds. Dans cette uchronie, Millet peint à cet endroit
+  un petit cercueil fermé et le laisse visible dans la toile achevée.
+  Les deux paysans prient devant le cercueil de leur enfant, au milieu
+  du champ où ils travaillaient.
+notes_conception: |-
+  ## Tout le reste reste en place
+
+  La fourche est encore plantée dans la terre, la brouette est chargée, l’homme tient son chapeau entre ses mains. Rien n’indique si les parents ont déjà creusé la tombe ou s’ils vont reprendre la récolte. Dans notre histoire, Millet disait avoir pensé à sa grand-mère, qui faisait interrompre le travail des champs pour prier « pour ces pauvres morts ». La toile uchronique donne un mort précis à cette prière.
+
+  Garder cette économie de moyens : un seul objet change, et sa présence modifie ce que les spectateurs peuvent lire dans les gestes et les outils. Ne pas ajouter de signe qui résoudrait d’avance l’incertitude entre la pause du travail et le temps de l’enterrement.
+
+  ## Une image, deux légendes
+
+  Garder L’Angélus comme titre du tableau et conserver le succès de sa reproduction en gravure. On peut retrouver la même image sur les murs des presbytères, où l’on y voit la prière de deux parents, et dans les journaux anticléricaux, qui demandent pourquoi ces gens sont encore aux champs le jour où ils enterrent leur enfant.
+
+  Suivre les légendes, les accrochages et les usages concrets de la gravure. La même image circule avec deux légendes, sans que les deux lectures épuisent les réactions de ceux qui la regardent. Le succès de cette version endeuillée constitue un choix de conception à construire dans le récit.
+
+  ## Dalí perd sa découverte et garde son obsession
+
+  Dans notre histoire, Dalí a lu la forme géométrique révélée par la radiographie comme un cercueil d’enfant. La forme est visible sur le cliché ; son identification reste une interprétation. Ne pas transformer cette lecture en preuve d’un cercueil effectivement peint puis recouvert par Millet.
+
+  Dans cette branche, le cercueil est sous les yeux de tout le monde depuis l’enfance. Dalí pourrait consacrer son livre à une autre énigme : comment des générations de gens ont-elles pu accrocher cette scène chez eux et continuer à dire, en passant devant, que c’était une image paisible ?
+
+  ## Repère de datation
+
+  La fiche retient 1857 comme début de la période de composition pour son classement chronologique. Le choix pictural divergent se situe entre 1857 et 1859, sans date plus précise imposée.
+lieux_divergence:
+  - nom: Barbizon, France
+    latitude: 48.44
+    longitude: 2.6
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: V
+  periode: Second Empire, Commune et Troisième République
+  plausibilite: historique
+  echelle: francaise
+  dominantes:
+    - culturelle
+    - sociale
+    - religieuse
+  tonalites:
+    - tragique
+    - ambigue
+editorial:
+  question_centrale: Comment une société peut-elle trouver paisible une image où le deuil reste visible ?
+  singularite: >-
+    Un cercueil laissé au premier plan transforme une icône rurale en image
+    commune à la piété et à la critique sociale, puis déplace l’obsession de Dalí.
+  motifs:
+    - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

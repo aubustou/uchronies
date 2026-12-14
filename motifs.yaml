@@ -49,6 +49,9 @@
 - id: litterature-autrement
   titre: Littérature autrement
   question: Comment d’autres œuvres, d’autres formes et d’autres lecteurs changent-ils ce qu’une société peut raconter d’elle-même ?
+- id: peinture-autrement
+  titre: Peinture autrement
+  question: Qu’est-ce qu’une société apprend à voir quand elle peint, expose et transmet d’autres images ?
 - id: la-biologie-fait-l-histoire
   titre: La biologie fait l’histoire
   question: Quel paramètre d’une maladie rend les sociétés capables, ou incapables, d’agir à temps ?

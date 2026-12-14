@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 3-146
+slug: le-pape-de-gaillon
+titre: Le pape de Gaillon
+resume: 'Au second conclave de 1503, Georges d’Amboise devient pape à la place de Jules II. Le mécène
+  de Gaillon doit choisir les artistes et les images de la Rome pontificale : la Renaissance change
+  de commanditaire et de réseaux.'
+date_divergence: '1503'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  À Rome, lors du second conclave de 1503, réuni après la mort de Pie III, Georges d’Amboise, archevêque de Rouen et principal conseiller de Louis XII, maintient sa candidature et rassemble assez de voix pour être élu pape. Dans l’histoire réelle, le conclave élit son rival Giuliano della Rovere, qui prend le nom de Jules II.
+notes_conception: |-
+  En Normandie, d’Amboise faisait déjà travailler des artistes italiens et des enlumineurs rouennais autour de Gaillon. À Rome, il dispose des appartements pontificaux où Raphaël travaillera sous Jules II et doit décider qui peint quoi.
+
+  Ouvrir sur une visite de la chapelle Sixtine avec ses conseillers : tout le monde s’accorde sur l’état du plafond et chacun a une idée différente du peintre à appeler. Situer cette visite après les dommages : la grande fissure documentée apparaît en mai 1504, après le conclave de 1503.
+
+  Construire les conditions de son élection et ses rapports avec Louis XII, sans réduire le nouveau pape à un exécutant français. Suivre les commandes, les ateliers, les apprentis et la circulation des images entre Rome, la Normandie et les autres foyers italiens. Son rayon d’action tient aux moyens du commanditaire et à la visibilité de ses choix, sans supposer que Michel-Ange ou Raphaël cessent de peindre.
+lieux_divergence:
+- nom: Rome, Italie
+  latitude: 41.9
+  longitude: 12.5
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Quelles images deviennent universelles quand le mécène de Gaillon commande à
+    Rome ?
+  singularite: 'Au second conclave de 1503, Georges d’Amboise devient pape à la place de Jules II.
+    Le mécène de Gaillon doit choisir les artistes et les images de la Rome pontificale : la Renaissance
+    change de commanditaire et de réseaux.'
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

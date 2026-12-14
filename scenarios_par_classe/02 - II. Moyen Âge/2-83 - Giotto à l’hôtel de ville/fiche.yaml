@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 2-83
+slug: giotto-a-l-hotel-de-ville
+titre: Giotto à l’hôtel de ville
+resume: Vers 1305, Padoue commande à Giotto des fresques sur son histoire récente. Les gestes et
+  les regards de la peinture sacrée deviennent ceux des ancêtres des commanditaires, qui contestent
+  la place que le peintre leur attribue.
+date_divergence: '1305'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  Vers 1305, à Padoue, les autorités communales passent commande à Giotto d’un cycle de fresques pour leur palais, juste après qu’il a peint la chapelle privée du banquier Enrico Scrovegni. Elles lui demandent de consacrer ce nouveau cycle à des épisodes de l’histoire récente de Padoue, en reprenant la manière dont il a mis en scène les récits sacrés dans la chapelle. Cette commande municipale précise constitue la divergence.
+notes_conception: |-
+  Giotto sait faire tenir un drame dans les gestes et les regards de quelques personnes. À quoi ressemble cette peinture quand ces personnes sont les pères et les grands-pères des hommes qui paient la fresque ?
+
+  Le premier conflit peut être minuscule : un conseiller découvre que le peintre a placé son père parmi les badauds alors que, dans la famille, on a toujours dit qu’il avait sauvé la ville.
+
+  Faire porter la divergence sur la date, le programme d’histoire récente et ses acteurs identifiables, sans prétendre inventer toute relation entre Giotto et les commandes publiques padouanes. Le palais de la Raison possède déjà une histoire de décors attribués à Giotto ; préciser le lieu et la commande retenus au développement.
+lieux_divergence:
+- nom: Padoue, Italie
+  latitude: 45.41
+  longitude: 11.88
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: II
+  periode: Moyen Âge
+  plausibilite: historique
+  echelle: locale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Qui décide de la place des ancêtres quand une ville fait peindre son histoire
+    ?
+  singularite: Vers 1305, Padoue commande à Giotto des fresques sur son histoire récente. Les gestes
+    et les regards de la peinture sacrée deviennent ceux des ancêtres des commanditaires, qui contestent
+    la place que le peintre leur attribue.
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []
