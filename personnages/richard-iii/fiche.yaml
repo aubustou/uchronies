@@ -1,0 +1,7 @@
+schema_version: 1
+slug: richard-iii
+nom: Richard III
+fictif: false
+qualite: Duc de Gloucester devenu roi d’Angleterre en 1483
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Richard_III
