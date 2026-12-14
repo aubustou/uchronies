@@ -15,8 +15,8 @@ Le voyage de l’assiette tient entre deux cercles. La main qui trace
 la tige ne figure sur aucun des deux. Euphrasie et le commis ont jusqu’au
 soir pour décider à qui rendre la pièce.
 
-En 1774, les propriétaires de La Seynie veulent cuire régulièrement de la
-porcelaine dure près des terres dont on tire le kaolin. À la fin du
+En 1774, le comte de La Seynie cherche des associés pour cuire de la
+porcelaine dure sur son domaine, près des terres dont on tire le kaolin. À la fin du
 siècle suivant, des acheteurs reconnaissent le nom du bourg sur des
 milliers de pièces dont les fabriques se font concurrence. Entre les
 deux dates, une question revient à chaque ouverture de four. Qui avance
@@ -45,31 +45,31 @@ l’attention des chimistes. L’Atlas historique du Limousin situe sa
 reconnaissance par Pierre-Joseph Macquer en 1768. Les récits locaux
 donnent des dates différentes à la découverte, selon qu’ils retiennent
 l’observation de la terre blanche ou sa reconnaissance comme kaolin.
-[Atlas historique du Limousin](https://www.unilim.fr/atlas-historique-limousin/wp-content/uploads/sites/19/2015/09/AHLB_com_eco-AR-1.pdf#page=3)
 
 En 1771, avec l’appui de Turgot, alors intendant, une société se constitue
 à Limoges pour produire de la porcelaine. La ville possède une
 faïencerie, des négociants et des arrivages de bois par la Vienne.
-Le comte d’Artois protège la manufacture à partir de 1774. La même année,
-une fabrique voit le jour sur les terres du comte de La Seynie, près de
-Saint-Yrieix. Dans l’histoire attestée, c’est l’industrie limougeaude qui
-donne son nom à la production régionale. [Musée national Adrien Dubouché](https://www.musee-adriendubouche.fr/la-porcelaine-de-limoges/)
-[Histoire de La Seynie](https://laseynie.com/histoire)
+Le comte d’Artois protège la manufacture à partir de 1774. Les
+chronologies de La Seynie situent les débuts de sa fabrique autour
+de 1774, sur les terres du comte, près de Saint-Yrieix. Dans
+l’histoire attestée, Limoges donne son nom à la production régionale.
 
 ## La divergence
 
-Le 24 novembre 1774, à Versailles, le Conseil du roi approuve une
-convention présentée par Jean-Baptiste du Garreau de La Seynie. Sous
+Le 24 novembre 1774, à Versailles, dans cette branche, le Conseil du
+roi approuve la demande de Jean-Baptiste Du Garreau de La Seynie. Sous
 Louis XVI, Turgot passe au contrôle général des finances avec une
 connaissance directe des frais de transport du Limousin. Le mémoire
 que le comte lui soumet distingue le prix de la terre au sortir du
 lavage et le prix de cette même terre livrée aux ateliers. Il propose
 de risquer deux fours sur place.
 
-Le privilège autorise pour douze ans la fabrication et la vente de
-porcelaine dure à La Seynie, avec le droit d’installer des lavoirs et
+L’arrêt accorde à la société un privilège de douze ans pour fabriquer
+et vendre de la porcelaine dure à La Seynie, avec le droit d’installer des lavoirs et
 d’établir des baux d’extraction sur des parcelles désignées. Les droits
 déjà consentis à Limoges et les fournitures dues à Sèvres sont réservés.
+Le comte d’Artois garde ainsi ses débouchés et peut refuser que les
+terres dont sa manufacture a besoin entrent dans le privilège.
 La dispense accordée sur certains droits de circulation vise les
 matières destinées à l’établissement. Chaque exemption suppose un
 registre que l’intendance peut contrôler.
@@ -77,16 +77,19 @@ registre que l’intendance peut contrôler.
 L’arrêt voit le jour avec un acte de société. Le comte apporte bâtiments
 et jouissance des terrains. Deux maisons de négoce, l’une de Limoges et
 l’autre de Paris, souscrivent avec ses associés 84 000 livres en numéraire.
-La moitié entre chez le caissier dès la constitution. Le solde est
-appelé sur deux ans, avec 18 000 livres réservées aux salaires, au
-combustible et aux rebuts. Les négociants prennent en gage les stocks
-vendables et obtiennent un droit de regard sur les sorties de caisse.
+La moitié entre chez le caissier dès la constitution. Sur ce premier
+versement, 18 000 livres sont mises à part pour les salaires, le
+combustible et les rebuts. Le solde sera appelé par tranches sur deux
+ans, après vérification des travaux et des comptes. Les négociants
+prennent les pièces vendables en consignation. Ils déduiront des ventes
+les avances consenties en sus de leur souscription.
 
 Le secrétaire du Conseil range l’affaire avec les autorisations de
 fabriques. Le privilège et l’argent se garantissent pourtant l’un
-l’autre. Le privilège permet de conclure des baux et de commander du bois
-pour plusieurs années. Les souscriptions donnent au comte de quoi payer
-ces engagements quand la porcelaine est encore dans le four.
+l’autre. L’arrêt réduit les frais et l’incertitude. Les souscripteurs
+acceptent de financer des baux et des coupes de bois sur plusieurs
+années. Le comte peut les payer quand la porcelaine est encore dans
+le four.
 
 # II. 1775–1780 — Payer les fournées perdues
 
@@ -116,12 +119,21 @@ pourrait vendre au marché. Le tourneur lui montre une anse fendue qui
 se détache sous le pouce. Il faut rayer deux jours de façonnage et
 plusieurs charretées de bois.
 
-Le caissier prend la paie de la semaine dans la réserve. Le tourneur
+Le caissier prend la paie de la semaine dans la réserve. Leyssène
 reste pour examiner le chargement suivant. Il fait monter les piles
 moins haut et note où les pièces se déforment. Ce savoir coûte encore
 trois fournées médiocres. Quand un lot régulier sort enfin, Chazelas
 le livre à perte pour obtenir du marchand une seconde commande avec le
 même diamètre de soucoupe.
+
+En octobre, le correspondant parisien refuse d’engager sa seconde
+tranche. Le prix des tasses couvre le façonnage et quelques coupes,
+mais la réserve paie encore la majeure partie des journées de feu.
+Chazelas propose de différer le second four. Le négociant limougeaud
+Guillaume Dalesme obtient en échange de son avance le droit de vendre
+seul les deux premiers services dans sa ville. Ses confrères pourront
+acheter le blanc à ses conditions. Le comte garde un four de moins
+à payer et doit désormais composer avec un créancier à chaque vente.
 
 ## L’hiver à crédit
 
@@ -132,8 +144,8 @@ Guillaume Dalesme reçoit les premiers blancs arédiens, des pièces
 clients acceptent effectivement. Il refuse les tasses à bords
 irréguliers que Chazelas lui envoie sous le même prix.
 
-Pétronille Veyssière tient les comptes de la charrette de son mari,
-Antoine. Un prix à la course laisse au voiturier le risque de l’ornière,
+Marguerite Jarraud tient les comptes de la charrette de son mari,
+Mathurin Veyssière. Un prix à la course laisse au voiturier le risque de l’ornière,
 de la bête blessée et du jour de retour. Elle obtient qu’une attente de
 plus d’une nuit à la manufacture soit comptée. Le régisseur accepte.
 Le chemin reste mauvais, mais il dispose désormais de deux voituriers
@@ -155,17 +167,23 @@ dès qu’il change de fournisseur de quartz.
 Dans l’histoire attestée, Sèvres rachète la manufacture du comte
 d’Artois en 1784. Dans cette branche, les marchands de Limoges ont déjà
 un accès au blanc arédien. La manufacture du comte d’Artois cherche
-un repreneur dans la ville. Sèvres traite avec La Seynie pour une quantité de kaolin trié et
-pour des réassorts de pièces ordinaires. Ses propres ateliers gardent
-les commandes de prestige. En échange d’une livraison suivie, elle
-accepte le dépôt d’échantillons auprès de son correspondant.
-[Musée national Adrien Dubouché](https://www.musee-adriendubouche.fr/la-porcelaine-de-limoges-en-son-ecrin/)
+un repreneur dans la ville. Sèvres écarte le rachat dans cette branche.
+Son correspondant compare le prix de l’achat, qui l’obligerait à
+reprendre les stocks et les arriérés, et celui d’un contrat de
+livraison. Il retient le second pour une quantité de kaolin trié et
+des réassorts de pièces ordinaires. Sèvres garde les commandes de
+prestige et exige un droit de refus sur chaque lot.
+À Limoges, Dalesme s’associe à un décorateur qui reprend une partie
+des modèles de la manufacture. Il maintient une petite cuisson de
+pièces difficiles dans la ville. Pour les services courants, il
+préfère payer à la livraison les fours de Saint-Yrieix.
 
 ## Une parcelle, plusieurs usages
 
-À Marcognac, le repérage de nouvelles terres dans les années 1780
-donne aux associés le moyen de diversifier leurs prises. En 1786, ils
-paient les propriétaires pour accéder à deux parcelles, indemniser
+En 1786, François Alluaud engage l’exploitation du kaolin à
+Marcognac, comme dans l’histoire attestée. Dans le récit, il obtient
+des associés de La Seynie un engagement d’achat pour deux veines.
+Les associés paient les propriétaires pour accéder aux parcelles, indemniser
 les récoltes perdues et tenir libre le chemin des tombereaux. Le bail
 réserve au tenancier son passage avec les bêtes. À chaque pluie, il
 retrouve des dépôts de lavage plus bas sur le pré.
@@ -192,7 +210,7 @@ des fagots commencent à mesurer ce que vaut la proximité des fours.
 
 L’abolition des privilèges en 1789 et la liberté d’exercer un métier
 établie en 1791 défont les protections particulières de l’ancienne
-économie. À La Seynie, la tenue des comptes devient plus important que
+économie. À La Seynie, la tenue des comptes devient plus importante que
 le titre du fondateur. Le grand livre distingue les bâtiments apportés
 par le comte, les outils achetés par la société et les créances à
 recouvrer chez les marchands. Les mêmes hommes travaillent dans les
@@ -201,24 +219,32 @@ une vente.
 
 En 1793, un séquestre visant les parts d’un parent émigré du fondateur
 immobilise aussi le magasin dont la société partage l’usage avec lui.
-Étienne Baignol, tourneur formé à Limoges, prend à ferme le droit
-d’exploiter les ateliers sous inventaire. Sa présence à La Seynie
-s’appuie sur un parcours attesté, dont les dates précises varient
-selon les sources. Le bail et l’inventaire qui règlent ici la crise
-sont propres au récit. [Sèvres, rapport d’activité 2021](https://www.sevresciteceramique.fr/media/rapport-d-activit-2021.pdf#page=45)
-[Histoire de La Seynie](https://laseynie.com/histoire)
+Les marchands qui ont avancé de l’argent veulent retirer leurs
+caisses. Les administrateurs du district veulent pouvoir vendre
+plus tard un fonds dont le prochain acheteur trouvera encore les
+ouvriers et les modèles sur place. Ils font desceller le magasin
+devant témoins pour distinguer les pièces consignées des biens
+immobilisés.
+
+Étienne Baignol, tourneur formé à Limoges, accepte de prendre les
+ateliers à ferme sous inventaire. Il avance une paie et s’engage à
+restituer les moules ou leur prix à la fin de son bail. Pour couvrir
+son risque, il obtient d’acheter à part le stock de blanc déjà sorti
+du four. Le district inscrit séparément ce prix et les loyers à
+venir. Les créanciers récupèrent moins qu’ils réclament et ont
+désormais un preneur avec lequel traiter.
 
 ### Le linge dans le panier
 
-En l’an III, Marianne Leyssène apporte au bureau la dernière paie de son
-père François, mort au début de l’hiver. Le commis lit correctement
+En l’an III, Marianne Leyssène vient au bureau demander la dernière
+paie de son père François, mort au début de l’hiver. Le commis lit correctement
 la somme, bien que Marianne ne puisse pas le vérifier. À cette somme
 elle oppose les deux sacs de farine que le tourneur a accepté de
 réserver pour sa famille. L’homme du district trouve la note griffonnée
 à côté du nom de François. Baignol livre un sac. Pour l’autre, il
 l’inscrit au compte des sommes à prélever sur les prochaines ventes.
 
-En ville, Pétronille Veyssière réclame désormais de pouvoir acheter de
+En ville, Marguerite Jarraud réclame désormais de pouvoir acheter de
 l’avoine avant de charger. Les assignats perdent de leur pouvoir
 d’achat entre deux courses. Baignol verse une part en argent quand il
 en trouve et fait réserver de la farine pour les gens du feu. Les
@@ -241,7 +267,8 @@ dette.
 
 ## La clientèle intérieure
 
-Sous le Consulat, les livres passent au franc. Les vendeurs de
+Sous le Consulat, le franc germinal stabilise l’unité des nouveaux
+contrats. L’opération laisse à régler le sort des anciennes dettes. Les vendeurs de
 Limoges reconstituent leurs tournées et proposent du blanc aux
 décorateurs de Paris. Baignol connaît leurs délais. Il garde les moules
 des trois séries de gobelets même après deux saisons de mévente.
@@ -307,6 +334,15 @@ désormais répondre à une rupture de lot par une commande voisine.
 Cette sûreté compte davantage aux yeux du négoce que la parenté
 entre deux pâtes.
 
+Les gros marchands demandent pourtant une remise que les ateliers
+isolés ne peuvent consentir. En 1838, Dalesme fils propose de payer
+les voituriers au mois si trois fabricants lui réservent de la place
+dans leurs magasins. Il prépare les départs depuis un seul dépôt.
+Les voituriers économisent des courses à vide. Les fournisseurs de
+Saint-Yrieix attendent les dates du dépôt pour être payés. Celui qui
+tente d’expédier seul doit avancer l’emballage et assurer sa caisse
+sans pouvoir répartir la casse sur les départs suivants.
+
 ### Les vingt-huit francs d’Adèle
 
 En 1836, Adèle Besse, fille d’un tonnelier de Limoges, apprend à
@@ -345,7 +381,6 @@ expéditions, puis ouvre un bureau d’achat à Saint-Yrieix. La Seynie
 et les fours voisins possèdent déjà la capacité dont il a besoin.
 Il négocie avec eux le diamètre des assiettes, les délais de
 réassort et le retour des pièces qui se fendent à l’usage.
-[Musée d’Orsay, notice Haviland et Cie](https://www.musee-orsay.fr/fr/ressources/repertoire-artistes-personnalites/haviland-et-cie-31105)
 
 Haviland veut inclure dans un service des articles de formes peu
 demandées en France. Le fabricant hésite à entretenir un moule pour
@@ -375,7 +410,6 @@ feu à Limoges. Il loue plutôt une halle au sud, près des équipes
 formées et des magasins de pâte. Les fabricants arédiens obtiennent
 l’usage de ses modèles sur des séries données. En échange, il peut
 refuser un lot à la sortie du four.
-[Musée national Adrien Dubouché, La Révolution industrielle](https://www.musee-adriendubouche.fr/wp-content/uploads/2022/01/Dossier_pedagogique_La_revolution_industrielle.pdf#page=7)
 
 Le nouveau transport profite aux deux places. À Saint-Yrieix, des
 patrons l’utilisent pour augmenter les volumes. À Limoges, les
@@ -398,8 +432,8 @@ aides est immédiate.
 
 Léonard Besse, neveu d’Adèle, trouve du travail au chargement après
 son apprentissage de tonnelier. Son père le rappelle un hiver à Limoges
-pour monter des emballages de retour. La maison familiale abrite déjà
-deux décors à domicile et une planche à sécher. Le salaire industriel
+pour monter des emballages de retour. Deux parentes peignent déjà des bordures à domicile dans la maison
+familiale, où elles se partagent la planche à sécher. Le salaire industriel
 semble plus sûr tant qu’on travaille. Le bois à façon et les pièces
 peintes paient les semaines qui manquent.
 
@@ -409,7 +443,15 @@ marchand obtient des prix fixés à l’année. Les fabricants gardent le
 droit de vendre ailleurs un nombre défini de journées de four.
 Dans les années de reprise, cette clause permet à La Seynie de
 rester une maison de fabrication avec sa propre clientèle.
-[Musée protestant, Les Haviland](https://museeprotestant.org/notice/haviland-une-famille-de-porcelainiers/?parc=21766)
+
+Les fils Haviland comptent d’abord sur leurs correspondants
+américains pour solder les envois partis avant la guerre. En 1866,
+un importateur de New York refuse de reprendre ses anciennes
+quantités tant qu’il ignore combien les détaillants peuvent lui
+acheter. Il préfère deux modèles réassortis par petits envois et
+permet à Haviland de lui facturer séparément la garantie de
+réassort. La Seynie gagne un débouché à condition de garder des
+moules qui peuvent rester des mois sans servir.
 
 ### Une chambre au-dessus du fournil
 
@@ -423,13 +465,13 @@ commandes de Limoges. Leur première fille, Euphrasie, naît en 1872.
 
 ## Les petits ateliers dans les grands livres
 
-La loi de 1874 sur le travail des enfants élargit la surveillance
+La loi du 19 mai 1874 élargit la surveillance du travail des enfants
 des ateliers. À Saint-Yrieix, les grands établissements présentent
 des relevés d’âge et d’horaires. La place tenue par un frère plus
 jeune à la maison finit parfois par passer pour un service domestique.
 Le patron achète toujours le lot fini au même prix. Les familles qui
 respectent les horaires raccourcis perdent des pièces sur le compte de
-la semaine. [Ministère du Travail, histoire du droit du travail](https://travail-emploi.gouv.fr/histoire-du-droit-du-travail-de-1841-nos-jours-reperes-chronologiques)
+la semaine.
 
 # IX. 1875–1883 — La gare et le charbon
 
@@ -442,7 +484,6 @@ négoce du blanc finance en plus la location de deux terrains et une
 halle de groupage en bordure des voies. Les entrepreneurs promettent
 un nombre minimal de wagons. Ils doivent acquitter l’emplacement même
 lorsque les expéditions baissent.
-[Revue d’histoire des chemins de fer](https://journals.openedition.org/rhcf/pdf/2385#page=120)
 
 La première année, des propriétaires croient encore pouvoir conserver
 les anciens fours grâce aux coupes de bois dont ils disposent. Les
@@ -534,8 +575,7 @@ qu’on leur retire jusqu’au droit d’annoncer la provenance de leurs
 blancs. Les deux parties s’entendent sur une règle de facture pour
 leurs propres adhérents. La cuisson est désignée par son lieu,
 le décor par le nom et l’adresse de l’atelier. Aucun petit
-fabricant extérieur au syndicat ne dispose pour autant d’un droit
-sur la marque collective.
+fabricant extérieur au syndicat ne dispose pour autant du droit d’utiliser la marque commune des adhérents.
 
 Le nom du bassin ne résout pas la question de sa limite. Une
 manufacture à Glandon achète sa pâte prête à l’emploi et cuit
@@ -546,6 +586,16 @@ fabricant écarté continue de porter l’adresse exacte de son usine
 sur ses factures. Le client pressé peut toujours prendre
 l’adresse commerciale pour celle du four.
 
+Après le tarif douanier américain de 1897, une maison de New York
+refait ses devis. Le tarif distingue la porcelaine décorée du blanc.
+L’importateur demande des assiettes nues sur lesquelles un atelier
+new-yorkais pourra peindre les monogrammes et les filets. Les décorateurs de Limoges pressent leurs associés de garder
+les services finis dans les mêmes contrats. La Seynie ouvre deux
+tarifs. Le blanc rapporte moins par pièce, mais la fabrique peut
+joindre au prochain envoi des assiettes de remplacement. À
+Limoges, des ateliers qui comptaient sur ces services réclament
+des séries pour le marché intérieur.
+
 ### Le bruit de la presse
 
 En 1899, un presseur perd deux doigts. La loi du 9 avril 1898
@@ -555,7 +605,7 @@ Le père d’Euphrasie l’aide à présenter le salaire des semaines
 pleines et celui des semaines interrompues. L’assureur retient les
 deux dans le calcul. Le presseur apprend à tenir une pince de
 l’autre main. L’atelier lui propose de surveiller des pièces à
-prix réduit. [Loi du 9 avril 1898](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000692875)
+prix réduit.
 
 Plus haut dans le bâtiment, un apprêteur descend l’escalier en
 s’arrêtant à chaque palier pour reprendre son souffle. Le médecin
@@ -572,14 +622,17 @@ paie qu’il consulte à la dérobée.
 L’Exposition universelle ouvre à Paris. Les exposants arédiens
 s’entendent sur un stand commun où La Seynie fournit les services
 de démonstration et où chaque établissement peut recevoir des
-commandes. Le syndicat demande à ses adhérents de déclarer les
-poids de blanc marchand sorti l’année précédente. Son estimation
-situe le bassin autour de 45 % de la porcelaine dure française.
-On discute le dénominateur, parce que les petits ateliers
-déclarent mal, que les statistiques mêlent parfois décor et
-fabrication et que les usages techniques forment un marché à part.
-Le volume arédien dépasse cependant celui de chaque autre centre,
-Limoges compris. [Bureau international des expositions](https://register.bie-paris.org/site/fr/1900-paris)
+commandes. Le syndicat des fabricants rapproche trois comptes
+pour juger de la place du bassin. Les fabricants
+déclarent le poids de pièces acceptées à la sortie du four.
+Les maisons de Limoges retranchent sur leurs bordereaux les blancs
+arédiens qu’elles décorent. Le dépôt de la gare sépare ses expéditions
+de produits finis de celles de kaolin. Chaque relevé laisse hors
+du compte des ateliers et des usages techniques. Le rapport du
+syndicat donne néanmoins au bassin le premier rang français pour
+la porcelaine dure marchande. Des fabricants de Limoges contestent
+le total. Ils ont plus de mal à contester le nombre de livraisons
+dont ils ont eux-mêmes signé la réception.
 
 Les maisons de Limoges exposent sous leur raison sociale. Certaines
 font encore cuire leurs propres blancs. Les plus grandes savent
@@ -602,8 +655,8 @@ l’habitude quand un beau travail peut déboucher sur une série.
 Le commis revient avec la feuille d’envoi. La Seynie peut reprendre
 la pièce, l’atelier peut l’emprunter et le client exige une
 référence pour ses cent services. Euphrasie demande qui lui remet
-le prix de la bordure à la main. Le commis inscrit sur la feuille
-la valeur d’une pièce peinte. Il en détache un double et le lui
+le prix de la bordure à la main. Le commis obtient du représentant de l’atelier la signature
+d’un bon pour le prix de la bordure. Il en détache un double et le lui
 tend. L’assiette part dans une caisse pour Limoges. Euphrasie replie
 le papier de soie autour du reçu.
 
@@ -612,11 +665,12 @@ le papier de soie autour du reçu.
 ## Une sous-préfecture de fours
 
 La Troisième République administre la Haute-Vienne depuis Limoges.
-Saint-Yrieix demeure une sous-préfecture. Plus de douze mille personnes
-habitent la commune, entre les rues anciennes, les nouveaux logements
-du quartier de la gare et les hameaux de carrière. Le bassin emploie
-environ cinq mille personnes à la fabrication dans une quinzaine
-d’établissements. La Seynie possède la plus ancienne suite de
+Saint-Yrieix demeure une sous-préfecture. Le quartier de la gare
+s’étend par des rues de petites maisons où l’on loue à la chambre.
+Les relevés des fabricants comptent plusieurs milliers de personnes
+dans une quinzaine d’établissements et chez leurs façonniers.
+Le conseil municipal peine à distinguer ceux qui travaillent
+toute l’année de ceux qui alternent façonnage et travaux agricoles. La Seynie possède la plus ancienne suite de
 registres et plusieurs des plus gros fours. Des maisons plus récentes
 peuvent lui prendre un client par leur prix, leur crédit ou leur
 capacité à tenir une date.
@@ -635,8 +689,8 @@ du crédit commercial et les maisons les mieux introduites à
 l’étranger. Ses départs de marchandises comprennent des services
 fabriqués dans la ville, d’autres décorés sur place et des caisses
 de blanc arédien en transit. La France exporte sous plusieurs noms.
-Le principal nom des catalogues industriels est celui de
-Saint-Yrieix. Les États-Unis forment un débouché dont les droits
+Les catalogues industriels emploient désormais Saint-Yrieix pour
+désigner le principal bassin de cuisson de la porcelaine dure. Les États-Unis forment un débouché dont les droits
 de douane, les commandes et les délais de paiement pèsent jusque
 sur le nombre de jours travaillés dans le bassin.
 
@@ -674,7 +728,7 @@ ensemble petites séries et grandes commandes. Limoges conserve
 assez d’argent et de métier pour vendre et décorer les pièces
 dont le marché lui échappe au stade de la cuisson. Saint-Yrieix
 paie sa puissance en bois, en prés amputés et en argent public
-à engager pour l’eau. La gare résout la cherté du transport
+à engager pour l’eau. La gare réduit le coût du transport
 du combustible et transmet aussitôt au bourg les à-coups de
 marchés qu’un chef de four ne voit jamais.
 
