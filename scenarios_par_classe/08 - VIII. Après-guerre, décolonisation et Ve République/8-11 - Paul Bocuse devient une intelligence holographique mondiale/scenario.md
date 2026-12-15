@@ -389,17 +389,23 @@ chambres dissoutes. Les auteurs du projet avaient conservé un cabinet
 nommé par la présidence. Les communes qui ont expérimenté le registre font
 valoir que ce cabinet pourrait laisser sans suite un vote dont personne,
 après la dissolution du collège, ne serait chargé de réclamer l'exécution.
-Le gouvernement dépose une nouvelle rédaction. Marianne reçoit la
-direction de l'administration et la nomination des ministres. Ceux-ci
-doivent contresigner les actes qui mettent en jeu leur responsabilité.
-Pour un décret dépourvu de crédit, l'agent comptable peut refuser le
-paiement et saisir le Conseil constitutionnel par l'intermédiaire du
-ministre. La présidence élue garde la promulgation et peut demander une
+Les rapporteurs des deux commissions des lois reprennent l'objection et
+rédigent la clause d'exécution, que le gouvernement accepte de déposer. Le
+texte maintient un cabinet humain : le président nomme un Premier ministre,
+celui-ci forme son gouvernement et répond de l'exécution devant le Conseil
+constitutionnel comme devant les collèges qui l'interpellent. Marianne ne
+reçoit que l'administration : elle instruit les dossiers, prépare les textes
+et répartit les crédits autorisés selon des règles publiées. Un ministre
+contresigne tout acte qui engage sa responsabilité, et le refus de donner
+suite à un vote de collège doit être motivé et publié dans le délai fixé par
+la loi organique. Pour un décret dépourvu de crédit, l'agent comptable peut
+refuser le paiement et saisir le Conseil constitutionnel par l'intermédiaire
+du ministre. La présidence élue garde la promulgation et peut demander une
 seconde délibération. Le président qui l'exige doit en publier le motif.
 
 Un groupe de députés demande alors qui pourra arrêter la machine.
 Le gouvernement accepte une procédure de continuité. Si le Conseil
-constitutionnel suspend l'exécutif automatique, les ministres peuvent
+constitutionnel suspend l'exécution automatique, les ministres peuvent
 payer les dépenses déjà autorisées. Les décisions nouvelles attendent
 un collège convoqué par les guichets. La gauche municipale obtient la
 mise à l'essai de cette procédure avant l'extinction des mandats.
@@ -424,20 +430,24 @@ ont encore trois budgets à voter.
 ## Le décret du premier janvier
 
 Les bureaux parlementaires remettent leurs derniers procès-verbaux le 31
-décembre 2033. À minuit, leurs mandats s’éteignent. Au matin du 1er janvier 2034, le premier décret du nouveau régime est
-un acte de Marianne. Il ouvre les crédits de
+décembre 2033. À minuit, leurs mandats s’éteignent. Au matin du 1er janvier
+2034, le premier décret du nouveau régime porte la signature du Premier
+ministre que le président a nommé la veille. Il ouvre les crédits de
 fonctionnement des services suivant le calendrier voté l’année précédente.
-Un ministre nommé par elle signe la mise en paiement. Sa signature engage sa
+Un ministre contresigne la mise en paiement. Sa signature engage sa
 responsabilité devant le juge et peut lui faire perdre son emploi. Il ne
 dispose d’aucune majorité à retourner pour rester en place.
 
-Marianne dirige le gouvernement. Elle nomme et révoque les ministres,
-prépare les textes, répartit les crédits autorisés et arbitre entre les
-administrations. La présidence élue conserve la promulgation, la
-représentation extérieure et le commandement des armées. Elle peut opposer à
-un texte une demande publique de seconde délibération. Le Conseil
-constitutionnel juge les conflits de compétence et peut suspendre une
-décision. Il ne peut désigner les prochains citoyens appelés à la revoir.
+Un cabinet humain gouverne. Le président nomme le Premier ministre, qui
+forme son gouvernement, conduit la politique du pays et publie la suite
+donnée à chaque vote de collège. Marianne administre l’État : elle prépare
+les textes, répartit les crédits autorisés et arbitre entre les
+administrations selon des règles publiées, sans nommer ni révoquer
+personne. La présidence élue conserve la promulgation, la représentation
+extérieure et le commandement des armées. Elle peut opposer à un texte une
+demande publique de seconde délibération. Le Conseil constitutionnel juge
+les conflits de compétence et peut suspendre une décision. Il ne peut
+désigner les prochains citoyens appelés à la revoir.
 
 Pour une loi ordinaire, Marianne constitue à la demande un collège de cent
 vingt personnes. Pour la loi de finances, elle en assemble un de trois cent
@@ -590,11 +600,11 @@ le hasard du tirage.
 
 La France maintient une armée professionnelle et sa dissuasion sous autorité
 humaine. Les opérations relèvent des chefs militaires et de la présidence,
-avec responsabilité des ministres. Marianne règle les arbitrages civils et
-budgétaires. Une opération extérieure appelée à durer exige un vote de
-crédits d’un collège national. Les pièces sensibles sont consultables sur
-place par ses membres. Les ordres et les réseaux militaires restent séparés
-du calcul gouvernemental.
+avec responsabilité des ministres. Marianne prépare les arbitrages civils et
+budgétaires, que le cabinet tranche. Une opération extérieure appelée à durer
+exige un vote de crédits d’un collège national. Les pièces sensibles sont
+consultables sur place par ses membres. Les ordres et les réseaux militaires
+restent séparés du calcul gouvernemental.
 
 En 2043, l’armée demande un nouveau contrat de capacité électrique pour les
 réseaux de continuité. Marianne propose de faire participer au même marché
@@ -673,7 +683,8 @@ les deux cases imprimées le matin.
 
 Le 21 décembre, le collège vote l’avance, réserve les heures de pleine
 puissance aux fonctions essentielles et renvoie la répartition définitive
-des coûts à une procédure ordinaire. Marianne signe l’ordre d’exécution. Le
+des coûts à une procédure ordinaire. Marianne notifie l’ordre d’exécution,
+que contresigne le ministre chargé de l’énergie. Le
 rapporteur signe l’amendement et la liste des votes qui l’autorisent. Les
 certificats d’enseigne sont prolongés le temps de l’incident. En échange,
 les franchisés renoncent à une partie du contrôle à distance et acceptent
@@ -689,15 +700,15 @@ qu’il prend la première nuit si quelqu’un reprend sa matinée.
 
 ## Les institutions
 
-Marianne dirige le gouvernement français et demeure la seule autorité
-générale capable d’ouvrir aussitôt une délibération législative. Pour les
-citoyens, la pétition et le recours bornent ce pouvoir. Les collèges
-engagent des lois, des dépenses ou des refus, puis rendent leurs dossiers au
-secrétariat. L’ancienne opposition parlementaire a cédé la place aux
-campagnes, aux recours et aux réseaux capables de suivre une décision d’un
-collège au suivant. Les élections locales et présidentielle subsistent. Les
-demandes de retour d’une chambre permanente attendent de réunir assez de
-signatures pour provoquer un débat national.
+Un cabinet humain gouverne la France et Marianne en administre l’État ;
+elle demeure la seule institution capable d’ouvrir aussitôt une délibération
+législative. Pour les citoyens, la pétition et le recours bornent ce
+pouvoir. Les collèges engagent des lois, des dépenses ou des refus, puis
+rendent leurs dossiers au secrétariat. L’ancienne opposition parlementaire a
+cédé la place aux campagnes, aux recours et aux réseaux capables de suivre
+une décision d’un collège au suivant. Les élections locales et présidentielle
+subsistent. Les demandes de retour d’une chambre permanente attendent de
+réunir assez de signatures pour provoquer un débat national.
 
 ## Les métiers et les comptes
 
