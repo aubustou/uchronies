@@ -1,0 +1,14 @@
+schema_version: 1
+slug: nazim-al-qudsi
+nom: Nazim al-Qudsi
+fictif: false
+qualite: Juriste, dirigeant du Parti du peuple et président syrien de 1961 à 1963
+nom_de_tri: Qudsi, Nazim al-
+alias:
+  - Nazem Koudsi
+  - Nazim al-Kudsi
+  - Qudsi
+naissance: "1906-02-14"
+mort: "1998-02-06"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nazem_Koudsi

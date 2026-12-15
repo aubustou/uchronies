@@ -2,14 +2,37 @@ schema_version: 2
 numero: "8-29"
 slug: le-premier-coup-detat-na-pas-lieu
 titre: Le premier coup d’État n’a pas lieu
-resume: Le complot de Husni al-Zaïm est découvert en 1949.
-date_divergence: '1949'
-precision_date: annee
+resume: >-
+  Le 29 mars 1949, un commis de Damas repère un faux aval ministériel et fait
+  échouer le coup d’État de Husni al-Zaïm. Le Parlement syrien garde la main sur
+  les gouvernements et siège encore après la perte du Golan en 1967.
+date_divergence: "1949-03-29"
+precision_date: jour
+lieux_divergence:
+  - nom: Damas, Syrie — bureau d’ordre de la présidence du Conseil
+    latitude: 33.5102
+    longitude: 36.29128
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En mars 1949, le complot militaire de Husni al-Zaïm est découvert avant son déclenchement et le premier coup d’État de la Syrie indépendante échoue.
+  Le soir du 29 mars 1949, Hamid al-Samman conserve le double d’un ordre de
+  l’état-major revêtu d’un aval ministériel que personne n’a donné. Son
+  signalement permet à Khaled al-Azm et à Choukri al-Quwatli de suspendre
+  Husni al-Zaïm avant que ses unités ne passent à l’action. Un procès civil
+  et une enquête parlementaire sur les fournitures de guerre obligent
+  ensuite les ministres à rendre des comptes.
+
+
+  Les députés encadrent les nominations militaires et les pouvoirs
+  d’urgence. Leur mandat de négociation avec Nasser aboutit à des accords
+  de liaison sans fusion avec l’Égypte en 1958. Après la perte du Golan en
+  1967, la Chambre continue de siéger et la majorité lâche son gouvernement.
+  En mars 1968, les déplacés syriens peuvent interpeller leurs députés,
+  tandis que les réfugiés palestiniens continuent de dépendre de droits
+  distincts de la citoyenneté. Des papiers du bureau d’ordre aux dossiers
+  de relogement, la même administration permet de contester une décision
+  ou de faire attendre ceux dont les pièces sont incomplètes.
 notes_conception: Laisser au régime parlementaire le temps d’accumuler des précédents civils.
 publication:
   format: scenario
@@ -19,62 +42,103 @@ classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
   plausibilite: historique
-  echelle: mondiale
+  echelle: regionale
   dominantes:
-  - politique
-  - institutionnelle
+    - politique
+    - institutionnelle
+    - sociale
   tonalites:
-  - ambigue
+    - ambigue
+editorial:
+  question_centrale: >-
+    À quelles conditions les députés syriens peuvent-ils garder la main sur
+    l’armée quand la défaite redonne du poids aux officiers ?
+  singularite: >-
+    Du carbone gardé par Hamid aux certificats recherchés par Wadi'a,
+    la solidité du régime se mesure à la possibilité de produire un écrit,
+    de faire entendre un témoin et d'obtenir une décision susceptible de recours.
+  conflit_structurant: >-
+    La Chambre veut garder le contrôle des nominations, des crédits et de
+    l’urgence, tandis que les états-majors réclament des décisions rapides
+    et le secret. Les mêmes procédures qui obligent les ministres à rendre
+    des comptes laissent des habitants à la merci d’un acte manquant.
+  motifs:
+    - ordre-et-liberte-liberte-et-ordre
+    - idee-devenue-institution
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - hamid-al-samman
+    - husni-al-zaim
+    - khaled-al-azm
+    - choukri-al-kouatli
+    - wadia-al-samman
+    - ruqayya-al-hourani
+    - nazim-al-qudsi
+    - thuraya-al-hafez
+    - hachem-al-atassi
+    - sabri-al-assali
+    - akram-hourani
+    - khaled-bakdache
+    - hanna-sayigh
+    - gamal-abdel-nasser
+    - etienne-veyrac-damas
+    - michel-aflak
+    - abdel-karim-kassem
+    - moussa-fils-de-khalil
+    - maarouf-al-dawalibi
+    - salaheddine-bitar
+    - abdel-hamid-sarraj
+    - nabil-fils-de-ruqayya
+    - charles-de-gaulle
   organisations:
-  - syrie
-  - parlement-syrien
-  - armee-syrienne
-  - parti-du-peuple-syrie
-  - parti-baas
-  - parti-communiste-syrien
-  - france
-  - israel
-  - liban
-  - arabie-saoudite
-  - irak
-  - etats-unis
-  - royaume-uni
-  - egypte
-  - turquie
-  - tchecoslovaquie
-  - union-sovietique
-  - jordanie
-  - compagnie-tapline
-  - iraq-petroleum-company
-  - pacte-de-bagdad
-  - compagnie-du-canal-de-suez
-  - organisation-des-nations-unies
-  - unrwa
-  - conseil-de-securite-des-nations-unies
-  - republique-arabe-unie
-  - organisation-de-liberation-de-la-palestine
-  - force-durgence-des-nations-unies
+    - syrie
+    - parlement-syrien
+    - armee-syrienne
+    - parti-du-peuple-syrie
+    - parti-baas
+    - parti-communiste-syrien
+    - france
+    - israel
+    - liban
+    - arabie-saoudite
+    - irak
+    - etats-unis
+    - royaume-uni
+    - egypte
+    - turquie
+    - tchecoslovaquie
+    - union-sovietique
+    - jordanie
+    - compagnie-tapline
+    - iraq-petroleum-company
+    - pacte-de-bagdad
+    - compagnie-du-canal-de-suez
+    - organisation-des-nations-unies
+    - unrwa
+    - conseil-de-securite-des-nations-unies
+    - republique-arabe-unie
+    - organisation-de-liberation-de-la-palestine
+    - force-durgence-des-nations-unies
   lieux:
-  - damas
-  - alep
-  - hama
-  - djezireh-de-syrie
-  - hassake
-  - euphrate
-  - golan
-  - qouneitra
-  - palestine-mandataire
-  - sidon
-  - mediterranee
-  - beyrouth
-  - bagdad
-  - canal-de-suez
-  - le-caire
-  - sinai
-  - detroit-de-tiran
-  - paris
-  - algerie
+    - damas
+    - alep
+    - hama
+    - djezireh-de-syrie
+    - hassake
+    - euphrate
+    - golan
+    - qouneitra
+    - palestine-mandataire
+    - sidon
+    - mediterranee
+    - beyrouth
+    - bagdad
+    - canal-de-suez
+    - le-caire
+    - sinai
+    - detroit-de-tiran
+    - paris
+    - algerie

@@ -1,0 +1,12 @@
+schema_version: 1
+slug: hachem-al-atassi
+nom: Hachem al-Atassi
+fictif: false
+qualite: Figure du mouvement national syrien et président de la République à trois reprises
+nom_de_tri: Atassi, Hachem al-
+alias:
+  - Hashim al-Atassi
+  - Atassi
+mort: "1960"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hachem_al-Atassi
