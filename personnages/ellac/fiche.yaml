@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ellac
+nom: Ellac
+fictif: false
+qualite: Fils aîné d’Attila, roi des Huns de 453 à 454
+mort: '0454'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ellac

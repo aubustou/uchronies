@@ -1,0 +1,9 @@
+schema_version: 1
+slug: valentinien-iii
+nom: Valentinien III
+fictif: false
+qualite: Empereur romain d’Occident de 425 à 455
+naissance: '0419-07-02'
+mort: '0455-03-16'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Valentinien_III

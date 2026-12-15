@@ -1,0 +1,9 @@
+schema_version: 1
+slug: ernak
+nom: Ernak
+alias:
+- Ernakh
+fictif: false
+qualite: Fils cadet d’Attila, chef des Huns restés sur le Danube
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ernakh

@@ -8,16 +8,46 @@ entites:
   personnages:
   - attila
   - aetius
+  - valentinien-iii
+  - petrone-maxime
+  - ricimer
+  - odoacre
+  - theodoric-ier
+  - thorismond
+  - theodoric-ii
+  - sangiban
+  - aegidius
+  - childeric-ier
+  - clovis-ier
+  - remi-de-reims
+  - ellac
+  - dengizich
+  - ernak
+  - ardaric
+  personnages_libres:
+  - Paula
+  - Victor, fils de Paula
+  - Marcellinus, commis de la cour de Reims
+  - Aurelianus, chef de la relève d'Orléans
+  - Aelia
+  - Basich
+  - Faustus
+  - Mundus, neveu d’Ellac
+  - Severus
+  - Prosper
+  - Anianus
   organisations:
   - alains
   - armee-romaine
   - burgondes
   - eglises-de-gaule
   - empire-romain
+  - empire-romain-dorient
   - francs
   - gepides
   - huns
   - royaume-wisigoth
+  - senat-romain
   - vandales
   organisations_libres:
   - Cour royale de Reims
@@ -55,12 +85,26 @@ premisse_complete: 'La bataille des Champs Catalauniques se termine par une vict
   Après la mort d’Attila, ses fils tentent de transformer cette domination en monarchie durable. La future France pourrait naître d’une fusion entre Huns, Francs, Alains et Gallo-Romains.'
 publication:
   format: scenario
-  statut: publie
+  statut: a_revoir
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: I
   periode: Antiquité
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - sociale
+  tonalites:
+  - ambigue
+revision:
+  categorie: format
+  problemes:
+  - La jaquette portrait 2:3 (`jaquette.png`) manque au dossier.
+  priorites:
+  - Générer une jaquette évocatrice de la cour hunnique de Reims, sans titre ni texte.
 relations:
   variantes: []
   scenarios_apparentes: []

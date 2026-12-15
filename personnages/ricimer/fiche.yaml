@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ricimer
+nom: Ricimer
+fictif: false
+qualite: Maître des milices d’origine gothe, homme fort de l’Italie romaine
+mort: '0472'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ricimer
