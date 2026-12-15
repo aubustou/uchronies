@@ -1,0 +1,9 @@
+schema_version: 1
+slug: unrwa
+nom: Office de secours et de travaux des Nations unies pour les réfugiés de Palestine
+type: institution
+alias:
+- UNRWA
+qualite: Office créé en 1949 pour venir en aide aux réfugiés palestiniens
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Office_de_secours_et_de_travaux_des_Nations_unies_pour_les_r%C3%A9fugi%C3%A9s_de_Palestine_dans_le_Proche-Orient

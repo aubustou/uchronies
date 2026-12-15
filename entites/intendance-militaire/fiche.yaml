@@ -1,0 +1,7 @@
+schema_version: 1
+slug: intendance-militaire
+nom: Intendance militaire
+type: institution
+qualite: Service chargé de l’administration et du ravitaillement de l’armée
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Intendance_militaire

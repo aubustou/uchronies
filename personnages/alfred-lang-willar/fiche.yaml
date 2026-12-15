@@ -1,0 +1,12 @@
+schema_version: 1
+slug: alfred-lang-willar
+nom: Alfred Lang-Willar
+fictif: false
+qualite: Négociant en céréales du groupe Louis-Dreyfus, rescapé du Georges Philippar
+nom_de_tri: Lang-Willar, Alfred
+naissance: "1875-01-20"
+mort: "1932-05-25"
+alias:
+  - Isaac Alfred Lang-Willar
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alfred_Lang-Willar

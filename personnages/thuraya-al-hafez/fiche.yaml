@@ -1,0 +1,12 @@
+schema_version: 1
+slug: thuraya-al-hafez
+nom: Thuraya al-Hafez
+fictif: false
+qualite: Institutrice et militante syrienne des droits politiques des femmes
+nom_de_tri: Hafez, Thuraya al-
+alias:
+  - Thurayya al-Hafiz
+naissance: "1911"
+mort: "2000"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Thuraya_Al-Hafez

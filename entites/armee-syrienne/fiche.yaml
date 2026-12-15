@@ -1,0 +1,9 @@
+schema_version: 1
+slug: armee-syrienne
+nom: Armée syrienne
+type: institution
+alias:
+- Forces armées syriennes
+qualite: Forces armées de la Syrie indépendante
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forces_arm%C3%A9es_syriennes

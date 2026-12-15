@@ -1,0 +1,9 @@
+schema_version: 1
+slug: messageries-maritimes
+nom: Messageries maritimes
+type: entreprise
+alias:
+- Compagnie des messageries maritimes
+qualite: Compagnie propriétaire du Georges Philippar.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Messageries_maritimes

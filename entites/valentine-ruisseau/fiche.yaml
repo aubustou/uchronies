@@ -1,0 +1,10 @@
+schema_version: 1
+slug: valentine-ruisseau
+nom: Valentine
+type: lieu
+alias:
+  - Vallée de la Valentine
+  - Ruisseau de la Valentine
+qualite: Ruisseau du bassin de la Boucheuse à Coussac-Bonneval
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Valentine_(affluent_de_la_Boucheuse)

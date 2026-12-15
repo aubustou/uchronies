@@ -1,0 +1,9 @@
+schema_version: 1
+slug: alep
+nom: Alep
+type: lieu
+alias:
+- Halab
+qualite: Ville marchande du nord de la Syrie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alep

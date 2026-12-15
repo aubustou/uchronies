@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ligoure
+nom: Ligoure
+type: lieu
+qualite: Affluent de la Briance au sud de Limoges
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ligoure

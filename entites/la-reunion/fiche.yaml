@@ -1,0 +1,7 @@
+schema_version: 1
+slug: la-reunion
+nom: La Réunion
+type: lieu
+qualite: Île de l’océan Indien devenue département français en 1946.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/La_R%C3%A9union

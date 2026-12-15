@@ -1,0 +1,9 @@
+schema_version: 1
+slug: boucheuse
+nom: Boucheuse
+type: lieu
+alias:
+  - Ruisseau de la Boucheuse
+qualite: Affluent de l’Auvézère qui reçoit la Valentine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boucheuse

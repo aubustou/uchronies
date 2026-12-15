@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hassake
+nom: Hassaké
+type: lieu
+alias:
+- Al-Hasaka
+- Hassetché
+qualite: Chef-lieu du gouvernorat du même nom, dans le nord-est syrien
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hassak%C3%A9

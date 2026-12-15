@@ -3,64 +3,42 @@ numero: "7-223"
 slug: alfred-lang-willar-est-plus-chanceux-que-le-francais-moyen
 titre: Alfred Lang-Willar est plus chanceux que le Français moyen
 resume: >-
-  Le 25 mai 1932, une panne bénigne retarde d’un jour le vol qui doit ramener de
-  Brindisi Alfred et Suzanne Lang-Willar : le couple et les deux aviateurs évitent
-  l’accident de Veroli, préservant des témoins d’Albert Londres et deux pionniers
-  des grandes liaisons aériennes.
+  Le 25 mai 1932, une commande des gaz grippée retarde d’un jour un vol de
+  rapatriement à Brindisi. Les Lang-Willar et leurs deux pilotes échappent à
+  l’accident de Veroli. Le couple peut témoigner des confidences d’Albert Londres,
+  tandis que les aviateurs mettent leur expérience au service des lignes civiles.
 date_divergence: "1932-05-25"
 precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 25 mai 1932, à Brindisi, en Italie, une panne mécanique sans gravité retarde
-  d’une journée le départ du Farman F.190 affrété par le journal L’Excelsior pour
-  rapatrier en France l’homme d’affaires Alfred Lang-Willar et son épouse Suzanne,
-  rescapés neuf jours auparavant de l’incendie du paquebot Georges Philippar, dans
-  lequel a péri leur ami Albert Londres. Ce contretemps permet aux aviateurs Marcel
-  Goulette et Lucien Moreau de traverser les Apennins par beau temps le lendemain,
-  évitant l’accident qui, dans l’histoire réelle, a tué les quatre occupants de
-  l’appareil près de Veroli.
-notes_conception: |-
-  Une troisième catastrophe évitée. Conserver les péripéties chinoises des
-  Lang-Willar et l’incendie du Georges Philippar. Le changement est strictement
-  limité au vol du 25 mai 1932. Aucune intervention surnaturelle n’est nécessaire :
-  un incident insignifiant produit quatre survivants supplémentaires.
-
-  Les secrets d’Albert Londres. Les Lang-Willar peuvent enfin témoigner publiquement
-  de ce que le journaliste leur a raconté sur son enquête consacrée aux trafics
-  d’armes et d’opium en Extrême-Orient. Examiner ce qu’ils savent véritablement, ce
-  qu’ils peuvent prouver et les réactions suscitées par leurs révélations. Les
-  documents originaux d’Albert Londres restent détruits : une enquête disparue ne
-  constitue pas la preuve automatique d’un complot.
-
-  La survie de Marcel Goulette. Le pionnier des liaisons aériennes françaises avec
-  Madagascar et La Réunion poursuit sa carrière. Sa participation au développement
-  de l’aviation commerciale et des grandes liaisons intercontinentales forme une
-  branche indépendante à explorer, de même que la survie de Lucien Moreau.
-
-  Une famille de négociants internationaux. Alfred Lang-Willar retrouve le groupe
-  Louis-Dreyfus et les circuits commerciaux entre l’Europe, l’Argentine et
-  l’Extrême-Orient. Sa connaissance de la Mandchourie et des marchés céréaliers peut
-  devenir particulièrement précieuse dans les années 1930, sans présupposer qu’elle
-  lui confère nécessairement une influence historique majeure.
-
-  La tragédie de 1960. Dans l’histoire réelle, Claudine Lang-Willar, fille d’Alfred
-  et Suzanne, périt avec son mari Marc Najar et deux de leurs enfants dans un autre
-  accident d’avion, le 30 juillet 1960. Étudier si la présence prolongée de ses
-  parents dans la vie familiale et professionnelle modifie les circonstances de
-  cette catastrophe. Leur survie en 1932 ne doit pas automatiquement empêcher tous
-  les accidents ultérieurs.
-
-  Orientation narrative. Traiter cette histoire comme une uchronie du hasard
-  ordinaire, avec une dimension d’humour noir. Les Lang-Willar avaient décidé de
-  rentrer en France après leur aventure de Shanghai précisément parce qu’ils ne
-  voulaient plus tenter le destin. La divergence peut produire une vie supplémentaire
-  parfaitement banale, une révélation journalistique majeure ou une longue série de
-  conséquences imprévisibles. Éviter de présupposer leur importance.
+  Neuf jours après l’incendie du Georges Philippar, Marcel Goulette reporte au
+  lendemain le départ du Farman F.190 affrété par L’Excelsior. À Brindisi, la
+  réparation d’une commande des gaz a pris le reste de la marge avant la nuit.
+  Le 26 mai, Goulette et Lucien Moreau franchissent les Apennins par ciel dégagé
+  avec Alfred et Suzanne Lang-Willar. Leurs souvenirs discordants d’Albert
+  Londres donnent à L’Excelsior une piste sur les trafics à Shanghai. Le journal
+  documente des réouvertures de commerces liés à l’opium, tandis que les
+  livraisons d’armes évoquées à bord restent invérifiables. Alfred reprend le
+  négoce des céréales et la famille passe la guerre en Argentine. Chez Air France,
+  Goulette travaille sur les escales et Moreau transforme des comptes rendus
+  d’incidents en exercices pour les équipages. Quand un autre avion s’écrase en
+  juillet 1960, Claudine, Marc et leur fils Francis meurent. Michel, resté à Paris
+  pour passer le samedi avec Suzanne, survit.
+notes_conception: >-
+  La nuit d’hôtel, les états de saisies, les rapports d’incident et les confirmations
+  de vente font suivre les effets du retard jusque dans le travail ordinaire.
+  Le reportage original de Londres demeure perdu, et les versions annotées des
+  témoins ne livrent qu’une partie de ce qu’il préparait. La présence de Suzanne
+  change la liste des passagers en 1960.
+lieux_divergence:
+  - nom: "Ancien terrain d’aviation de Brindisi–San Vito, Italie"
+    latitude: 40.6444
+    longitude: 17.8389
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -68,19 +46,90 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
+    - infrastructurelle
     - economique
+    - sociale
     - culturelle
-    - scientifique
   tonalites:
     - ambigue
-    - satirique
+    - tragique
+editorial:
+  question_centrale: >-
+    Que change une nuit de sursis dans la manière de témoigner, de commercer et de décider d’un départ ?
+  singularite: >-
+    Une note d’hôtel née d’une panne devient un document de formation pour des
+    pilotes. Vingt-huit ans plus tard, un samedi chez Suzanne change le bilan
+    d’un autre accident.
+  conflit_structurant: >-
+    Le journal veut son exclusivité, le négociant veut conclure et la compagnie
+    veut tenir ses horaires. Pour les témoins, les employés et les équipages,
+    prendre le temps de vérifier peut coûter une vente, un poste ou un départ.
+  motifs:
+    - empire-des-flux
+    - les-savoirs-que-personne-ne-lisait
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - alfred-lang-willar
+    - suzanne-lang-willar
+    - albert-londres
+    - marcel-goulette
+    - lucien-moreau
+    - leon-brehat
+    - chen-jiarong
+    - joseph-razafindrakoto
+    - claudine-lang-willar
+    - jean-pierre-lang-willar
+    - marc-najar
+    - michel-najar
+    - francis-najar
   personnages_libres:
-    - Alfred Lang-Willar
-    - Suzanne Lang-Willar
-    - Albert Londres
-    - Marcel Goulette
-    - Lucien Moreau
+    - André Lhôte
+  organisations:
+    - air-france
+    - argentine
+    - chine
+    - concession-francaise-de-shanghai
+    - etat-francais
+    - excelsior
+    - france
+    - france-libre
+    - italie
+    - japon
+    - junta-reguladora-de-granos
+    - le-journal
+    - louis-dreyfus
+    - mandchoukouo
+    - messageries-maritimes
+    - quai-dorsay
+    - republique-malgache
+    - union-sovietique
+  lieux:
+    - aden
+    - aeroport-d-orly
+    - aeroport-du-bourget
+    - afrique
+    - algerie
+    - apennins
+    - brindisi
+    - buenos-aires
+    - chapei
+    - cimetiere-de-passy
+    - concession-internationale-de-shanghai
+    - ecosse
+    - kharbine
+    - la-reunion
+    - madagascar
+    - mandchourie
+    - moscou
+    - moukden
+    - new-york
+    - ocean-indien
+    - paris
+    - rio-de-la-plata
+    - rosario
+    - shanghai
+    - tananarive
+    - veroli

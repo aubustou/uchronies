@@ -1,0 +1,7 @@
+schema_version: 1
+slug: dordogne-riviere
+nom: Dordogne
+type: lieu
+qualite: Cours d’eau dont la confluence avec la Garonne forme l’estuaire de la Gironde
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dordogne_(fleuve_fran%C3%A7ais)

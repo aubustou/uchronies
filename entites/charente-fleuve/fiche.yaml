@@ -1,0 +1,7 @@
+schema_version: 1
+slug: charente-fleuve
+nom: Charente
+type: lieu
+qualite: Fleuve atlantique qui traverse Angoulême
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charente_(fleuve)

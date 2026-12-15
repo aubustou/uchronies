@@ -1,0 +1,15 @@
+schema_version: 1
+slug: khaled-al-azm
+nom: Khaled al-Azm
+fictif: false
+qualite: Président du Conseil syrien au moment du coup d’État de mars 1949
+nom_de_tri: Azm, Khaled al-
+alias:
+  - Khaled al-Azem
+  - Khalid al-Azm
+  - Azm
+naissance: "1903"
+mort: "1965-11-18"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Khaled_al-Azem
+  wikidata: Q403528

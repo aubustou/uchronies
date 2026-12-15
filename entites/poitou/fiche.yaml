@@ -1,0 +1,7 @@
+schema_version: 1
+slug: poitou
+nom: Poitou
+type: lieu
+qualite: Région historique du centre-ouest de la France
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Poitou

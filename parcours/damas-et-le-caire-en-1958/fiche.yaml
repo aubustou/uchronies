@@ -1,0 +1,16 @@
+id: damas-et-le-caire-en-1958
+type: miroir
+titre: Damas et Le Caire en 1958
+question: Quels pouvoirs Damas peut-elle partager avec Le Caire tout en gardant ses partis et son Parlement ?
+resume: >-
+  Dans un récit, les précédents parlementaires accumulés depuis 1949 donnent
+  aux députés syriens les moyens de limiter le rapprochement à des accords
+  de liaison. Dans l’autre, Nasser accepte une fédération qui préserve les
+  institutions syriennes et oblige les deux États à s’entendre pour engager
+  une négociation de paix.
+niveau_editorial: atelier
+membres:
+  - scenario: le-premier-coup-detat-na-pas-lieu
+    role: Le mandat donné par la Chambre maintient la coopération entre deux États.
+  - scenario: nasser-accepte-le-federalisme
+    role: Le pacte fédéral organise un pouvoir commun soumis à l’accord des deux États.

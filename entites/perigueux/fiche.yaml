@@ -1,0 +1,7 @@
+schema_version: 1
+slug: perigueux
+nom: Périgueux
+type: lieu
+qualite: Port sur l’Isle
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/P%C3%A9rigueux

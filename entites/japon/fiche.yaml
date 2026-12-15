@@ -1,0 +1,6 @@
+schema_version: 1
+slug: japon
+nom: Japon
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Japon

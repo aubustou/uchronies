@@ -1,0 +1,9 @@
+schema_version: 1
+slug: palestine-mandataire
+nom: Palestine mandataire
+type: lieu
+alias:
+- Palestine sous mandat britannique
+qualite: Ancien territoire sous mandat britannique, jusqu’en mai 1948
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Palestine_mandataire

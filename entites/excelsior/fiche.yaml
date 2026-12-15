@@ -1,0 +1,9 @@
+schema_version: 1
+slug: excelsior
+nom: L’Excelsior
+type: media
+alias:
+- Excelsior
+qualite: Quotidien illustré qui affrète le Farman de Brindisi.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Excelsior_(journal)

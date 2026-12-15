@@ -1,0 +1,7 @@
+schema_version: 1
+slug: correze-riviere
+nom: Corrèze (rivière)
+type: lieu
+qualite: Affluent de la Vézère qui traverse Brive-la-Gaillarde
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Corr%C3%A8ze_(rivi%C3%A8re)

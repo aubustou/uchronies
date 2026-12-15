@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sidon
+nom: Sidon
+type: lieu
+alias:
+- Saïda
+qualite: Port libanais et débouché méditerranéen de l’oléoduc transarabique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sidon
