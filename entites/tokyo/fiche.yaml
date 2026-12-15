@@ -1,0 +1,6 @@
+schema_version: 1
+slug: tokyo
+nom: Tokyo
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tokyo

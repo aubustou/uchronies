@@ -198,8 +198,8 @@ conducteur inscrive le lieu de destination sur la porte à la craie. Il ne
 le connaît pas. Ils partent quand même, avec une place pour deux hommes
 couchés et un troisième assis entre des caisses. Le soir, le brigadier se
 présente à un autre poste de secours à quelques kilomètres de là. Le prénom
-n'y sert à rien. Pendant quatre mois, la mère de cet homme recevra pour
-toute réponse que la recherche se poursuit.
+n'y sert à rien. Pendant quatre mois, la mère de Léon Sénéchal ne recevra
+pour toute réponse que la recherche se poursuit.
 
 # IV. 13-21 mai 1940 — La Meuse et la Dyle
 
@@ -231,8 +231,8 @@ couvrir le nouveau front.
 À Gembloux, les 14 et 15 mai, des unités françaises contiennent les
 premiers assauts. Elles subissent ensuite la pression des forces que le
 commandement allemand a précisément réservées à ce secteur. S'y ajoute, au
-nord, la menace d'un débordement par les unités revenues des Pays-Bas, dont
-l'essentiel des forces métropolitaines cesse le combat le 15 mai. Blanchard
+nord, la menace d'un débordement par les unités revenues des Pays-Bas, où
+l'essentiel des forces néerlandaises a cessé le combat le 15 mai. Blanchard
 demande l'autorisation de raccourcir son front. Dans l'un des secteurs dont
 les liaisons sont coupées, le commandement demande une nuit pour décrocher.
 Le britannique Gort réclame de connaître l'heure exacte où ses voisins
@@ -492,6 +492,9 @@ avec ses seules initiales.
 Marguerite Renson retrouve une partie de son travail dans une consultation
 ouverte par les Belges à Lille. Elle accompagne les malades qui doivent
 retourner dans leur commune et ceux qui veulent éviter d'y être renvoyés.
+La ligne de front tient lieu de frontière entre les deux Belgiques : on ne
+la franchit qu'aux points contrôlés, sur un laissez-passer délivré par les
+autorités d'occupation, ou dans les convois de civils qu'elles autorisent.
 Pour les premiers, le problème est d'atteindre une frontière que les
 autorités d'occupation ferment et rouvrent. Pour les seconds, il faut faire
 reconnaître le droit de résider en France, trouver un emploi déclaré et
