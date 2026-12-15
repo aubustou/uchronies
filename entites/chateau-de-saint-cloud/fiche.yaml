@@ -1,0 +1,9 @@
+schema_version: 1
+slug: chateau-de-saint-cloud
+nom: Château de Saint-Cloud
+type: lieu
+alias:
+  - Saint-Cloud
+qualite: Résidence acquise par Marie-Antoinette en 1785.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Château_de_Saint-Cloud

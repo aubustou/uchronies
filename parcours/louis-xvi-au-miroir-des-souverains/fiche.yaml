@@ -5,7 +5,7 @@ question: >-
   Après le premier refus fiscal sérieux, qui peut encore lever l’impôt, obtenir
   du crédit et faire exécuter une décision ?
 resume: >-
-  Cinquante-deux expériences conservent Louis XVI sur le trône et font varier
+  Cinquante-trois expériences conservent Louis XVI sur le trône et font varier
   son tempérament, sa philosophie du pouvoir, ses capacités, les circonstances
   qui l’entourent ou la méthode de gouvernement qu’il emprunte. Elles ne mesurent
   pas leur réussite à l’évitement de la Révolution, mais comparent l’autorité qui
@@ -103,6 +103,11 @@ membres:
     role: >-
       Pierre le Grand réorganise par contrainte les ressources techniques d’une
       France déjà moderne.
+  - scenario: les-freres-du-roi
+    role: >-
+      Le tempérament de Sélim Ier pousse Louis XVI à placer les maisons de ses
+      frères sous tutelle. La surveillance fabrique autour de Provence le parti
+      dynastique qui écarte le roi au nom de la continuité des Bourbons.
   - scenario: le-roi-sergent
     role: >-
       Frédéric-Guillaume Ier assainit la cour et l’armée en supprimant les dépenses

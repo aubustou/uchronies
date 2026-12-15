@@ -1,0 +1,7 @@
+schema_version: 1
+slug: guide-michelin
+nom: Guide Michelin
+type: media
+qualite: Guide gastronomique qui attribue ses étoiles aux restaurants
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Guide_Michelin

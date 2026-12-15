@@ -2,24 +2,83 @@ schema_version: 2
 numero: "8-11"
 slug: paul-bocuse-devient-une-intelligence-holographique-mondiale
 titre: Paul Bocuse devient une intelligence holographique mondiale
-resume: Dans le Frenchpunk, des hologrammes de Paul Bocuse supervisent des franchises de slow food français, notamment à Pékin. La gastronomie devient une infrastructure culturelle globale, semi-publique et technologiquement avancée.
-date_divergence: '1978'
+resume: >-
+  À partir d’un registre conçu par Paul Bocuse, des franchises de slow food
+  apprennent à faire travailler un hologramme avec une brigade locale. En
+  France, Marianne reprend ce modèle de décision pour instruire les textes
+  d’un cabinet humain et faire voter des collèges citoyens temporaires qui
+  remplacent le Parlement.
+date_divergence: '1978-11-17'
+lieux_divergence:
+  - nom: Auberge du Pont de Collonges, Collonges-au-Mont-d’Or, France
+    latitude: 45.82
+    longitude: 4.85
 entites:
   personnages:
-  - paul-bocuse
-precision_date: annee
+    - paul-bocuse
+    - mireille-vialat
+    - luo-qiao
+    - rachele-travert
+    - guo-wenliang
+  personnages_libres:
+    - André Chaboud
+    - Sun Xiuping
+  organisations:
+  - assemblee-nationale
+  - auberge-du-pont-de-collonges
+  - chine
+  - cnil
+  - collectif-des-mandats-suivis
+  - conseil-constitutionnel
+  - conseil-detat
+  - elysee
+  - france
+  - guide-michelin
+  - marianne-ia-republicaine
+  - regie-des-tables-de-france
+  - senat-francais
+  - service-des-deliberations-publiques
+  - societe-des-hotels-de-jinhai
+  - union-europeenne
+  lieux:
+  - collonges-au-mont-d-or
+  - lyon
+  - pekin
+  - rhone
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: Dans le Frenchpunk, des hologrammes de Bocuse supervisent des franchises de slow food français à Pékin, pendant que la France est gouvernée par **Marianne**, une intelligence artificielle républicaine ayant aboli la représentation parlementaire au profit de collèges de citoyens générés à la volée.
+premisse_complete: >-
+  Dans le Frenchpunk, des hologrammes de Bocuse supervisent des franchises de
+  slow food français à Pékin, pendant que la France, administrée par
+  **Marianne**, une intelligence artificielle républicaine, a aboli la
+  représentation parlementaire au profit de collèges de citoyens générés à la
+  volée. Marianne instruit les décisions sans gouverner : un cabinet humain
+  conduit l’exécutif.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VIII
   periode: Après-guerre, décolonisation et Ve République
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - institutionnelle
+    - culturelle
+    - economique
+  tonalites:
+    - ambigue
+editorial:
+  singularite: >-
+    Variante du scénario 13-44. Cette chronologie commence à Collonges en 1978
+    et fait de Marianne l’administration d’un cabinet humain, sans lui donner
+    la souveraineté.
 relations:
-  variantes: []
+  variantes:
+    - marianne-intelligence-artificielle-republicaine-gouverne-la-france
   scenarios_apparentes: []
