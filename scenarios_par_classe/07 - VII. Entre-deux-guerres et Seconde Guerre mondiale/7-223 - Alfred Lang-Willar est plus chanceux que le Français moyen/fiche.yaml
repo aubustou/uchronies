@@ -92,7 +92,6 @@ entites:
     - argentine
     - chine
     - concession-francaise-de-shanghai
-    - concession-internationale-de-shanghai
     - etat-francais
     - excelsior
     - france
@@ -118,6 +117,7 @@ entites:
     - buenos-aires
     - chapei
     - cimetiere-de-passy
+    - concession-internationale-de-shanghai
     - ecosse
     - kharbine
     - la-reunion
