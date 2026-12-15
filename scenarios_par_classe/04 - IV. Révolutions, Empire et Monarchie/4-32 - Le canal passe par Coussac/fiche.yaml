@@ -2,16 +2,35 @@ schema_version: 2
 numero: "4-32"
 slug: le-canal-passe-par-coussac
 titre: Le canal passe par Coussac
-resume: Le projet Loire–Garonne utilise réellement la vallée de la Valentine.
-date_divergence: '1825'
-precision_date: annee
+resume: >-
+  En 1825, Charles X retient le tracé du canal Loire–Garonne par la Valentine.
+  Coussac-Bonneval devient un port de commerce régional où le rail reprend les
+  trafics les plus pressés et s’appuie sur les magasins et les ateliers du quai.
+date_divergence: "1825-12-16"
+precision_date: jour
+lieux_divergence:
+  - nom: Palais des Tuileries, Paris, France
+    latitude: 48.8622
+    longitude: 2.3311
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Au début du XIXe siècle, le projet de canal reliant les bassins de la Loire et de la Garonne est retenu dans une variante passant par la vallée de la Valentine et Coussac-Bonneval.
+  Le 16 décembre 1825, sur un projet d’arbitrage paraphé par Louis Becquey,
+  Charles X signe aux Tuileries l’ordonnance qui donne la priorité au tracé de
+  la Valentine sur celui de la Corrèze et de la Vézère. Financé par tranches,
+  le canal atteint Coussac en 1849 par le versant sud et relie Châtellerault
+  à Périgueux en 1864. Le manque d’eau au seuil et les transbordements
+  limitent le trafic de bout en bout, tandis que les magasins et les ateliers
+  s’installent autour du bassin. Lorsque la gare ouvre en 1875, le rail attire
+  les expéditions urgentes et le canal garde les charges lourdes. En 1901,
+  la commune vit encore des deux services et du travail nécessaire pour
+  franchir les quelque trois cents mètres qui séparent le quai de la gare.
 notes_conception: >-
-  Faire naître entrepôts et ateliers avant que le rail ne réutilise le même corridor.
+  Suivre les effets du chantier à hauteur de ferme, de quai et de magasin.
+  Le petit gabarit et les droits d’eau bornent le trafic. Le partage du fret
+  avec le rail entretient les ateliers et fait du transbordement un enjeu de
+  salaire, de propriété et de voirie.
 publication:
   format: scenario
   statut: publie
@@ -20,16 +39,46 @@ classement:
   classe: IV
   periode: Révolutions, Empire et Monarchie
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
-  - politique
-  - institutionnelle
+  - infrastructurelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Qui profite d’un canal de jonction quand les échanges qui le font vivre
+    se concentrent dans les vallées qu’il traverse ?
+  singularite: >-
+    Le rail trouve à Coussac des ateliers, des magasins et des ouvriers
+    formés par le canal. Le trajet entre le quai et la gare devient à son
+    tour une source de frais, de salaires et de pouvoir sur le fret.
+  conflit_structurant: >-
+    Les besoins du moulin, des fermes et des bateliers se disputent l’eau
+    du seuil. Au port, négociants, rouliers et manutentionnaires négocient
+    qui paie les jours d’attente et les ruptures de charge.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-gare-est-du-bon-cote
 entites:
+  personnages:
+  - louis-becquey
+  - charles-x
+  - theodore-lachaud
+  - pierre-besse
+  - annet-besse
+  - marguerite-nouhaud
+  - martial-veyrinas
+  - etienne-nouhaud
+  - louise-nouhaud
+  - aurelie-besse
+  - eugenie-delage
+  - celestin-veyrinas
   organisations:
   - france
   - ponts-et-chaussees
@@ -39,10 +88,9 @@ entites:
   - ministere-des-travaux-publics
   - intendance-militaire
   - compagnie-du-chemin-de-fer-de-paris-a-orleans
-  organisations_libres:
-  - Maison Nouhaud
-  - Atelier Veyrinas
-  - Syndicat des manutentionnaires du port et de la gare de Coussac
+  - maison-nouhaud
+  - atelier-veyrinas
+  - syndicat-des-manutentionnaires-de-coussac
   lieux:
   - paris
   - palais-des-tuileries
@@ -64,7 +112,7 @@ entites:
   - ligoure
   - briance
   - limoges
-  - vienne
+  - vienne-riviere
   - chatellerault
   - loire
   - correze-riviere

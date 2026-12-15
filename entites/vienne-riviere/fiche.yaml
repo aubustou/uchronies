@@ -1,0 +1,7 @@
+schema_version: 1
+slug: vienne-riviere
+nom: Vienne (rivière)
+type: lieu
+qualite: Affluent de la Loire qui traverse Limoges et Châtellerault
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vienne_(affluent_de_la_Loire)
