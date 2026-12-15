@@ -34,7 +34,7 @@ notes_conception: |-
 publication:
   format: scenario
   statut: publie
-  date_revision: '2026-12-13'
+  date_revision: '2026-12-16'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -61,10 +61,12 @@ entites:
     - toussaint-louverture
     - jean-frederic-phelypeaux-de-maurepas
     - anne-robert-jacques-turgot
+    - charles-gravier-de-vergennes
     - jacques-necker
     - charles-alexandre-de-calonne
     - honore-gabriel-riqueti-de-mirabeau
     - gilbert-du-motier-de-la-fayette
+    - emmanuel-joseph-sieyes
     - leopold-ii-du-saint-empire
     - napoleon-bonaparte
     - marie-josephine-de-savoie

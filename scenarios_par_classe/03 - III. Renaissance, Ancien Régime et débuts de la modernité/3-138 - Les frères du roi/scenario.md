@@ -95,9 +95,10 @@ chambre de Provence. Il refuse un emploi qui l'enverrait hors de la cour.
 Son frère aîné tient les terres de la famille et son second fils n'a que
 sept ans. Gaspard quitte le château, loue avec sa femme un appartement
 trop froid et continue de venir saluer Monsieur à Paris. Provence ne
-peut plus le payer sur le service de la chambre. Sa femme, Marie-Joséphine
-de Savoie, lui fait confier la vérification des factures d'un fournisseur
-de sa propre maison. La rémunération est inférieure aux anciens gages.
+peut plus le payer sur le service de la chambre. La femme de Provence,
+Marie-Joséphine de Savoie, lui fait confier la vérification des factures
+d'un fournisseur de la maison de Provence. La rémunération est inférieure
+aux anciens gages.
 Il a de nouveau une raison de venir deux fois par semaine.
 
 Chez Artois, plusieurs officiers acceptent la confirmation. Ils ont des
@@ -716,7 +717,7 @@ La dette publique oblige à maintenir des taxes sur les
 consommations auxquelles les électeurs les plus riches
 consacrent une faible part de leurs revenus.
 
-À Saint-Domingue, la convention de 1796 débouche sur une
+À Saint-Domingue, l'accord douanier de 1796 débouche sur une
 autonomie dont Paris tolère l'étendue pour conserver quelques
 recettes et des débouchés. En 1809, après la mort de Toussaint,
 le ministre de la Marine réclame un crédit pour escorter le
@@ -735,34 +736,34 @@ Américains. À Bordeaux, les assureurs attendent les réponses
 des agents du Cap avant de reconnaître la signature du
 gouverneur dans leurs contrats.
 
-# XI. 1812–1815 — Les fils d’Artois
+# XI. 1812–1815 — Les fils d'Artois
 
 ## Une demande de commandement
 
-En 1812, le duc d’Angoulême, fils aîné d’Artois, demande un
+En 1812, le duc d'Angoulême, fils aîné d'Artois, demande un
 commandement effectif. Son père voit dans ce brevet le moyen
 de rendre sa branche à la vie publique. Le ministre de la
 Guerre lui propose une inspection de dépôts, sans autorité
 sur les nominations, avec une date de fin. Angoulême accepte.
 Il revient avec un rapport sur les congés que les hommes
 achètent à leurs sous-officiers et sur les familles qui se
-cotisent pour payer le voyage d’un malade de retour de
+cotisent pour payer le voyage d'un malade de retour de
 garnison. Le ministre fait enquêter, puis accorde aux dépôts
 un crédit pour le transport des convalescents. Artois espérait
 des commandements à distribuer. Son fils obtient des places
-dans des voitures louées, dont les maires certifient l’usage.
+dans des voitures louées, dont les maires certifient l'usage.
 
 À l'Assemblée législative, on demande si les princes qui servent dans
-l’armée peuvent cumuler leurs appointements avec la dotation
-de leur maison. Provence estime qu’il faut faire une règle
+l'armée peuvent cumuler leurs appointements avec la dotation
+de leur maison. Provence estime qu'il faut faire une règle
 commune applicable même à celui qui succédera un jour à son
 neveu. Artois trouve dans cette remarque une allusion à ses
-fils. Ceux-ci viennent après lui dans l’ordre de succession et
-Louis XVII n’a toujours pas de fils. Angoulême verse ses
-appointements d’inspecteur à la caisse des transports avant
-le vote. Son frère, le duc de Berry, lui écrit qu’il aurait
-été plus simple de garder l’argent et de le dépenser lui-même.
-Le crédit demeure au budget lorsque prend fin l’inspection.
+fils. Ceux-ci viennent après lui dans l'ordre de succession et
+Louis XVII n'a toujours pas de fils. Angoulême verse ses
+appointements d'inspecteur à la caisse des transports avant
+le vote. Son frère, le duc de Berry, lui écrit qu'il aurait
+été plus simple de garder l'argent et de le dépenser lui-même.
+Le crédit demeure au budget lorsque prend fin l'inspection.
 
 ## La dernière réclamation de La Vialle
 
