@@ -400,20 +400,20 @@ l'avancement des hommes qui y travaillent.
 
 ## L'usage des commémorations
 
-En 1949, alors que le Parlement français discute du centenaire de la
-fondation de Libreville, la municipalité veut célébrer l'ancien siège. Les
-orateurs français rapprochent la cérémonie du ralliement, et les associations
-locales demandent que le budget paie aussi un point d'eau. Le devis de la
-tribune provisoire arrive avant le devis de la conduite. Le premier bénéficie
-d'une date impérative. Les élus qui défendent le second apprennent à faire
-inscrire son délai au procès-verbal.
+En 1949, alors que le Parlement français discute du centenaire de la présence
+française au Gabon, la municipalité veut célébrer l'ancien siège. Les orateurs
+français rapprochent la cérémonie du ralliement, et les associations locales
+demandent que le budget paie aussi un point d'eau. Le devis de la tribune
+provisoire arrive avant le devis de la conduite. Le premier bénéficie d'une
+date impérative. Les membres de la commission municipale qui défendent le
+second apprennent à faire inscrire son délai au procès-verbal.
 
 Le monument est plus facile à financer que l'entretien de l'eau. On ajourne
 l'aménagement complet et on installe une borne. Rosalie y envoie sa nièce le
 matin. Quand la pression baisse, aller et revenir prend autant de temps
-qu'autrefois. Au conseil, un élu qui a voté les deux crédits réclame le relevé
-des pannes. Sa demande est la première pièce du dossier qu'un employé du
-service finit par intituler « exploitation ».
+qu'autrefois. Au conseil, un membre de la commission qui a voté les deux
+crédits réclame le relevé des pannes. Sa demande est la première pièce du
+dossier qu'un employé du service finit par intituler « exploitation ».
 
 # VIII. 1951–1956 — Les deux villes et leurs électeurs
 
