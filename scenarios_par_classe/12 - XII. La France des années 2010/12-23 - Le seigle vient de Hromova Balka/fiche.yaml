@@ -1,5 +1,5 @@
 schema_version: 2
-numero: "12-23"
+numero: '12-23'
 slug: le-seigle-vient-de-hromova-balka
 titre: Le seigle vient de Hromova Balka
 resume: >-
@@ -14,8 +14,8 @@ premisse_complete: >-
 notes_conception: >-
   Dans un village de quelques dizaines d’habitants, quelques dizaines d’emplois constituent déjà une divergence majeure.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: XII
@@ -30,3 +30,26 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - ukraine
+  - russie
+  - armee-russe
+  - forces-armees-ukrainiennes
+  - france
+  - union-europeenne
+  - conseil-de-lunion-europeenne
+  - communaute-territoriale-oleksandrivka
+  organisations_libres:
+  - Les Grains de l'Ouest du Donetsk
+  - Comptoir de la Deûle
+  lieux:
+  - hromova-balka
+  - oblast-de-donetsk
+  - district-oleksandrivka
+  - district-de-kramatorsk
+  - kramatorsk
+  - oblast-de-lviv
+  - donbass
+  - crimee
+  - lille

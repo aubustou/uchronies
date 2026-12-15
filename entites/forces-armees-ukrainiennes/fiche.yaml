@@ -1,0 +1,8 @@
+schema_version: 1
+slug: forces-armees-ukrainiennes
+nom: Forces armées ukrainiennes
+type: organisation
+alias:
+- Збройні сили України
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forces_armées_ukrainiennes
