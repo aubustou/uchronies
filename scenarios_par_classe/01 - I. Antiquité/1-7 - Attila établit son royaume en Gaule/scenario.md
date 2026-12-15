@@ -285,11 +285,14 @@ successeur la querelle de la Loire.
 
 Une querelle oppose ensuite Sangiban aux gens d'Orléans sur
 les droits du débarcadère. Il veut les transmettre à son fils.
-L'évêque Prosper, qui succède à Anianus, veut en réserver une
-part au rachat des captifs. Sa maison tient une liste de gens
-qu'il connaît par les prêtres de la cité ou les suppliques de leurs
-parents. L'intendant de Sangiban fait tenir la sienne par
-familles capables d'avancer une rançon.
+L'évêque Prosper occupe alors le siège depuis que la conquête
+a dispersé la suite d'Anianus. Magnus, Febatus, Gratianus puis
+Monitor s'y sont succédé en quelques années, avant que les
+notables et la cour s'accordent sur son nom. Prosper veut
+réserver une part des droits au rachat des captifs. Sa maison
+tient une liste de gens qu'il connaît par les prêtres de la cité
+ou les suppliques de leurs parents. L'intendant de Sangiban fait
+tenir la sienne par familles capables d'avancer une rançon.
 
 Le compromis de 459 assigne deux des jours de perception
 de chaque mois aux rachats, jusqu'à un plafond fixé à la
@@ -430,6 +433,22 @@ reconnaître chacune un commandement différent : l'une est
 expédiée par la chancellerie d'Odoacre à Ravenne, l'autre par
 le Sénat de Rome. Ni l'une ni l'autre n'apporte de solde.
 
+En 493, Théodoric l'Ostrogoth prend Ravenne et gouverne
+l'Italie jusqu'à sa mort, en 526. Le royaume ostrogoth
+reprend les actes d'Odoacre : les clercs de Ravenne écrivent
+désormais à Reims au nom d'un roi goth établi en Italie.
+La cour continue d'y envoyer des ambassades pour les titres
+et les correspondants, sans en attendre de soldats.
+
+À Soissons, Syagrius a repris le commandement de son père
+Aegidius, mort en 464. Il date toujours ses actes selon les
+usages impériaux et paie ses gardes sur les recettes de la
+ville. Ellac le laisse faire tant que la route et les
+livraisons restent ouvertes ; il exige seulement que les
+rations soient inscrites au rôle de Reims. Le district garde
+ainsi ses propres chefs après 476, sans recevoir d'ordre
+d'Italie ni de solde impériale.
+
 Les chefs militaires y conservent une pratique romaine du
 commandement et les familles continuent à demander des actes
 en latin. L'évêque accepte de dater une transaction de l'année
@@ -507,9 +526,11 @@ interrompre ses livraisons.
 Deux hivers après la mort d'Ellac, les gardes de Soissons
 réclament le paiement d'un arriéré. Ils menacent de servir
 Clovis seul. Il répond en offrant de les nourrir avant de
-savoir qui paiera. Basich se déplace et reconnaît une dette
-portant sur deux récoltes médiocres. Avec le juge, il fixe
-deux échéances au lieu de prendre les réserves de la cité.
+savoir qui paiera. Syagrius, qui tient toujours le district,
+n'a plus de quoi les payer. Basich se déplace et reconnaît
+une dette portant sur deux récoltes médiocres. Avec le juge,
+il fixe deux échéances au lieu de prendre les réserves
+de la cité.
 
 Clovis reçoit des gages sur le péage et en sort plus riche.
 Quelques gardes passent définitivement sous ses ordres. Basich

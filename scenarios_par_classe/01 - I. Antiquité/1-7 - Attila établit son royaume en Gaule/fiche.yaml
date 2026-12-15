@@ -4,6 +4,10 @@ slug: attila-etablit-son-royaume-en-gaule
 titre: Attila établit son royaume en Gaule
 resume: Vainqueur aux Champs Catalauniques, Attila installe sa cour en Gaule du Nord et tente d’y fonder une monarchie durable.
 date_divergence: '451'
+lieux_divergence:
+- nom: Champs Catalauniques, au nord-ouest de Troyes, France
+  latitude: 48.39
+  longitude: 3.93
 entites:
   personnages:
   - attila
@@ -17,6 +21,7 @@ entites:
   - theodoric-ii
   - sangiban
   - aegidius
+  - syagrius
   - childeric-ier
   - clovis-ier
   - remi-de-reims
@@ -24,6 +29,7 @@ entites:
   - dengizich
   - ernak
   - ardaric
+  - theodoric-le-grand
   personnages_libres:
   - Paula
   - Victor, fils de Paula
@@ -36,6 +42,8 @@ entites:
   - Severus
   - Prosper
   - Anianus
+  - Sextus
+  - Felix, gardien des écuries de Trèves
   organisations:
   - alains
   - armee-romaine
@@ -47,6 +55,7 @@ entites:
   - gepides
   - huns
   - royaume-wisigoth
+  - royaume-ostrogoth
   - senat-romain
   - vandales
   organisations_libres:
