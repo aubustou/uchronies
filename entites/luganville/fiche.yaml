@@ -1,0 +1,7 @@
+schema_version: 1
+slug: luganville
+nom: Luganville
+type: lieu
+qualite: Ville portuaire d’Espiritu Santo.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Luganville

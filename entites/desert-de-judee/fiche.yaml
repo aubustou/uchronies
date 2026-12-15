@@ -1,0 +1,7 @@
+schema_version: 1
+slug: desert-de-judee
+nom: Désert de Judée
+type: lieu
+qualite: Région aride à l’est de Jérusalem qui domine la mer Morte
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/D%C3%A9sert_de_Jud%C3%A9e

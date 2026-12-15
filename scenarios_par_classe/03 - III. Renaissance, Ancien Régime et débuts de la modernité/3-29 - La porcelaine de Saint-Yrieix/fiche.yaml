@@ -2,9 +2,20 @@ schema_version: 2
 numero: "3-29"
 slug: la-porcelaine-de-saint-yrieix
 titre: La porcelaine de Saint-Yrieix
-resume: La Seynie reçoit privilège et financement durable dès 1774.
-date_divergence: '1774'
-precision_date: annee
+resume: >-
+  En 1774, un privilège royal et des capitaux privés permettent à La Seynie
+  de financer ses premières fournées ratées. En 1900, Saint-Yrieix est devenu
+  le premier bassin français de porcelaine dure, tandis que Limoges garde
+  une grande part du décor, du crédit et de la vente.
+date_divergence: '1774-11-24'
+precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Le Conseil du roi accorde un privilège à La Seynie et des négociants financent les premières années de production.
+lieux_divergence:
+  - nom: Château de Versailles, France
+    latitude: 48.8049
+    longitude: 2.1204
 source_idee:
   type: originale
   auteur: moi
@@ -13,19 +24,89 @@ premisse_complete: >-
 notes_conception: >-
   Limoges peut conserver décoration et commerce, mais le nom industriel dominant devient Saint-Yrieix.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-12-14'
 classement:
   classe: III
   periode: Renaissance, Ancien Régime et débuts de la modernité
   plausibilite: historique
-  echelle: locale
+  echelle: francaise
   dominantes:
-  - politique
-  - institutionnelle
+    - economique
+    - sociale
+    - infrastructurelle
   tonalites:
-  - ambigue
+    - ambigue
+editorial:
+  question_centrale: >-
+    Comment le bourg qui fournit la terre devient-il l’endroit où l’on fait la porcelaine ?
+  singularite: >-
+    L’avance qui paie les premières fournées perdues donne à Saint-Yrieix
+    le temps de former ses ouvriers, puis de vendre des services qu’il peut refaire à la demande.
+  conflit_structurant: >-
+    Les fabricants arédiens, les décorateurs et négociants de Limoges et les
+    ouvrières payées à la pièce se disputent le prix du travail et le droit de signer les objets.
+  motifs:
+    - centre-contre-peripherie
+    - empire-des-flux
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - conseil-du-roi
+  - manufacture-de-la-seynie
+  - manufacture-du-comte-d-artois
+  - manufacture-de-sevres
+  - haviland-et-cie
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - directoire
+  - troisieme-republique
+  - armee-francaise
+  - france
+  - etats-unis
+  - royaume-de-prusse
+  - syndicat-des-ouvriers-porcelainiers-de-saint-yrieix
+  - syndicat-des-fabricants-de-porcelaine-de-saint-yrieix
+  - exposition-universelle-de-paris-de-1900
+  lieux:
+  - chateau-de-versailles
+  - saint-yrieix-la-perche
+  - marcognac
+  - glandon
+  - limoges
+  - limousin
+  - haute-vienne
+  - vienne
+  - sevres
+  - versailles
+  - paris
+  - le-havre
+  - new-york
+  - nexon
+  - brive-la-gaillarde
+  personnages:
+  - euphrasie-besse
+  - anne-robert-jacques-turgot
+  - jean-baptiste-du-garreau-de-la-seynie
+  - louis-xvi
+  - charles-x
+  - pierre-joseph-macquer
+  - pierre-chazelas-regisseur
+  - francois-leyssene
+  - guillaume-dalesme
+  - marguerite-jarraud
+  - francois-alluaud-pere
+  - leonard-lafarge-tenancier
+  - etienne-baignol
+  - marianne-leyssene
+  - jean-lafarge-cuiseur
+  - adele-besse
+  - david-haviland
+  - leonard-besse-emballeur
+  - leontine-besse
+  personnages_libres:
+  - Mathurin Veyssière
+  - Guillaume Dalesme fils

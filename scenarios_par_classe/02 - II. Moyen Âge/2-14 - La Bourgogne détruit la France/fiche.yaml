@@ -2,13 +2,19 @@ schema_version: 2
 numero: "2-14"
 slug: la-bourgogne-detruit-la-france
 titre: La Bourgogne détruit la France
-resume: Charles le Téméraire survit à Nancy, exécute Louis XI et démantèle le royaume de France.
+resume: >-
+  Charles le Téméraire survit à Nancy, prend Paris et fait exécuter Louis XI.
+  Il partage le royaume avec ses alliés et se proclame empereur, mais les
+  villes qui paient ses garnisons lui survivent et reprennent leurs caisses.
 date_divergence: '1477-01-05'
-entites:
-  personnages:
-  - charles-le-temeraire
-  - louis-xi
 precision_date: jour
+ancrage_temporel:
+  nature: divergence
+  origine: Charles ordonne la levée du siège de Nancy avant d’être acculé à la bataille.
+lieux_divergence:
+  - nom: Nancy, France
+    latitude: 48.69
+    longitude: 6.18
 source_idee:
   type: originale
   auteur: ChatGPT
@@ -20,13 +26,94 @@ premisse_complete: 'Charles le Téméraire survit à Nancy en 1477. Il conquiert
 
   Charles se proclame empereur d’Occident. Mais son empire, riche et colossal, repose sur la terreur, les impôts et une armée permanente. À sa mort, Flamands, Parisiens, Suisses et Lorrains déclenchent une révolution générale.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-14'
 classement:
   classe: II
   periode: Moyen Âge
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+    - politique
+    - militaire
+    - economique
+  tonalites:
+    - tragique
+editorial:
+  question_centrale: Qui commande encore quand les villes qui paient les garnisons retiennent l’impôt ?
+  singularite: Le vainqueur de Louis XI finance son empire par des recettes que ses créanciers peuvent lui retirer.
+  motifs:
+    - victoire-empoisonnee
+    - centre-contre-peripherie
+    - empire-des-flux
+entites:
+  personnages:
+  - charles-le-temeraire
+  - louis-xi
+  - charles-viii
+  - rene-ii-de-lorraine
+  - yolande-d-anjou
+  - rene-d-anjou
+  - marie-de-bourgogne
+  - maximilien-ier-du-saint-empire
+  - frederic-iii-du-saint-empire
+  - edouard-iv
+  - marguerite-d-york
+  - francois-ii-de-bretagne
+  - pierre-landais
+  - anne-de-bretagne
+  - ferdinand-ii-d-aragon
+  - isabelle-de-castille
+  - anne-de-france
+  - pierre-ii-de-bourbon
+  - richard-iii
+  - henri-vii
+  - etienne-hulin
+  - perrenette-de-vicherey
+  - lieven-de-coster
+  - agnete-de-coster
+  personnages_libres:
+  - Jean de Lay
+  organisations:
+  - etats-bourguignons
+  - couronne-de-france
+  - duche-de-lorraine
+  - duche-de-bretagne
+  - couronne-dangleterre
+  - couronne-daragon
+  - couronne-de-castille
+  - saint-empire-romain-germanique
+  - ancienne-confederation-suisse
+  - ville-de-paris
+  - parlement-de-paris
+  - parlement-de-malines
+  - eschiquier-de-normandie
+  - etats-de-bretagne
+  - etats-de-languedoc
+  - parlement-de-toulouse
+  - compagnies-dordonnance-bourguignonnes
+  lieux:
+  - nancy
+  - paris
+  - troyes
+  - gand
+  - reims
+  - bourges
+  - abbeville
+  - amiens
+  - bordeaux
+  - rouen
+  - toulouse
+  - montpellier
+  - narbonne
+  - metz
+  - calais
+  - bretagne
+  - normandie
+  - lorraine
 relations:
   variantes: []
   scenarios_apparentes: []

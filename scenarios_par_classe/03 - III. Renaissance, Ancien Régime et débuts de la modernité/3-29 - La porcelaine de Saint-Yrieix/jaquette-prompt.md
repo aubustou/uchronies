@@ -1,0 +1,5 @@
+# Jaquette — Sous l’assiette
+
+Générée avec l’outil intégré de génération d’images.
+
+> Historical scene, original portrait 2:3 book cover, 1024 x 1536. At the close of the 1900 Universal Exposition in Paris, Euphrasie Besse, a 28-year-old French porcelain decorator in a dark practical skirt and pale high-collared blouse, holds a sheet of tissue paper at the counter of a porcelain stand. A young inventory clerk in an unadorned brown suit holds an ivory porcelain plate at a natural diagonal, the thin gilded botanical rim and the pale hard-paste body clearly visible. An open wooden packing crate with straw sits beside her. Rows of ordinary white plates and a few fine painted dishes recede into an exhibition gallery with late nineteenth century iron and glass construction. Her gaze rests on the plate and the clerk looks down at an unlettered slip. The plate and the reserved exchange of looks are the focus. Naturalistic period oil illustration, restrained ivory, straw and muted bottle green, soft late afternoon daylight, honest working clothes and genuine 1900 interiors. No lettering, signage, logos, frames or watermarks.

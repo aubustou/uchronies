@@ -1,0 +1,8 @@
+schema_version: 1
+slug: nsa
+nom: National Security Agency
+type: institution
+alias:
+- NSA
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/National_Security_Agency

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: the-guardian
+nom: The Guardian
+type: media
+alias:
+- Le Guardian
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/The_Guardian

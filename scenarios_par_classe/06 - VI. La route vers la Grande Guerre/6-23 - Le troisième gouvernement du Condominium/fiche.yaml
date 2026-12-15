@@ -2,19 +2,40 @@ schema_version: 2
 numero: "6-23"
 slug: le-troisieme-gouvernement-du-condominium
 titre: Le troisième gouvernement du Condominium
-resume: Un Conseil coutumier ni-Vanuatu est créé dès 1906.
-date_divergence: '1906'
-precision_date: annee
+resume: >-
+  En 1906, la France et le Royaume-Uni donnent à un conseil ni-Vanuatu le
+  pouvoir d’établir les droits coutumiers sur les terres et de trancher les
+  litiges d’usage local. À l’indépendance, en 1980, le Vanuatu conserve ces
+  pouvoirs exécutoires aux côtés d’un gouvernement élu.
+date_divergence: '1906-10-20'
+precision_date: jour
+lieux_divergence:
+  - nom: Londres, Royaume-Uni
+    latitude: 51.50853
+    longitude: -0.12574
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: >-
-  Lors de l’organisation du condominium franco-britannique des Nouvelles-Hébrides en 1906, Londres et Paris créent en plus de leurs administrations un Conseil coutumier ni-Vanuatu doté de compétences sur les terres et les affaires locales.
+premisse_complete: |-
+  Le 20 octobre 1906, à Londres, Edward Grey et Paul Cambon ajoutent une
+  annexe foncière et locale à la convention des Nouvelles-Hébrides. Le Conseil
+  coutumier des îles, formé de délégués ni-Vanuatu, établit qui peut céder quels
+  droits sur les terres coutumières. Le tribunal mixte reste maître des titres
+  commerciaux, mais il doit s’appuyer sur ces constats. Le Conseil peut aussi
+  régler l’usage des chemins, de l’eau et des lieux communs.
+
+  À Pango, une vente de cocotiers met à l’épreuve le droit de descendre au
+  rivage. Puis les baux de plantation et les réquisitions américaines à Santo
+  obligent le greffe à consigner séparément les droits de ceux qui possèdent
+  la terre et de ceux qui en vivent. En 1980, les registres déposés dans les
+  districts contribuent à priver les séparatistes de Santo d’une majorité
+  locale. À l’indépendance, le Conseil garde sous contrôle judiciaire ses
+  décisions exécutoires sur le foncier coutumier et les usages locaux.
 notes_conception: >-
   Faire de la seule institution indigène la structure la plus stable du système colonial.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VI
@@ -22,10 +43,90 @@ classement:
   plausibilite: historique
   echelle: regionale
   dominantes:
-  - politique
   - institutionnelle
+  - sociale
+  - politique
+  - economique
   tonalites:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - les-vietnamiens-restent
+  - lini-et-stevens-se-serrent-la-main
+editorial:
+  question_centrale: >-
+    Qui peut parler pour une terre quand plusieurs personnes y exercent
+    des droits différents, et que change le fait d’en inscrire une version
+    au registre ?
+  singularite: >-
+    Une annexe qui devait départager les titres des deux puissances fait
+    du greffe coutumier un service dont elles ne peuvent plus se passer.
+    De la corde d’Elia au chantier d’eau d’Alis, le même passage à Pango
+    permet de suivre ce que l’écrit protège d’une génération à la suivante.
+  conflit_structurant: >-
+    L’écrit rend les usages locaux opposables aux résidences et aux juges,
+    mais les procédures donnent plus de poids à ceux qui peuvent se déplacer,
+    lire les actes et signer au nom des autres.
+  motifs:
+  - idee-devenue-institution
+  - centre-contre-peripherie
+entites:
+  personnages:
+  - edward-grey
+  - paul-cambon
+  - elia-de-pango
+  - sera-de-pango
+  - lucien-prigent
+  - pham-van-tin
+  - isak-de-santo
+  - matiu-de-pango
+  - alis-de-pango
+  - jimmy-stevens
+  - walter-lini
+  - rene-prigent
+  - baptiste-de-santo
+  personnages_libres:
+  - Jonas
+  organisations:
+  - condominium-franco-britannique-des-nouvelles-hebrides
+  - france
+  - royaume-uni
+  - etats-unis
+  - france-libre
+  - organisation-des-nations-unies
+  - vanuatu
+  - conseil-coutumier-des-iles
+  - tribunal-mixte-des-nouvelles-hebrides
+  - commission-navale-mixte-des-nouvelles-hebrides
+  - residence-francaise-des-nouvelles-hebrides
+  - residence-britannique-des-nouvelles-hebrides
+  - societe-francaise-des-nouvelles-hebrides
+  - conseil-consultatif-des-nouvelles-hebrides
+  - assemblee-representative-des-nouvelles-hebrides
+  - nagriamel
+  - vanua-aku-pati
+  - gouvernement-populaire-provisoire-des-nouvelles-hebrides
+  - conseil-national-des-chefs-du-vanuatu
+  - parlement-du-vanuatu
+  - papouasie-nouvelle-guinee
+  - vemarana
+  organisations_libres:
+  - Police du Vanuatu
+  lieux:
+  - londres
+  - paris
+  - port-vila
+  - noumea
+  - nouvelle-caledonie
+  - indochine-francaise
+  - efate
+  - pango-vanuatu
+  - espiritu-santo
+  - malekula
+  - tanna
+  - luganville
+  - vanafo
+  - queensland
+  - tonkin
+  - archipel-des-salomon

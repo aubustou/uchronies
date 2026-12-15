@@ -1,0 +1,10 @@
+schema_version: 1
+slug: shinear
+nom: Shinéar
+type: lieu
+alias:
+  - Shinar
+  - Shinéar biblique
+qualite: Nom biblique d’un pays généralement associé à la Babylonie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Shinar

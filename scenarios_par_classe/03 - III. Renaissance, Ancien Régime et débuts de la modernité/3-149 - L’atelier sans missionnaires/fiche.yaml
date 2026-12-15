@@ -1,0 +1,48 @@
+schema_version: 2
+numero: 3-149
+slug: l-atelier-sans-missionnaires
+titre: L’atelier sans missionnaires
+resume: En 1614, les Tokugawa laissent les élèves japonais de Giovanni Niccolò transmettre leur peinture
+  sous patronage laïc malgré l’expulsion des missionnaires. Perspective et clair-obscur trouvent
+  de nouveaux usages sur les paravents seigneuriaux.
+date_divergence: '1614'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1614, au Japon, au moment de l’expulsion des missionnaires chrétiens, le pouvoir des Tokugawa autorise les élèves japonais de l’atelier du jésuite Giovanni Niccolò à poursuivre leur enseignement sous patronage laïc. Dans l’histoire réelle, l’atelier était rattaché au séminaire jésuite, où Niccolò enseignait notamment le clair-obscur, le raccourci et la perspective.
+notes_conception: |-
+  Un élève qui a appris à donner du volume au visage d’une Vierge reçoit une commande de paravent pour une résidence seigneuriale. Il faut décider où tombe l’ombre sur chacun des panneaux et ce qu’il advient de la perspective quand on replie le paravent. La divergence laisse aux peintres japonais le temps de transmettre leurs propres réponses à ces problèmes.
+
+  Construire le patronage qui protège l’atelier et les limites imposées aux sujets chrétiens. L’autorisation ne suppose ni tolérance religieuse générale ni maintien des missionnaires. Suivre les adaptations des peintres japonais, leurs commanditaires et leurs apprentis, sans réduire leur travail à une copie de modèles européens.
+lieux_divergence:
+- nom: Nagasaki, Japon
+  latitude: 32.75
+  longitude: 129.88
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Que devient une technique importée lorsque ses élèves la transmettent sans les
+    missionnaires ?
+  singularite: En 1614, les Tokugawa laissent les élèves japonais de Giovanni Niccolò transmettre
+    leur peinture sous patronage laïc malgré l’expulsion des missionnaires. Perspective et clair-obscur
+    trouvent de nouveaux usages sur les paravents seigneuriaux.
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

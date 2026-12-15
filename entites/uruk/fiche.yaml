@@ -1,0 +1,11 @@
+schema_version: 1
+slug: uruk
+nom: Uruk
+type: lieu
+alias:
+  - Érek
+  - Érech
+  - Ourouk
+qualite: Ville de Mésopotamie citée sous le nom d’Érek dans la Genèse
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Uruk

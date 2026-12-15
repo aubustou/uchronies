@@ -1,0 +1,8 @@
+schema_version: 1
+slug: ofpra
+nom: Office français de protection des réfugiés et apatrides
+type: institution
+alias:
+- Ofpra
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Office_fran%C3%A7ais_de_protection_des_r%C3%A9fugi%C3%A9s_et_apatrides

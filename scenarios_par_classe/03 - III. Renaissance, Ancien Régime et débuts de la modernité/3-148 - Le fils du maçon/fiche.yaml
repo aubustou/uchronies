@@ -1,0 +1,50 @@
+schema_version: 2
+numero: 3-148
+slug: le-fils-du-macon
+titre: Le fils du maçon
+resume: 'En 1577, Fermo Merisi reste à Milan avec son fils et survit à la peste. Le futur Caravage
+  peut se former chez Peterzano puis trouver du travail sur les chantiers de son père : sa peinture
+  grandit en Lombardie plutôt que dans les réseaux romains.'
+date_divergence: '1577'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: |-
+  En 1577, pendant la peste qui frappe Milan et sa région, le maître maçon Fermo Merisi reste à Milan avec son fils Michelangelo, âgé de six ans, et survit à l’épidémie. Dans l’histoire réelle, la famille se retrouve dans son bourg d’origine, Caravaggio, où Fermo meurt de la peste en octobre.
+notes_conception: |-
+  Son fils peut très bien entrer quand même chez le peintre Simone Peterzano, comme il le fait en 1584. Le choix intéressant vient ensuite : que fait un jeune peintre formé à Milan quand son père est encore là, qu’il peut lui procurer du travail sur ses chantiers et que rester en Lombardie est une possibilité sérieuse ?
+
+  On peut retrouver le clair-obscur des tableaux romains sur les murs d’une chapelle lombarde et se demander qui viendra le voir. Ne pas traiter les œuvres de notre histoire comme un catalogue qui serait nécessairement produit ailleurs à l’identique : formats, sujets, supports et modèles changent avec les commandes.
+
+  La survie de Fermo est la divergence ; rester à Milan ne doit pas être présenté comme une protection médicale certaine contre la peste. Montrer des possibilités professionnelles et familiales différentes, sans expliquer tout le tempérament du peintre par la mort ou la présence de son père.
+lieux_divergence:
+- nom: Milan, Italie
+  latitude: 45.46
+  longitude: 9.19
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: III
+  periode: Renaissance, Ancien Régime et débuts de la modernité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+  - culturelle
+  - sociale
+  tonalites:
+  - ambigue
+editorial:
+  question_centrale: Qui voit la peinture du Caravage si les chantiers de son père le retiennent
+    en Lombardie ?
+  singularite: 'En 1577, Fermo Merisi reste à Milan avec son fils et survit à la peste. Le futur
+    Caravage peut se former chez Peterzano puis trouver du travail sur les chantiers de son père
+    : sa peinture grandit en Lombardie plutôt que dans les réseaux romains.'
+  motifs:
+  - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

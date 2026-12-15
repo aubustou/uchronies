@@ -1,0 +1,79 @@
+schema_version: 2
+numero: "1-178"
+slug: les-murs-de-mecene
+titre: Les murs de Mécène
+resume: >-
+  Vers 20 av. J.-C., Mécène commande des paysages sur lin tendu qu’on peut
+  décrocher et remonter dans une autre salle. Après deux banquets devant
+  des décors différents, il prête ses marines à un invité : un atelier découvre
+  que plusieurs maisons peuvent se partager le même ensemble peint.
+date_divergence: '-0020'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Vers 20 av. J.-C., à Rome, Gaius Cilnius Mécène, proche conseiller d’Auguste,
+  commande pour sa résidence de l’Esquilin une série de grands paysages
+  peints sur du lin tendu sur des cadres de bois. Les résidences romaines
+  font couramment peindre ce genre de décor sur leurs murs, comme en
+  témoignent les vues de jardins conservées dans l’édifice dit « auditorium
+  de Mécène ». Mécène demande que ses paysages puissent être décrochés et
+  remontés ensemble dans une autre salle, et passe une commande régulière
+  à l’atelier qui y parvient.
+notes_conception: |-
+  ## Deux banquets dans la même salle
+
+  Partir du plaisir très romain de dîner face à un jardin peint. Mécène offre deux banquets dans la même salle à un mois d’intervalle. La première fois, ses invités dînent devant des arbres chargés de fruits. La seconde, ils reconnaissent la pièce et découvrent qu’elle donne sur la mer.
+
+  Un invité commande les marines pour sa maison de campagne. Mécène lui prête celles qu’il vient de voir. C’est le prêt qui fait basculer l’histoire. Le peintre avait vendu un décor à un Romain. Il découvre qu’il a fabriqué un ensemble que plusieurs maisons peuvent se passer, et qu’on peut commander toile par toile.
+
+  ## Une commande régulière plutôt qu’une invention impossible
+
+  Rien de décisif n’empêche un peintre romain de travailler sur du lin. Le saut uchronique tient à un commanditaire qui fait de la toile un support régulier pour des tableaux qu’il veut déplacer, exposer et conserver.
+
+  Pour décorer une salle, Rome a le mur. Pour emporter un tableau, elle a le panneau de bois ; les Romains transportent même des peintures sur panneau dans les cortèges triomphaux. Le lin offre surtout un avantage pour de grands formats que l’on veut déplacer souvent. Donner à l’atelier des problèmes concrets de tension du tissu, de préparation du support, de liant, de manutention et d’accrochage.
+
+  Transporter d’abord les toiles sur leurs cadres. Les rouler à chaque trajet serait une exigence supplémentaire : ne pas leur attribuer d’emblée cette résistance. Ne pas faire dépendre la bifurcation de l’invention prématurée de la peinture à l’huile ; une couche picturale adaptée à un liant à l’eau constitue une piste à documenter.
+
+  ## Ce que le prêt met en circulation
+
+  Suivre les dimensions des salles, les ensembles recomposés, les commandes d’une seule toile et le travail de ceux qui décrochent, emballent et remontent les cadres. Qui répond d’un dommage ? Que devient un jardin peint lorsque son propriétaire prête ses arbres mais conserve la fontaine ? La circulation du décor doit donner naissance à des usages, des achats et des métiers observables, sans transformer instantanément Rome en marché de l’art moderne.
+
+  ## Les indices et leurs limites
+
+  Le Metropolitan Museum conserve des fragments de linceul égyptien en lin peint, datés dans une fourchette large commençant au Ier siècle av. J.-C. Cette fourchette ne permet pas de fixer l’objet précisément au temps de Mécène.
+
+  Pline l’Ancien raconte que Néron s’est fait peindre en colosse sur une toile de lin de cent vingt pieds. La nouveauté qui le frappe peut tenir à la démesure de la commande ; son récit atteste au moins la réalisation d’une peinture monumentale sur tissu quelques décennies après la mort de Mécène. Il ne prouve pas l’existence de séries de paysages prêtés au temps d’Auguste.
+
+  La date de divergence est approximative : vers 20 av. J.-C. Les décors conservés de l’auditorium servent de contexte et ne doivent pas tous être datés de cette seule année.
+lieux_divergence:
+  - nom: Esquilin, Rome, Italie
+    latitude: 41.89
+    longitude: 12.5
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: historique
+  echelle: regionale
+  dominantes:
+    - culturelle
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Que devient un décor quand plusieurs maisons peuvent se le prêter ?
+  singularite: >-
+    Un prêt après un banquet transforme des paysages de salle à manger en
+    ensembles mobiles, divisibles et régulièrement commandés à un atelier.
+  motifs:
+    - peinture-autrement
+relations:
+  variantes: []
+  scenarios_apparentes: []

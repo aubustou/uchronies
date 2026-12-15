@@ -1,173 +1,602 @@
 # La Nouvelle-Calédonie devient l’arsenal du Pacifique
 
-## Prologue — Un porte-avions ancré dans le Pacifique sud
+## Prologue — Les deux colonnes
 
-Après l’armistice de juin 1940, la Nouvelle-Calédonie choisit le camp de la France libre. Le 19 septembre, Henri Sautot, soutenu par les partisans locaux du ralliement, fait passer la colonie sous l’autorité du général de Gaulle. Cette décision prise à l’autre bout du monde change tout pour l’île : la Nouvelle-Calédonie devient un avant-poste de la France libre dans le Pacifique, au moment même où le Japon avance vers le sud.
+Le 30 juin 1962, à Nouméa, un receveur pose deux reçus sur le bureau
+de Maurice Nioka. La base a payé en dollars pour louer un hangar. La
+collectivité doit rendre en francs du Pacifique un acompte versé sur
+le même bâtiment. Le receveur a tiré un trait au bas de la colonne
+des dollars. Il refuse de le tirer sous l’autre tant qu’il ignore
+qui répartira les frais de change.
 
-Deux ans plus tard, les Américains débarquent. Ils viennent d’abord pour protéger la route de ravitaillement entre les États-Unis et l’Australie, puis pour faire de Nouméa une base arrière de la campagne des Salomon et de Guadalcanal. Dans l’histoire que nous connaissons, ils repartent quand la guerre s’achève, laissant derrière eux quelques aérodromes, des entrepôts vides et le souvenir d’une présence massive mais temporaire. Dans celle que ce scénario raconte, Washington décide autrement. En mai 1942, les États-Unis transforment Nouméa en arsenal permanent du Pacifique sud : chantiers navals, dépôts de carburant, aérodromes durables, garnison permanente. L’île cesse d’être une escale pour devenir une place forte.
+Nioka reconnaît sur le dessin du hangar le ruisseau où l’on prend
+l’eau derrière les terrains de la base. Il est venu pour les
+familles qui réclament un accès au ruisseau. Leur demande n’entre
+dans aucune des deux colonnes. Si la commission l’inscrit comme une
+demande de servitude, le bail restera intact. Si elle l’inscrit
+parmi les revendications foncières, le haut-commissaire peut
+reprendre le dossier. Nioka lui laisse un feuillet vide et demande
+le plan des lieux.
 
-Le nickel, découvert un siècle plus tôt et exploité par la Société Le Nickel, en est la raison première. En 1942, le métal est stratégique : blindages, moteurs, avions. La position de Nouméa, au carrefour des routes maritimes du Pacifique sud, en fait la raison seconde. Les deux se conjuguent pour attirer sur l’île un flot de capitaux, de matériaux et de soldats américains jamais vu dans le domaine français d’outre-mer. Bientôt, les troupes américaines y sont plus nombreuses que les habitants européens de la colonie. En 1945, la Nouvelle-Calédonie dispose d’infrastructures militaires à l’échelle d’une petite nation, d’une monnaie de fait américaine et d’un mouvement politique qui réclame un statut de république associée du Pacifique.
-
-Ce scénario suit cette bifurcation, de 1942 à 1962. Il raconte comment une colonie française est devenue, par la force des choses et la volonté de Washington, l’arsenal du Pacifique — et ce que la France y a gagné, perdu et déformé.
-
-## Repères historiques établis avant la divergence
-
-La Nouvelle-Calédonie est une colonie française depuis 1853. Nouméa, fondée en 1854, en est la capitale. Le nickel y est découvert en 1864 par Jules Garnier ; la Société Le Nickel (SLN) est créée en 1880 et en fait l’épine dorsale de l’économie locale. En 1940, la colonie compte environ soixante-cinq mille habitants : une vingtaine de milliers d’Européens (Caldoches, métropolitains, fonctionnaires, mineurs, planteurs), le reste étant principalement composé de Kanaks et de communautés d’Asie du Sud-Est et d’Océanie venues travailler dans les mines et les élevages.
-
-Le 19 septembre 1940, le gouverneur Henri Sautot rallie la Nouvelle-Calédonie à la France libre. La colonie reste sous administration française, mais libre, coupée de Vichy et de la métropole occupée. En mars 1942, les premières troupes américaines arrivent à Nouméa dans le cadre de la protection des lignes de communication vers l’Australie. L’île devient une base de ravitaillement et de réparation pour la flotte du Pacifique, puis une plateforme pour la campagne de Guadalcanal, lancée en août 1942. L’aérodrome de Tontouta est construit par les Américains à partir de 1942 ; il existe encore aujourd’hui.
-
-Dans l’histoire réelle, la présence américaine atteint son pic avec plusieurs dizaines de milliers de soldats de passage, puis diminue après 1944. Les troupes repartent à la fin de la guerre. La SLN reprend son cours, le franc CFP est créé en 1945, et la Nouvelle-Calédonie reste une colonie française jusqu’au statut de territoire d’outre-mer de 1946, puis aux évolutions institutionnelles des décennies suivantes.
-
-Ce scénario ne contredit aucun de ces faits jusqu’au printemps 1942. À partir de là, il bifurque : Washington décide de rester. Pour de bon.
-
-# I. Le point de divergence — 15 mai 1942, Nouméa
+# I. Le point de divergence — 4 mai 1942, Nouméa
 
 ## La situation historique établie
 
-Au printemps 1942, la guerre du Pacifique fait rage. Pearl Harbor a été attaqué en décembre 1941 ; les Philippines tombent ; les Japonais avancent dans les îles Salomon et menacent la Nouvelle-Calédonie, distante de moins de deux mille kilomètres de leurs positions. Les États-Unis, entrés en guerre aux côtés des Alliés, ont besoin d’une base dans le Pacifique sud pour ravitailler l’Australie et préparer la contre-offensive. Nouméa, avec son port en eau profonde et sa position centrale, est le choix évident.
+Le 19 septembre 1940, Henri Sautot prend le contrôle de Nouméa au
+nom de la France libre. Il trouve une administration coloniale, des
+collectivités kanak dont les déplacements restent soumis à
+l’indigénat, des exploitants de nickel et une ville dont la défense
+dépend des communications maritimes. La guerre donne à ces
+institutions des urgences communes et des droits très inégaux.
 
-Les premiers soldats américains foulent le sol calédonien en mars 1942. Ils viennent construire des pistes, des quais, des entrepôts. Leur nombre grandit rapidement : à l’été 1942, plusieurs milliers de GI sont stationnés à Nouméa et dans ses environs, logés sous tente, occupant les écoles, les terrains de sport, les anciens champs de mine. Le gouverneur Henri Sautot, représentant de la France libre, négocie avec le commandement américain l’usage des installations portuaires et de l’aérodrome de Tontouta. Les accords sont précaires, renouvelés au fil des besoins opérationnels. Personne n’a encore prévu que les Américains resteraient après la victoire.
+Le 12 mars 1942, une force américaine débarque à Nouméa. Elle doit
+défendre un relais sur la route de l’Australie. Les travaux de
+Tontouta commencent aussitôt et la campagne des Salomon fait ensuite
+de la rade un centre de ravitaillement et de réparation. La flotte
+construit aussi aux Nouvelles-Hébrides. Les routes et la profondeur
+de la rade comptent autant que le nickel pour choisir où utiliser
+des navires, des ouvriers et du ciment. Dans l’histoire attestée,
+d’Argenlieu fait embarquer Sautot le 5 mai sur le *Chevreuil*, sur
+ordre de rappel de De Gaulle. L’essor réel de la base ne débouche
+sur aucun bail américain de longue durée.
 
-Le nickel, lui, est déjà en tension. La SLN exporte son minerai vers les États-Unis, qui en ont besoin pour leur effort de guerre. Les navires français qui le transportent sont vulnérables aux sous-marins japonais qui rôdent dans le Pacifique sud. Washington aimerait sécuriser cette chaîne d’approvisionnement, idéalement en contrôlant directement les sites d’extraction et les voies d’exportation.
+## Le bon à engager
 
-## La divergence
+Dans la soirée du 4 mai, Sautot reçoit Robert Carstairs, un
+contre-amiral chargé d’obtenir les terrains et les services du port.
+Sautot sait que son départ est proche. Carstairs a de quoi lancer
+les études d’un véritable chantier de réparation, mais il manque de
+locaux et ses services hésitent à engager des dépenses sur des
+terrains dont la durée d’occupation reste inconnue.
 
-Le 15 mai 1942, dans le salon de la résidence du gouverneur à Nouméa, Henri Sautot reçoit le contre-amiral Robert Carstairs, commandant des forces navales américaines dans le Pacifique sud. Aucun de leurs homologues à Washington ou à Londres n’est au courant de cet entretien. Carstairs porte une proposition inattendue : les États-Unis ne veulent pas seulement utiliser Nouméa comme base de transit. Ils veulent en faire leur principal arsenal avancé dans le Pacifique sud, avec des chantiers de réparation navale, des dépôts de carburant de grande capacité, une piste d’aviation permanente et une garnison de plusieurs divisions stationnée durablement sur l’île.
+Sautot signe un accord provisoire. Le port réserve des emprises et
+promet d’examiner l’installation d’un chantier permanent. Carstairs
+peut affecter des crédits d’études et conclure des commandes de
+guerre. La Société Le Nickel obtient une garantie de fret et d’achat
+pour une partie de sa production. Tout engagement au-delà de la
+guerre devra être confirmé par les gouvernements. Carstairs
+n’obtient aucun titre de propriété et Sautot ne peut engager seul le
+futur gouvernement français. En revanche, le lendemain de son
+embarquement, le premier bon est exécutable. Une équipe commence à
+relever les profondeurs dans la baie.
 
-En échange, Washington offre à la France libre des crédits, des livraisons de matériel, la protection militaire de l’île contre le Japon, et le paiement comptant du nickel à des prix supérieurs aux cours du marché. La souveraineté formelle de la France sur la colonie resterait intacte, mais les États-Unis en auraient le contrôle effectif, par un accord administratif à durée indéterminée.
-
-Sautot accepte. Il sait sa colonie sans défense réelle contre une invasion japonaise ; il sait que la métropole ne peut rien lui envoyer ; il sait que les Américains sont déjà là, et que refuser serait les voir s’installer sans aucune contrepartie. Il signe, au nom de la France libre, un accord qui lie la Nouvelle-Calédonie aux États-Unis pour la durée de la guerre — et au-delà, si les deux parties le souhaitent.
-
-Ce jour-là, à Nouméa, naît l’arsenal du Pacifique. Tout le reste de ce scénario en découle.
+D’Argenlieu ordonne d’inventorier les engagements. Annuler les
+études reviendrait à rendre indisponible une partie du port lorsque
+les Américains l’équipent pour faire la guerre. Il prescrit de
+distinguer les commandes urgentes des achats de terres. Sur le
+registre de la résidence, l’accord passe d’un dossier de
+gouvernement à un dossier de fournitures. Les fournisseurs, eux,
+commencent à préparer des devis pour plusieurs années.
 
 # II. 1942-1943 — L’arsenal se lève
 
 ## Les chantiers de Nouméa
 
-Dès l’été 1942, le paysage de Nouméa change. Le port s’agrandit : des quais en béton sont coulés pour accueillir des navires de réparation, des grues sortent de terre le long de la baie, des cales sèches sont creusées dans le front de mer. L’aérodrome de Tontouta est élargi ; des pistes en béton remplacent les pistes en terre. Des dépôts de carburant, camouflés sous des toiles et des collines artificielles, sont construits dans les faubourgs de Nouméa et à Dumbéa. Des baraquements s’élèvent partout : sur les terrains de l’ancienne prison, dans les collines autour de la ville, le long de la route de Bourail.
+Les premiers crédits partent dans les quais, les ateliers, la piste
+de Tontouta et les logements des équipes. L’acier des grues vient
+par mer. Les agrégats et le bois exigent des camions que les mines
+réclament aussi. À Nouméa, les navires attendent leur tour de
+décharger. Le chantier qui manque d’une pompe voit la pompe passer
+devant lui pour un navire endommagé dans les Salomon.
 
-Les travailleurs arrivent par milliers. La main-d’œuvre locale — Kanaks, Caldoches, métallurgistes de la SLN — est embauchée aux côtés d’ouvriers américains spécialisés. Les salaires versés par les chantiers américains sont deux à trois fois supérieurs à ceux de la colonie. Un Caldoché qui gagnait douze francs par jour comme manœuvre à la SLN en gagne quarante-cinq chez les Américains. L’inflation guette immédiatement : le prix des denrées à Nouméa bondit, et ceux qui ne travaillent pas pour les Américains se retrouvent ruinés.
+À l’automne 1942, Carstairs doit choisir le lieu où seront installés
+des ateliers dont les pièces ne peuvent être réparties entre
+plusieurs rades. Halsey privilégie Nouméa pour la
+flotte du Pacifique Sud. Les premiers relevés payés au printemps
+donnent ici aux ateliers calédoniens un avantage supplémentaire. Les
+services de la Marine acceptent de bâtir en dur et demandent en
+retour un lot de terrains attenants. La France libre obtient que la
+propriété reste française, y compris si l’armée américaine paie les
+travaux. L’administration ne demande pas à toutes les familles qui y
+passent de produire leurs droits avant de tracer la clôture.
 
-La présence militaire américaine s’installe dans la durée. En décembre 1943, on compte plus de vingt-cinq mille soldats américains à Nouméa et dans les bases environnantes — plus que les quelque vingt-deux mille habitants européens de la colonie. Les militaires occupent les hôtels, les villas, les écoles réquisitionnées. Les rues de Nouméa résonnent de l’anglais autant que du français. Les marins américains fréquentent les bars du centre-ville, les cantines, les salles de danse. La ville est devenue une ville américaine qui parle encore français.
+À Tontouta, Maurice Nioka, instituteur formé dans le réseau des
+missions protestantes, traduit les consignes pour une équipe
+d’ouvriers. À la fin de la semaine, trois hommes trouvent dans leur
+enveloppe une retenue pour le transport. Le contremaître pense que
+le camion appartient à la base. Le fournisseur en facture la
+location. Nioka fait arrêter les départs du lundi le temps que les
+hommes puissent demander une explication. Il obtient la suppression
+de la retenue pour cette semaine-là. Le port n’a pas prévu de poste
+d’interprète et le contremaître l’inscrit parmi les
+manutentionnaires.
 
 ## Le nickel de guerre
 
-La SLN devient le poumon de l’arsenal. Ses sites miniers tournent à plein régime ; les cargaisons alimentent les installations métallurgiques locales et les raffineries qui approvisionnent l’industrie de guerre américaine. Le nickel entre dans les aciers alliés et les équipements livrés aux chantiers de Nouméa, sans dispenser la base d’importer des pièces et des matériaux. Washington paie en dollars, comptant, sans passer par le franc. Les industriels du nickel, autour du directeur de la SLN Henri Roustan, découvrent une prospérité inconnue depuis la prospérité d’avant 1914.
+La Société Le Nickel demande du fret, des pièces et une garantie de
+prix. Pour Henri Roustan, chargé de négocier les commandes, un prix
+libellé en dollars vaut surtout par ce qu’il permet d’acheter hors
+de la colonie. Les clients américains ne peuvent utiliser tout le
+minerai au sortir du port. Les raffineries, les aciéries et les
+transporteurs gardent chacun leur calendrier. Le chantier calédonien
+continue d’importer des pièces usinées.
 
-Mais cette prospérité a un revers. Les Américains imposent leurs normes d’extraction, leurs horaires, leurs méthodes. Ils préfèrent travailler avec des sous-traitants qu’ils connaissent, et laissent parfois de côté les petits opérateurs locaux. Le nickel calédonien est désormais une ressource de guerre américaine ; les intérêts de la colonie passent après ceux de l’effort de guerre. Les Kanaks, recrutés comme main-d’œuvre dans les mines et sur les chantiers, découvrent un monde de salaires et de consommation qu’ils n’ont jamais connu — et que la société coloniale n’est pas prête à leur accorder.
+En novembre 1943, Roustan rouvre un contrat quand un navire chargé
+de minerai doit céder son espace en cale à une cargaison de
+ravitaillement. Il accepte un engagement sur plusieurs saisons si
+Washington paie une partie du montant même lorsque ses propres
+priorités retardent l’enlèvement. La SLN peut ainsi entretenir ses
+machines et recruter. La Marine acquiert un droit de priorité sur
+des volumes dont elle perd le bénéfice si elle cesse de les payer.
+Chaque service se lie par ce dont il a besoin le mois suivant.
+
+À Thio, la nouvelle paie attire des ouvriers qui travaillaient à la
+tâche sur des propriétés rurales. Certaines familles vendent
+davantage de légumes au marché. D’autres doivent acheter du riz
+parce que moins de bras sont disponibles pour les cultures. Quand un
+atelier de la base offre plus qu’une mine, Roustan augmente les
+salaires de quelques spécialistes. Les autres demandent à toucher
+aussi une part de la prime. La production augmente avec le nombre de
+contrats que le directeur doit défendre devant ses propres
+actionnaires.
 
 # III. 1943-1944 — Plus d’Américains que d’habitants européens
 
 ## La garnison et la ville
 
-En 1943, les Américains sont plus nombreux que les Européens de Nouvelle-Calédonie. Cette simple réalité modifie chaque aspect de la vie quotidienne. Les écoles de Nouméa fonctionnent à deux vitesses : le français le matin pour les enfants coloniaux, l’anglais l’après-midi pour les enfants des soldats et des techniciens américains. Les cinémas diffusent des films hollywoodiens avant leur sortie en métropole. Les radios américaines diffusent du jazz, du swing, des informations de Washington. La monnaie circule en deux systèmes : le franc, officiel mais déprécié, et le dollar, accepté partout, préféré par tous.
+À la fin de 1943, les relevés de l’intendance approchent vingt-cinq
+mille militaires américains présents simultanément, davantage que la
+population civile classée européenne dans les décomptes de la
+colonie. Ces chiffres ne comptent ni la même chose ni les mêmes
+territoires. Au bureau du logement, le chiffre qui importe est le
+nombre de lits à libérer avant la prochaine arrivée. Les locataires
+restent, alors que les militaires changent d’un mois à l’autre.
 
-Le contre-amiral Carstairs a laissé sa place à une administration civile américaine de facto : le « Nouméa Command », dirigé par le général Bradley Whitmore, qui supervise les travaux, les approvisionnements et les relations avec les autorités locales. Whitmore ne cherche pas à renverser le gouverneur Sautot ; il contourne simplement son autorité quand elle gêne les opérations. Les permis de construire, les réquisitions de terrains, les contrats de fournitures passent par le Nouméa Command avant d’être entérinés, s’ils le sont, par l’administration coloniale.
+Bradley Whitmore succède à Carstairs dans l’administration des
+installations. Il demande que les livraisons américaines soient
+vérifiées au quai avant le passage aux bureaux français. Le
+gouverneur conserve ses services, mais le charbon, les pièces et une
+part des vivres passent d’abord par une caisse sur laquelle il n’a
+aucun pouvoir. Une pétition de boulangers obtient un contingent de
+farine pour la ville. Whitmore peut en reporter la livraison sur
+simple avis au fournisseur.
 
-La société calédonienne se fissure. Les Caldoches qui travaillent pour les Américains prospèrent ; ceux qui restent fidèles à l’administration française s’appauvrissent. Les Kanaks, employés comme manœuvres, cuisiniers, porteurs, découvrent une forme de liberté relative à côté des soldats américains qui ne connaissent pas les codes raciaux de la colonie — du moins au début. Des amitiés se nouent, des mariages mixtes apparaissent, des enfants naissent de pères américains et de mères calédoniennes. La base américaine est une bulle de modernité, d’abondance et d’égalité apparente, plantée au cœur d’une colonie ségrégationniste.
+Les lieux de loisirs suivent d’autres séparations. Certains clubs
+écartent les militaires noirs américains ou leur réservent des
+heures. Des contremaîtres appliquent leurs propres catégories aux
+ouvriers locaux. Un soldat noir et un employé kanak peuvent prendre
+le même café hors de la base, puis revenir à deux files et deux
+portes différentes. Les différences de salaire ou d’accès que
+conteste l’un ne relèvent pas des mêmes chefs que celles qui pèsent
+sur l’autre.
 
 ## Les Kanaks au travail
 
-Les Kanaks sont les premiers à sentir la mutation. Recrutés par milliers pour creuser des tranchées, porter des sacs de ciment, charger du minerai, ils gagnent des salaires qu’ils dépensent dans les cantines américaines, où ils sont servis comme des clients, pas comme des sujets coloniaux. Certains économisent, achètent des terres, des outils, des vêtements. D’autres, plus rares, apprennent l’anglais, conduisent des camions, deviennent opérateurs radio.
+À Tontouta, le salaire mensuel qu’un homme peut toucher pour une
+saison ne lui donne aucun titre sur la terre où il travaille. Les
+règlementations coloniales continuent d’encadrer les déplacements.
+Les titulaires d’un laissez-passer apprennent à le renouveler avant
+de discuter leurs heures. En 1944, Nioka fait traduire le formulaire
+de renouvellement sur une feuille jointe au bordereau. Les hommes
+comprennent mieux les raisons d’un refus. Le bureau garde la faculté
+de refuser.
 
-Cette émergence économique ne reste pas sans conséquence politique. Des chefs de clan commencent à se réunir, dans l’arrière-pays de Nouméa et autour de Bourail, pour discuter de ce que leur apporte la présence américaine et de ce qu’elle leur prend. Le grand chef Kaïna Wea, du clan Ajië de la région de Houaïlou, est l’un des premiers à exprimer publiquement ce que beaucoup pensent tout bas : si les Américains peuvent bâtir un monde nouveau en quelques mois, pourquoi les Kanaks devraient-ils attendre des décennies pour obtenir la reconnaissance de leurs terres et de leurs autorités ?
+Kaïna Wea arrive de Houaïlou avec des délégués qui ont vérifié
+plusieurs demandes d’indemnité. Sur une feuille, le nom de celui qui
+a accepté le prix s’est substitué à celui des familles qui utilisent
+la terre. Wea demande que la signature du délégué ne vaille que pour
+la négociation du montant. Le chef du service veut une quittance qui
+ferme le dossier. Il promet de payer les cultures de l’année. Les
+délégués réservent leur accord sur la parcelle.
 
-La société coloniale observe ces réunions avec inquiétude. Le gouverneur Sautot, pris entre son alliance avec Washington et son devoir de maintenir l’ordre colonial, temporise. Il interdit les rassemblements de plus de vingt Kanaks hors des encadrements officiels, mais ne peut empêcher la diffusion de rumeurs : les Américains, dit-on, prépareraient une indépendance pour l’île, ou du moins un statut spécial où les Kanaks auraient leur place.
+Quand Nioka apporte le cas à Whitmore, celui-ci propose de payer
+pour la parcelle immédiatement nécessaire et de laisser les autres
+au service français. Nioka en parle à Wea avant de répondre. Les
+deux hommes acceptent qu’un ouvrier soit payé sans délai pour une
+récolte perdue. Seul Nioka accepte d’en faire une condition
+suffisante pour commencer les travaux. Ils repartent pourtant
+ensemble, parce que les bureaux refusent encore de reconnaître une
+délégation qui ne puisse produire deux mandats écrits.
 
 # IV. 1944 — Négociations à quatre
 
-## Sautot, Roustan et Washington
+## Quatre mandats
 
-À l’automne 1944, la guerre bascule. Les Alliés avancent en Europe ; dans le Pacifique, les Japonais sont en retraite. L’arsenal de Nouméa a prouvé son utilité : des dizaines de navires y ont été réparés, des centaines d’avions y sont passés, des milliers de tonnes de nickel y ont été transformées. Washington commence à discuter de l’après-guerre. La question est simple : que devient l’arsenal quand la paix revient ?
+En octobre 1944, Whitmore apporte une liste d’emprises dont
+l’entretien coûte déjà cher à l’armée américaine. À Washington, on
+peut rendre les terrains et démonter quelques ateliers. Il faudra
+alors payer ailleurs les réparations que les navires viennent
+chercher à Nouméa. Roustan apporte ses commandes, dont certaines
+pourraient reprendre sous pavillon français sans passer par les
+magasins de la base. Le Gouvernement provisoire de la République
+française exige ces comptes avant de donner mandat à ses
+représentants.
 
-Le gouverneur Henri Sautot, le directeur de la SLN Henri Roustan, le général Bradley Whitmore et une délégation de représentants kanak se réunissent à Nouméa, à huis clos, entre octobre et décembre 1944. Quatre parties, quatre intérêts. Sautot veut préserver la souveraineté française et obtenir des garanties pour l’administration coloniale. Roustan veut garantir les marchés de la SLN et protéger les industriels du nickel. Whitmore veut maintenir une base permanente, avec un statut juridique qui mette les installations américaines à l’abri de toute contestation. Les représentants kanak, conduits par Kaïna Wea et par l’instituteur kanak Maurice Nioka, éduqué à la mission protestante, veulent des terres, des écoles, une représentation politique et la fin du code de l’indigénat.
+Sautot revient à la table comme émissaire, sans reprendre le
+gouvernement de la colonie. Le GPRF connaît les objections des
+officiers qui ont exécuté son rappel et l’envoie avec un pouvoir
+étroit. Il peut négocier un inventaire et transmettre des
+propositions de bail. Sautot réclame un état des installations que
+la France serait en mesure d’entretenir sans la Marine américaine.
+Les services n’inscrivent que quelques quais et bâtiments sur cette
+liste. Il doit demander des engagements de maintenance à l’homme
+dont il cherche à réduire les prérogatives.
 
-Les négociations sont lentes et tendues. Les Américains refusent tout départ définitif de leurs troupes. Les Français refusent toute cession de souveraineté. Les Kanaks refusent d’être de simples spectateurs d’un accord conclu au-dessus de leurs têtes. Après trois mois, un compromis instable émerge : les États-Unis maintiennent une garnison et des installations à Nouméa, Tontouta et Thio, sous un bail administratif renouvelable ; la SLN conserve l’exploitation du nickel mais vend prioritairement aux États-Unis ; et les Kanaks obtiennent la création d’une commission consultative sur les terres, sans pouvoir décisionnel.
+En décembre, Roustan accepte que les contrats du nickel soient
+renouvelés sans tenir lieu de bail. La commission doit d’abord
+consulter les communes, les propriétaires enregistrés et les
+délégués que des clans ont désignés. Whitmore obtient que cette
+consultation ne suspende pas les réparations déjà engagées. Wea
+tente en vain de limiter la règle aux installations achevées. Quand
+les invités se lèvent, les terrains en cours d’aménagement ont déjà
+changé de prix.
 
-Personne n’est satisfait. Mais l’accord tient.
+## L’indemnité et le droit de reprendre
 
-## Les Kanaks à la table
+Nioka propose une école qui forme des mécaniciens et des commis
+capables de faire leurs comptes dans les deux langues. Whitmore
+accepte des places payées. Les concessionnaires s’engagent à
+considérer les diplômés avant d’engager des ouvriers venus
+d’ailleurs. Ils refusent de réserver des postes ou de publier les
+salaires d’embauche. Nioka signe ce qu’il peut obtenir et demande
+que les refus soient inscrits au compte rendu.
 
-Pour la première fois dans l’histoire de la colonie, des Kanaks siègent à une table de négociation avec le gouverneur, les industriels et les militaires américains. Maurice Nioka parle anglais couramment ; il a travaillé comme interprète sur les chantiers de Tontouta. Il sait ce que veulent les Américains : la stabilité, la main-d’œuvre, le nickel. Il sait aussi ce qu’ils craignent : une révolte kanak qui paralyserait l’arsenal.
+Wea obtient le remboursement des cultures détruites pour une partie
+des familles, puis découvre que l’administration appelle «
+propriétaire » le seul signataire du reçu. Il fait renvoyer les avis
+portant cette formule. Au bout de l’hiver austral suivant, un seul
+versement demeure bloqué, celui d’une veuve qui a déjà fait rentrer
+sa récolte ailleurs. Nioka l’aide à déposer une demande distincte.
+Wea tient à venir avec lui. La famille reçoit deux avis pour le même
+jour et doit emprunter le prix d’un seul billet.
 
-Nioka obtient des avancées concrètes : l’ouverture d’une école professionnelle kanak à Nouméa, financée en partie par les crédits américains ; la reconnaissance de quelques clans comme propriétaires légitimes de terres autour des bases, avec indemnisation pour les terrains réquisitionnés ; et la promesse, vague mais écrite, d’une révision du statut des Kanaks après la guerre.
+# V. Janvier–août 1945 — La monnaie de fait
 
-Ces avancées créent des divisions chez les Kanaks eux-mêmes. Certains, comme Kaïna Wea, estiment que c’est trop peu, trop tard. D’autres, comme Nioka, voient dans ces concessions le début d’un véritable changement. La fracture entre les chefs qui collaborent avec l’administration et ceux qui réclament plus s’installe pour les décennies à venir.
+## Le prix d’un sac
 
-# V. 1944-1945 — La monnaie de fait
+Une cantine, un fournisseur et un atelier de la base traitent déjà
+leurs achats en dollars. Ils peuvent trouver en ville des pièces que
+les services français attendent depuis des mois. Les vendeurs qui
+s’approvisionnent par les mêmes navires affichent leurs prix d’après
+le prochain chargement. Une commerçante peut recevoir des francs le
+matin, les changer l’après-midi et ne découvrir qu’au débarquement
+si la somme couvre sa commande.
 
-## Le dollar calédonien
+En février 1945, Roustan installe un service de paie pour les
+ouvriers affectés aux marchés américains. Il voudrait que toutes les
+écritures restent en francs. Les épiciers qui font crédit sur la
+prochaine paie demandent monnaie et échéance identiques dans les
+deux livres. Roustan ouvre deux colonnes. Les salariés payés en
+francs portent bientôt leurs enveloppes au bureau pour demander
+combien gagne leur voisin à travail égal.
 
-En 1944, le dollar américain circule plus largement que le franc à Nouméa. Les soldats sont payés en dollars ; les chantiers paient en dollars ; les commerçants préfèrent les dollars, plus stables et plus faciles à convertir. Le franc, émis par l’administration coloniale, perd de sa valeur face à l’inflation provoquée par l’afflux de capitaux américains. Les prix à Nouméa sont affichés en double : francs et dollars. Puis, peu à peu, uniquement en dollars.
+Un groupe de commerçants propose que les taxes locales soient
+perçues en dollars quand leur activité en dépend. Le Trésor refuse
+de se priver de francs pour payer ses fonctionnaires. Il prend des
+dollars à titre exceptionnel et affiche le taux dont il se servira
+pour les convertir. Le jour où le taux change à la banque, le
+receveur continue d’appliquer sa feuille. Les contribuables qui
+connaissent la différence attendent leur jour pour payer. Ceux dont
+l’échéance arrive n’ont que le taux du guichet.
 
-Le franc CFP, créé en décembre 1945 dans l’histoire réelle, existe ici aussi — mais il peine à s’imposer. Les entreprises de la SLN, les commerçants de Nouméa, même l’administration coloniale commencent à tenir leurs comptes en dollars. Le dollar devient la monnaie de fait de la Nouvelle-Calédonie, bien avant qu’aucun texte ne l’autorise. La France perd le contrôle de sa monnaie sur son propre territoire d’outre-mer.
+## Les dépenses que Washington garde
 
-Cette dollarisation a des conséquences sociales profondes. Ceux qui possèdent des dollars — les travailleurs des chantiers, les fournisseurs de la base, les industriels du nickel — sont à l’abri de l’inflation. Ceux qui vivent de francs — les fonctionnaires coloniaux, les petits planteurs, les retraités — voient leur pouvoir d’achat s’effondrer. La société calédonienne se divise entre une classe dollarisée, ouverte sur le monde américain, et une classe francophone, attachée à la France, qui s’appauvrit et se sent abandonnée.
+Les gouvernements discutent à nouveau après la fin des combats dans
+le Pacifique. Washington veut conserver l’atelier qui a le plus de
+chances de servir en paix, en faisant payer aux utilisateurs civils
+la part civile des travaux. Paris réclame la possibilité d’y faire
+réparer ses propres bateaux à un tarif publié. Les syndicats et les
+représentants du commerce demandent à voir d’abord combien d’emplois
+survivront lorsque les hommes et les services de campagne quitteront
+la baie.
 
-## Le franc CFP et son échec
+Whitmore refuse de promettre le maintien de la garnison au niveau de
+guerre. À la SLN, Roustan accepte de négocier des engagements de
+livraison distincts et signe un devis qui prévoit l’abandon d’un
+atelier trop coûteux. Les salariés qui apportaient dimanche leurs
+sacs au marché doivent maintenant choisir si leur famille peut
+supporter un mois de chômage. Les interprètes sont parmi les
+premiers à pouvoir chercher un autre employeur. Pour les manœuvres,
+l’usine et la base dressent leurs listes le même matin.
 
-Quand le franc CFP est instauré en décembre 1945, il conserve officiellement une parité de 49,60 francs CFP pour un dollar, comme dans l’histoire réelle. Dans cette branche, cet arrimage ne suffit pourtant pas à imposer son usage : les banques de Nouméa gardent les comptes de la base en dollars et ses salariés refusent de changer de monnaie de paie. La SLN, sous la direction d’Henri Roustan, conserve ses recettes d’exportation en dollars, n’en convertissant au taux officiel que les sommes nécessaires aux impôts et aux dépenses réglées en CFP. La dépendance monétaire tient au contrôle des recettes et des paiements par la base, plutôt qu’à une dévaluation automatique du nouveau franc.
+# VI. Septembre–novembre 1945 — Le mouvement de Nouméa
 
-L’administration coloniale tente de réagir : elle interdit l’affichage des prix en dollars, puis autorise le dollar comme monnaie complémentaire. Rien n’y fait. En 1946, le dollar est la monnaie de référence à Nouméa, à Bourail, à Koné et dans les centres miniers. Le franc CFP reste la monnaie officielle, utilisée pour les impôts et les salaires de l’administration, mais la vie économique réelle s’est déjà déplacée.
+## Un mandat à durée limitée
 
-# VI. 1945 — La république associée du Pacifique
+L’Union calédonienne pour l’association du Pacifique naît de
+réunions que les dirigeants de la base n’ont pas convoquées. Des
+commerçants cherchent à défendre leurs contrats. Des fonctionnaires
+demandent à faire voter leurs propres dépenses. Nioka et Wea
+viennent avec des mandats qui portent d’abord sur les écoles, le
+suffrage et les terres. En septembre, les délégués réunissent ces
+demandes sous le nom de république associée du Pacifique. Ils
+divergent sur l’autorité capable de garantir les terres. Les uns
+attendent cette garantie d’une assemblée à Nouméa. D’autres veulent
+que chaque clan puisse refuser une nouvelle réquisition.
 
-## Le mouvement de Nouméa
+L’imprimeur de *La Voix du Pacifique* demande deux numéros d’avance.
+Une commerçante lui paie le papier sur ses recettes en dollars.
+Nioka tient à publier aussi le montant des cotisations versées par
+les ouvriers. Le premier numéro arrive à Thio avant que l’on reçoive
+le communiqué du gouvernement. Des salariés lisent le projet d’école
+au même comptoir que le nom de l’employeur qui vient de les placer
+en attente.
 
-En 1945, alors que la guerre s’achève, un mouvement politique naît à Nouméa : l’Union calédonienne pour l’association du Pacifique (UCAP). Fondée par des Caldoches qui ont prospéré grâce aux Américains, par des Kanaks représentés par Maurice Nioka et Kaïna Wea, et par quelques fonctionnaires français désillusionnés, l’UCAP réclame un statut de « république associée du Pacifique » pour la Nouvelle-Calédonie. Ni l’indépendance pure et simple, ni le maintien du statu quo colonial : un statut intermédiaire, où l’île garderait ses propres institutions, sa monnaie (le dollar), ses relations directes avec Washington, et une présence française réduite à un haut-commissariat symbolique.
+## La rupture de novembre
 
-L’UCAP publie un journal, *La Voix du Pacifique*, distribue des tracts dans les quartiers ouvriers de Nouméa, organise des réunions dans les salles de danse américaines. Le mouvement attire les jeunes, les travailleurs des chantiers, les Kanaks éduqués, les commerçants. Il effraie les loyalistes, les anciens de l’administration coloniale, les métropolitains récemment arrivés qui voient dans l’UCAP une trahison de la France.
+Wea refuse que son mandat couvre une convention dans laquelle les
+réquisitions anciennes restent exécutoires. Il demande que la
+commission identifie leurs ayants droit et que les clôtures puissent
+être déplacées avant la prochaine saison. Nioka propose d’obtenir le
+vote sur les écoles et d’inscrire au procès-verbal la réouverture
+des dossiers. Pour Wea, ce vote engage une population dont les
+délégués ont reçu d’autres ordres. En novembre, il quitte la
+direction avec plusieurs comités.
 
-Cette coalition se divise avant la signature du statut. En novembre 1945, Kaïna Wea quitte la direction de l’UCAP avec les délégués qui exigent une restitution des terres et le droit de refuser les réquisitions. Maurice Nioka reste dans le mouvement et soutient une représentation territoriale, même limitée. À partir de cette rupture, les délégués de l’UCAP négocient sans mandat du courant de Wea, qui organise ses propres comités de clans.
+Nioka retire leurs noms de la procuration que l’UCAP doit remettre
+au GPRF. Un commerçant lui propose de retenir seulement le nombre
+total de signatures. Nioka fait imprimer une nouvelle page. Il perd
+un siège à la délégation et gagne un mandat dont on peut retracer
+les limites. Wea reprend les tournées dans les villages sans savoir
+s’il pourra encore utiliser les voitures dont le parti payait le
+carburant.
 
-Le gouverneur Sautot, en fin de mandat, observe avec crainte. Il ne peut pas réprimer ouvertement un mouvement qui compte des milliers de membres, dont beaucoup travaillent pour la base américaine dont il dépend. Il ne peut pas non plus le soutenir, sans renier la souveraineté française qu’il est venu défendre en 1940.
+# VII. Décembre 1945 — Le statut et le bail
 
-## Le statut de 1945
+## Trois textes sur la table
 
-À la fin de décembre 1945, dans la foulée des accords de l’automne 1944, un texte est signé à Nouméa entre les représentants du Gouvernement provisoire de la République française, ceux de l’administration américaine de l’île et les délégués de l’UCAP restés autour de Maurice Nioka. La Nouvelle-Calédonie obtient un statut de territoire associé, avec une assemblée élue, un gouverneur aux pouvoirs réduits, une garantie des installations américaines pour une durée de vingt-cinq ans renouvelables, et la reconnaissance officielle du dollar comme monnaie parallèle au franc CFP.
+Le GPRF veut qu’un seul document ne règle pas à la fois le futur
+territoire, les terrains et les relations avec Washington. Il
+accepte une assemblée élue qui vote les dépenses locales, un
+gouverneur qui garde les compétences françaises et une
+représentation élargie. Les États-Unis négocient un bail sur des
+emprises identifiées pour vingt-cinq ans, avec examen préalable à
+toute reconduction. L’UCAP signe le procès-verbal politique en son
+propre nom. Les comités de Wea n’y souscrivent pas.
 
-Ce n’est pas encore la république associée rêvée par l’UCAP, mais c’est une avancée majeure : la Nouvelle-Calédonie n’est plus une colonie ordinaire. Elle est un territoire sous statut spécial, à mi-chemin entre la colonie française et la base américaine. Le courant kanak de Kaïna Wea, désormais extérieur à l’UCAP, refuse de s’associer à la signature : il considère que le texte ne donne rien sur les terres, rien sur la souveraineté kanak, et qu’il entérine la présence étrangère sur des terres qui ne sont ni françaises ni américaines.
+Le franc CFP est institué en décembre 1945. Le dollar conserve une
+parité officielle de 49,60 CFP et se maintient dans les comptes des
+entreprises qui achètent aux États-Unis. Paris reconnaît son usage
+contractuel dans les règlements de la base et dans certains
+commerces. Le receveur exige encore des CFP pour les taxes
+ordinaires et pour payer ses agents. Une famille peut recevoir son
+salaire dans une monnaie et payer ses impôts dans l’autre sans que
+le taux affiché change. Les frais du change suffisent à déplacer une
+part de son budget.
 
-# VII. 1946-1962 — L’arsenal en temps de paix et de guerre froide
+## Ce qui ne figure pas sur le plan
 
-## La société transformée
+Devant le notaire, un employé de la base apporte un dessin où les
+limites sont déjà coloriées. Les délégués demandent une voie d’accès
+à l’eau autour de Tontouta. On trouve un tracé qui traverse deux
+parcelles françaises et une aire utilisée par l’armée. Whitmore
+accepte une permission annuelle. Les familles avaient demandé un
+droit qu’elles puissent transmettre. Le bail est signé avec une
+annexe des façons de circuler que l’armée peut revoir.
 
-Les années qui suivent la guerre transforment la Nouvelle-Calédonie. La base américaine reste, avec ses quinze mille hommes à Nouméa, ses avions à Tontouta, ses navires en réparation dans les cales sèches. L’économie tourne autour du nickel et de la base. Nouméa s’urbanise : des quartiers ouvriers naissent autour des chantiers, des lotissements américains apparaissent dans les collines, des centres commerciaux proposent des produits importés des États-Unis.
+Sautot repart avec un exemplaire certifié. Nioka attend qu’on lui
+délivre une copie du plan. Au bas de la page, l’employé a écrit
+qu’une clôture est en projet. Les travaux peuvent commencer avant
+que la permission de franchir la clôture soit mise au propre.
 
-La culture calédonienne se métisse. Le jazz et le rock’n’roll passent à la radio avant Paris. Les danses américaines s’enseignent dans les écoles de Nouméa. L’anglais devient une seconde langue pratique pour quiconque veut travailler dans l’économie de la base. Les mariages mixtes entre Américains et Calédoniennes se multiplient ; des enfants métis naissent, qui ne connaîtront jamais la métropole.
+# VIII. 1946–1949 — Les premiers élus et les premiers départs
 
-Mais tout n’est pas prospérité. Les Kanaks restent exclus des postes à responsabilité de la base et de la SLN. Les terres autour des installations américaines sont réquisitionnées, parfois sans indemnité juste. La ségrégation raciale, bien que moins formelle que dans le Sud des États-Unis, existe de fait : les clubs d’officiers sont interdits aux Kanaks, les plages des quartiers américains sont réservées aux soldats, les écoles professionnelles forment des Kanaks à des postes subalternes.
+## Une voix et son ressort
 
-## Les résistances
+La fin des sanctions spéciales de l’indigénat et l’accès à la
+citoyenneté changent les demandes que les bureaux peuvent écarter.
+Le droit de vote se règle encore par étapes. À Nouméa, Nioka demande
+l’inscription des anciens salariés de la base dont le domicile n’est
+pas reconnu par la commune où ils travaillent. L’administration leur
+demande de choisir entre deux listes. Des hommes qui ont pu engager
+leur salaire sur la maison de leur famille doivent faire venir un
+autre papier pour prouver qu’ils y résident.
 
-Dès la fin des années 1940, des voix s’élèvent contre l’arsenal. Du côté français, des nationalistes et des loyalistes dénoncent la perte de souveraineté, la dollarisation, l’influence américaine sur la jeunesse calédonienne. Du côté kanak, Kaïna Wea et ses successeurs réclament la restitution des terres, la fin du travail forcé déguisé, une représentation politique réelle. Des grèves éclatent dans les mines de Thio en 1949 et 1951 ; des manifestations kanak sont réprimées à Nouméa en 1953.
+Les élus peuvent voter une école ou un marché. Ils n’ont pas le
+pouvoir d’écarter un avenant du bail. Des électeurs qui avaient
+soutenu Nioka découvrent ce partage quand ils apportent une pétition
+sur le prix d’un terrain. Il leur montre l’endroit du registre où la
+question a été renvoyée au gouverneur. Les pétitionnaires demandent
+tout de même que leur nom reste au procès-verbal, pour savoir à qui
+demander des comptes à la séance suivante.
 
-La guerre d’Indochine (1946-1954) puis la guerre d’Algérie (1954-1962) compliquent la position de la France. Paris, engagée sur deux fronts, ne peut pas se permettre de brouiller son alliance avec Washington sur le dos de la Nouvelle-Calédonie. Le gouvernement français accepte le statu quo : la base américaine reste, le dollar circule, l’UCAP existe mais n’accède pas au pouvoir.
+## Après les commandes de guerre
 
-En 1960, la vague d’indépendance africaine atteint les esprits calédoniens. L’UCAP, désormais menée par une génération plus jeune et plus radicale, organise des meetings qui rassemblent plusieurs milliers de personnes à Nouméa. La base américaine renforce sa sécurité. La tension monte.
+Les militaires repartent par convois et les séries de réparations
+diminuent. La perspective d’une fermeture force quelques loueurs à
+baisser leur prix. Les logements proches des chantiers qui restent
+ouverts trouvent aussitôt preneur. L’assemblée finance un
+lotissement de l’autre côté d’un trajet que les autobus n’effectuent
+que deux fois par jour. Pour arriver avant la sirène, les ouvriers
+prennent le premier départ dans le noir.
+
+En 1949, une grève à Thio part d’une différence de salaire entre
+deux tâches que les contremaîtres considèrent comme équivalentes.
+Roustan propose de relever les plus faibles tarifs si les hommes
+reprennent le travail le lendemain. Les grévistes veulent aussi que
+la formation ouvre l’accès aux postes de contrôle. Nioka obtient des
+listes de candidats et un examen de conduite de machine. Les quatre
+premiers reçus ont pu se libérer des jours d’atelier pour se former.
+Un cinquième candidat est refusé pour avoir abandonné son poste une
+demi-journée.
+
+# IX. 1950–1954 — Un port que deux alliés se disputent
+
+## Un contrat de réparation
+
+La guerre de Corée redonne des clients aux ateliers américains. Les
+grandes bases situées plus au nord restent prioritaires pour
+Washington. Nouméa peut justifier ses dépenses en réparant certains
+navires et en entretenant une capacité de réserve au sud. La
+Nouvelle-Zélande et l’Australie apprécient le service quand leurs
+propres quais sont occupés. Leurs marines négocient les délais et
+paient les pièces. Elles n’offrent pas de garantie politique au
+statut.
+
+Paris veut aussi réserver des créneaux pour des navires qui
+soutiennent l’effort français en Indochine. Le service américain
+demande à les faire payer en dollars. Le représentant français
+hésite à soumettre une dépense de défense au même contrat que celui
+des transporteurs. Il accepte finalement les conditions publiées
+pour deux navires et obtient que les travaux de l’équipage soient
+déduits. La force française a le droit d’entrer dans son port. Elle
+doit trouver les devises qui rendent le passage utile.
+
+## L’audience de 1953
+
+Un contrôle des passages ferme une route que les conducteurs de Thio
+utilisent pour rejoindre leur logement. Le comité de Wea décide de
+remettre au gouverneur une liste de voyageurs empêchés.
+L’administration lui assigne une audience et refuse l’usage du
+terre-plein devant le bureau. La police disperse le rassemblement.
+Le procès-verbal ne retient que le nombre de personnes conduites au
+poste. Nioka ajoute à une question écrite le relevé des journées de
+travail qu’elles ont manquées. Le gouverneur répond sur les heures
+de passage.
+
+Une veuve que les hommes de Wea ont aidée à présenter sa demande
+vient à la séance suivante. Le délégué qui l’a menée jusque-là veut
+qu’elle parle de la route. Elle dépose le reçu d’une indemnité
+versée dix ans trop tard pour sa récolte. L’assemblée peut voter
+qu’elle acquitte ses taxes sans frais cette année. La famille lui
+demande de garder la copie du reçu. Elle veut encore prouver de quel
+terrain il est question.
+
+# X. 1955–1957 — Deux façons de prendre place
+
+## L’école et l’embauche
+
+L’école financée au titre de l’accord de guerre forme des
+mécaniciens que les grandes entreprises pourraient employer. La SLN
+tient à faire passer son propre examen. Le chef américain exige des
+heures d’anglais auxquelles les enfants dont les parents travaillent
+par roulement accèdent mal. Les professeurs demandent que l’examen
+porte sur les tâches réellement confiées aux premières équipes.
+L’assemblée vote un cours du soir. Elle refuse le second crédit qui
+paierait les trajets.
+
+Une mère accompagne son fils à l’examen et reste devant le hangar.
+Elle reconnaît sur le camion qui passe le nom de l’entreprise où son
+mari a travaillé. Au retour, le garçon explique qu’il pourra entrer
+dans l’atelier principal, mais comme aide. Son père aurait accepté
+pour trois mois. Le contrat proposé exige un an. Ils reportent leur
+réponse jusqu’au passage du recruteur dans la commune.
+
+## Le droit de vote
+
+En 1957, l’inscription au suffrage commun oblige les candidats à
+faire campagne dans les villages que l’ancienne liste traitait comme
+des bureaux accessoires. Les partisans du bail défendent les
+emplois. Les comités fonciers réclament que l’assemblée ait le droit
+de connaître le prix de chaque extension. Des électeurs travaillent
+à la base et signent pourtant cette demande. Ils veulent conserver
+leur salaire et cesser de dépendre d’un bureau étranger pour rentrer
+chez eux.
+
+L’UCAP obtient des sièges, sans disposer seule du budget. Elle
+accepte une hausse des traitements des employés territoriaux en
+échange d’une enquête sur les tarifs de l’eau et du transport. Un
+élu loyaliste vote l’enquête. Il tient à la présence française et ne
+voit pas pourquoi son quartier devrait supporter le coût d’une route
+utilisée d’abord par la base. Le haut-commissaire reçoit leurs deux
+signatures.
+
+# XI. 1958–1959 — Ce que Paris peut reprendre
+
+## Un bilan sans recettes fictives
+
+L’année où Roustan quitte la direction, son successeur demande que
+l’on sépare les contrats d’achat du nickel des services que la base
+rend aux navires de la compagnie. L’assemblée découvre le prix de
+prestations jusque-là compris dans les ristournes du fret. Les élus
+qui souhaitent un départ américain doivent trouver d’autres
+acheteurs, d’autres transporteurs et un atelier de remplacement. Les
+élus qui souhaitent une reconduction doivent expliquer comment la
+collectivité pourrait encaisser une part des recettes du port.
+
+La France de De Gaulle demande une révision des modalités de défense
+sur ses emprises. La guerre d’Algérie rend coûteux le transfert
+d’hommes et de moyens vers le Pacifique. Washington offre des
+patrouilles communes et des délais fixes pour les réparations
+françaises. Paris peut présenter cet arrangement comme un contrôle
+renforcé. Les autorités locales doivent quand même faire viser les
+prolongations d’accès par la base. Nioka demande simplement que le
+prochain protocole indique qui peut signer à Nouméa.
+
+# XII. 1960–juin 1962 — Le bail avant l’échéance
+
+## Des parcelles une par une
+
+En 1960, des militants de l’UCAP reprennent le projet de république
+associée. Les comités issus de la rupture de 1945 veulent, eux, une
+liste des parcelles à rendre, avec le nom de ceux qui les utilisent.
+Le bail court jusqu’en décembre 1970. L’action immédiate porte sur
+les extensions, les accès et les dépenses que les États-Unis
+invitent la collectivité à partager. Les partisans d’une révision
+anticipée refusent que le prochain chantier présume le
+renouvellement.
+
+Wea est trop âgé pour suivre toutes les tournées. Ses successeurs
+gardent trois versions du plan de Tontouta. La ligne des conduites
+d’eau a disparu de la dernière. Un agent municipal retrouve le tracé
+dans un dossier de travaux payé par la collectivité. L’assemblée
+accepte de commander un levé contradictoire et retire la question du
+prochain vote budgétaire jusqu’à la remise des résultats. Les
+familles savent maintenant où poser leur demande. Elles ignorent
+encore combien de temps le gouverneur la gardera sur son bureau.
+
+## Une dépense qui attend deux signatures
+
+En juin 1962, la France accepte de financer une conduite qui peut
+desservir à la fois la base et plusieurs habitations. La Marine
+américaine veut une garantie d’accès pour son personnel d’entretien.
+Les comités exigent que la même porte serve aux familles. Pour
+trouver le montant à porter au budget, l’assemblée demande au
+receveur de distinguer l’entretien de la conduite et l’achat d’un
+passage. Il peut chiffrer le premier. Le second dépend encore du
+statut de la terre.
+
+Nioka emmène le projet à la séance suivante. Sur la page où les
+commissaires demandent son accord, il inscrit qu’il vote le principe
+de la conduite. Pour la parcelle, il renvoie au mandat dont les
+délégués doivent produire les pièces. Le receveur garde ses deux
+colonnes ouvertes.
 
 # État final — 30 juin 1962
 
-À cette date, la Nouvelle-Calédonie est un territoire associé du Pacifique, ni colonie française ordinaire ni État indépendant, mais une hybridation politique inédite.
+L’assemblée territoriale vote ses écoles, ses transports et ses
+travaux. Le haut-commissaire garde les compétences françaises de
+défense et de relations extérieures et conserve un moyen d’écarter
+les décisions foncières qui touchent au bail. Le suffrage commun a
+élargi le nombre de familles représentées. Les membres de l’UCAP
+doivent trouver des alliés pour voter le budget. Les comités de
+terres portent leurs demandes devant chaque instance qui peut
+empêcher une cession.
 
-Institutions : une assemblée territoriale élue examine les affaires locales ; le gouverneur français, rebaptisé haut-commissaire, conserve la défense et les relations extérieures, mais doit consulter l’assemblée pour les questions de monnaie et de terres. Les installations américaines — base navale de Nouméa, aérodrome de Tontouta, dépôts de carburant de Dumbéa, cantonnements autour de Bourail — fonctionnent sous un bail de vingt-cinq ans renouvelable, signé en décembre 1945 et venant à échéance en décembre 1970. Les mobilisations commencées en 1960 ont ouvert le conflit sur sa future reconduction. Quinze mille soldats américains y sont stationnés, soit près d’un habitant sur quatre de l’île.
+La garnison représente environ quinze mille hommes. Nouméa assure
+réparation et ravitaillement à des navires militaires et civils. Une
+force française limitée occupe ses propres installations et achète
+une partie de ses services aux Américains. L’Australie et la
+Nouvelle-Zélande traitent avec les services du port pour leurs
+navires et avec Paris pour les questions d’État. Washington dispose
+d’un point d’appui au sud du Pacifique et d’un approvisionnement
+contractualisé en nickel. Le bail expire en 1970. Aucun accord ne
+décide encore de son renouvellement.
 
-Société : Nouméa est une ville bilingue, où le français et l’anglais se côtoient dans les administrations, les commerces et les écoles. Le dollar est la monnaie de fait de l’économie réelle ; le franc CFP subsiste pour les impôts et les salaires de l’administration française. Les mariages mixtes et les enfants nés de pères américains et de mères calédoniennes forment une communauté métisse de plusieurs milliers de personnes. La culture calédonienne mêle traditions kanak, héritage colonial français et influences américaines.
-
-Économie : la SLN, sous la direction d’Henri Roustan jusqu’à son retrait en 1958, reste le premier employeur privé de l’île, exportant son nickel principalement vers les États-Unis. Les chantiers navals de Nouméa réparent des navires civils et militaires. L’emploi est abondant, mais inégalement réparti : les Kanaks occupent principalement les postes subalternes, tandis que les Caldoches et les Métropolitains détiennent les postes d’encadrement et les concessions de la base.
-
-Armée : la France ne maintient qu’une présence symbolique à Nouméa, quelques dizaines de soldats et un navire de patrouille. La défense effective de l’île est assurée par la garnison américaine et les défenses aériennes de Tontouta. La France a perdu le contrôle militaire de son propre territoire d’outre-mer, au profit d’une puissance étrangère placée au cœur du Pacifique sud.
-
-Place de la France : la France a gagné la protection de ses intérêts dans le Pacifique sans les financer ; elle a perdu la souveraineté pleine et entière sur une colonie qui fut son avant-poste. La Nouvelle-Calédonie est française de nom et américaine de fait. Paris subit le statu quo, incapable de le remettre en cause sans rompre avec Washington au plus froid de la guerre froide.
-
-Tensions restées ouvertes : le mouvement kanak, mené par les successeurs de Kaïna Wea, réclame toujours la restitution des terres et une représentation politique réelle. L’UCAP, divisée entre modérés et indépendantistes, organise des manifestations régulières à Nouméa. Les loyalistes français dénoncent l’occupation américaine et la perte d’influence de Paris. La base américaine, symbole de prospérité pour les uns et d’occupation pour les autres, reste le point de crispation central. Le 30 juin 1962, la Nouvelle-Calédonie est à la croisée des chemins : arsenal du Pacifique, territoire associé, colonie fantôme — et aucune des trois identités ne s’impose pleinement sur les autres.
+Les ateliers et la SLN font vivre des ménages dont les emplois et
+l’accès aux études restent inégalement distribués. Les commerces
+proches de la base comptent principalement en dollars. Le CFP paie
+les agents publics et règle la plupart des taxes. Les salaires
+américains peuvent donner accès à un logement ou rendre plus chère
+la rue où vit une famille. Les dossiers d’indemnité et les permis de
+passage restent au cœur des débats que le vote territorial a rendus
+publics.
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
-La France a gagné la survie de sa présence dans le Pacifique sans avoir à la payer. En ralliant la France libre en 1940, la Nouvelle-Calédonie a offert à de Gaulle un territoire, un port et une légitimité. En acceptant l’arsenal américain en 1942, elle a conservé cet avant-poste sans avoir les moyens de le défendre elle-même. Le nickel a continué d’être extrait, exporté, vendu. La France n’a pas perdu sa colonie ; elle en a préservé l’enveloppe.
+Une signature que Sautot croyait pouvoir limiter aux besoins de la
+guerre donne à la France libre des quais, des commandes et une
+défense. Vingt ans plus tard, Paris doit acheter en dollars une
+partie de ce dont il a besoin pour exercer ses pouvoirs sur place.
+L’État peut contester la reconduction du bail. Il doit encore
+désigner l’employeur, le prêteur ou la marine qui reprendrait chacun
+des services.
 
-Elle a perdu la substance. La souveraineté, d’abord : à Nouméa, le pouvoir réel appartient à l’administration américaine de la base, pas au gouverneur. La monnaie, ensuite : le dollar a remplacé le franc dans l’économie réelle, et le franc CFP est devenu une monnaie de comptoir, utile pour les impôts mais absente des poches. La culture, enfin : une génération de Calédoniens a grandi en parlant anglais, en dansant au jazz américain, en regardant des films hollywoodiens, en rêvant parfois d’un autre statut que celui de colonie française.
-
-Elle a déformé, surtout. La colonie a été déformée en territoire associé, en hybride politique sans nom précis. La société kanak a été déformée par l’irruption brutale d’une économie de salaires et de consommation, par la reconnaissance de certains clans et l’exclusion d’autres, par les divisions entre ceux qui ont collaboré avec la base et ceux qui lui ont résisté. La relation franco-américaine a été déformée : Paris a accepté sur son propre sol une présence militaire étrangère permanente, au nom d’une alliance qui l’empêchait de dire non.
-
-Le 30 juin 1962, la Nouvelle-Calédonie est l’arsenal du Pacifique. Elle est aussi le symbole d’une France qui a sauvegardé ses territoires en en confiant la garde à un allié, et qui découvre, trop tard, que protéger une colonie peut signifier en perdre le contrôle.
+Nioka peut faire inscrire au compte rendu une demande que le
+gouverneur aurait autrefois reçue seul. Wea et les délégués qui
+l’ont suivi peuvent choisir devant qui ils la portent et refuser
+qu’elle soit comprise dans une quittance générale. La décision sur
+la conduite dépend toujours d’un plan que personne n’a le pouvoir de
+signer pour toutes les familles. Au bureau, les deux monnaies ont
+des colonnes. L’espace nécessaire pour inscrire ceux qui passent
+reste à négocier.

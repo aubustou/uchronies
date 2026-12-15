@@ -1,0 +1,6 @@
+schema_version: 1
+slug: equateur
+nom: Équateur
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Équateur_(pays)

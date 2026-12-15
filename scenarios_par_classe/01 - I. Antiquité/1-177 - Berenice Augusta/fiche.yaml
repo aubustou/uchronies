@@ -1,0 +1,68 @@
+schema_version: 2
+numero: "1-177"
+slug: berenice-augusta
+titre: Berenice Augusta
+resume: >-
+  En 79, Titus épouse Bérénice, la fait Augusta et l’associe au gouvernement.
+  À sa mort en 81, elle écarte Domitien et prend la tête de l’Empire romain.
+  Cette succession sans précédent transforme les institutions et la place
+  des femmes dans la famille impériale sur plusieurs générations.
+date_divergence: '79'
+precision_date: annee
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  En 79 apr. J.-C., lorsque Titus succède à Vespasien à la tête de l’Empire
+  romain, il refuse de se séparer de Bérénice, princesse juive de la dynastie
+  hérodienne, ancienne reine consort de Chalcis et soutien des Flaviens
+  depuis la guerre civile de 69. Bravant l’hostilité romaine, Titus épouse
+  Bérénice, lui confère le titre d’Augusta et l’associe progressivement au
+  gouvernement de l’Empire. Lorsque Titus meurt le 13 septembre 81, sans
+  héritier masculin direct, Bérénice obtient le soutien d’une partie du Sénat
+  et de l’armée, écarte Domitien de la succession impériale et prend elle-même
+  la tête de l’Empire romain.
+notes_conception: |-
+  - Faire de Bérénice une Théodora avant l’heure, voire aller plus loin : contrairement à Théodora, elle survit à son époux et lui succède. Bérénice est le personnage central ; Titus est à la fois son amant, son époux et le précurseur politique de son pouvoir.
+  - Exploiter son expérience politique, sa fortune, son intelligence diplomatique et ses réseaux orientaux.
+  - Construire sa légitimité romaine pendant les deux années du règne de Titus, notamment à travers la gestion des catastrophes : éruption du Vésuve, incendie de Rome et épidémie de 80.
+  - Conserver la mort de Titus au 13 septembre 81 et ne pas lui inventer d’héritier masculin direct. Cette mort constitue l’événement charnière du scénario.
+  - Donner une véritable consistance à la crise de succession de 81. Domitien appartient au dispositif dynastique des Flaviens depuis 69 et sa succession historique se déroule sans difficulté majeure. Son éviction représente un bouleversement considérable : construire les soutiens sénatoriaux et militaires de Bérénice, leurs intérêts et le sort du prétendant évincé.
+  - Inventer une solution institutionnelle permettant à une femme d’exercer les prérogatives du prince dans un système politique qui ne prévoit aucun précédent comparable. Le titre d’Augusta et le mariage ne suffisent pas à eux seuls : construire les actes politiques et juridiques qui rendent son pouvoir effectif.
+  - Explorer les relations entre Rome et le judaïsme sous une souveraine juive, sans effacer les traumatismes de la guerre de Judée.
+  - Ne pas faire de Bérénice une féministe anachronique. Elle gouverne en aristocrate du Ier siècle, consciente de son rang et de ses intérêts dynastiques.
+  - Développer les conséquences générationnelles de son règne : place des femmes dans la famille impériale, modalités de succession, représentation du pouvoir et intégration des aristocraties provinciales.
+  - Étudier notamment ce que deviendrait le rôle des princesses syriennes de la dynastie des Sévères un siècle plus tard, si elles pouvaient invoquer le précédent de Bérénice. Construire les continuités nécessaires pour les retrouver dans cette branche.
+  - Assumer la réserve de plausibilité : l’accession personnelle de Bérénice au pouvoir constitue une seconde divergence, beaucoup plus audacieuse que le simple maintien de leur liaison. Elle nécessite une véritable construction politique et juridique.
+  - Garder distincte cette branche de Que le jour recommence et que le jour finisse : dans la première, Bérénice obtient Titus ; ici, elle obtient Titus, puis Rome. Le centre de gravité est la transformation institutionnelle de l’Empire sur plusieurs générations.
+lieux_divergence:
+  - nom: Rome, Italie
+    latitude: 41.9
+    longitude: 12.5
+publication:
+  format: premisse
+  statut: a_developper
+  niveau_editorial: atelier
+  date_creation: '2026-12-14'
+classement:
+  classe: I
+  periode: Antiquité
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+    - politique
+    - institutionnelle
+    - religieuse
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: Une femme peut-elle devenir Rome ?
+  singularite: >-
+    L’amour impérial devient un précédent juridique qui transforme durablement
+    l’exercice du principat et la succession des dynasties romaines.
+  motifs:
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes:
+    - que-le-jour-recommence-et-que-le-jour-finisse

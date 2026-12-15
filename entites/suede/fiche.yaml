@@ -1,0 +1,6 @@
+schema_version: 1
+slug: suede
+nom: Suède
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Suède

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: wikileaks
+nom: WikiLeaks
+type: organisation
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/WikiLeaks

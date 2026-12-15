@@ -48,9 +48,9 @@ lieux_divergence:
   longitude: 31.0265
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
-  date_revision: '2026-11-27'
+  date_revision: '2026-12-14'
 classement:
   classe: IX
   periode: La France des années 1980
@@ -178,9 +178,3 @@ relations:
   variantes: []
   scenarios_apparentes:
   - 1948-bascule-de-deux-sieges
-revision:
-  categorie: format
-  problemes:
-  - "Le scénario n'a pas encore de jaquette : la chaîne locale de génération (ComfyUI sur le Spark) n'était pas joignable lors de la reprise du 27 novembre 2026."
-  priorites:
-  - Produire la jaquette.png (1024 × 1536) et son prompt, puis passer la fiche en statut publie.

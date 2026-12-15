@@ -2,13 +2,19 @@ schema_version: 2
 numero: "12-3"
 slug: edward-snowden-obtient-lasile-politique-en-france
 titre: Edward Snowden obtient l’asile politique en France
-resume: En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l'Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
-date_divergence: 2013-07
-precision_date: mois
+resume: En juillet 2013, François Hollande ouvre à Edward Snowden la voie de l’asile en France.
+  Paris devient un foyer de dissidence numérique tandis que les révélations sur la coopération
+  franco-américaine mettent à l’épreuve les engagements de l’État envers son protégé.
+date_divergence: '2013-07-04'
+precision_date: jour
+lieux_divergence:
+- nom: Palais de l’Élysée, Paris, France
+  latitude: 48.8704
+  longitude: 2.3167
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français. ([Ministère de l''Intérieur](https://www.interieur.gouv.fr/archive/demande-d-asile-de-m-edward-snowden))
+premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’asile d’Edward Snowden, contrairement à la décision historique du gouvernement français.
 
 
   Snowden est exfiltré de Moscou dans un avion militaire français et installé sous protection de la DGSI. Il révèle progressivement non seulement les programmes de la NSA, mais aussi la coopération ancienne entre services français et américains.
@@ -19,13 +25,96 @@ premisse_complete: 'En juillet 2013, François Hollande accepte la demande d’a
 
   Mais Snowden possède également des documents compromettants pour la France. L’asile se transforme en étrange prise d’otage réciproque : la République protège l’homme qui peut exposer ses propres secrets.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - politique
+  - institutionnelle
+  - scientifique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+  - francois-hollande
+  - manuel-valls
+  - emmanuel-macron
+  - edward-snowden
+  - julian-assange
+  - nora-cresson
+  - bernard-rivoal
+  - simon-aubry-ingenieur
+  - peter-madsen-reseaux
+  - erik-van-dijk
+  - marek-wrona
+  - barack-obama
+  organisations:
+  - allemagne
+  - anssi
+  - armee-de-lair
+  - australie
+  - cnctr
+  - cnil
+  - commission-europeenne
+  - conseil-detat
+  - cour-de-justice-de-l-union-europeenne
+  - cour-supreme-du-royaume-uni
+  - dcri
+  - delegation-parlementaire-au-renseignement
+  - dgsi
+  - direction-generale-de-la-securite-exterieure-dgse
+  - direction-generale-de-larmement
+  - elysee
+  - equateur
+  - etats-unis
+  - france
+  - gilets-jaunes
+  - google
+  - gouvernement-britannique
+  - gouvernement-des-etats-unis
+  - ministere-de-l-interieur
+  - ministere-de-la-justice-des-etats-unis
+  - nsa
+  - ofpra
+  - otan
+  - parlement-francais
+  - pologne
+  - quai-dorsay
+  - republique-de-bolivie
+  - royaume-uni
+  - russie
+  - suede
+  - the-guardian
+  - le-monde-quotidien
+  - le-passage-snowden
+  - programme-meridien-snowden
+  - ukraine
+  - union-europeenne
+  - wikileaks
+  lieux:
+  - aeroport-de-cheremetievo
+  - base-aerienne-de-villacoublay
+  - bercy
+  - berlin
+  - bruxelles
+  - grenoble
+  - hong-kong
+  - londres
+  - moscou
+  - paris
+  - rennes
+  - roubaix
+  - strasbourg
+  - washington
+  lieux_libres:
+  - Ambassade d’Équateur à Londres

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: base-aerienne-de-villacoublay
+nom: Base aérienne de Villacoublay
+type: lieu
+alias:
+- Villacoublay
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Base_aérienne_107_Villacoublay

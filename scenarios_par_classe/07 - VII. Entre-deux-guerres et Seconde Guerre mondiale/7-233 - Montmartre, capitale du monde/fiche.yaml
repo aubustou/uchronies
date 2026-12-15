@@ -4,8 +4,8 @@ slug: montmartre-capitale-du-monde
 titre: Montmartre, capitale du monde
 resume: >-
   En 1921, Lucien Boyer fait de la République de Montmartre un réseau de protection pour artistes étrangers menacés d’expulsion. Une citoyenneté symbolique engage ses membres à financer des avocats, trouver des logements et défendre publiquement les exilés qu’ils accueillent.
-date_divergence: '1921'
-precision_date: annee
+date_divergence: '1921-11-19'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -49,12 +49,13 @@ notes_conception: >-
 
   Repère historique : la République de Montmartre situe le dépôt de ses statuts au 7 mai 1921. La Commune libre de Montmartre, créée en avril 1920, est une autre association. La prémisse conserve une divergence en 1921 ; préciser la date de la décision de Boyer après cette fondation et recouper son rôle exact parmi les premiers membres avant développement.
 lieux_divergence:
-- nom: Montmartre, Paris, France
-  latitude: 48.886
-  longitude: 2.343
+- nom: Rue Lepic, Paris, France
+  latitude: 48.8856
+  longitude: 2.3346
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -71,8 +72,47 @@ classement:
 entites:
   personnages:
   - lucien-boyer
+  - adolphe-willette
+  - francisque-poulbot
+  - jean-louis-forain
+  - maurice-neumont
+  - joe-bridge
+  - charles-borel-clerc
+  - antonina-sokolova
+  - vera-fille-dantonina
+  - augustin-vautrin-imprimeur
+  - leonie-pichon-logeuse
+  - emile-rigal-avocat
+  - ernesto-ferrero-typographe
+  - ruth-rosenfeld-costumiere
+  - pavel-kolossov
+  - raimon-vidal
+  - merce-vidal
   organisations:
   - republique-de-montmartre
+  - commune-libre-de-montmartre
+  - prefecture-de-police-de-paris
+  - ministere-de-l-interieur
+  - france
+  - allemagne
+  - autriche
+  - suisse
+  - etat-francais
+  - ofpra
+  lieux:
+  - montmartre
+  - rue-lepic
+  - paris
+  - turin
+  - lyon
+  - geneve
+  - berlin
+  - vienne
+  - barcelone
+  - camp-d-argeles-sur-mer
+  - marseille
+  - camp-de-drancy
+  - indochine-francaise
 relations:
   variantes: []
   scenarios_apparentes: []

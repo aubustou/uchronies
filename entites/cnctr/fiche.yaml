@@ -1,0 +1,8 @@
+schema_version: 1
+slug: cnctr
+nom: Commission nationale de contrôle des techniques de renseignement
+type: institution
+alias:
+- CNCTR
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Commission_nationale_de_contrôle_des_techniques_de_renseignement
