@@ -277,13 +277,13 @@ la disponibilité des voies. Le train quitte la gare et le ballot reste au
 sol. À la fin du mois, c'est ce retard de six minutes que le chef lui
 demande d'expliquer par écrit.
 
-# V. 22 mai-juin 1940 — Gagner en restant en ligne
+# V. 19 mai-juin 1940 — Gagner en restant en ligne
 
 ## Le commandement au bord de la rupture
 
 Le déplacement du front ne laisse ni Gamelin ni Paul Reynaud en paix. Il
 faut expliquer la mauvaise préparation du secteur de la Meuse et la
-dispersion de la 7e armée. Le 22 mai, Reynaud remplace Gamelin par Weygand.
+dispersion de la 7e armée. Le 19 mai, Reynaud remplace Gamelin par Weygand.
 La nomination a lieu alors que les communications fonctionnent encore entre
 les armées du nord et le gouvernement. Weygand passe ses premières journées
 à établir ce que chacune peut tenir et à arbitrer entre la demande belge de
@@ -671,11 +671,12 @@ La Troisième République gouverne depuis Paris sous les lois
 constitutionnelles d'avant-guerre. Les Chambres contrôlent les crédits et
 ajournent le renouvellement de certains mandats. La censure militaire, le
 contrôle du séjour des étrangers et l'inégalité politique entre les sexes
-subsistent. Léopold III et ses ministres exercent leurs fonctions dans la
-partie libre de la Belgique. Les actes qui supposent une administration
-jointive de tout le pays s'accumulent à Lille en attendant le retour à
-Bruxelles. Les Pays-Bas restent occupés dans leur plus grande partie et
-leur gouvernement poursuit la guerre depuis Londres.
+subsistent. Léopold III exerce ses fonctions auprès de l'armée, dans
+la partie libre de la Belgique. Son gouvernement siège à Lille, où
+s'accumulent les actes qui supposent une administration jointive de
+tout le pays, en attendant le retour à Bruxelles. Les Pays-Bas restent
+occupés dans leur plus grande partie et leur gouvernement poursuit
+la guerre depuis Londres.
 
 L'armée française tient un front continu avec le corps expéditionnaire
 britannique et les forces belges. Elle a pu reconstituer une réserve et

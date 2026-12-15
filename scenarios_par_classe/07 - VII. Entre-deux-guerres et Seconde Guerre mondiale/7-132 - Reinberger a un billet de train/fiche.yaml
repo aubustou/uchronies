@@ -10,9 +10,9 @@ resume: >-
 date_divergence: '1940-01-10'
 precision_date: jour
 lieux_divergence:
-  - nom: Mechelen, Belgique
-    latitude: 51.0259
-    longitude: 4.4775
+  - nom: Münster, Allemagne
+    latitude: 51.9607
+    longitude: 7.6261
 source_idee:
   type: originale
   auteur: moi
