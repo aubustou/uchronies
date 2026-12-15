@@ -6,7 +6,8 @@ resume: >-
   Dès 1774, Louis XVI traite les maisons des comtes de Provence et d'Artois
   comme des foyers de contestation dynastique. En les plaçant sous tutelle, il
   donne aux mécontents une raison de défendre la continuité des Bourbons contre
-  le roi régnant.
+  le roi régnant. En 1789, la survie de la monarchie passe par la régence de
+  Provence et la mise à l’écart de Louis XVI.
 date_divergence: '1774-05-10'
 precision_date: jour
 lieux_divergence:
@@ -31,8 +32,9 @@ notes_conception: |-
   - En 1789, une opposition peut chercher à écarter Louis XVI au nom de la continuité des Bourbons. Ne pas présumer que Provence ou Artois accepte ce rôle, ni qu'ils poursuivent la même stratégie.
   - Le récit et son état final doivent s'arrêter au plus tard en 1815.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
+  date_revision: '2026-12-13'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -53,10 +55,61 @@ entites:
     - louis-xvi
     - louis-xviii
     - charles-x
+    - louis-xvii
+    - louis-joseph-de-france
+    - marie-antoinette-d-autriche
+    - toussaint-louverture
+    - jean-frederic-phelypeaux-de-maurepas
+    - anne-robert-jacques-turgot
+    - jacques-necker
+    - charles-alexandre-de-calonne
+    - honore-gabriel-riqueti-de-mirabeau
+    - gilbert-du-motier-de-la-fayette
+    - leopold-ii-du-saint-empire
+    - napoleon-bonaparte
+    - marie-josephine-de-savoie
+    - louis-antoine-d-artois
+    - charles-ferdinand-d-artois
+    - gaspard-de-la-vialle
+    - francoise-de-la-vialle
+    - marguerite-renaud-relieuse
   organisations:
     - maison-de-bourbon
+    - france
+    - assemblee-des-notables
+    - parlement-de-paris
+    - etats-generaux
+    - assemblee-nationale-constituante
+    - assemblee-legislative-1791
+    - gardes-francaises
+    - garde-nationale
+    - conseil-du-roi
+    - tresor-francais
+    - royaume-de-grande-bretagne
+    - etats-unis
+    - royaume-de-sardaigne
+    - monarchie-des-habsbourg
+    - espagne
   lieux:
     - chateau-de-versailles
+    - versailles
+    - choisy-le-roi
+    - reims
+    - limousin
+    - paris
+    - palais-du-luxembourg
+    - hotel-des-menus-plaisirs
+    - salle-du-jeu-de-paume
+    - bastille
+    - palais-des-tuileries
+    - chateau-de-saint-cloud
+    - turin
+    - vienne
+    - rhin
+    - nantes
+    - bordeaux
+    - saint-domingue
+    - cap-francais
 relations:
   variantes: []
   scenarios_apparentes: []
