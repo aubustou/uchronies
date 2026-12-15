@@ -22,14 +22,9 @@ travailler et quelle part du prix reste au village.
 ## La situation historique établie
 
 Hromova Balka est un village de l'oblast de Donetsk, dans le district
-d'Oleksandrivka en 2015. Le [registre ukrainien des noms
-géographiques](https://land.gov.ua/wp-content/uploads/2025/01/1.1-administratyvno-terytorialni-obyekty-ukrayiny.pdf)
-le situe dans le district de Kramatorsk à la suite de la réorganisation
-administrative. Il appartient à la [communauté territoriale
-d'Oleksandrivka](https://decentralization.gov.ua/en/newgromada/3744). Son
-échelle est celle de quelques dizaines d'habitants. Les nombres de résidents
-donnés dans cette histoire relèvent de la fiction, comme l'état des hangars
-et l'identité de leurs propriétaires.
+d'Oleksandrivka en 2015. La réorganisation administrative le place ensuite
+dans le district de Kramatorsk. Il appartient à la communauté territoriale
+d'Oleksandrivka. Son échelle est celle de quelques dizaines d'habitants.
 
 Au printemps 2015, la guerre dans le Donbass entre dans sa deuxième année.
 L'annexion de la Crimée par la Russie et les combats dans l'est de l'Ukraine
@@ -42,7 +37,7 @@ prochain remboursement.
 ## La divergence
 
 Le 18 juin 2015, dans la remise de l'ancienne exploitation collective de
-Hromova Balka, le négociant en céréales Serhii Kovalenko signe une promesse
+Hromova Balka, le négociant en céréales Serhii Piddubnyi signe une promesse
 de bail de douze ans. Sa société, les Grains de l'Ouest du Donetsk, s'engage
 à installer au village ses silos, un moulin et un atelier de cuisson et de
 conditionnement. Son projet ordinaire consiste jusque-là à louer du stockage
@@ -62,7 +57,7 @@ l'avantage du loyer. Le calcul de Serhii tient grâce au prix qu'il peut
 espérer d'un produit emballé, vendu toute l'année, et à la possibilité de
 louer une partie de la capacité de stockage à la moisson.
 
-Olena Bondarenko, technicienne de formulation dans un ancien fournil
+Olena Sereda, technicienne de formulation dans un ancien fournil
 industriel, apporte un sachet de galettes minces au seigle. Elle les cuit
 sur les plaques que son employeur réserve d'habitude aux essais et les fait
 le soir. La galette supporte le transport à condition d'être refroidie assez
@@ -91,7 +86,7 @@ séparées. Le fournil se paie en partie sur le revenu du stockage. Le projet
 ne tient que si les camions continuent à entrer dans la cour quand la
 fabrication des galettes tourne au ralenti.
 
-Mykola Rudenko, qui entretient les engins de plusieurs fermes, surveille les
+Mykola Zubko, qui entretient les engins de plusieurs fermes, surveille les
 maçons. Il oblige Serhii à condamner un pan de dalle dont le fer apparaît à
 la surface. Un camion vide passe dessus sans laisser de trace. Mykola
 demande au contremaître de songer au même essieu chargé et à la boue qui
@@ -110,14 +105,14 @@ sociale.
 
 ### Le camion à vide
 
-Vira Havryliuk habite la deuxième maison après le portail. Son mari conduit
-autrefois des engins sur la cour et rentre déjeuner à pied. Elle reconnaît,
-même des années après son départ, le bruit d'un camion qui cherche sa
-vitesse en côte. En octobre, le premier camion de chantier fait marche
-arrière sous sa fenêtre avant le lever du jour. Le lendemain, elle accroche
-un tabouret de cuisine à la poignée du portail. Le chauffeur descend pour le
-détacher. Vira est déjà dehors avec les heures qu'elle note au dos d'un
-calendrier.
+Vira Havryliuk habite la deuxième maison après le portail. Son mari
+conduisait autrefois des engins sur la cour et rentrait déjeuner à pied.
+Elle reconnaît, même des années après son départ, le bruit d'un camion qui
+cherche sa vitesse en côte. En octobre, le premier camion de chantier fait
+marche arrière sous sa fenêtre avant le lever du jour. Le lendemain, elle
+accroche un tabouret de cuisine à la poignée du portail. Le chauffeur
+descend pour le détacher. Vira est déjà dehors avec les heures qu'elle note
+au dos d'un calendrier.
 
 Le conducteur donne son bon de livraison à Serhii en lui disant qu'il doit
 effectuer deux rotations. Le chantier perd une rotation et gagne un
@@ -248,12 +243,12 @@ dernière maison. Trois cents mètres lui paraissent peu. Le lendemain, il les
 parcourt derrière le fourgon du boulanger, qui s'arrête quatre fois et doit
 laisser revenir un homme avec le prix exact de son pain.
 
-La réunion suivante porte sur douze minutes au lieu de porter sur la survie
-de l'établissement. Entre le mardi et le vendredi, l'heure du fourgon
-réserve un créneau sans entrée de semi-remorque. Un exploitant qui paie ses
-chauffeurs à la rotation envoie ses premiers chargements ailleurs. Serhii
-accepte la perte et garde devant lui la feuille d'horaires, cette fois avec
-le sceau du conseil et le numéro de Vira au-dessous du sien.
+La réunion suivante ne discute plus de la survie de l'établissement, mais
+d'un créneau de douze minutes. Entre le mardi et le vendredi, l'heure du
+fourgon réserve un créneau sans entrée de semi-remorque. Un exploitant qui
+paie ses chauffeurs à la rotation envoie ses premiers chargements ailleurs.
+Serhii accepte la perte et garde devant lui la feuille d'horaires, cette
+fois avec le sceau du conseil et le numéro de Vira au-dessous du sien.
 
 ## Les maisons ouvertes
 
@@ -288,8 +283,7 @@ locales. Il demande une palette d'essai. Serhii prend ce chiffre pour une
 commande facile et découvre qu'il faut traduire l'étiquette avant même de
 pouvoir convenir du prix.
 
-Dans l'Union européenne, le [règlement sur l'information des
-consommateurs](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32011R1169)
+Dans l'Union européenne, le règlement sur l'information des consommateurs
 encadre cette mise en vente. Leclercq veut un étiquetage français, les
 céréales contenant du gluten mises en évidence et l'adresse de l'importateur
 européen. Olena veut que la traduction garde le seigle au premier plan sans
@@ -351,13 +345,12 @@ magasins raccourcissent leurs commandes.
 ## La communauté et la rue
 
 Le redécoupage de 2020 place le village dans le district de Kramatorsk au
-sein de la communauté territoriale d'Oleksandrivka. Le changement
-administratif appartient à l'histoire réelle. Dans la branche du récit, les
-salariés du fournil et les riverains arrivent devant la communauté avec la
-même cour comme argument et deux demandes différentes. Vira veut un fossé
-entretenu et des limitations qui survivent au prochain chef de site. Nadiia
-veut savoir si le premier arrêt de la navette peut servir aussi aux
-personnes qui doivent se rendre à un rendez-vous médical.
+sein de la communauté territoriale d'Oleksandrivka. Les salariés du fournil
+et les riverains arrivent devant la communauté avec la même cour comme
+argument et deux demandes différentes. Vira veut un fossé entretenu et des
+limitations qui survivent au prochain chef de site. Nadiia veut savoir si le
+premier arrêt de la navette peut servir aussi aux personnes qui doivent se
+rendre à un rendez-vous médical.
 
 La communauté traite les demandes séparément. Elle fait curer les fossés
 avec une autre réparation dans le même secteur. Pour les transports, elle
@@ -382,12 +375,11 @@ cour entière, ils disposent d'un seul point de départ.
 ## Une guerre à l'échelle du pays
 
 Le 24 février 2022, la Russie lance son invasion à grande échelle de
-l'Ukraine. La guerre, l'exode et la réponse européenne suivent leurs causes
-historiques. Les décisions du moulin sont celles de la fiction. Le village
-compte alors des salariés qui font leurs trajets quotidiens depuis plusieurs
-directions, des familles installées aux environs et des gens plus âgés qui
-ont besoin d'un véhicule pour quitter leur maison. Pour les départs, la
-navette sert plus longtemps que le téléphone où Serhii tient les listes.
+l'Ukraine. Le village compte alors des salariés qui font leurs trajets
+quotidiens depuis plusieurs directions, des familles installées aux environs
+et des gens plus âgés qui ont besoin d'un véhicule pour quitter leur maison.
+Pour les départs, la navette sert plus longtemps que le téléphone où Serhii
+tient les listes.
 
 Il veut établir combien de salariés peuvent revenir le lendemain. Iryna
 ajoute une colonne pour dire où ils se trouvent et en confie la mise à jour
@@ -415,14 +407,14 @@ qu'elle croit être son étui à lunettes. Nadiia laisse une clef à une voisine
 en lui demandant d'ouvrir si un plombier se présente. La voisine part le
 lendemain. La clef voyage plusieurs semaines au fond d'un sac de cabine.
 
-Le 4 mars, le Conseil de l'Union européenne [active la protection
-temporaire](https://www.consilium.europa.eu/fr/press/press-releases/2022/03/04/ukraine-council-introduces-temporary-protection-for-persons-fleeing-the-war/),
-qui permet notamment l'accès au séjour, au travail et à la scolarisation
-selon les modalités nationales. Nadiia, Vira et Maksym rejoignent la France
-après un premier hébergement dans l'ouest de l'Ukraine. Leclercq transmet le
-contact d'un hébergeur et leur trouve un transport depuis la gare.
-L'hébergement dure deux mois. La question du travail arrive dès la deuxième
-semaine, alors que Vira laisse encore son sac fermé près de la porte.
+Le 4 mars, le Conseil de l'Union européenne active la protection
+temporaire, qui permet notamment l'accès au séjour, au travail et à la
+scolarisation selon les modalités nationales. Nadiia, Vira et Maksym
+rejoignent la France après un premier hébergement dans l'ouest de l'Ukraine.
+Leclercq transmet le contact d'un hébergeur et leur trouve un transport
+depuis la gare. L'hébergement dure deux mois. La question du travail arrive
+dès la deuxième semaine, alors que Vira laisse encore son sac fermé près de
+la porte.
 
 ## Jusqu'à la fermeture du fournil
 
@@ -622,8 +614,8 @@ Olena garde la grange sur une taille moindre. Elle tient davantage à ce que
 l'adresse de fabrication soit visible sur le sachet qu'à la fidélité du
 dessin. La direction consent à faire imprimer le nom et la provenance sur la
 même face à la prochaine série. Sur les anciens cartons de regroupement, les
-deux mentions restent placées loin l'une de l'autre. C'est l'imprimeur qui
-fixe la surface libre quand les sacs sortent en continu.
+deux mentions restent placées loin l'une de l'autre, car le format
+d'impression en continu fixe la place disponible sur le carton.
 
 # XII. Septembre–novembre 2024 — La commande qui reste
 
@@ -661,14 +653,14 @@ changement d'équipe.
 
 ## Le village et la société
 
-Dans la branche alternative, une trentaine de personnes dorment
-régulièrement à Hromova Balka cet automne, avec des présences qui varient
-selon les évacuations, l'état des maisons et l'aide des proches. La
-communauté territoriale d'Oleksandrivka demeure l'institution qui arbitre
-les dépenses locales. La convention sur la chaussée peut servir si le site
-rouvre, et les comptes d'entretien sont consultables par les parties. Le
-sort des bâtiments dépend toujours du bail, des possibilités de réparation
-et d'une reprise que la société ne chiffre plus à date fixe.
+Une trentaine de personnes dorment régulièrement à Hromova Balka cet
+automne, avec des présences qui varient selon les évacuations, l'état des
+maisons et l'aide des proches. La communauté territoriale d'Oleksandrivka
+demeure l'institution qui arbitre les dépenses locales. La convention sur la
+chaussée peut servir si le site rouvre, et les comptes d'entretien sont
+consultables par les parties. Le sort des bâtiments dépend toujours du bail,
+des possibilités de réparation et d'une reprise que la société ne chiffre
+plus à date fixe.
 
 Sur les trente et un postes d'avant l'invasion, quatre se prolongent dans la
 fabrication sous contrat, deux dans les fonctions administratives et deux
@@ -681,13 +673,13 @@ petites cellules à seigle du village restent vides.
 
 ## L'armée et la France
 
-Les forces armées ukrainiennes continuent de combattre l'armée russe. La trajectoire
-militaire générale suit l'histoire réelle. Pour la société, la mobilisation
-de Mykola a des effets qui durent au-delà de son départ. Certaines décisions
-de remise en route exigent des compétences que peu de personnes possèdent et
-que le marché du travail en guerre permet difficilement de remplacer. Le nom
-de Mykola reste sur un cahier d'atelier auprès d'un réglage qu'il note de sa
-main. Son aide a recopié la page et conserve la copie ailleurs.
+Les forces armées ukrainiennes continuent de combattre l'armée russe. Pour
+la société, la mobilisation de Mykola a des effets qui durent au-delà de son
+départ. Certaines décisions de remise en route exigent des compétences que
+peu de personnes possèdent et que le marché du travail en guerre permet
+difficilement de remplacer. Le nom de Mykola reste sur un cahier d'atelier
+auprès d'un réglage qu'il note de sa main. Son aide a recopié la page et
+conserve la copie ailleurs.
 
 En France, la protection temporaire et le travail au Comptoir donnent à
 Nadiia le temps d'acquérir une qualification qui puisse lui servir chez
