@@ -12,8 +12,8 @@ premisse_complete: >-
   En mars 1949, le complot militaire de Husni al-Zaïm est découvert avant son déclenchement et le premier coup d’État de la Syrie indépendante échoue.
 notes_conception: Laisser au régime parlementaire le temps d’accumuler des précédents civils.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VIII
@@ -28,3 +28,53 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - syrie
+  - parlement-syrien
+  - armee-syrienne
+  - parti-du-peuple-syrie
+  - parti-baas
+  - parti-communiste-syrien
+  - france
+  - israel
+  - liban
+  - arabie-saoudite
+  - irak
+  - etats-unis
+  - royaume-uni
+  - egypte
+  - turquie
+  - tchecoslovaquie
+  - union-sovietique
+  - jordanie
+  - compagnie-tapline
+  - iraq-petroleum-company
+  - pacte-de-bagdad
+  - compagnie-du-canal-de-suez
+  - organisation-des-nations-unies
+  - unrwa
+  - conseil-de-securite-des-nations-unies
+  - republique-arabe-unie
+  - organisation-de-liberation-de-la-palestine
+  - force-durgence-des-nations-unies
+  lieux:
+  - damas
+  - alep
+  - hama
+  - djezireh-de-syrie
+  - hassake
+  - euphrate
+  - golan
+  - qouneitra
+  - palestine-mandataire
+  - sidon
+  - mediterranee
+  - beyrouth
+  - bagdad
+  - canal-de-suez
+  - le-caire
+  - sinai
+  - detroit-de-tiran
+  - paris
+  - algerie

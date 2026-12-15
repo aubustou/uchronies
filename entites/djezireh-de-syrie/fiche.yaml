@@ -1,0 +1,10 @@
+schema_version: 1
+slug: djezireh-de-syrie
+nom: Djézireh de Syrie
+type: lieu
+alias:
+- Djézireh
+- Jazira
+qualite: Région du nord-est de la Syrie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dj%C3%A9zireh_de_Syrie

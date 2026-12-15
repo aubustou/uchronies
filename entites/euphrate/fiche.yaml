@@ -1,0 +1,7 @@
+schema_version: 1
+slug: euphrate
+nom: Euphrate
+type: lieu
+qualite: Fleuve traversant l’est de la Syrie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Euphrate

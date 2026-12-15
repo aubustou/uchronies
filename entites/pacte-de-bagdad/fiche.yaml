@@ -1,0 +1,10 @@
+schema_version: 1
+slug: pacte-de-bagdad
+nom: Pacte de Bagdad
+type: organisation
+alias:
+- CENTO
+- Organisation du traité central
+qualite: Alliance régionale créée en 1955 autour de l’Irak et de la Turquie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pacte_de_Bagdad
