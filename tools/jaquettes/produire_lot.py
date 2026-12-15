@@ -16,6 +16,9 @@ l'affaire de `uchronies-generer`, qui les fait déjà.
 
 Chaque image est accompagnée d'un `jaquette-prompt.md` consignant le triplet
 (prompt, graine, modèle), comme le font déjà les scénarios développés du dépôt.
+Un `jaquette-prompt.md` déjà présent est préservé, conformément à `AGENTS.md` :
+c'est le signe d'une jaquette composée à la main, dont la consigne ne doit pas
+être remplacée. `--regenerer-prompt` force sa réécriture.
 """
 
 from __future__ import annotations
@@ -111,6 +114,11 @@ def main() -> None:
     parser.add_argument("--cles", nargs="*", help="Ne produit que ces scénarios.")
     parser.add_argument("--force", action="store_true", help="Régénère même les jaquettes déjà présentes.")
     parser.add_argument(
+        "--regenerer-prompt",
+        action="store_true",
+        help="Réécrit jaquette-prompt.md même s'il existe déjà ; par défaut un prompt présent est préservé.",
+    )
+    parser.add_argument(
         "--racine-sortie",
         type=Path,
         default=RACINE,
@@ -174,7 +182,9 @@ def main() -> None:
                 raise RuntimeError("ComfyUI n'a retourné aucune image")
             destination.parent.mkdir(parents=True, exist_ok=True)
             client.telecharge(images[0], destination)
-            (destination.parent / "jaquette-prompt.md").write_text(fiche_prompt(entree, reglages), encoding="utf-8")
+            prompt = destination.parent / "jaquette-prompt.md"
+            if arguments.regenerer_prompt or not prompt.is_file():
+                prompt.write_text(fiche_prompt(entree, reglages), encoding="utf-8")
             statut, detail = "produite", ""
             produites += 1
         except Exception as erreur:  # noqa: BLE001 — un lot de plusieurs heures ne doit jamais s'arrêter net
