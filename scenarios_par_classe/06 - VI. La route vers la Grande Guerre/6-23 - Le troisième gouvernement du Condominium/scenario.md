@@ -360,7 +360,7 @@ qui fuit jusqu'à ce que le budget conjoint paie la réparation. La capacité de
 attendre l'administration est devenue un pouvoir, y compris lorsque l'eau perdue serait
 revenue à ceux qui s'en servent pour négocier.
 
-### Tín attend la marée
+## Tín attend la marée
 
 L'atelier de Tín se trouve sur la première tranche rendue. Il a versé pendant la guerre
 de petites sommes à un gardien qui n'avait reçu aucun mandat pour louer au-delà des
@@ -395,8 +395,8 @@ affichage que les vendeuses chargent l'une des leurs de faire lire chaque mois.
 
 ## Une voix à la table
 
-Dans l'histoire établie, le régime se dote en 1958 d'un conseil consultatif. Dans la
-branche de 1906, l'instance consultative est également créée pour que les résidents
+Dans l'histoire établie, le régime institue en 1957 un conseil consultatif, réuni à
+partir de 1958. Dans la branche de 1906, l'instance consultative est également créée pour que les résidents
 puissent entendre commerçants, colons, missions et habitants sur les affaires générales.
 Elle ne reçoit aucun registre foncier. Ses participants parlent notamment du prix du
 fret et des programmes scolaires. Le Conseil coutumier, présent par une délégation,
@@ -586,8 +586,8 @@ recevoir un ordre de départ le jour où le bénéficiaire du sol reçoit son ti
 l'inverse, une garantie d'occupation perpétuelle rendrait la restitution presque vide
 pour des familles privées d'usage depuis 1942.
 
-L'accord de Port-Vila du 18 septembre 1979 transforme donc les propriétés privées
-d'origine coloniale. Les terres détenues en pleine propriété privée sous le régime
+Un accord de Port-Vila, signé dans cette branche le 18 septembre 1979, transforme donc
+les propriétés privées d'origine coloniale. Les terres détenues en pleine propriété privée sous le régime
 colonial sont réintégrées au domaine coutumier à l'indépendance. Les baux valides sont
 maintenus jusqu'au terme inscrit. Pour une ancienne propriété exploitée, un droit
 provisoire d'occupation de trois ans protège les occupants en place, avec une redevance
