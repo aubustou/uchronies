@@ -57,7 +57,7 @@ l'avantage du loyer. Le calcul de Serhii tient grâce au prix qu'il peut
 espérer d'un produit emballé, vendu toute l'année, et à la possibilité de
 louer une partie de la capacité de stockage à la moisson.
 
-Olena Sereda, technicienne de formulation dans un ancien fournil
+Olena Sereda, technicienne de formulation dans un vieux fournil
 industriel, apporte un sachet de galettes minces au seigle. Elle les cuit
 sur les plaques que son employeur réserve d'habitude aux essais et les fait
 le soir. La galette supporte le transport à condition d'être refroidie assez
@@ -344,13 +344,14 @@ magasins raccourcissent leurs commandes.
 
 ## La communauté et la rue
 
-Le redécoupage de 2020 place le village dans le district de Kramatorsk au
-sein de la communauté territoriale d'Oleksandrivka. Les salariés du fournil
-et les riverains arrivent devant la communauté avec la même cour comme
-argument et deux demandes différentes. Vira veut un fossé entretenu et des
-limitations qui survivent au prochain chef de site. Nadiia veut savoir si le
-premier arrêt de la navette peut servir aussi aux personnes qui doivent se
-rendre à un rendez-vous médical.
+Le redécoupage de 2020 rattache le village au district de Kramatorsk ; la
+communauté territoriale d'Oleksandrivka, créée en 2018, le réunit déjà aux
+villages voisins. Les salariés du fournil et les riverains arrivent
+devant la communauté avec la même cour comme argument et deux demandes
+différentes. Vira veut un fossé entretenu et des limitations qui survivent
+au prochain chef de site. Nadiia veut savoir si le premier arrêt de la
+navette peut servir aussi aux personnes qui doivent se rendre à un
+rendez-vous médical.
 
 La communauté traite les demandes séparément. Elle fait curer les fossés
 avec une autre réparation dans le même secteur. Pour les transports, elle
@@ -460,7 +461,7 @@ commercial rédigé par un détaillant. Le texte parle d'une production « au
 village malgré la guerre ». Elle téléphone à Olena devant lui pour lui faire
 répéter deux fois d'où partent les cartons.
 
-> Hromova Balka. Galettes de seigle. Recette élaborée à Hromova Balka. Fabrication et conditionnement dans l'oblast de Lviv, Ukraine.
+> Hromova Balka. Galettes de seigle. Recette élaborée à Hromova Balka. Fabrication et conditionnement dans l'oblast de Lviv, Ukraine. Importé par le Comptoir de la Deûle, Lille.
 
 Cette version tient au verso si l'imprimeur réduit le dessin de la grange.
 Serhii accepte parce que l'emplacement effectif du four peut encore changer.

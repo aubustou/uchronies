@@ -3,7 +3,7 @@ numero: '12-23'
 slug: le-seigle-vient-de-hromova-balka
 titre: Le seigle vient de Hromova Balka
 resume: >-
-  Une entreprise céréalière loue les bâtiments d'un village du Donetsk pour y produire des galettes de seigle ; l'invasion de 2022 déplace le fournil vers l'ouest et laisse au village un nom sur les paquets et une part du prix.
+  Une entreprise céréalière loue les bâtiments d'un village de l'oblast de Donetsk pour y produire des galettes de seigle ; l'invasion de 2022 déplace le fournil vers l'ouest et laisse au village un nom sur les paquets et une part du prix.
 date_divergence: '2015-06-18'
 precision_date: jour
 source_idee:
@@ -29,7 +29,8 @@ classement:
   plausibilite: historique
   echelle: locale
   dominantes:
-  - politique
+  - economique
+  - sociale
   - institutionnelle
   tonalites:
   - ambigue
