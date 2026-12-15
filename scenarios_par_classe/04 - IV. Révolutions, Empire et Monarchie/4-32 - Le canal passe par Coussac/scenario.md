@@ -692,7 +692,7 @@ marque primera.
 En 1901, la maison Nouhaud remet au percepteur un relevé de ses magasins. Elle dispose de quatre
 hangars dont deux ont été agrandis depuis le chemin de fer. L’ancien emplacement prévu pour une voie en
 bord d’eau contient des piles de bois et un coin où s’abritent les hommes pendant les averses. Louise a
-passé quatre-vingt-dix ans. Elle habite au bourg et laisse Eugénie venir lire les écritures à voix
+passé soixante-dix ans. Elle habite au bourg et laisse Eugénie venir lire les écritures à voix
 haute quand le jour décline.
 
 # État final — 31 décembre 1901
