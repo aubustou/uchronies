@@ -51,6 +51,8 @@ entites:
   - emile-le-corguille
   - manuel-ugarte-lima
   - paul-giraud-ingenieur
+  personnages_libres:
+  - Mariano
   organisations:
   - republique-de-bolivie
   - assemblee-constituante-bolivienne-de-1878
