@@ -13,8 +13,8 @@ premisse_complete: >-
 notes_conception: >-
   Faire naître entrepôts et ateliers avant que le rail ne réutilise le même corridor.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: IV
@@ -29,3 +29,50 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - ponts-et-chaussees
+  - chambre-des-deputes
+  - chambre-des-pairs
+  - tresor-francais
+  - ministere-des-travaux-publics
+  - intendance-militaire
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  organisations_libres:
+  - Maison Nouhaud
+  - Atelier Veyrinas
+  - Syndicat des manutentionnaires du port et de la gare de Coussac
+  lieux:
+  - paris
+  - palais-des-tuileries
+  - poitou
+  - charente-fleuve
+  - limousin
+  - coussac-bonneval
+  - port-de-coussac
+  - valentine-ruisseau
+  - boucheuse
+  - auvezere
+  - isle-riviere
+  - perigueux
+  - libourne
+  - dordogne-riviere
+  - bec-d-ambes
+  - garonne
+  - bordeaux
+  - ligoure
+  - briance
+  - limoges
+  - vienne
+  - chatellerault
+  - loire
+  - correze-riviere
+  - vezere
+  - saint-yrieix-la-perche
+  - marcognac
+  - nexon
+  - brive-la-gaillarde
+  - uzerche
+  - alsace
+  - lorraine

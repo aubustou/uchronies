@@ -1,0 +1,7 @@
+schema_version: 1
+slug: chambre-des-pairs
+nom: Chambre des pairs
+type: institution
+qualite: Chambre haute de la Restauration et de la monarchie de Juillet
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chambre_des_pairs

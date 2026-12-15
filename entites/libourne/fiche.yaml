@@ -1,0 +1,7 @@
+schema_version: 1
+slug: libourne
+nom: Libourne
+type: lieu
+qualite: Port au confluent de l’Isle et de la Dordogne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Libourne

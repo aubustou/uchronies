@@ -1,0 +1,9 @@
+schema_version: 1
+slug: briance
+nom: Briance
+type: lieu
+alias:
+  - Grande Briance
+qualite: Rivière du bassin de la Vienne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Briance
