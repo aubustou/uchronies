@@ -10,7 +10,7 @@ des auges reçoit l'ordre de compter tout ce qu'elle possède,
 jusqu'au bois de rechange pour les réparer.
 
 Paula tient ses comptes avec des noyaux sur une planche.
-Son mari lui apprend à lire les chiffres des fournisseurs.
+Son mari lui avait appris à lire les chiffres des fournisseurs.
 Elle les reconnaît à force de se les faire expliquer et connaît
 les maisons qui paient après la vendange.
 Devant le cavalier et son interprète, elle enlève deux noyaux
@@ -40,6 +40,11 @@ de Sangiban dans cette alliance est attestée par Jordanès.
 Son récit, composé environ un siècle après les faits, prête
 à Sangiban l'intention de livrer Orléans. Cette accusation
 ne suffit pas à établir les intentions du roi alain.
+
+Au printemps 451, Attila met le siège devant Orléans.
+L'évêque Anianus organise la défense de la cité, et l'approche
+de l'armée d'Aetius et de Théodoric contraint les Huns à lever
+le siège avant la bataille.
 
 Dans l'histoire réelle, Théodoric meurt aux Champs Catalauniques.
 Aetius survit à la bataille et meurt en 454, tué par Valentinien.
@@ -80,6 +85,8 @@ retour de prisonniers alains en négociant l'entrée d'Attila.
 Les notables qui votent la remise des clefs exigent que les
 maisons restent fermées aux soldats. Deux portes et le débarcadère
 passent sous garde hunnique. Des magasins sont pris de force.
+Parmi ceux qui attendent aux portes, Paula, qui loue des auges
+à la ville, cherche un enfant perdu pendant le siège.
 
 À Reims, en août, la garnison demande une route sûre vers
 le sud. Son chef emporte les hommes qui acceptent de le suivre
@@ -230,12 +237,17 @@ les trois frères finir le serment.
 ## Les lettres de Ravenne
 
 Disparu aux Champs Catalauniques, Aetius ne peut être victime
-du meurtre de 454, et la vengeance de ses fidèles contre
-Valentinien en 455 n'a pas lieu sous sa forme historique.
-Valentinien conserve son trône dans la seconde moitié de la
-décennie. La situation africaine et la puissance des Vandales
-continuent à réduire ses moyens. Il promet des renforts
-que les cités gauloises apprennent à évaluer en années.
+du meurtre de 454, et la vengeance de ses fidèles n'a pas lieu.
+Valentinien III est assassiné en 455 par des officiers qui lui
+imputent la perte de la Gaule. Pétrone Maxime lui succède
+quelques semaines, puis les généraux qui se disputent l'Italie
+font et défont les empereurs. Ricimer, maître des milices,
+gouverne en fait la péninsule jusqu'à sa mort, en 472. Aucun
+de ces règnes ne rétablit l'autorité impériale au nord de la
+Loire. La situation africaine et la puissance des Vandales
+continuent à réduire leurs moyens. Les uns et les autres
+promettent des renforts que les cités gauloises apprennent à
+évaluer en années.
 
 À Soissons, un commandant romain, Aegidius, refuse encore
 de remettre au roi la recette de son district. Ellac a besoin
@@ -256,18 +268,20 @@ aucun avant la saison suivante.
 
 ## La traversée de Sangiban
 
-Thorismond garde Toulouse et tente de ramener les Alains de
-la Loire vers son alliance. Son émissaire demande à Sangiban
-ce que vaut la parole de trois frères qui se surveillent.
-Sangiban lui montre les fils des maîtres de trois domaines
-qu'il garde comme cautions. Deux ont épousé des femmes de son
-entourage. Le troisième attend de pouvoir reprendre les baux
-de son père. Thorismond offre moins de biens qu'il ne menace
-d'en reprendre. L'entretien reste sans suite. Le roi goth
-conserve à Toulouse les parents des hommes tombés avec son
-père. En leur garantissant les terres qui nourrissent leurs
-escortes, il garde un appui contre ses frères assez longtemps
-pour transmettre à son successeur la querelle de la Loire.
+En 453, Théodoric II a succédé à son frère Thorismond,
+assassiné comme dans l'histoire réelle. Il garde Toulouse et
+tente de ramener les Alains de la Loire vers son alliance.
+Son émissaire demande à Sangiban ce que vaut la parole de
+trois frères qui se surveillent. Sangiban lui montre les fils
+des maîtres de trois domaines qu'il garde comme cautions.
+Deux ont épousé des femmes de son entourage. Le troisième
+attend de pouvoir reprendre les baux de son père. Théodoric
+offre moins de biens qu'il ne menace d'en reprendre.
+L'entretien reste sans suite. Le roi goth conserve à Toulouse
+les parents des hommes tombés avec son père. En leur
+garantissant les terres qui nourrissent leurs escortes, il
+garde un appui assez longtemps pour transmettre à son
+successeur la querelle de la Loire.
 
 Une querelle oppose ensuite Sangiban aux gens d'Orléans sur
 les droits du débarcadère. Il veut les transmettre à son fils.
@@ -406,9 +420,15 @@ La réponse d'Italie aux ambassades devient irrégulière lors
 des conflits entre la cour et les chefs militaires. La perte
 des recettes gauloises ne suffit pas à expliquer ces luttes.
 Elle les prive toutefois d'une source de promotions et de
-revenus. En 478, deux lettres venues d'Italie demandent aux
-notables de Soissons de reconnaître chacune un commandement
-différent. Ni l'une ni l'autre n'apporte de solde.
+revenus. En 476, le général Odoacre dépose le dernier empereur
+d'Occident et renvoie les insignes impériaux à Constantinople.
+Il gouverne l'Italie comme patrice, au nom de l'empereur
+d'Orient. Le dernier acte daté d'un règne impérial inscrit
+dans les registres de Soissons porte cette même année. En 478,
+deux lettres venues d'Italie demandent aux notables de
+reconnaître chacune un commandement différent : l'une est
+expédiée par la chancellerie d'Odoacre à Ravenne, l'autre par
+le Sénat de Rome. Ni l'une ni l'autre n'apporte de solde.
 
 Les chefs militaires y conservent une pratique romaine du
 commandement et les familles continuent à demander des actes
@@ -559,11 +579,11 @@ droits qu'un tribunal peut faire reconnaître.
 ## Le captif que le registre rend
 
 Victor retrouve en 501, par l'intermédiaire d'un prêtre,
-un homme qui donne le prénom de l'enfant perdu par Paula.
-L'homme s'appelle aussi Severus dans la maison où il sert.
-Il se souvient d'une auge où sa mère lui fait autrefois
-vider l'eau croupie. Victor sait que cela vaut pour beaucoup
-d'enfants d'Orléans. Il paie tout de même pour le faire venir.
+un homme qui porte le prénom de l'enfant perdu par Paula,
+Severus, et que sa maison appelle ainsi. Il se souvient d'une
+auge où sa mère lui faisait autrefois vider l'eau croupie.
+Victor sait que cela vaut pour beaucoup d'enfants d'Orléans.
+Il paie tout de même pour le faire venir.
 
 La somme disponible auprès de l'église couvre une partie
 du rachat. Le reste vient du fils de Severus, libre parce
@@ -625,9 +645,9 @@ prendre place parmi ses pairs.
 
 Le nom de Franc reste aussi attaché à des chefs puissants.
 Le groupe de Clovis s'est étendu à la faveur de concessions
-et de secours apportés aux gardes mal payés. À sa mort
-en 511, ses fils peuvent maintenir ensemble une partie de
-ses clientèles. Ils obtiennent des revenus distincts et
+et de secours apportés aux gardes mal payés. À sa mort,
+ses fils peuvent maintenir ensemble une partie de leurs
+clientèles. Ils obtiennent des revenus distincts et
 cherchent chacun à faire reconnaître leurs hommes par le
 même juge du roi. Le partage limite leur autorité commune
 et les met en concurrence devant ce juge.
@@ -642,7 +662,7 @@ d'autres. Les étrangers sans garant continuent d'attendre dehors.
 
 ## Le titre sur les quittances
 
-Au début du siècle, Basich fait inscrire *rex* sur les actes
+En 512, Basich fait inscrire *rex* sur les actes
 qui engagent des revenus pour plus d'une année. Un clerc
 de Reims ajoute un jour *in Gallia* à l'intention d'un
 correspondant italien. Les copistes reprennent volontiers
@@ -666,8 +686,9 @@ Après la mort de Basich, en 518, son fils Faustus est admis
 à succéder sous le nom qu'il reçoit au baptême. Sa mère,
 issue d'une maison de Trèves, fait inscrire ce nom dans les
 actes où le prince souscrit du vivant de son père.
-Lors de la première audience commune, l'ancien officier
-apporte le jugement familial sur le pré de la Loire.
+Lors de la première audience commune, Aurelianus, l'ancien
+chef de la relève d'Orléans, apporte le jugement familial
+sur le pré de la Loire.
 On le fait attendre après les fils de Clovis.
 
 Le nouveau roi doit choisir le jour où les concessions
