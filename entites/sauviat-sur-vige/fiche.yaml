@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sauviat-sur-vige
+nom: Sauviat-sur-Vige
+type: lieu
+alias:
+  - Sauviat
+qualite: Bourg du Limousin, aujourd'hui en Haute-Vienne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sauviat-sur-Vige

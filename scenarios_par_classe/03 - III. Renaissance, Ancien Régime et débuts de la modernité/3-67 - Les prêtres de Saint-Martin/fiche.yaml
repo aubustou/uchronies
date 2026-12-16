@@ -31,8 +31,8 @@ notes_conception: |-
   lire le latin. La Révolution révèle alors un petit milieu lettré rural absent de
   l’autre chronologie.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -48,3 +48,38 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - france
+    - eglise-catholique
+    - diocese-de-limoges
+    - pretres-de-saint-martin-de-sauviat
+    - compagnie-de-jesus
+    - college-sainte-marie-de-limoges
+    - ligue-catholique
+    - seminaire-diocesain-de-limoges
+    - etats-generaux
+    - assemblee-nationale-constituante
+    - district-de-saint-leonard
+    - convention-nationale
+    - directoire
+  organisations_libres:
+    - Église réformée de Limoges
+    - Généralité de Limoges
+    - Canton de Sauviat
+  lieux:
+    - sauviat-sur-vige
+    - eglise-saint-martin-de-sauviat
+    - saint-leonard-de-noblat
+    - limoges
+    - limousin
+    - haute-vienne
+  lieux_libres:
+    - Aubusson
+    - Felletin
+    - La Roche-l'Abeille
+    - Moissannes
+    - Saint-Moreil
+    - Saint-Amand-Jartoudeix
+    - Bourganeuf
+    - Peyramont

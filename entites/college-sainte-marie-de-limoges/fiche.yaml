@@ -1,0 +1,10 @@
+schema_version: 1
+slug: college-sainte-marie-de-limoges
+nom: Collège Sainte-Marie de Limoges
+type: institution
+alias:
+  - Collège de Limoges
+  - Collège des jésuites de Limoges
+qualite: Collège confié aux jésuites de 1599 à 1762, ancêtre du lycée Gay-Lussac
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lyc%C3%A9e_Gay-Lussac#Le_coll%C3%A8ge
