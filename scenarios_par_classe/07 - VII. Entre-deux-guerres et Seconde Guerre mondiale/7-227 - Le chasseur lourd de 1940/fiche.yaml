@@ -3,50 +3,42 @@ numero: "7-227"
 slug: le-chasseur-lourd-de-1940
 titre: Le chasseur lourd de 1940
 resume: >-
-  En juin 1939, le ministère de l’Air accorde une priorité exceptionnelle au
-  SNCASE SE.100 pour viser des appareils opérationnels avant le printemps
-  1940. L’urgence industrielle oblige à retirer des moyens à d’autres avions.
-date_divergence: '1939-06'
-precision_date: mois
+  Le 23 juin 1939, Guy La Chambre donne la priorité au chasseur lourd SE.100
+  aux dépens d’autres programmes. Douze appareils sont réceptionnés, mais
+  seule une poignée peut servir pendant la campagne de France. Trois sont
+  évacués à Alger lors de la défaite.
+date_divergence: '1939-06-23'
+precision_date: jour
 lieux_divergence:
-  - nom: Paris, France
-    latitude: 48.86
-    longitude: 2.35
+  - nom: Ministère de l’Air, boulevard Victor, Paris
+    latitude: 48.8347
+    longitude: 2.2826
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En juin 1939, après les premiers essais en vol du SNCASE SE.100, chasseur
-  lourd bimoteur français à double dérive, le ministère de l’Air donne à sa
-  fabrication une priorité industrielle exceptionnelle pour obtenir les
-  premiers avions opérationnels avant le printemps 1940. Historiquement,
-  l’industrialisation envisagée ne déboucha sur aucune livraison d’appareils
-  de série avant la défaite française de juin 1940. La divergence porte sur
-  l’accélération des outillages, l’affectation des moteurs et la préparation
-  des unités : l’État accepte de déplacer des ressources déjà réclamées par
-  les autres programmes pour tenter de donner une carrière militaire à ce
-  prototype.
+  Le 23 juin 1939, boulevard Victor, le ministre de l’Air Guy La Chambre
+  ordonne de lancer une présérie de douze chasseurs lourds SNCASE SE.100
+  pendant que le prototype est encore à l’essai. Pour gagner quelques mois,
+  les ateliers et l’armée déplacent des outillages, des livraisons de moteurs
+  et des équipages déjà attendus ailleurs. Le 19 mars 1940, un seul appareil
+  prend l’alerte à Villacoublay. Après l’accident mortel du prototype en
+  avril, les vols reprennent sous restrictions. Quatre machines sont
+  disponibles à la veille de l’offensive allemande. Le détachement obtient
+  quelques résultats locaux pendant la campagne. Trois appareils gagnent
+  Alger avant l’armistice et s’y retrouvent à court de rechanges. En 1946,
+  Henriette Lavigne rouvre ses registres pour dire ce que recouvrent les
+  douze livraisons et retrouver la trace du travail engagé.
 notes_conception: |-
-  L’appareil a réellement volé en 1939. La priorité décidée en juin et
-  l’objectif d’un service avant le printemps suivant sont uchroniques ; ce
-  calendrier très tendu doit être démontré et peut n’être que partiellement
-  tenu. Ne pas présenter une décision ministérielle comme une livraison.
+  Le premier vol et l’accident du prototype sont des repères historiques.
+  L’instruction du 23 juin, le détachement et la carrière de la présérie
+  appartiennent à cette branche. Le calendrier historique des marchés et
+  des outillages demeure incertain.
 
-  Évaluer les contraintes de moteurs, d’hélices, d’armement, de formation des
-  équipages et de montée en cadence. La production en série exige des essais
-  de fiabilité et des équipements dont le prototype ne prouve pas à lui seul
-  la maturité. Établir ce qui est retiré aux autres chaînes et aux rechanges.
-
-  Définir les emplois possibles du chasseur lourd, ses limites face aux
-  monomoteurs et les conditions de protection des terrains. Le nombre livré
-  ne se confond pas avec le nombre disponible au combat.
-
-  Quelques chasseurs supplémentaires ne suffisent pas à transformer la
-  campagne de France. Suivre les effets sur l’escorte, l’appui et la défense
-  aérienne, puis sur les choix de repli ou de poursuite industrielle si les
-  événements militaires le permettent. Les performances détaillées et les
-  prévisions de fabrication restent à établir dans les archives avant
-  développement.
+  Garder les distinctions que suit le registre de Lavigne entre réception,
+  aptitude au vol, disponibilité avec équipage et mise en alerte. Suivre
+  aussi les ressources prises aux autres programmes et la trace laissée par
+  le travail des ateliers jusqu’à la reconstruction.
 publication:
   format: scenario
   statut: publie
@@ -54,26 +46,42 @@ publication:
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
-  plausibilite: speculative
-  echelle: europeenne
+  plausibilite: historique
+  echelle: francaise
   dominantes:
     - militaire
     - economique
-    - scientifique
-    - politique
+    - sociale
   tonalites:
     - ambigue
     - tragique
 editorial:
   question_centrale: >-
-    Que gagne une armée en accélérant un prototype si chaque moteur et chaque
-    heure d’atelier lui manquent ensuite ailleurs ?
+    Quel service une armée gagne-t-elle en accélérant une présérie si chaque
+    moteur et chaque heure d’atelier lui manquent ensuite ailleurs ?
   singularite: >-
-    Le chasseur lourd devient une épreuve concrète de mobilisation industrielle
-    avant 1940, avec des avions produits au prix d’autres priorités.
+    Le registre d’Henriette Lavigne suit les mêmes avions de l’établi au
+    terrain d’alerte, puis dans les inventaires de la défaite et de l’après-guerre.
+  conflit_structurant: >-
+    Le ministère veut réceptionner rapidement douze bimoteurs. Les ateliers
+    et les équipages doivent les maintenir disponibles avec des pièces et des
+    spécialistes que réclament déjà les autres unités.
   motifs:
     - prototypes-reveles
 entites:
+  personnages:
+    - henriette-lavigne
+    - guy-la-chambre
+    - antoine-veyrac
+    - emile-bresson
+    - marcel-arvieux
+    - gaston-fauroux
+    - said-ait-ouali
+    - jacques-lecarme
+    - louis-rouland
+    - andre-vuagnoux
+    - philippe-petain
+    - charles-de-gaulle
   organisations:
     - allemagne
     - armee-d-afrique

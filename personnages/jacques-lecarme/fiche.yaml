@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jacques-lecarme
+nom: Jacques Lecarme
+fictif: false
+nom_de_tri: Lecarme, Jacques
+qualite: Ingénieur et pilote d’essai, aux commandes du SE.100 lors de son premier vol
+alias:
+- Lecarme
+naissance: '1906-07-14'
+mort: '1986-01-05'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jacques_Lecarme
