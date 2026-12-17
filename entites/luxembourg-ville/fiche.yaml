@@ -1,0 +1,6 @@
+schema_version: 1
+slug: luxembourg-ville
+nom: Ville de Luxembourg
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Luxembourg_(ville)

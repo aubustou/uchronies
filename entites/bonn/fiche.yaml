@@ -1,0 +1,7 @@
+schema_version: 1
+slug: bonn
+nom: Bonn
+type: lieu
+qualite: Siège du gouvernement de la République fédérale d’Allemagne en 1983.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bonn

@@ -1,0 +1,6 @@
+schema_version: 1
+slug: stuttgart
+nom: Stuttgart
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Stuttgart

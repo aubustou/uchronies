@@ -7,6 +7,71 @@ date_divergence: '1983'
 entites:
   personnages:
   - francois-mitterrand
+  organisations:
+  - algerie
+  - allemagne
+  - allemagne-de-l-ouest
+  - assemblee-nationale
+  - banque-mediterraneenne-de-developpement
+  - belgique
+  - centre-international-de-hautes-etudes-agronomiques-mediterraneennes
+  - communaute-economique-europeenne
+  - communaute-europeenne-du-nord
+  - communaute-mediterraneenne
+  - conseil-europeen
+  - danemark
+  - egypte
+  - espagne
+  - france
+  - front-islamique-du-salut
+  - grece
+  - italie
+  - luxembourg
+  - marine-nationale
+  - maroc
+  - otan
+  - portugal
+  - republique-dirlande
+  - royaume-des-pays-bas
+  - royaume-uni
+  - sonatrach
+  - tresor-francais
+  - tunisie
+  - ukraine
+  lieux:
+  - afrique
+  - afrique-du-nord
+  - alger
+  - atlantique
+  - berlin
+  - bonn
+  - bruxelles
+  - canal-de-suez
+  - cap-de-bonne-esperance
+  - detroit-de-gibraltar
+  - europe
+  - europe-centrale
+  - libye
+  - lisbonne
+  - luxembourg-ville
+  - madrid
+  - maghreb
+  - marseille
+  - mediterranee
+  - mer-rouge
+  - moyen-orient
+  - oran
+  - paris
+  - piree
+  - rabat
+  - rome-ville
+  - sahara-occidental
+  - saragosse
+  - sfax
+  - sicile
+  - stuttgart
+  - tanger
+  - tunis
 precision_date: annee
 source_idee:
   type: originale
@@ -74,8 +139,8 @@ premisse_complete: 'Plutôt que de concentrer toute sa politique sur l’intégr
 
   Mitterrand convoque un conseil de défense restreint. La France augmente discrètement la disponibilité de ses sous-marins nucléaires, de ses Mirage IV et des missiles du plateau d’Albion. Les forces françaises stationnées en Allemagne reçoivent des instructions nationales, distinctes de celles de l’OTAN. La force de dissuasion française comprenait bien alors des composantes aérienne, terrestre et océanique indépendantes. ([defense.gouv.fr](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf?utm_source=chatgpt.com))'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

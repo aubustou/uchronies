@@ -1,0 +1,6 @@
+schema_version: 1
+slug: moyen-orient
+nom: Moyen-Orient
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Moyen-Orient

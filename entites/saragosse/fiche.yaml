@@ -1,0 +1,6 @@
+schema_version: 1
+slug: saragosse
+nom: Saragosse
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Saragosse

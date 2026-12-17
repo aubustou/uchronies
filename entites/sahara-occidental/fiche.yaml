@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sahara-occidental
+nom: Sahara occidental
+type: lieu
+qualite: Territoire disputé au sud du Maroc.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sahara_occidental

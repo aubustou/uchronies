@@ -1,0 +1,8 @@
+schema_version: 1
+slug: front-islamique-du-salut
+nom: Front islamique du salut
+type: mouvement
+alias:
+- FIS
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Front_islamique_du_salut
