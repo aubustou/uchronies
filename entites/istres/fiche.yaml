@@ -1,0 +1,7 @@
+schema_version: 1
+slug: istres
+nom: Istres
+type: lieu
+qualite: Terrain d’essais où s’écrase le prototype du SE.100 le 5 avril 1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Istres

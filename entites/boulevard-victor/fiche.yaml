@@ -1,0 +1,7 @@
+schema_version: 1
+slug: boulevard-victor
+nom: Boulevard Victor
+type: lieu
+qualite: Boulevard parisien où siège le ministère de l’Air à partir de 1934.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Boulevard_Victor

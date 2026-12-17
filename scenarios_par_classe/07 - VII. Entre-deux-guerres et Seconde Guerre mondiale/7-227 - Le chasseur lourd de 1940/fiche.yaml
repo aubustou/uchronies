@@ -48,8 +48,8 @@ notes_conception: |-
   prévisions de fabrication restent à établir dans les archives avant
   développement.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -73,6 +73,47 @@ editorial:
     avant 1940, avec des avions produits au prix d’autres priorités.
   motifs:
     - prototypes-reveles
+entites:
+  organisations:
+    - allemagne
+    - armee-d-afrique
+    - armee-de-lair
+    - armee-de-terre
+    - assemblee-nationale
+    - citroen
+    - conseil-de-securite-des-nations-unies
+    - etat-francais
+    - france
+    - france-libre
+    - gnome-et-rhone
+    - gouvernement-provisoire-de-la-republique-francaise
+    - italie
+    - liore-et-olivier
+    - luftwaffe
+    - ministere-de-lair
+    - royaume-uni
+    - senat
+    - sncase
+    - snecma
+  organisations_libres:
+    - Détachement d’expérimentation du SE.100
+  lieux:
+    - afrique-du-nord
+    - alger
+    - argenteuil
+    - base-aerienne-de-villacoublay
+    - bordeaux
+    - boulevard-victor
+    - clichy
+    - dunkerque
+    - istres
+    - londres
+    - marignane
+    - mers-el-kebir
+    - meuse-fleuve
+    - paris
+    - sedan
+    - toulouse
 relations:
   variantes: []
   scenarios_apparentes: []

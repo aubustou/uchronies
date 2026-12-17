@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ministere-de-lair
+nom: Ministère de l’Air
+type: institution
+qualite: Administration chargée de l’aviation civile et militaire sous la IIIe République.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ministère_de_l%27Air_(France)

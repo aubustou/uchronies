@@ -1,0 +1,10 @@
+schema_version: 1
+slug: sncase
+nom: Société nationale des constructions aéronautiques du Sud-Est
+type: entreprise
+alias:
+- SNCASE
+- Sud-Est Aviation
+qualite: Constructeur national du SE.100.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Société_nationale_des_constructions_aéronautiques_du_Sud-Est

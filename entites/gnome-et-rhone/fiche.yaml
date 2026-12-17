@@ -1,0 +1,10 @@
+schema_version: 1
+slug: gnome-et-rhone
+nom: Société des moteurs Gnome et Rhône
+type: entreprise
+alias:
+- Gnome et Rhône
+- Gnome & Rhône
+qualite: Motoriste français, fabricant de la famille 14N.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gnome_et_Rhône

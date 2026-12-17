@@ -1,0 +1,7 @@
+schema_version: 1
+slug: argenteuil
+nom: Argenteuil
+type: lieu
+qualite: Site de construction du prototype du SE.100.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Argenteuil_(Val-d%27Oise)

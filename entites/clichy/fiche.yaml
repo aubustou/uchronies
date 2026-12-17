@@ -1,0 +1,8 @@
+schema_version: 1
+slug: clichy
+nom: Clichy
+type: lieu
+alias:
+- Clichy-la-Garenne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Clichy

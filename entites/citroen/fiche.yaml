@@ -1,0 +1,7 @@
+schema_version: 1
+slug: citroen
+nom: Citroën
+type: entreprise
+qualite: Constructeur automobile associé au projet d’industrialisation du SE.100.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Citroën
