@@ -1,0 +1,6 @@
+schema_version: 1
+slug: new-delhi
+nom: New Delhi
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/New_Delhi

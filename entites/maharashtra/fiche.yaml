@@ -1,0 +1,7 @@
+schema_version: 1
+slug: maharashtra
+nom: Maharashtra
+type: lieu
+qualite: État de l’ouest de l’Inde.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maharashtra

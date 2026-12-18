@@ -1,0 +1,7 @@
+schema_version: 1
+slug: dassault-aviation
+nom: Dassault Aviation
+type: entreprise
+qualite: Constructeur aéronautique français, maître d’œuvre du Rafale.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dassault_Aviation

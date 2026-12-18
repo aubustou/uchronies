@@ -9,6 +9,72 @@ entites:
   - emmanuel-macron
   - joe-biden
   - scott-morrison
+  organisations:
+  - afghanistan
+  - agence-internationale-de-lenergie-atomique-aiea
+  - algerie
+  - allemagne
+  - aukus
+  - australie
+  - chine
+  - commandement-allie-transformation
+  - congres-des-etats-unis
+  - conseil-de-l-atlantique-nord
+  - dassault-aviation
+  - edf
+  - elysee
+  - etats-unis
+  - fidji
+  - framatome
+  - france
+  - inde
+  - indonesie
+  - japon
+  - ministere-des-armees
+  - naval-group
+  - nuclear-power-corporation-of-india
+  - otan
+  - pacte-indo-pacifique-de-jakarta
+  - pentagone
+  - pologne
+  - pt-pal-indonesia
+  - quad
+  - quai-dorsay
+  - roumanie
+  - royaume-uni
+  - russie
+  - seychelles
+  - tresor-francais
+  - ukraine
+  - union-europeenne
+  - vanuatu
+  lieux:
+  - alger
+  - bucarest
+  - canberra
+  - cherbourg
+  - finistere
+  - istres
+  - jaitapur
+  - jakarta
+  - la-reunion
+  - le-port-la-reunion
+  - maharashtra
+  - merignac
+  - new-delhi
+  - noumea
+  - nouvelle-caledonie
+  - ocean-indien
+  - pacifique
+  - palais-de-l-elysee
+  - papeete
+  - paris
+  - polynesie-francaise
+  - port-vila
+  - sahel
+  - surabaya
+  - varsovie
+  - washington
 precision_date: mois
 source_idee:
   type: originale
@@ -21,8 +87,8 @@ premisse_complete: 'Après la perte du contrat australien, Paris rappelle durabl
 
   La rupture pousse aussi Paris à vendre sous-marins, avions et réacteurs à des pays que Washington juge peu fiables. La France devient l’armurier des puissances qui veulent échapper simultanément aux États-Unis, à la Chine et à la Russie.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

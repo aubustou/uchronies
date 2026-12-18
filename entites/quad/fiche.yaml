@@ -1,0 +1,9 @@
+schema_version: 1
+slug: quad
+nom: Dialogue quadrilatéral pour la sécurité
+type: organisation
+alias:
+- Quad
+qualite: Cadre de coopération entre l’Australie, les États-Unis, l’Inde et le Japon.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dialogue_quadrilatéral_pour_la_sécurité

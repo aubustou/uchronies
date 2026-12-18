@@ -1,0 +1,7 @@
+schema_version: 1
+slug: le-port-la-reunion
+nom: Le Port
+type: lieu
+qualite: Commune portuaire de La Réunion.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Port_(La_Réunion)

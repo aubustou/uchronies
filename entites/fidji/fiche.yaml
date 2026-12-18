@@ -1,0 +1,8 @@
+schema_version: 1
+slug: fidji
+nom: Fidji
+type: etat
+alias:
+- République des Fidji
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fidji
