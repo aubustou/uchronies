@@ -56,5 +56,6 @@ editorial:
   motifs: []
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - aukus-provoque-une-rupture-franco-americaine
 apport_original: Faire de la crise AUKUS le point de départ d’un partenariat marin sans commandement intégré, où les retards de chantier, les droits de licence, les câbles et les habitants des ports pèsent autant que les bâtiments sous-marins.

@@ -2,90 +2,120 @@ schema_version: 2
 numero: "13-3"
 slug: aukus-provoque-une-rupture-franco-americaine
 titre: AUKUS provoque une rupture franco-américaine
-resume: Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs initiatives américaines.
-date_divergence: 2021-09
-entites:
-  personnages:
-  - emmanuel-macron
-  - joe-biden
-  - scott-morrison
-  organisations:
-  - afghanistan
-  - agence-internationale-de-lenergie-atomique-aiea
-  - algerie
-  - allemagne
-  - aukus
-  - australie
-  - chine
-  - commandement-allie-transformation
-  - congres-des-etats-unis
-  - conseil-de-l-atlantique-nord
-  - dassault-aviation
-  - edf
-  - elysee
-  - etats-unis
-  - fidji
-  - framatome
-  - france
-  - inde
-  - indonesie
-  - japon
-  - ministere-des-armees
-  - naval-group
-  - nuclear-power-corporation-of-india
-  - otan
-  - pacte-indo-pacifique-de-jakarta
-  - pentagone
-  - pologne
-  - pt-pal-indonesia
-  - quad
-  - quai-dorsay
-  - roumanie
-  - royaume-uni
-  - russie
-  - seychelles
-  - tresor-francais
-  - ukraine
-  - union-europeenne
-  - vanuatu
-  lieux:
-  - alger
-  - bucarest
-  - canberra
-  - cherbourg
-  - finistere
-  - istres
-  - jaitapur
-  - jakarta
-  - la-reunion
-  - le-port-la-reunion
-  - maharashtra
-  - merignac
-  - new-delhi
-  - noumea
-  - nouvelle-caledonie
-  - ocean-indien
-  - pacifique
-  - palais-de-l-elysee
-  - papeete
-  - paris
-  - polynesie-francaise
-  - port-vila
-  - sahel
-  - surabaya
-  - varsovie
-  - washington
-precision_date: mois
+resume: >-
+  Le 22 septembre 2021, Emmanuel Macron refuse d’annoncer le retour de
+  l’ambassadeur de France à Washington après le choc AUKUS. La France quitte
+  ensuite le commandement intégré de l’OTAN et bâtit un pacte maritime à six
+  dans l’Indo-Pacifique, au prix de nouvelles dépendances.
+date_divergence: "2021-09-22"
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Après la perte du contrat australien, Paris rappelle durablement ses ambassadeurs, quitte de nouveau le commandement intégré de l’OTAN et bloque plusieurs opérations américaines en Europe.
+premisse_complete: >-
+  Après l’abandon du contrat australien, Emmanuel Macron conditionne le retour
+  de l’ambassadeur à Washington à une procédure écrite de consultation et à
+  un réexamen des arrangements militaires en Europe. Joe Biden refuse
+  l’engagement écrit demandé. Les deux ambassades restent dirigées par des
+  chargés d’affaires. En juillet 2023, Paris quitte le commandement intégré
+  de l’OTAN, conserve son siège au Conseil de l’Atlantique Nord et maintient
+  son engagement en Roumanie.
 
+  En 2026, la France, l’Inde, l’Indonésie, les Fidji, le Vanuatu et les Seychelles
+  signent à Jakarta un pacte de consultation, de secours et de coopération
+  maritime. Chaque État décide de son concours. Pour renforcer ses moyens en
+  Nouvelle-Calédonie, en Polynésie française et à La Réunion, Paris négocie avec
+  les collectivités sur les emprises, les contrôles civils et le logement.
 
-  La France forme un **pacte indo-pacifique autonome** avec l’Inde, l’Indonésie et plusieurs États insulaires. Elle militarise davantage la Nouvelle-Calédonie, la Polynésie et La Réunion.
-
-
-  La rupture pousse aussi Paris à vendre sous-marins, avions et réacteurs à des pays que Washington juge peu fiables. La France devient l’armurier des puissances qui veulent échapper simultanément aux États-Unis, à la Chine et à la Russie.'
+  Les sous-marins construits avec l’Indonésie, les Rafale vendus à l’Algérie et les
+  deux réacteurs civils engagés à Jaitapur donnent aux clients de nouvelles
+  options et exposent l’État français aux retards et aux risques financiers.
+  En 2044, la coopération avec les États-Unis reprend sur des sujets précis.
+  Un ambassadeur est revenu à Canberra, tandis qu’un chargé d’affaires dirige
+  toujours la mission à Washington.
+lieux_divergence:
+  - nom: Palais de l’Élysée, Paris, France
+    latitude: 48.8703
+    longitude: 2.3164
+entites:
+  personnages:
+    - emmanuel-macron
+    - joe-biden
+    - scott-morrison
+    - jean-yves-le-drian
+    - anthony-albanese
+    - ratri-wibowo
+    - rose-tari
+    - daniel-nea
+    - dimas-pranoto
+    - arnaud-le-guen
+    - kavita-gawankar
+  organisations:
+    - afghanistan
+    - agence-internationale-de-lenergie-atomique-aiea
+    - algerie
+    - allemagne
+    - aukus
+    - australie
+    - chine
+    - commandement-allie-transformation
+    - congres-des-etats-unis
+    - conseil-de-l-atlantique-nord
+    - dassault-aviation
+    - edf
+    - elysee
+    - etats-unis
+    - fidji
+    - framatome
+    - france
+    - inde
+    - indonesie
+    - japon
+    - ministere-des-armees
+    - naval-group
+    - nuclear-power-corporation-of-india
+    - otan
+    - pacte-indo-pacifique-de-jakarta
+    - pentagone
+    - pologne
+    - pt-pal-indonesia
+    - quad
+    - quai-dorsay
+    - roumanie
+    - royaume-uni
+    - russie
+    - seychelles
+    - tresor-francais
+    - ukraine
+    - union-europeenne
+    - vanuatu
+  lieux:
+    - alger
+    - bucarest
+    - canberra
+    - cherbourg
+    - finistere
+    - istres
+    - jaitapur
+    - jakarta
+    - la-reunion
+    - le-port-la-reunion
+    - maharashtra
+    - merignac
+    - new-delhi
+    - noumea
+    - nouvelle-caledonie
+    - ocean-indien
+    - pacifique
+    - palais-de-l-elysee
+    - papeete
+    - paris
+    - polynesie-francaise
+    - port-vila
+    - sahel
+    - surabaya
+    - varsovie
+    - washington
 publication:
   format: scenario
   statut: publie
@@ -94,6 +124,32 @@ publication:
 classement:
   classe: XIII
   periode: La France des années 2020
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+    - politique
+    - militaire
+    - economique
+    - institutionnelle
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    À quelles conditions la France peut-elle refuser une demande américaine
+    sans perdre les moyens d’agir en Europe et dans l’Indo-Pacifique ?
+  singularite: >-
+    L’autonomie se joue dans les comptes d’un fonds de secours, les garanties
+    à l’export et les conventions portuaires. Un client qui sait entretenir un
+    sous-marin ou une commune qui fixe la date de réfection d’une conduite
+    peuvent désormais imposer leur calendrier à Paris.
+  conflit_structurant: >-
+    Chaque marge de manœuvre gagnée sur Washington engage des crédits et des
+    personnels, et donne aux collectivités et aux partenaires de la France
+    de nouveaux moyens de négocier leur concours.
+  motifs:
+    - centre-contre-peripherie
+    - empire-des-flux
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-rupture-des-sous-marins-australiens-produit-lalliance-indo-francaise
