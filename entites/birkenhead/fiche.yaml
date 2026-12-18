@@ -1,0 +1,7 @@
+schema_version: 1
+slug: birkenhead
+nom: Birkenhead
+type: lieu
+qualite: Ville portuaire anglaise sur la rive ouest de la Mersey.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Birkenhead

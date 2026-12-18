@@ -1,0 +1,7 @@
+schema_version: 1
+slug: leeds
+nom: Leeds
+type: lieu
+qualite: Ville anglaise où Martin et Synge travaillent sur la chromatographie de partage.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Leeds

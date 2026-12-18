@@ -1,0 +1,7 @@
+schema_version: 1
+slug: lacq
+nom: Lacq
+type: lieu
+qualite: Commune du Béarn et site historique d’exploitation du gaz naturel.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lacq

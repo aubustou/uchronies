@@ -1,0 +1,10 @@
+schema_version: 1
+slug: institut-francais-du-petrole
+nom: Institut français du pétrole
+type: institution
+alias:
+- IFP
+- IFP Énergies nouvelles
+qualite: Institut de recherche et de formation créé en 1944.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/IFP_%C3%89nergies_nouvelles

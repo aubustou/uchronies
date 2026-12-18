@@ -1,0 +1,7 @@
+schema_version: 1
+slug: finistere
+nom: Finistère
+type: lieu
+qualite: Département de l’ouest de la Bretagne.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Finist%C3%A8re

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tamise
+nom: Tamise
+type: lieu
+qualite: Fleuve qui traverse Londres.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tamise

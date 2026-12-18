@@ -1,0 +1,10 @@
+schema_version: 1
+slug: service-des-essences-des-armees
+nom: Service des essences des armées
+type: institution
+alias:
+- SEA
+- Service de l’énergie opérationnelle
+qualite: Service interarmées chargé de l’approvisionnement pétrolier militaire français.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Service_de_l%27%C3%A9nergie_op%C3%A9rationnelle
