@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vaclav-klofac
+nom: Václav Klofáč
+fictif: false
+nom_de_tri: Klofáč, Václav
+qualite: Ministre de la Défense nationale de la Tchécoslovaquie à sa fondation
+naissance: '1868-09-21'
+mort: '1942-07-10'
+alias:
+- Klofáč
+- Václav Jaroslav Klofáč
+liens:
+  wikidata: Q3510173

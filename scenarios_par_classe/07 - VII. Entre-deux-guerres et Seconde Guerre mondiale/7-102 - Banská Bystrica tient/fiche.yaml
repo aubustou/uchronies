@@ -32,7 +32,8 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - stefanik-atterrit
 lieux_divergence:
 - nom: Prešov, siège du commandement de l’armée de Slovaquie orientale
   latitude: 49.00167
@@ -66,8 +67,7 @@ entites:
   - zuzana-belanova
   - dezider-weisz
   - joseph-staline
-  personnages_libres:
-  - Jozef Tiso
+  - jozef-tiso
   organisations:
   - conseil-national-slovaque
   - armee-de-slovaquie-orientale

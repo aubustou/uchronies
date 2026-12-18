@@ -1,0 +1,12 @@
+schema_version: 1
+slug: zdenek-fierlinger
+nom: Zdeněk Fierlinger
+fictif: false
+nom_de_tri: Fierlinger, Zdeněk
+qualite: Diplomate et chef du gouvernement tchécoslovaque de 1945 à 1946
+naissance: '1891-07-11'
+mort: '1976-05-02'
+alias:
+- Fierlinger
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Zdeněk_Fierlinger

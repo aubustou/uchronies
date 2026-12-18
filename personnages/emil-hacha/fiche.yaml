@@ -1,0 +1,12 @@
+schema_version: 1
+slug: emil-hacha
+nom: Emil Hácha
+fictif: false
+nom_de_tri: Hácha, Emil
+qualite: Président de la Deuxième République tchécoslovaque, puis du protectorat de Bohême-Moravie
+naissance: '1872-07-12'
+mort: '1945-06-27'
+alias:
+- Hácha
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Emil_Hácha

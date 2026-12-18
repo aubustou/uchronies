@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jozef-tiso
+nom: Jozef Tiso
+fictif: false
+nom_de_tri: Tiso, Jozef
+qualite: Prêtre catholique et président de la République slovaque alliée au Reich de 1939 à 1945
+naissance: '1887-10-13'
+mort: '1947-04-18'
+alias:
+- Tiso
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jozef_Tiso

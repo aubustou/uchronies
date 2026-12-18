@@ -2,15 +2,42 @@ schema_version: 2
 numero: "7-101"
 slug: stefanik-atterrit
 titre: Štefánik atterrit
-resume: Il survit à l’accident de 1919.
-date_divergence: '1919'
-precision_date: annee
+resume: >-
+  Le 4 mai 1919, le Caproni de Milan Rastislav Štefánik se pose à Vajnory.
+  Le cofondateur de la Tchécoslovaquie obtient pour la Slovaquie une autonomie
+  budgétaire limitée, dont certaines garanties sont reprises après la guerre.
+date_divergence: '1919-05-04'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Le 4 mai 1919, l’avion de Milan Rastislav Štefánik atterrit normalement près de Bratislava et le cofondateur slovaque de la Tchécoslovaquie survit.
-notes_conception: En faire un contrepoids durable au centralisme pragois.
+  Rescapé d’une approche fatale dans l’histoire réelle, Štefánik quitte le
+  gouvernement en 1919, puis s’appuie sur les élus agrariens pour obtenir des
+  crédits provinciaux que Bratislava peut engager et dont les élus peuvent
+  contrôler l’emploi. La crise éprouve ces règles, puis le régime de Tiso
+  reprend les bureaux en réduisant le contrôle des élus. Depuis Londres,
+  Štefánik prépare la reprise des services civils avant de mourir en 1943.
+  En 1946, les anciens comptes provinciaux aident les négociateurs slovaques à
+  préserver le paiement des écoles, des secours et des travaux locaux sous la
+  tutelle du gouvernement commun. Les parcours d’une comptable, d’un
+  instituteur et de son fils cheminot donnent la mesure de ces pouvoirs.
+notes_conception: >-
+  Le récit suit les crédits ordinaires, le contrôle des élus et les droits des
+  administrés. Le mémorial près d’Ivanka pri Dunaji situe l’accident historique
+  évité dans le chapitre I. Le repère de Vajnory indique le site de l’ancien
+  aérodrome. Les dates des fiches de personnages décrivent leur biographie
+  historique, distincte de leur destin dans le récit.
+lieux_divergence:
+  - nom: Abords d’Ivanka pri Dunaji, site de l’accident historique
+    latitude: 48.1714
+    longitude: 17.2305
+    pays: Slovaquie
+  - nom: Ancien aérodrome de Vajnory
+    latitude: 48.202
+    longitude: 17.189
+    commune: Bratislava
+    pays: Slovaquie
 publication:
   format: scenario
   statut: publie
@@ -23,12 +50,55 @@ classement:
   dominantes:
   - politique
   - institutionnelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - banska-bystrica-tient
+editorial:
+  question_centrale: >-
+    Que reste-t-il de l’autonomie slovaque quand Bratislava peut engager des
+    dépenses et que Prague maîtrise le budget commun ?
+  singularite: >-
+    Une facture de vitres, des feuilles de paie du soulèvement et les comptes
+    provinciaux de 1937 permettent de suivre les pouvoirs acquis à Bratislava
+    jusque dans les négociations de 1946.
+  conflit_structurant: >-
+    Les élus et les agents slovaques veulent décider des dépenses locales et en
+    rendre compte, alors que le gouvernement commun tient le Trésor et les
+    nominations. Sous Tiso, la reprise des services à Bratislava réduit le
+    contrôle public de ces dépenses.
+  motifs:
+  - centre-contre-peripherie
+  - idee-devenue-institution
+jaquette:
+  credit: Illustration originale générée avec l’outil imagegen d’OpenAI.
 entites:
+  personnages:
+  - milan-rastislav-stefanik
+  - maria-hruskova
+  - juraj-valach
+  - ondrej-valach
+  - samuel-klein
+  - edvard-benes
+  - vavro-srobar
+  - tomas-masaryk
+  - andrej-hlinka
+  - jozef-tiso
+  - jan-ursiny
+  - klement-gottwald
+  - vaclav-klofac
+  - luigi-piccione
+  - maurice-pelle
+  - giotto-mancinelli-scotti
+  - konrad-henlein
+  - emil-hacha
+  - adolf-hitler
+  - georges-barazer-de-lannurien
+  - zdenek-fierlinger
   organisations:
   - allemagne
   - armee-francaise

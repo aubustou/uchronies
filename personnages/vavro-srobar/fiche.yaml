@@ -1,0 +1,13 @@
+schema_version: 1
+slug: vavro-srobar
+nom: Vavro Šrobár
+fictif: false
+nom_de_tri: Šrobár, Vavro
+qualite: Médecin et ministre chargé de l’administration de la Slovaquie de 1918 à 1920
+naissance: '1867-08-09'
+mort: '1950-12-06'
+alias:
+- Šrobár
+- Vavrinec Ján Šrobár
+liens:
+  wikidata: Q329265

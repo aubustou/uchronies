@@ -1,0 +1,12 @@
+schema_version: 1
+slug: andrej-hlinka
+nom: Andrej Hlinka
+fictif: false
+nom_de_tri: Hlinka, Andrej
+qualite: Prêtre catholique et chef du Parti populaire slovaque
+naissance: '1864-09-27'
+mort: '1938-08-16'
+alias:
+- Hlinka
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Andrej_Hlinka

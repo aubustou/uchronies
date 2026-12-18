@@ -1,0 +1,12 @@
+schema_version: 1
+slug: maurice-pelle
+nom: Maurice Pellé
+fictif: false
+nom_de_tri: Pellé, Maurice
+qualite: Général français, chef de la mission militaire française en Tchécoslovaquie en 1919
+naissance: '1863-04-18'
+mort: '1924-03-16'
+alias:
+- Pellé
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Maurice_Pellé
