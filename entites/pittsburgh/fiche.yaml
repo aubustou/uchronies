@@ -1,0 +1,8 @@
+schema_version: 1
+slug: pittsburgh
+nom: Pittsburgh
+type: lieu
+qualite: Ville où des représentants tchèques et slovaques concluent leur accord de
+  1918.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pittsburgh

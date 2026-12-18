@@ -1,0 +1,9 @@
+schema_version: 1
+slug: campoformido
+nom: Campoformido
+type: lieu
+alias:
+- Campo Formido
+qualite: Commune du Frioul où le vol de retour de Štefánik prend son départ.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Campoformido

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: martin-slovaquie
+nom: Martin
+type: lieu
+alias:
+- Turčiansky Svätý Martin
+qualite: Ville où le Conseil national slovaque adopte sa déclaration d’octobre 1918.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Martin_(Slovaquie)

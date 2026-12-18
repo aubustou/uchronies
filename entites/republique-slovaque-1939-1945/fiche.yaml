@@ -1,0 +1,9 @@
+schema_version: 1
+slug: republique-slovaque-1939-1945
+nom: République slovaque (1939–1945)
+type: etat
+alias:
+- État slovaque
+qualite: État de Jozef Tiso placé dans l’orbite de l’Allemagne nazie.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/République_slovaque_(1939-1945)

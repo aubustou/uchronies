@@ -12,8 +12,8 @@ premisse_complete: >-
   Le 4 mai 1919, l’avion de Milan Rastislav Štefánik atterrit normalement près de Bratislava et le cofondateur slovaque de la Tchécoslovaquie survit.
 notes_conception: En faire un contrepoids durable au centralisme pragois.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: VII
@@ -28,3 +28,62 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - allemagne
+  - armee-francaise
+  - armee-tchecoslovaque
+  - assemblee-nationale-tchecoslovaque
+  - assemblee-provinciale-slovaque
+  - autriche
+  - conseil-national-slovaque
+  - conseil-national-slovaque-1918
+  - diete-slovaque
+  - france
+  - front-national-tchecoslovaque
+  - gouvernement-provisoire-tchecoslovaque
+  - hongrie
+  - italie
+  - legions-tchecoslovaques
+  - ministere-tchecoslovaque-de-l-interieur
+  - ministere-tchecoslovaque-de-la-defense-nationale
+  - ministere-tchecoslovaque-de-la-guerre
+  - mission-militaire-francaise-en-tchecoslovaquie
+  - parti-allemand-des-sudetes
+  - parti-communiste-slovaque
+  - parti-communiste-tchecoslovaque
+  - parti-democrate-slovaque
+  - parti-populaire-slovaque
+  - parti-republicain-des-agriculteurs-et-paysans
+  - protectorat-de-boheme-moravie
+  - republique-hongroise-des-conseils
+  - republique-slovaque-1939-1945
+  - royaume-uni
+  - tchecoslovaquie
+  - union-sovietique
+  organisations_libres:
+  - Commission consultative des services civils
+  lieux:
+  - banska-bystrica
+  - berlin
+  - boheme
+  - bratislava
+  - campoformido
+  - ivanka-pri-dunaji
+  - kosice
+  - londres
+  - martin-slovaquie
+  - moravie-silesie
+  - moscou
+  - munich
+  - paris
+  - pittsburgh
+  - prague
+  - rome-ville
+  - ruthenie-subcarpatique
+  - slovaquie
+  - sudetes
+  - udine
+  - vajnory
+  - vienne
+  - zilina

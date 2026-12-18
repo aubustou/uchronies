@@ -1,0 +1,7 @@
+schema_version: 1
+slug: zilina
+nom: Žilina
+type: lieu
+qualite: Ville où les partis slovaques négocient l’autonomie en octobre 1938.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Žilina

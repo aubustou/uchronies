@@ -1,0 +1,8 @@
+schema_version: 1
+slug: slovaquie
+nom: Slovaquie
+type: lieu
+qualite: Territoire slovaque de l’État commun, puis siège d’un État séparé entre 1939
+  et 1945.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Slovaquie
