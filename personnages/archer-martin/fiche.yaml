@@ -1,0 +1,13 @@
+schema_version: 1
+slug: archer-martin
+nom: Archer Martin
+alias:
+  - Archer John Porter Martin
+  - A. J. P. Martin
+fictif: false
+nom_de_tri: Martin, Archer
+qualite: Chimiste britannique, colauréat du prix Nobel de chimie en 1952.
+naissance: "1910-03-01"
+mort: "2002-07-28"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Archer_John_Porter_Martin

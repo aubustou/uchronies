@@ -2,20 +2,90 @@ schema_version: 2
 numero: "7-200"
 slug: la-chromatographie-en-phase-gazeuse-entre-dans-les-raffineries-de-guerre
 titre: La chromatographie en phase gazeuse entre dans les raffineries de guerre
-resume: En 1942, Martin et Synge réalisent une chromatographie gazeuse que les besoins militaires font industrialiser. L’analyse rapide gagne une décennie dans les raffineries et arsenaux.
-date_divergence: '1942'
-precision_date: annee
+resume: >-
+  Le 17 novembre 1942, Archer Martin et Richard Synge séparent deux solvants
+  volatils par chromatographie gaz-liquide à l’Institut Lister. Le Petroleum
+  Board finance son adoption dans les raffineries britanniques, où elle accélère
+  le contrôle des livraisons dès la guerre.
+date_divergence: "1942-11-17"
+precision_date: jour
 lieux_divergence:
-  - nom: Londres, Royaume-Uni
-    latitude: 51.5072
-    longitude: -0.1276
-source_idee: {type: originale, auteur: moi}
-premisse_complete: En 1942, au Royaume-Uni, Archer Martin et Richard Synge réalisent l’idée d’utiliser un gaz comme phase mobile en chromatographie. L’analyse rapide des carburants, lubrifiants, solvants, explosifs et produits chimiques attire un développement industriel dix ans plus tôt.
-notes_conception: Cette technologie ne gagne pas directement la guerre mais résout d’innombrables problèmes de contrôle quotidien. L’enjeu est une industrie d’instrumentation analytique précoce, ensuite reprise par pétrochimie, pharmacie, toxicologie et contrôle industriel.
-publication: {format: scenario, statut: publie, niveau_editorial: atelier}
-classement: {classe: VII, periode: Entre-deux-guerres et Seconde Guerre mondiale, plausibilite: speculative, echelle: mondiale, dominantes: [scientifique, economique, militaire], tonalites: [ambigue]}
-relations: {variantes: [], scenarios_apparentes: []}
+  - nom: Institut Lister, Chelsea Bridge Road
+    commune: Londres
+    pays: Royaume-Uni
+    latitude: 51.4864
+    longitude: -0.1502
+source_idee:
+  type: originale
+  auteur: moi
+premisse_complete: >-
+  Le 17 novembre 1942, à l’Institut Lister de Londres, Archer Martin et
+  Richard Synge reproduisent la séparation de deux solvants volatils par
+  chromatographie gaz-liquide et communiquent leurs résultats au Petroleum
+  Board. À Stanlow, Shell met la méthode à l’épreuve du contrôle des
+  livraisons. Les commandes de guerre lancent une industrie britannique des
+  appareils de mesure. Après 1945, un banc importé à Petit-Couronne donne
+  naissance à un réseau français de fabrication, de formation et d’entretien,
+  tandis que les États-Unis prennent la tête du marché des instruments
+  les plus complexes. De la raffinerie aux laboratoires de pharmacie et de
+  toxicologie, puis aux enquêtes sur l’air de Petit-Couronne, le récit suit
+  celles et ceux qui prélèvent, interprètent et contestent les mesures.
+notes_conception: >-
+  Suivre les effets de l’analyse sur les décisions ordinaires, des livraisons
+  mises en attente aux enquêtes sur les rejets. L’avance industrielle dépend
+  autant des prélèvements, des étalons et de l’entretien que de l’instrument.
+  La méthode complète les essais d’acceptation existants et la guerre conserve
+  son issue historique.
+publication:
+  format: scenario
+  statut: publie
+  niveau_editorial: atelier
+classement:
+  classe: VII
+  periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: speculative
+  echelle: mondiale
+  dominantes:
+    - scientifique
+    - economique
+    - sociale
+  tonalites:
+    - ambigue
+editorial:
+  question_centrale: >-
+    Qui peut retenir un lot ou faire reconnaître une pollution quand une
+    courbe dépend du flacon, de l’heure du prélèvement et de la personne
+    habilitée à signer ?
+  singularite: >-
+    D’un flacon de quai en 1949 aux prélèvements nocturnes de 1977, le récit
+    suit à Petit-Couronne le passage d’un instrument de contrôle des
+    marchandises à un moyen d’enquête sur l’air respiré.
+  conflit_structurant: >-
+    Les laborantins, les opérateurs et les riverains repèrent des écarts,
+    tandis que directions et administrations disposent des moyens de
+    financer les contre-analyses et de décider des suites.
+  motifs:
+    - idee-devenue-institution
+relations:
+  variantes: []
+  scenarios_apparentes: []
 entites:
+  personnages:
+    - archer-martin
+    - richard-synge
+    - anthony-trafford-james
+    - arthur-bebbington
+    - ada-foulkes
+    - yvonne-le-guen
+    - leon-breant
+    - marcel-roussel
+    - andre-bessou
+    - jeanne-delafosse
+    - henri-vardon
+    - lucien-corbel
+    - renee-quevilly
+  personnages_libres:
+    - André Vauloup
   organisations:
     - royaume-uni
     - france
@@ -28,9 +98,8 @@ entites:
     - institut-francais-du-petrole
     - societe-nationale-des-petroles-daquitaine
     - service-des-essences-des-armees
-  organisations_libres:
-    - Atelier Bréant
-    - Mairie de Petit-Couronne
+    - atelier-breant
+    - mairie-de-petit-couronne
   lieux:
     - leeds
     - londres

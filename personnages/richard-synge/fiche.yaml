@@ -1,0 +1,13 @@
+schema_version: 1
+slug: richard-synge
+nom: Richard Synge
+alias:
+  - Richard Laurence Millington Synge
+  - R. L. M. Synge
+fictif: false
+nom_de_tri: Synge, Richard
+qualite: Biochimiste britannique, colauréat du prix Nobel de chimie en 1952.
+naissance: "1914-10-28"
+mort: "1994-08-18"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Richard_Laurence_Millington_Synge

@@ -1,0 +1,14 @@
+schema_version: 1
+slug: anthony-trafford-james
+nom: Anthony James
+alias:
+  - Anthony Trafford James
+  - Anthony T. James
+  - A. T. James
+fictif: false
+nom_de_tri: James, Anthony
+qualite: Chimiste britannique qui a mis au point la chromatographie gaz-liquide avec Archer Martin.
+naissance: "1922-03-06"
+mort: "2006-12-07"
+liens:
+  wikidata: Q21165253
