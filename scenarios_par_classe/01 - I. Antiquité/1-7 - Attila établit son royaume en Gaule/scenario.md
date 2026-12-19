@@ -35,11 +35,11 @@ Lorsqu'Attila entre en Gaule avec une coalition de peuples
 soumis ou alliés, l'entente des deux hommes appartient au passé.
 
 Théodoric Ier, roi des Wisigoths établis en Aquitaine, joint
-ses forces à celles du général romain. La présence des Alains
-de Sangiban dans cette alliance est attestée par Jordanès.
-Son récit, composé environ un siècle après les faits, prête
-à Sangiban l'intention de livrer Orléans. Cette accusation
-ne suffit pas à établir les intentions du roi alain.
+ses forces à celles du général romain. Jordanès place les Alains de Sangiban dans cette alliance.
+Il écrit environ un siècle après la bataille et prête
+à Sangiban l'intention de livrer Orléans. On connaît mal
+les raisons du roi alain et ce qu'il peut promettre au nom
+des familles établies sur la Loire.
 
 Au printemps 451, Attila met le siège devant Orléans.
 L'évêque Anianus organise la défense de la cité, et l'approche
@@ -82,11 +82,16 @@ cherchent en vain un chef qui garantisse leur solde et leur relève.
 Sangiban rentre vers Orléans avec des cavaliers dont plusieurs
 ont leur famille aux alentours. Dès juillet, il obtient le
 retour de prisonniers alains en négociant l'entrée d'Attila.
-Les notables qui votent la remise des clefs exigent que les
-maisons restent fermées aux soldats. Deux portes et le débarcadère
-passent sous garde hunnique. Des magasins sont pris de force.
-Parmi ceux qui attendent aux portes, Paula, qui loue des auges
-à la ville, cherche un enfant perdu pendant le siège.
+Anianus obtient des notables qu'ils remettent deux portes
+et le débarcadère, pour laisser les soldats hors des maisons.
+Il a de quoi nourrir ceux qui sont venus se réfugier à l'église,
+mais seulement jusqu'à la fin de la semaine. Sangiban exige
+que les hommes libres pris sur la route puissent rentrer chez eux.
+Attila promet de rendre ceux que l'on pourra nommer. Le jour
+où l'accord est proclamé, ses hommes forcent des magasins
+dont la liste n'est pas encore copiée. Paula, qui loue ses auges
+à la ville, cherche parmi les captifs son fils Severus. Le commis
+lui demande quel témoin peut attester qu'il habite Orléans.
 
 À Reims, en août, la garnison demande une route sûre vers
 le sud. Son chef emporte les hommes qui acceptent de le suivre
@@ -189,8 +194,15 @@ Marcellinus a le compte des mois que la cour peut tenir.
 Trois, si Orléans expédie l'arriéré. Deux, si les chefs
 font nourrir la totalité de leur suite. Ellac prête serment
 devant les gardiens du grenier de maintenir les assignations
-jusqu'à la moisson. Les chefs qui avaient prévu de quitter
-la ville font décharger leurs chariots.
+jusqu'à la moisson. Les chefs qui avaient prévu de quitter la ville font décharger
+leurs chariots, à l'exception de ceux dont Dengizich nourrit
+déjà les chevaux. Marcellinus inscrit les livraisons d'Orléans
+en retard, sans les compter deux fois. Une part du grain est
+retenue au bord de la Loire pour nourrir les prisonniers que
+Sangiban s'est engagé à faire revenir. Ellac peut renouveler
+le serment de son père ou rappeler ses hommes dans les domaines.
+Il choisit de les laisser en ville et emprunte à deux maisons
+de Reims de quoi tenir jusqu'au prochain convoi.
 
 ## La perte du Danube
 
@@ -208,12 +220,16 @@ et trop petite pour reprendre les terres qui échappent à la
 dynastie. Le convoi de familles qu'il attend n'arrive qu'en
 partie. Les hommes qui l'accompagnent ont vendu leurs montures.
 
-La révolte du Danube se produit aussi dans l'histoire réelle,
-où Jordanès rapporte la défaite des fils d'Attila et la mort
-d'Ellac au Nedao. Dans cette branche, les frères perdent leurs
-droits à l'est par le refus des tributs, par des départs et par
-la rupture des alliances locales. Ellac garde des ressources en
-Gaule. Le pouvoir dont il hérite a perdu presque toute sa profondeur.
+Dans l'histoire réelle, Jordanès fait mourir Ellac au Nedao.
+Ici, l'aîné reste à Reims pour recevoir le grain d'Orléans.
+Pour les Gépides, l'absence du roi change le prix de la rupture.
+Ardaric peut garder les chevaux demandés, puis refuser audience
+aux envoyés, sans livrer de bataille générale. Une partie des
+chefs qui lui disputent les pâtures prennent à leur tour
+le tribut pour leur compte. Dengizich finit par repasser le Rhin
+avec ce qu'il peut ramener. Les trois frères se retrouvent
+avec des hommes à entretenir et trois villes dont les revenus
+n'étaient prévus que pour une seule cour.
 
 ## Le partage de Reims
 

@@ -30,18 +30,18 @@ entites:
   - ernak
   - ardaric
   - theodoric-le-grand
+  - anianus-dorleans
+  - paula-orleans
+  - victor-fils-de-paula
+  - marcellinus-reims
+  - basich-fils-dellac
+  - faustus-de-reims
+  - aurelianus-releve-orleans
+  - severus-fils-de-paula
   personnages_libres:
-  - Paula
-  - Victor, fils de Paula
-  - Marcellinus, commis de la cour de Reims
-  - Aurelianus, chef de la relève d'Orléans
   - Aelia
-  - Basich
-  - Faustus
   - Mundus, neveu d’Ellac
-  - Severus
   - Prosper
-  - Anianus
   - Sextus
   - Felix, gardien des écuries de Trèves
   organisations:
@@ -58,8 +58,7 @@ entites:
   - royaume-ostrogoth
   - senat-romain
   - vandales
-  organisations_libres:
-  - Cour royale de Reims
+  - cour-royale-de-reims
   lieux:
   - aquitaine-antique
   - danube
@@ -78,9 +77,8 @@ entites:
   - toulouse
   - treves
   - troyes
-  lieux_libres:
-  - Champs Catalauniques
-  - Nedao
+  - champs-catalauniques
+  - nedao
 precision_date: annee
 source_idee:
   type: originale
@@ -94,9 +92,10 @@ premisse_complete: 'La bataille des Champs Catalauniques se termine par une vict
   Après la mort d’Attila, ses fils tentent de transformer cette domination en monarchie durable. La future France pourrait naître d’une fusion entre Huns, Francs, Alains et Gallo-Romains.'
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-19'
 classement:
   classe: I
   periode: Antiquité
@@ -108,12 +107,13 @@ classement:
   - sociale
   tonalites:
   - ambigue
-revision:
-  categorie: format
-  problemes:
-  - La jaquette portrait 2:3 (`jaquette.png`) manque au dossier.
-  priorites:
-  - Générer une jaquette évocatrice de la cour hunnique de Reims, sans titre ni texte.
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Comment les fils d’Attila transforment-ils une conquête en pouvoir transmissible
+    ?
+  singularite: Les greniers des cités règlent la succession d’une aristocratie de cavaliers.
+  motifs:
+    - naissances-alternatives-de-la-france
+    - confederation-instable
