@@ -1,0 +1,8 @@
+schema_version: 1
+slug: licinius
+nom: Licinius
+fictif: false
+qualite: Coempereur romain qui conclut avec Constantin l’accord de 313
+mort: "0325"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Licinius

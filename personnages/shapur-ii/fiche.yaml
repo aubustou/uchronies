@@ -1,0 +1,11 @@
+schema_version: 1
+slug: shapur-ii
+nom: Shapur II
+fictif: false
+qualite: Roi des rois sassanide, monté sur le trône en 309
+alias:
+  - Chapour II
+  - Šāpur II
+mort: "0379"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chapour_II

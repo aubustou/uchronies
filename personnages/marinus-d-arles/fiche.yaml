@@ -1,0 +1,9 @@
+schema_version: 1
+slug: marinus-d-arles
+nom: Marinus d’Arles
+fictif: false
+qualite: Évêque d’Arles au moment du concile de 314
+alias:
+  - Marinus
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Marinus_(%C3%A9v%C3%AAque_d%27Arles)

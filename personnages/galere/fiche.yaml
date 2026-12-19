@@ -1,0 +1,10 @@
+schema_version: 1
+slug: galere
+nom: Galère
+fictif: false
+qualite: Empereur romain, vainqueur de Narseh et auteur de l’édit de tolérance de 311
+alias:
+  - Galerius
+mort: "0311"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gal%C3%A8re_(empereur_romain)

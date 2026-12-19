@@ -1,0 +1,11 @@
+schema_version: 1
+slug: mani
+nom: Mani
+fictif: false
+qualite: Fondateur du manichéisme et auteur du Shabuhragan
+alias:
+  - Manès
+  - Mānī
+naissance: "0216"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mani_(proph%C3%A8te)

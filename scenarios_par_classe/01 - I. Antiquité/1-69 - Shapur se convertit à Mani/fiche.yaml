@@ -2,18 +2,34 @@ schema_version: 2
 numero: "1-69"
 slug: shapur-se-convertit-a-mani
 titre: Shapur se convertit à Mani
-resume: Shapur Ier adopte le manichéisme et donne à une religion missionnaire un empire avant que le christianisme n’obtienne Constantin.
-date_divergence: '0242'
+resume: >-
+  En 242, Shapur Ier devient auditeur de Mani et met les scribes et les relais
+  sassanides au service de sa foi. À mesure que celle-ci gagne les routes de Merv
+  et de la Méditerranée, Rome traite ses livres et ses messagers comme les relais
+  possibles d’une puissance rivale.
+date_divergence: "0242"
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Mani ne reçoit pas seulement la tolérance de Shapur Ier : il obtient sa conversion et l’appui de la monarchie sassanide. La
-  nouvelle religion se présente déjà comme l’accomplissement universel des révélations antérieures ; avec l’Empire perse, elle
-  acquiert des routes, des scribes et une diplomatie à l’échelle de l’Eurasie. Un siècle avant Constantin, le christianisme doit
-  donc rivaliser avec une foi missionnaire soutenue par l’autre grand empire du monde romain. La frontière romano-perse devient
-  une frontière confessionnelle aussi profonde qu’une rivalité militaire.
+  À Ctésiphon, Shapur Ier demande à Mani de l’admettre parmi ses auditeurs.
+  Il finance les copies et les voyages de ses disciples, tandis que les
+  fondations mazdéennes gardent leurs revenus et leurs rites. Après la mort du
+  roi, les maisons manichéennes défendent leurs ressources auprès de ses
+  successeurs et dépendent des marchands et des traducteurs pour atteindre
+  l’Oxus. À l’ouest, le soutien de Constantin aux Églises et la surveillance des
+  écrits manichéens durcissent les conditions du passage entre les deux empires.
+  Après le rachat du teinturier Apollonios en Perse, trois générations de sa
+  famille vivent de ces routes. En 337, à Arles, un cahier de prières cousu
+  dans une balle d’étoffe retarde la livraison de sa petite-fille Théodora.
+  Pour faire valoir ses droits sur l’envoi, elle fait corriger un reçu qui
+  permet aussi au magistrat de retrouver son fournisseur.
+lieux_divergence:
+  - nom: "Ctésiphon, Irak"
+    latitude: 33.0936
+    longitude: 44.5806
+    pays: Irak
 publication:
   format: scenario
   statut: publie
@@ -24,17 +40,60 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-  - religieuse
-  - politique
-  - culturelle
+    - religieuse
+    - institutionnelle
+    - politique
+    - sociale
   tonalites:
-  - epique
-  - tragique
+    - ambigue
+editorial:
+  question_centrale: >-
+    Que doit céder une foi missionnaire au souverain qui paie ses voyages
+    et autorise ses livres à franchir les frontières ?
+  singularite: >-
+    De la quittance qui libère un teinturier à la caution qui immobilise
+    l’étoffe de sa petite-fille, trois générations mesurent ce que coûte
+    l’appui de deux empires à des communautés qui vivent des mêmes routes.
+  conflit_structurant: >-
+    Les disciples ont besoin des sceaux, des relais et du crédit pour circuler.
+    Les cours s’appuient sur les mêmes réseaux pour contrôler les livres,
+    les biens et les fidélités.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
 relations:
   variantes: []
-  scenarios_apparentes: []
-apport_original: Donner au manichéisme la protection d’un empire concurrent de Rome avant la conversion de Constantin.
+  scenarios_apparentes:
+    - kavadh-garde-les-mazdakites
+apport_original: >-
+  Suivre l’effet d’une conversion royale dans les comptes des maisons de
+  passage et les actes d’une famille de teinturiers, de Ctésiphon à Arles.
 entites:
+  personnages:
+  - shapur-ier
+  - mani
+  - peroz-frere-de-shapur
+  - kirdir
+  - ardaxsir-scribe-de-shapur
+  - adda-disciple-de-mani
+  - ammo-disciple-de-mani
+  - valerien
+  - apollonios-teinturier
+  - martha-d-arles
+  - theodora-d-arles
+  - hormizd-ier
+  - bahram-ier
+  - sisin-disciple-de-mani
+  - mihran-fils-d-ardaxsir
+  - narseh
+  - galere
+  - diocletien
+  - constantin-ier
+  - licinius
+  - cecilien-de-carthage
+  - marinus-d-arles
+  - shapur-ii
+  - arius
   organisations:
   - administration-imperiale-romaine
   - armee-romaine
@@ -64,6 +123,7 @@ entites:
   - nicomedie
   - nisibe
   - oxus
+  - paikuli
   - pont-milvius
   - rhin
   - rhone
@@ -73,4 +133,3 @@ entites:
   - treves
   lieux_libres:
   - Bithynie
-  - Paikuli

@@ -1,0 +1,20 @@
+## Mani et les premiers Sassanides
+
+- Werner Sundermann, [« Mani »](https://www.iranicaonline.org/articles/mani-founder-manicheism/), *Encyclopaedia Iranica*. L’article confronte les traditions sur les débuts de la prédication, l’intercession de Pērōz, la protection de Shapur et la succession de Sisin.
+- Christiane Reck, [« Šābuhragān »](https://www.iranicaonline.org/articles/sabuhragan/), *Encyclopaedia Iranica*. Le traité de Mani en moyen-perse documente son adresse au souverain. L’année 242 est compatible avec une reconstruction de leur rencontre. Le 18 octobre et la scène du repas relèvent de la fiction.
+- Alireza Shapour Shahbazi, [« Šāpur I: History »](https://www.iranicaonline.org/articles/shapur-i/), *Encyclopaedia Iranica*. Les inscriptions royales documentent les campagnes contre Rome, la paix avec Philippe et la capture de Valérien. Elles éclairent aussi le patronage religieux du souverain. Sa conversion au manichéisme et le financement de la mission par le palais sont le point de départ de cette branche.
+- Prods Oktor Skjærvø, [« Kartir »](https://www.iranicaonline.org/articles/kartir/), *Encyclopaedia Iranica*. Les inscriptions de Kirdir éclairent son ascension dans le clergé mazdéen et ses rapports avec la dynastie. La fin de Mani, mort après sa détention sous Bahram Ier selon la tradition, reste discutée dans sa datation. Sa mort libre à Ctésiphon appartient au récit.
+- Jes P. Asmussen, [« Ammō, Mār »](https://www.iranicaonline.org/articles/ammo-mar-mid/), et Werner Sundermann, [« Addā »](https://www.iranicaonline.org/articles/adda-one-of-the-earliest-disciples-of-mani-to-judge-from-the-cologne-mani-codex-p/), *Encyclopaedia Iranica*. Ces notices documentent les missions vers l’Asie centrale et l’Empire romain. Les commandes de copies, les accords de crédit et les démarches auprès des captifs sont des extrapolations.
+
+## Frontière et conciles
+
+- [« Narseh »](https://www.iranicaonline.org/articles/narseh-sasanian-king/), [« Sasanian Dynasty i. History »](https://www.iranicaonline.org/articles/sasanian/i-history/) et [« Nisibis »](https://www.iranicaonline.org/articles/nisibis/), *Encyclopaedia Iranica*. Ces notices éclairent le monument de Paikuli, la victoire de Galère et le rôle de Nisibe dans les échanges autorisés. La datation de la paix varie entre 298 et 299 selon les synthèses. Le récit retient 299.
+- *Collatio legum Mosaicarum et Romanarum*, 15.3, [rescrit de Dioclétien contre les manichéens](https://doi.org/10.1515/9781474471909-041). La mesure adressée au proconsul d’Afrique est attestée. Sa date est discutée et le récit retient 302. Les comptes perses qui accompagnent le dossier sont fictifs.
+- [Les canons d’Arles de 314](https://www.fourthcentury.com/arles-314-canons/), d’après l’édition de Charles Munier, *Concilia Galliae a. 314–a. 506*. Le canon 13, numéroté 12 dans certains manuscrits, traite de la preuve publique de la remise des Écritures. Les délibérations sur les saisies mêlant écrits chrétiens et manichéens sont propres à cette branche.
+- Mark Edwards, [« The First Council of Nicaea »](https://doi.org/10.1017/CHOL9780521812399.033), *The Cambridge History of Christianity*. La réunion de 325 et la controverse ouverte par Arius sont historiques. Les discussions de catéchèse sur le Christ des manichéens en marge du concile sont une extrapolation.
+- [« Šāpur II »](https://www.iranicaonline.org/articles/shapur-ii/), *Encyclopaedia Iranica*. Cette notice donne le contexte des relations avec Rome et l’Arménie jusqu’à la mort de Constantin. La politique de contrôle des maisons et des manuscrits manichéens relève de l’uchronie.
+
+## Lieu et personnages du récit
+
+- [« Ctesiphon »](https://syriaca.org/place/58), *Syriaca.org*. Le point de la fiche repère le site antique sur le Tigre. L’emplacement précis de la salle d’audience est inconnu.
+- Apollonios, Martha et Théodora, ainsi qu’Ardaxšir et son fils Mihrān, sont des personnages fictifs. Leurs quittances, comptes et dépositions donnent à voir les effets du patronage et des confiscations sur deux familles.

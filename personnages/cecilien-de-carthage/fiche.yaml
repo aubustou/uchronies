@@ -1,0 +1,10 @@
+schema_version: 1
+slug: cecilien-de-carthage
+nom: Cécilien de Carthage
+fictif: false
+qualite: Évêque de Carthage dont la consécration est contestée par les donatistes
+alias:
+  - Cécilien
+  - Caecilianus
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/C%C3%A9cilien_(%C3%A9v%C3%AAque_de_Carthage)
