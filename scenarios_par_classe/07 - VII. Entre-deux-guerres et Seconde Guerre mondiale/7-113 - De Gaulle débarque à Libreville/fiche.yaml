@@ -2,9 +2,11 @@ schema_version: 2
 numero: "7-113"
 slug: de-gaulle-debarque-a-libreville
 titre: De Gaulle débarque à Libreville
-resume: Le Gabon rallie la France libre sans combat en 1940.
-date_divergence: '1940'
-precision_date: annee
+resume: En août 1940, le gouverneur Masson maintient le ralliement du Gabon à la France libre. De Gaulle
+  établit à Libreville son siège politique africain, tandis que Brazzaville conserve le gouvernement général.
+  Cet héritage revient au premier plan lors du coup d’État gabonais de 1964.
+date_divergence: "1940-08-30"
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -15,6 +17,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: '2026-12-19'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
@@ -47,6 +50,7 @@ entites:
     - organisation-des-nations-unies
     - union-democratique-et-sociale-gabonaise
     - union-francaise
+    - bulletin-de-libreville
   lieux:
     - afrique-equatoriale-francaise
     - alger
@@ -65,5 +69,28 @@ entites:
     - tchad
     - vichy
   organisations_libres:
-    - Bulletin de Libreville
     - Cour de sûreté de l’État gabonaise
+  personnages:
+    - charles-de-gaulle
+    - felix-eboue
+    - leon-mba
+    - philippe-leclerc-de-hauteclocque
+    - philippe-petain
+    - gouverneur-masson-gabon
+    - edgard-de-larminat
+    - louis-michel-francois-tardy
+    - jean-hilaire-aubame
+    - paul-marie-yembit
+    - adrien-damas-libreville
+    - rosalie-ogouliguende
+lieux_divergence:
+  - nom: Libreville, Gabon
+    latitude: 0.39
+    longitude: 9.45
+editorial:
+  question_centrale: Qui peut parler au nom d’un État quand la décision et son exécution ont des adresses
+    différentes ?
+  singularite: Le précédent du ralliement de 1940 nourrit deux légitimités antagonistes lors de la crise
+    gabonaise de 1964.
+  motifs:
+    - centre-contre-peripherie

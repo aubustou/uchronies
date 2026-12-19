@@ -30,7 +30,7 @@ membre de l'Afrique équatoriale française, a une position particulière. Il ou
 sur l'Atlantique et ses échanges empruntent volontiers la mer. L'autorité que
 Larminat assume à Brazzaville n'y commande pas aux bâtiments de guerre.
 
-À Libreville, le gouverneur Masson annonce son adhésion à la fin d'août, puis se
+À Libreville, le gouverneur Georges Pierre Masson annonce son adhésion à la fin d'août, puis se
 rétracte devant les pressions locales et navales. Le commandement vichyste tient
 ainsi le Gabon jusqu'à l'expédition qui commence à la fin d'octobre et se termine
 en novembre. Dans cette histoire établie, le Conseil de défense de l'Empire est
@@ -40,7 +40,8 @@ libres.
 Les documents contemporains et les récits ultérieurs ne découpent pas tous de la
 même façon les journées du premier ralliement, de sa publicité et de son retrait.
 La scène suivante situe la décision contrefactuelle au moment où Masson doit donner
-une suite administrative à son engagement.
+une suite administrative à son engagement. Le 30 août sert de date à la
+bifurcation du récit.
 
 ## La divergence
 
@@ -107,12 +108,22 @@ façon qu'aucun ne puisse s'excuser ensuite d'avoir ignoré l'arrivée. Une part
 des commerces ferme le temps de la cérémonie. Deux marchands font rouvrir dès que
 la foule se disperse.
 
-Le choix du siège se décide au cours de cette visite. De Gaulle peut accueillir
-à Libreville des officiers et des représentants étrangers sur un territoire
-français relié à l'Atlantique. Il gagne aussi à donner publicité à un ralliement
-obtenu par obéissance administrative après la violence de Dakar. À Londres,
-cette preuve de continuité vaut davantage qu'une autre déclaration d'intention.
-Le secrétariat politique africain s'installe donc auprès de lui à Libreville.
+Après Dakar, de Gaulle demande à Larminat de comparer les délais d'une
+réception à Libreville et d'un séjour à Brazzaville. Un représentant britannique
+peut débarquer au Gabon, repartir avec une copie des ordonnances et laisser
+un agent chargé du courrier. Pour atteindre le gouvernement général depuis
+l'océan, il lui faut encore changer de route et trouver une place sur un train.
+Larminat demande qui paiera le bureau et à qui il enverra les demandes des
+gouverneurs de l'intérieur.
+
+De Gaulle retient Libreville pour recevoir les représentants étrangers et
+publier les décisions du Conseil. Il tient à donner une suite publique à un
+ralliement acquis sans campagne et accepte que le secrétariat soit payé sur
+les crédits déjà disponibles à Brazzaville. En octobre, Larminat fait partir
+le matériel et conserve sur place les originaux de la comptabilité. Une
+nomination peut désormais être annoncée avant que le traitement correspondant
+ait été ouvert. Le premier gouverneur qui en fait l'expérience réclame un
+double numéroté des ordonnances.
 
 ## Ce que garde Brazzaville
 
@@ -603,13 +614,22 @@ Les conseillers français chargés de préparer le communiqué comprennent que l
 formule d'un simple retour à la normale leur attirera la question de savoir qui
 a le droit de définir cette normale.
 
-Dans cette branche, Paris rend la demande de rétablissement du président
-publique avant que ses troupes n'agissent. Il l'attribue aux autorités qu'il
-reconnaît dans le cadre des accords et en communique le texte au gouvernement
-gabonais une fois Mba libéré. Le délai se compte en heures. Il donne à Aubame
-le temps de faire enregistrer une protestation et de demander que toute
-assistance future fasse l'objet d'un contrôle parlementaire. Le papier circule
-alors même que son gouvernement n'a plus de prise sur les événements.
+Le vice-président Paul-Marie Yembit a échappé aux arrestations. Les
+représentants français lui demandent une signature en sa qualité de
+vice-président. Il demande que la dépêche mentionne que Mba est détenu
+et limite la demande au rétablissement des autorités élues. Les diplomates
+soumettent ces termes à Paris. Le cabinet du général accepte de rendre
+publique la demande avant l'intervention, avec le nom et la qualité du
+signataire. Il attend de cette publicité une preuve de continuité semblable
+à celle qu'il avait cherchée à Libreville en 1940.
+
+La dépêche donne à Aubame quelques heures pour faire enregistrer une
+protestation. Quel article des accords, demande-t-il, permet au
+vice-président de parler au nom d'une Assemblée dissoute ? Il propose
+une délibération obligatoire avant toute demande future. Les bureaux
+français ont reçu le texte et en accusent réception. L'intervention
+s'engage et le gouvernement dont il porte la signature est déjà en train
+de perdre ses bureaux.
 
 ## Le retour de Mba
 
