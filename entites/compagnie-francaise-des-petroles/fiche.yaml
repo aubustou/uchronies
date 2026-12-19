@@ -1,0 +1,9 @@
+schema_version: 1
+slug: compagnie-francaise-des-petroles
+nom: Compagnie française des pétroles
+type: entreprise
+alias:
+- CFP
+qualite: Compagnie pétrolière française actionnaire de l’Iraq Petroleum Company
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_française_des_pétroles

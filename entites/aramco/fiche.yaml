@@ -1,0 +1,12 @@
+schema_version: 1
+slug: aramco
+nom: Arabian American Oil Company
+type: entreprise
+alias:
+- Aramco
+- Saudi Aramco
+- CASOC
+- California-Arabian Standard Oil Company
+qualite: Concessionnaire pétrolier américain en Arabie saoudite, renommé Aramco en 1944
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Saudi_Aramco

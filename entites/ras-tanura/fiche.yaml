@@ -1,0 +1,9 @@
+schema_version: 1
+slug: ras-tanura
+nom: Ras Tanura
+type: lieu
+alias:
+- Ras Tanoura
+qualite: Terminal pétrolier de l’est saoudien
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ras_Tanura

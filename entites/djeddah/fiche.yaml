@@ -1,0 +1,11 @@
+schema_version: 1
+slug: djeddah
+nom: Djeddah
+type: lieu
+alias:
+- Jeddah
+- Jedda
+- Jidda
+qualite: Port saoudien de la mer Rouge
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Djeddah

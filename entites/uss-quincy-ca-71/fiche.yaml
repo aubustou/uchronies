@@ -1,0 +1,9 @@
+schema_version: 1
+slug: uss-quincy-ca-71
+nom: USS Quincy
+type: lieu
+alias:
+- Quincy (CA-71)
+qualite: Croiseur américain qui accueille la rencontre du Grand Lac Amer le 14 février 1945
+liens:
+  wikidata: Q562460

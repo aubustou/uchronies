@@ -1,0 +1,10 @@
+schema_version: 1
+slug: al-hassa
+nom: Al-Hassa
+type: lieu
+alias:
+- Al-Ahsa
+qualite: Oasis et région de l’est de l’Arabie saoudite
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Al-Hassa
+  wikidata: Q9259

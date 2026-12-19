@@ -1,0 +1,9 @@
+schema_version: 1
+slug: uss-murphy-dd-603
+nom: USS Murphy
+type: lieu
+alias:
+- Murphy (DD-603)
+qualite: Destroyer américain qui transporte Ibn Saoud depuis Djeddah en février 1945
+liens:
+  wikidata: Q4052256

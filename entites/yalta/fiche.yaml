@@ -1,0 +1,7 @@
+schema_version: 1
+slug: yalta
+nom: Yalta
+type: lieu
+qualite: Ville de Crimée où se tient la conférence alliée de février 1945
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Yalta

@@ -50,9 +50,93 @@ entites:
     - abdelaziz-ibn-saoud
   personnages_libres:
     - St John Philby
+  organisations:
+    - 1re-brigade-francaise-libre
+    - allemagne
+    - arabie-saoudite
+    - aramco
+    - assemblee-nationale
+    - bbc
+    - bureau-de-recherches-de-petrole
+    - cea
+    - comite-francais-de-la-liberation-nationale
+    - communaute-economique-europeenne
+    - compagnie-francaise-des-petroles
+    - congres-des-etats-unis
+    - conseil-de-defense-de-lempire
+    - conseil-de-securite-des-nations-unies
+    - conseil-national-de-la-resistance
+    - edf
+    - egypte
+    - entreprise-de-recherches-et-dactivites-petrolieres
+    - etat-francais
+    - etats-unis
+    - forces-francaises-libres
+    - france
+    - france-libre
+    - front-de-liberation-nationale
+    - gouvernement-britannique
+    - gouvernement-des-etats-unis
+    - gouvernement-provisoire-de-la-republique-francaise
+    - iraq-petroleum-company
+    - israel
+    - liban
+    - organisation-des-nations-unies
+    - otan
+    - quai-dorsay
+    - royaume-uni
+    - standard-oil-of-california
+    - syrie
+    - union-sovietique
+  lieux:
+    - afrique
+    - afrique-du-nord
+    - afrique-equatoriale-francaise
+    - al-hassa
+    - alger
+    - algerie
+    - anfa
+    - auschwitz-birkenau
+    - bir-hakeim-libye
+    - brazzaville
+    - brest
+    - cameroun
+    - canal-de-suez
+    - casablanca
+    - chequers
+    - dakar
+    - damas
+    - dhahran
+    - djeddah
+    - egypte
+    - europe
+    - fontenay-aux-roses
+    - grand-lac-amer
+    - grande-bretagne
+    - inde
+    - le-caire
+    - levant
+    - libye
+    - londres
+    - marcoule
+    - marseille
+    - mers-el-kebir
+    - palestine-mandataire
+    - paris
+    - port-said
+    - ras-tanura
+    - reggane
+    - riyad
+    - sahara
+    - tchad
+    - uss-murphy-dd-603
+    - uss-quincy-ca-71
+    - yalta
+  lieux_libres:
+    - Rue de la République, Marseille
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:

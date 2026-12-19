@@ -1,0 +1,9 @@
+schema_version: 1
+slug: grand-lac-amer
+nom: Grand Lac Amer
+type: lieu
+alias:
+- Great Bitter Lake
+qualite: Lac traversé par le canal de Suez
+liens:
+  wikidata: Q526440

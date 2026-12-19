@@ -2,5 +2,6 @@ schema_version: 1
 slug: cameroun
 nom: Cameroun
 type: lieu
+qualite: Territoire sous administration française lors du ralliement d’août 1940.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Cameroun_français
