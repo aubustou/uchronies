@@ -22,9 +22,10 @@ travailler et quelle part du prix reste au village.
 ## La situation historique établie
 
 Hromova Balka est un village de l'oblast de Donetsk, dans le district
-d'Oleksandrivka en 2015. La réorganisation administrative le place ensuite
-dans le district de Kramatorsk. Il appartient à la communauté territoriale
-d'Oleksandrivka. Son échelle est celle de quelques dizaines d'habitants.
+d'Oleksandrivka en 2015. Le village rejoint en 2018 la communauté
+territoriale d'Oleksandrivka. En 2020, la réforme des districts rattache
+cette communauté à celui de Kramatorsk. Le village compte quelques
+dizaines d'habitants.
 
 Au printemps 2015, la guerre dans le Donbass entre dans sa deuxième année.
 L'annexion de la Crimée par la Russie et les combats dans l'est de l'Ukraine
@@ -448,7 +449,8 @@ matières, les heures de four et les contrôles. Iryna constitue la trésorerie
 avec cet acompte et l'argent retiré de la dernière campagne de stockage. Les
 fabricants de sachets demandent un minimum de commande inaccessible.
 L'équipe fait imprimer des autocollants et se sert du stock de sachets
-neutres de la biscuiterie.
+neutres de la Biscuiterie du Haut-Dniestr, le nom sous lequel le prestataire
+facture ses premières séries.
 
 ## La ligne en français
 
@@ -463,7 +465,9 @@ répéter deux fois d'où partent les cartons.
 
 > Hromova Balka. Galettes de seigle. Recette élaborée à Hromova Balka. Fabrication et conditionnement dans l'oblast de Lviv, Ukraine. Importé par le Comptoir de la Deûle, Lille.
 
-Cette version tient au verso si l'imprimeur réduit le dessin de la grange.
+Cet extrait du verso tient si l'imprimeur réduit le dessin de la grange.
+L'adresse postale complète du Comptoir figure sous ces lignes, à côté
+du bloc des ingrédients et des mentions de lot.
 Serhii accepte parce que l'emplacement effectif du four peut encore changer.
 Une épicerie de Lille retire le produit de son rayon des articles «
 fabriqués dans les villages du Donbass » et le garde en rayon ordinaire.
@@ -597,10 +601,22 @@ une priorité de réembauche le jour où le silo repart. Quelques producteurs
 préfèrent un engagement d'achat avant de remettre du seigle dans leur
 rotation. Les riverains veulent que la convention sur la circulation
 s'applique aussi à un futur locataire. Aucun accord de travail ne peut
-promettre une date de retour avec un atelier fermé. Les signataires
-consignent les heures des camions dans une annexe à reprendre en cas de
-relocation. Ils donnent aux fabricants et aux salariés le droit de consulter
-le compte d'entretien sans engager le budget communal.
+promettre une date de retour avec un atelier fermé. Le bailleur accepte d'annexer les horaires des camions à tout futur bail
+agricole. Iryna fait signer à part une convention sur le revenu de la marque.
+À chaque règlement du client, la société verse la part convenue dans un
+compte qu'elle ouvre pour l'entretien du site. Le bailleur peut s'en faire
+rembourser les travaux sur facture, après constat d'un ancien salarié et
+d'un riverain désignés en réunion. La communauté garde les relevés. Son
+conseil refuse d'avancer l'argent si un acheteur paie en retard.
+
+La première contestation porte sur une pompe qui dessert aussi le terrain
+voisin. Le bailleur présente la facture entière. L'ancien salarié accepte de
+signer le constat de réparation et demande un relevé des deux branchements
+avant que la société ne paie. Un producteur qui attend de vendre son seigle
+compare la durée de cette discussion au nombre de sacs promis au départ.
+La convention donne au village un regard sur la dépense. Pour gagner de
+nouveau leur vie à la cour, les ouvriers ont toujours besoin d'une commande
+que le moulin puisse livrer.
 
 ### La grange sur le carton
 

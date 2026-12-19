@@ -15,14 +15,9 @@ notes_conception: >-
   Dans un village de quelques dizaines d’habitants, quelques dizaines d’emplois constituent déjà une divergence majeure. Le récit suit une entreprise ordinaire plutôt qu’une réussite spectaculaire : le nom du village devient un actif que la guerre sépare de son lieu de fabrication.
 publication:
   format: scenario
-  statut: a_revoir
+  statut: publie
   niveau_editorial: atelier
-revision:
-  categorie: format
-  problemes:
-  - "Le dossier n'a pas de jaquette.png : la fiche ne peut pas être publiée sans l'image de couverture en portrait 1024 × 1536 exigée par l'habillage."
-  priorites:
-  - "Générer jaquette.png à partir de jaquette-prompt.md, l'inspecter, puis repasser la fiche en statut publie."
+  date_revision: '2026-12-19'
 classement:
   classe: XII
   periode: La France des années 2010
@@ -47,12 +42,12 @@ entites:
   - olena-sereda
   - vira-havryliuk
   - nadiia-havryliuk
+  - iryna-savych
+  - mykola-zubko
+  - benoit-leclercq-comptoir
   personnages_libres:
-  - Iryna Savych
-  - Mykola Zubko
   - Maksym
   - Petro Lytvyn
-  - Benoît Leclercq
   organisations:
   - ukraine
   - russie
@@ -62,9 +57,9 @@ entites:
   - union-europeenne
   - conseil-de-lunion-europeenne
   - communaute-territoriale-oleksandrivka
-  organisations_libres:
-  - Les Grains de l'Ouest du Donetsk
-  - Comptoir de la Deûle
+  - grains-ouest-donetsk
+  - comptoir-de-la-deule
+  - biscuiterie-du-haut-dniestr
   lieux:
   - hromova-balka
   - oblast-de-donetsk
@@ -75,3 +70,9 @@ entites:
   - donbass
   - crimee
   - lille
+editorial:
+  question_centrale: Que reste-t-il à un village quand son produit continue à se vendre après le départ
+    du fournil ?
+  singularite: Les deux adresses du sachet distinguent l’origine de la recette et le lieu de production.
+  motifs:
+    - empire-des-flux

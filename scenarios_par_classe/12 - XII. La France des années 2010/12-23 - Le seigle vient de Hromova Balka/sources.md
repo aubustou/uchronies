@@ -1,5 +1,3 @@
-# Sources et limites documentaires
-
 Ce scénario repose sur trois ensembles de faits vérifiables : le village de
 Hromova Balka et son rattachement administratif, le cadre européen de
 l'étiquetage alimentaire et la réponse de l'Union européenne à l'invasion de
@@ -7,7 +5,7 @@ l'étiquetage alimentaire et la réponse de l'Union européenne à l'invasion de
 l'entreprise des Grains de l'Ouest du Donetsk, ni le bail de 2015, ni les
 résultats de la branche.
 
-## Le village et son rattachement
+### Le village et son rattachement
 
 - Service d'État ukrainien de la géodésie, de la cartographie et du cadastre,
   [Адміністративно-територіальні об'єкти України](https://land.gov.ua/wp-content/uploads/2025/01/1.1-administratyvno-terytorialni-obyekty-ukrayiny.pdf),
@@ -28,12 +26,11 @@ résultats de la branche.
   48,71556° N et 37,08028° E, arrondies dans la fiche à 48,7156 et 37,0803.
   Le marqueur désigne le village, non un bâtiment précis.
 - Verkhovna Rada, [résolution n° 807-IX du 17 juillet 2020](https://zakon.rada.gov.ua/laws/card/807-20) :
-  réforme des raïons qui supprime le raïon d'Oleksandrivka et rattache son
-  territoire au raïon de Kramatorsk. La fiche de la résolution n'a pas pu être
-  rouverte lors de cette vérification ; le rattachement actuel est attesté par
-  les deux notices précédentes.
+  réforme des raïons. Le registre de 2025 atteste le rattachement du village
+  au raïon de Kramatorsk. La communauté d'Oleksandrivka, constituée en 2018,
+  précède ce redécoupage.
 
-## L'étiquette et le règlement 1169/2011
+### L'étiquette et le règlement 1169/2011
 
 - Règlement (UE) n° 1169/2011 du Parlement européen et du Conseil du
   25 octobre 2011 concernant l'information des consommateurs sur les denrées
@@ -48,7 +45,7 @@ résultats de la branche.
   conditionnement dans l'oblast de Lviv » sont des formulations du récit. Elles
   ne sont pas une prescription du règlement.
 
-## La guerre et la protection temporaire
+### La guerre et la protection temporaire
 
 - Wikipédia française, [Minsk II](https://fr.wikipedia.org/wiki/Minsk_II) :
   sommet du 11 février 2015 et paquet de mesures signé le 12 février 2015 sous
@@ -61,7 +58,7 @@ résultats de la branche.
   droits prévus par la directive 2001/55/CE, dont l'accès au séjour, au travail
   et à la scolarisation, selon les modalités nationales.
 
-## Ce qui appartient à la fiction
+### Ce qui appartient à la fiction
 
 La guerre, l'exode et la réponse européenne suivent leurs causes historiques.
 Les décisions du moulin sont celles de la fiction. La trajectoire militaire
@@ -75,12 +72,12 @@ loue des bâtiments et sur les salariés qui en vivent.
 Serhii Piddubnyi, Olena Sereda, Vira et Nadiia Havryliuk, Mykola Zubko, Iryna
 Savych, Petro Lytvyn, Maksym et Benoît Leclercq sont des constructions
 narratives, comme les Grains de l'Ouest du Donetsk, le Comptoir de la Deûle et
-la biscuiterie de l'oblast de Lviv. La promesse de bail du 18 juin 2015, le
+la Biscuiterie du Haut-Dniestr, qui sous-traite la fabrication dans l'oblast de Lviv. La promesse de bail du 18 juin 2015, le
 moulin, le fournil, la marque et la commande lilloise sont fictifs. Les
 effectifs, les tonnages, les prix, les dates d'expédition et les montants
 versés au village sont des conventions du récit, tout comme l'état des
 hangars et l'identité de leurs propriétaires.
 
-Vérification éditoriale des ressources le 15 décembre 2026. Le registre
-ukrainien a été consulté dans son intégralité téléchargée, la page de la
-résolution de 2020 n'a pas pu être rouverte.
+Le compte d’entretien est une convention privée du récit, adoptée après
+l’arrêt du fournil. Il ne correspond à aucun mécanisme fiscal ukrainien ni
+à une indication géographique protégée.
