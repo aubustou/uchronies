@@ -57,7 +57,7 @@ qu'il lui dicte à quelle rive il appartient.
 
 ## La divergence
 
-Le 19 juin 1983 à Stuttgart, à la fin du Conseil européen, Mitterrand signe la
+Le 19 juin 1983 à Stuttgart, à la fin du Conseil européen, Mitterrand approuve la
 déclaration commune. Puis il demande à Claude Cheysson de remettre sept invitations
 pour des négociations à Marseille avant l'hiver. Celles destinées aux chefs de
 gouvernement italien et grec partent de Stuttgart. Les cinq autres vont à Madrid,
@@ -104,8 +104,19 @@ L'Italie exige que les acheteurs conservent leurs contrats gaziers. La Grèce ve
 que ses armateurs puissent répondre aux appels d'offres, même sans société commune.
 Les Portugais obtiennent que les ports atlantiques soient éligibles. González fait
 inscrire que les engagements de l'Espagne au titre du futur traité d'adhésion à la
-CEE priment en cas de conflit. Après cette clause, Lisbonne et Madrid envoient des
-directeurs du budget, signe que les ambassadeurs peuvent enfin parler de montants.
+CEE priment en cas de conflit. Les juristes de la Commission demandent aux huit
+de retirer les préférences douanières du projet.
+
+Mitterrand accepte de limiter l'accord aux prêts et aux contrats de service
+compatibles avec les règles communautaires. Tout changement du tarif extérieur
+devra passer par la CEE. Sur les aides à une entreprise européenne, les
+juristes prévoient une notification lorsque les règles communautaires
+l'exigent. La restriction déplaît à Alger, dont les négociateurs voulaient
+un accès préférentiel pour des produits transformés sur place. Ils obtiennent
+à la place que les appels d'offres des projets maghrébins soient instruits à
+Tunis et que les prêts puissent financer des achats auprès de leurs propres
+entreprises. Après cet accord, Lisbonne et Madrid envoient leurs directeurs
+du budget.
 
 ## Trois signatures pour un prêt
 
@@ -247,10 +258,17 @@ s'engagent sur un mécanisme de
 change plus étroit et un fonds commun de convergence. Le Royaume-Uni et l'Irlande
 restent dans la CEE, dont les traités servent toujours de base au marché et à la
 politique agricole. Ils cherchent des accords au cas par cas avec le nouveau bloc.
-Le traité général que plusieurs gouvernements souhaitent pour toute la CEE se
-réduit à une réforme du marché et à des consultations diplomatiques. Les institutions
-communes gardent leur juridiction. Les ministres commencent à rater les mêmes
-réunions parce qu'ils siègent ailleurs.
+Le traité général négocié par les Douze bute sur la question des garanties.
+Paris veut conserver un droit de décision sur le crédit méditerranéen après
+l'entrée dans une union monétaire. Bonn demande que les garanties mobilisables
+soient prises en compte dans les engagements budgétaires avant l'entrée.
+Rome et Madrid refusent de devoir se prononcer sur tous leurs projets
+méditerranéens lors d'une conférence avec leurs seuls partenaires européens.
+La présidence luxembourgeoise préserve les dispositions nécessaires pour
+achever le marché intérieur. Elle reporte le volet monétaire. Le Nord met
+en vigueur son propre accord par des ratifications nationales et laisse
+à la CEE son tarif extérieur, son juge et ses règles de concurrence.
+Les ministres commencent à rater des réunions parce qu'ils siègent ailleurs.
 
 Les termes de la rivalité se voient dans les offres reçues à Lisbonne. Le Nord
 propose de garantir une liaison ferroviaire de marchandises si ses normes de
@@ -696,11 +714,14 @@ industrielle, dans la mesure où les États assurent la part qui ne s'autofinanc
 La CEE reste le cadre commercial des membres européens. La Communauté européenne
 du Nord dispose de la monnaie qui sert de référence aux contrats internationaux
 et du plus grand réservoir d'épargne de la région. La France garde le franc et
-apporte la garantie la plus importante à la banque de Tunis. Les huit contrôlent,
-par la gestion des créneaux, des correspondances et de leur assurance, environ le
-tiers du trafic conteneurisé entre les ports européens et ceux d'Afrique du Nord et
-du Moyen-Orient méditerranéen. C'est l'estimation des caisses portuaires, qui comptent
-chaque voyage une seule fois même lorsque plusieurs de leurs quais y participent.
+apporte la garantie la plus importante à la banque de Tunis. Les caisses portuaires estiment qu'environ un tiers des mouvements de
+conteneurs entre ports européens et ports méditerranéens d'Afrique du Nord et
+du Moyen-Orient emprunte au moins un terminal participant. Leur compte
+n'enregistre chaque trajet de port à port qu'une fois. L'accord donne aux
+huit une prise sur les horaires et les conditions d'assurance de ces lignes.
+Un armateur peut toujours renoncer à leur garantie et traiter en direct
+avec un port. Les rapports du comité cessent de le suivre au-delà de son
+dernier quai participant.
 
 ## La société et les forces
 

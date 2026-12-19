@@ -2,11 +2,23 @@ schema_version: 2
 numero: "9-14"
 slug: la-france-fonde-une-union-mediterraneenne
 titre: La France fonde une union méditerranéenne
-resume: Mitterrand lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie autour de l’énergie, des migrations, des transports et des universités.
-date_divergence: '1983'
+resume: À Stuttgart en juin 1983, Mitterrand ouvre des négociations entre huit pays des deux rives de
+  la Méditerranée. Leur communauté finance des liaisons, des métiers et des contrats gaziers. Au nord,
+  Bonn rassemble une union monétaire concurrente.
+date_divergence: "1983-06-19"
 entites:
   personnages:
   - francois-mitterrand
+  - pierre-mauroy
+  - helmut-kohl
+  - jacques-chirac
+  - claude-cheysson
+  - felipe-gonzalez
+  - moncef-gharbi
+  - habiba-charfi
+  - lucienne-pons
+  - rachid-meziane
+  - nadia-meziane
   organisations:
   - algerie
   - allemagne
@@ -72,80 +84,55 @@ entites:
   - stuttgart
   - tanger
   - tunis
-precision_date: annee
+  - stuttgart
+  personnages_libres:
+  - Zahra, épouse de Rachid Meziane
+  - Omar El Azzouzi
+  - Meriem Ouertani
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: 'Plutôt que de concentrer toute sa politique sur l’intégration avec l’Allemagne, Mitterrand lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie.
+premisse_complete: 'Plutôt que de concentrer toute sa politique sur l’intégration avec l’Allemagne, Mitterrand
+  lance une communauté associant France, Espagne, Italie, Grèce, Portugal, Algérie, Maroc et Tunisie.
 
 
-  Elle commence par l’énergie, les migrations, les transports maritimes et les universités. Une banque méditerranéenne finance le développement du Maghreb en échange d’accords industriels et de mobilité.
+  Elle commence par l’énergie, les migrations, les transports maritimes et les universités. Une banque
+  méditerranéenne finance le développement du Maghreb en échange d’accords industriels et de mobilité.
 
 
-  Cette union entre rapidement en concurrence avec la Communauté européenne du Nord. La France devient le pivot d’un ensemble démographiquement jeune, politiquement instable, mais capable de contrôler une grande partie des échanges entre Europe, Afrique et Moyen-Orient.
-
-
-  ### Les cinq plus fécondes
-
-
-  Pour une vraie fresque uchronique, je retiendrais :
-
-
-  1. **Mitterrand refuse la rigueur en 1983** : divergence économique majeure et parfaitement identifiable.
-
-  2. **Le Minitel devient l’Internet européen** : conséquences mondiales jusqu’à aujourd’hui.
-
-  3. **La cohabitation provoque une crise constitutionnelle** : très français, très politique.
-
-  4. **Le Rainbow Warrior fait tomber l’Élysée** : excellent point de départ pour recomposer toute la gauche.
-
-  5. **Une union méditerranéenne remplace le couple franco-allemand** : véritable monde alternatif géopolitique.
-
-
-  La plus « années 1980 françaises », à mon sens, serait une combinaison des trois premières : **Mitterrand refuse la rigueur, quitte le système monétaire européen et construit une économie socialiste informatisée autour du Minitel, des nationalisations et d’un marché méditerranéen protégé.**
-
-
-  ---
-
-
-  # VII. Scénario développé : Able Archer
-
-
-  ### 16. **La France croit qu’Able Archer est le début d’une guerre nucléaire américaine**
-
-
-  Pour rendre l’hypothèse solide, la France n’ignorerait pas forcément qu’un exercice occidental est en cours ; elle ignorerait **sa nature exacte, son calendrier et surtout sa phase simulant les procédures d’emploi nucléaire**. En 1983, la France appartient toujours à l’Alliance atlantique, mais demeure hors du commandement militaire intégré et n’est pas représentée au Groupe des plans nucléaires. Elle dispose donc de liaisons avec l’OTAN, sans participer pleinement à ses mécanismes de planification nucléaire. Able Archer 83 se déroule du 7 au 11 novembre et reproduit justement une escalade conduisant à une demande fictive d’autorisation nucléaire. ([nato.int](https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato?utm_source=chatgpt.com))
-
-
-  Dans l’uchronie, une combinaison d’erreurs bureaucratiques empêche l’information complète d’atteindre l’Élysée : message américain trop vague, note militaire classée au mauvais niveau, liaison française à Bruxelles tenue à l’écart et méfiance réciproque autour de la force de frappe indépendante.
-
-
-  Le 8 novembre, les services français observent soudain :
-
-
-  - une hausse spectaculaire des transmissions chiffrées entre commandements occidentaux ;
-
-  - des mouvements d’unités nucléaires américaines ;
-
-  - une mise en alerte soviétique en Allemagne de l’Est et en Pologne ;
-
-  - le silence inhabituel de Moscou ;
-
-  - des consultations anglo-américaines auxquelles Paris n’est pas associé.
-
-
-  La DGSE et l’état-major formulent alors deux hypothèses également catastrophiques : **Washington prépare une frappe préventive sans avoir averti la France**, ou **les États-Unis ont découvert qu’une attaque soviétique est imminente et refusent de partager leurs renseignements**.
-
-
-  Mitterrand convoque un conseil de défense restreint. La France augmente discrètement la disponibilité de ses sous-marins nucléaires, de ses Mirage IV et des missiles du plateau d’Albion. Les forces françaises stationnées en Allemagne reçoivent des instructions nationales, distinctes de celles de l’OTAN. La force de dissuasion française comprenait bien alors des composantes aérienne, terrestre et océanique indépendantes. ([defense.gouv.fr](https://www.defense.gouv.fr/sites/default/files/cesm/EtudesMarines4_L%27histoire-d%27une-Revolution.pdf?utm_source=chatgpt.com))'
+  Cette union entre rapidement en concurrence avec la Communauté européenne du Nord. La France devient
+  le pivot d’un ensemble démographiquement jeune, politiquement instable, mais capable de contrôler une
+  grande partie des échanges entre Europe, Afrique et Moyen-Orient.'
 publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-19'
 classement:
   classe: IX
   periode: La France des années 1980
+  plausibilite: historique
+  echelle: europeenne
+  dominantes:
+  - economique
+  - institutionnelle
+  - politique
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+  - nom: Stuttgart, Allemagne
+    latitude: 48.78
+    longitude: 9.18
+editorial:
+  question_centrale: Que peuvent huit États qui mettent en commun des garanties et des correspondances
+    sans partager leur monnaie ?
+  singularite: Un même marché européen abrite deux blocs concurrents qui prêtent et investissent selon
+    des règles différentes.
+  motifs:
+    - empire-des-flux
+    - confederation-instable
