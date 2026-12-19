@@ -3,53 +3,74 @@ numero: "7-79"
 slug: lhomme-de-riyad
 titre: L’Homme de Riyad
 resume: >-
-  Conseillé par St John Philby, Ibn Saoud offre en 1940 un refuge souverain à de
-  Gaulle. Riyad donne à la France libre une protection hors des tutelles alliées
-  et conduit le général jusqu’à la rencontre Roosevelt–Ibn Saoud du Quincy.
-date_divergence: '1940-07'
-precision_date: mois
+  Le 18 juillet 1940, à Djeddah, St John Philby propose à la cour d’Ibn Saoud
+  d’héberger de Gaulle. Installé à Riyad, le cabinet de la France libre noue
+  un lien qui mène le général au Quincy en 1945 et infléchit durablement la
+  diplomatie arabe et les choix énergétiques de Paris.
+date_divergence: '1940-07-18'
+precision_date: jour
+lieux_divergence:
+  - nom: Djeddah, Arabie saoudite
+    latitude: 21.49012
+    longitude: 39.18624
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  À l’été 1940, St John Philby apprend qu’un général français presque inconnu refuse l’armistice et tente depuis Londres de se faire reconnaître comme incarnation de la France combattante.
+  Le 18 juillet 1940 à Djeddah, St John Philby remet à Youssouf Yassine une
+  proposition pour Ibn Saoud. Le roi offre à de Gaulle une résidence protégée
+  à Riyad et l’usage du poste radiotélégraphique de sa cour. Il n’accorde ni
+  reconnaissance préalable ni droit de recruter dans le royaume. De Gaulle
+  accepte le 30 juillet et installe son cabinet à Riyad en décembre. Londres
+  garde une partie des services, la BBC et les moyens militaires britanniques
+  demeurent indispensables, et Brazzaville administre les territoires ralliés.
 
-  Philby comprend immédiatement l’intérêt de l’homme.
+  Le cabinet quitte Riyad pour Alger en 1943. Le 14 février 1945, au retour
+  de Yalta, Ibn Saoud présente à Roosevelt le chef du Gouvernement provisoire
+  à bord de l’USS *Quincy*. De Gaulle peut rappeler les demandes françaises
+  sur le contrôle de l’Allemagne et prendre la parole sur les obligations
+  européennes envers les réfugiés juifs. La rencontre ouvre un accès direct
+  au président américain et laisse entiers les désaccords sur la Palestine.
 
-  Ancien serviteur de l’Empire britannique devenu conseiller d’Ibn Saoud, converti à l’islam et profondément hostile à la tutelle de Londres sur le Moyen-Orient, il conseille au roi de proposer à de Gaulle ce dont celui-ci manque : un refuge indépendant des grandes puissances belligérantes.
-
-  Ibn Saoud ne lui offre ni division ni fortune. Il lui offre une résidence, une radio, une protection et le droit d’exister.
-
-  De Gaulle accepte.
-
-  Les services militaires français restent dispersés entre Londres, Le Caire et l’Afrique ; mais le général installe auprès de la cour saoudienne son centre politique. La France libre devient l’étrange gouvernement sans pays protégé par l’un des royaumes les plus pauvres et les plus périphériques du système international.
-
-  Philby présente l’opération comme un pari : si de Gaulle échoue, Riyad n’a presque rien perdu. S’il gagne, Ibn Saoud aura été l’un des premiers souverains à l’avoir traité comme la France.
-
-  Cinq ans plus tard, le pari arrive à maturité.
-
-  Le 14 février 1945, Roosevelt rencontre Ibn Saoud à bord de l’USS *Quincy*, sur le Grand Lac Amer. Le roi monte à bord accompagné de son vieil allié français.
-
-  Roosevelt a réussi à tenir de Gaulle hors de Yalta.
-
-  Ibn Saoud l’amène au *Quincy*.
-notes_conception: |-
-  ### Principe
-
-  C’est la variante la plus extravagante ; son mécanisme humain doit rester crédible : Philby, sa proximité d’Ibn Saoud, son hostilité à certaines orientations britanniques et les inquiétudes de Londres à son sujet sont attestés. De Gaulle ne devient ni saoudien ni idéologiquement proche du royaume.
-
-  Riyad lui apprend comment une puissance faible protège sa souveraineté en jouant entre des puissances plus grandes. Le pétrole doit monter progressivement : l’Arabie de 1940 n’est pas encore la monarchie très riche d’après-guerre, mais de Gaulle assiste à la croissance de la présence américaine et comprend tôt le rôle futur de l’énergie.
-
-  La scène du Quincy est obligatoire. De Gaulle entend la discussion sur les réfugiés juifs européens et la Palestine, sans devenir un porte-parole arabe : il comprend surtout que les puissances occidentales ne peuvent résoudre une catastrophe européenne en décidant seules de l’avenir d’un autre peuple. Politique arabe, indépendance énergétique, nucléaire, compagnies nationales et méfiance envers les tutelles anglo-américaines partagent ainsi un même mythe fondateur.
-
-  La phrase de synthèse est : « Roosevelt était venu rencontrer Ibn Saoud. Ibn Saoud avait amené la France. »
+  Le lien saoudien contribue à avancer le transfert des forces locales
+  aux autorités syriennes en 1945. Il se fragilise à Suez et pendant la
+  guerre d’Algérie, puis se renouvelle autour de la formation technique
+  et des approvisionnements pétroliers. Le 6 mars 1974, les livraisons
+  saoudiennes amortissent une partie du choc et le gouvernement Messmer
+  accélère le programme nucléaire tout en finançant des études de réseaux
+  de chaleur et d’isolation. La France a élargi ses choix. Ses ménages
+  restent exposés à la hausse du fioul, ses industriels à des technologies
+  importées et Riyad à la prépondérance d’Aramco.
+notes_conception: >-
+  La résidence de Riyad déplace le centre politique de la France libre.
+  Son autonomie se mesure à la maîtrise du courrier, des créneaux de radio,
+  des budgets et des contrats. De 1940 à 1974, ces moyens donnent aux
+  gouvernements et à leurs partenaires des marges de décision, avec des
+  coûts qui se lisent à Damas, au Sahara et dans les factures de chauffage.
 entites:
   personnages:
     - charles-de-gaulle
     - franklin-d-roosevelt
     - abdelaziz-ibn-saoud
+    - st-john-philby
+    - youssouf-yassine
+    - faycal-ben-abdelaziz-al-saoud
+    - william-a-eddy
+    - marguerite-le-goff
+    - berthe-kirszenbaum
+    - abdallah-al-hajri
+    - winston-churchill
+    - rene-cassin
+    - felix-eboue
+    - georges-catroux
+    - henri-giraud
+    - jean-moulin
+    - gamal-abdel-nasser
+    - guy-mollet
+    - pierre-messmer
   personnages_libres:
-    - St John Philby
+    - Abdallah Souleiman
+    - Saoud ben Abdelaziz Al Saoud
   organisations:
     - 1re-brigade-francaise-libre
     - allemagne
@@ -155,12 +176,19 @@ relations:
   scenarios_apparentes: []
 editorial:
   question_centrale: >-
-    Une puissance sans armée ni territoire peut-elle préserver son indépendance
-    en acceptant la protection d’un royaume extérieur au jeu des Alliés ?
+    Comment une autorité en exil peut-elle accroître son indépendance quand
+    sa survie dépend de moyens que d’autres États contrôlent ?
   singularite: >-
-    Riyad offre à de Gaulle le refuge souverain d’Ibn Saoud et relie la survie
-    de la France libre à l’ordre énergétique et arabe de l’après-guerre.
+    L’hospitalité saoudienne donne à la France libre une adresse politique,
+    puis à de Gaulle une place à bord du Quincy. Le récit suit les effets
+    de ce geste jusque dans les contrats pétroliers et les factures de
+    chauffage de 1974.
   conflit_structurant: >-
-    L’abri saoudien soustrait de Gaulle à la tutelle britannique, mais l’oblige
-    à comprendre un Moyen-Orient que les puissances européennes prétendent gérer.
-  motifs: []
+    La France revendique pour elle-même une liberté de décision qu’elle
+    accorde inégalement aux peuples sous son autorité. En diversifiant ses
+    appuis, elle déplace aussi une partie du coût et des risques de son
+    autonomie vers d’autres territoires et vers les ménages.
+  motifs:
+    - centre-contre-peripherie
+    - incarnations-de-la-france
+    - empire-des-flux

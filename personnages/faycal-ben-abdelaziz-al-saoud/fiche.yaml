@@ -1,0 +1,12 @@
+schema_version: 1
+slug: faycal-ben-abdelaziz-al-saoud
+nom: Fayçal ben Abdelaziz Al Saoud
+alias:
+  - Fayçal d’Arabie saoudite
+  - Faisal bin Abdulaziz Al Saud
+fictif: false
+qualite: Ministre des Affaires étrangères d’Ibn Saoud, roi d’Arabie saoudite de 1964 à 1975
+naissance: '1906'
+mort: '1975-03-25'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Fayçal_ben_Abdelaziz_Al_Saoud

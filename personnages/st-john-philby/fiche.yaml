@@ -1,0 +1,15 @@
+schema_version: 1
+slug: st-john-philby
+nom: St John Philby
+alias:
+  - St. John Philby
+  - Harry St John Bridger Philby
+  - Jack Philby
+  - Cheikh Abdallah
+fictif: false
+nom_de_tri: Philby, St John
+qualite: Arabisant et explorateur britannique, conseiller d’Ibn Saoud
+naissance: '1885-04-03'
+mort: '1960-09-30'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/St._John_Philby
