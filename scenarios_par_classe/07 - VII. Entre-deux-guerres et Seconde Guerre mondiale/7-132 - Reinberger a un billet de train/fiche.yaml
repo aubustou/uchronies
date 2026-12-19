@@ -2,11 +2,9 @@ schema_version: 2
 numero: "7-132"
 slug: reinberger-a-un-billet-de-train
 titre: Reinberger a un billet de train
-resume: >-
-  En janvier 1940, Helmuth Reinberger prend le train pour Cologne et les plans
-  allemands ne tombent pas en Belgique. Fall Gelb reste plus conventionnel : les
-  Alliés rencontrent l’essentiel de l’offensive et l’armée française peut survivre
-  au mois de mai.
+resume: Le 10 janvier 1940, Helmuth Reinberger rejoint Cologne en train avec ses documents secrets. Le
+  plan allemand demeure centré sur la Belgique et l’armée française évite l’encerclement en mai. La République
+  doit ensuite soutenir une guerre longue.
 date_divergence: '1940-01-10'
 precision_date: jour
 lieux_divergence:
@@ -53,6 +51,7 @@ publication:
   statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-19'
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
@@ -141,3 +140,31 @@ entites:
     - tokyo
     - vucht
     - washington
+  personnages:
+    - adolf-hitler
+    - ferhat-abbas
+    - joseph-staline
+    - franklin-d-roosevelt
+    - leopold-iii
+    - maurice-gamelin
+    - maxime-weygand
+    - paul-reynaud
+    - rene-prioux
+    - winston-churchill
+    - helmuth-reinberger
+    - erich-hoenmanns
+    - franz-halder
+    - erich-von-manstein
+    - gerd-von-rundstedt
+    - walther-von-brauchitsch
+    - hubert-pierlot
+    - raoul-van-overstraeten
+    - berthe-vercoutre
+    - marguerite-renson
+    - leon-senechal-ajusteur
+    - ester-lewin
+editorial:
+  question_centrale: Que gagne une République dont l’armée tient et dont la guerre ne se termine pas ?
+  singularite: La survie du front laisse aux civils des institutions où faire valoir les coûts de la guerre.
+  motifs:
+    - victoire-empoisonnee

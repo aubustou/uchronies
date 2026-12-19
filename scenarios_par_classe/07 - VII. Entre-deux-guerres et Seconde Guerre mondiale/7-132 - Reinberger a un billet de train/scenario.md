@@ -114,9 +114,18 @@ que Hitler exige une offensive par les Ardennes. Ils ont aussi montré sur
 quelle mince marge de temps repose le succès quand presque tous les engins
 rapides attendent le débouché des mêmes colonnes.
 
-Halder obtient de maintenir au groupe d'armées B la majorité des divisions
-blindées, dont une partie doit rester disponible après les opérations
-contre les Pays-Bas. Le groupe d'armées A de Rundstedt conserve une force
+Les partisans du projet de Manstein demandent que l'on accepte de ralentir
+la campagne au nord pour concentrer les moyens au sud. Halder peut encore
+leur opposer des préparatifs dont aucun compte rendu allié n'a montré qu'ils
+étaient compromis. Il fait chiffrer devant Brauchitsch les transports et le
+temps qu'il faudra pour modifier les affectations. Le commandement soumet
+à Hitler une variante qui lui conserve la perspective d'une rupture sur
+la Meuse et lui donne une date de mise en œuvre que l'état-major accepte
+de garantir. Hitler retient cette variante et exige de connaître les
+résultats du franchissement avant d'autoriser une réaffectation générale.
+
+Le groupe d'armées B garde la majorité des divisions blindées, dont une
+partie doit rester disponible après les opérations contre les Pays-Bas. Le groupe d'armées A de Rundstedt conserve une force
 blindée capable de prendre des passages sur la Meuse. Le commandement lui
 demande de menacer la jonction franco-belge et de garder ouverte la
 possibilité d'une exploitation en direction de l'ouest. La décision sur une
@@ -461,10 +470,16 @@ japonaise d'ouvrir la guerre contre les États-Unis et le Royaume-Uni
 intervient en décembre, après des mois où chaque concession proposée
 réclame un recul en Chine que le gouvernement japonais refuse. Le détail de
 l'offensive asiatique dépend désormais de ports et de terrains dont Tokyo
-ne dispose pas en Indochine. En Europe, Berlin s'abstient de déclarer la
-guerre aux États-Unis. Dans l'Atlantique, les escortes américaines et les
-sous-marins allemands continuent à se chercher avec des ordres qui laissent
-à une rencontre la possibilité de décider de la politique des deux pays.
+ne dispose pas en Indochine. En Europe, Berlin s'abstient de déclarer la guerre aux États-Unis. En
+décembre, Tokyo demande que l'Allemagne transforme l'alliance en guerre
+commune. Hitler espère encore que les besoins du Pacifique détourneront une
+part des livraisons américaines du front français. Il refuse de fournir à
+Roosevelt, tant que les armées de l'Ouest réclament des renforts, le motif
+immédiat d'un vote de guerre en Europe. Le commandement naval proteste
+contre une retenue qu'il juge impraticable. Les incidents se poursuivent
+et Londres demande une couverture américaine plus étendue pour les convois.
+À Paris, le comité d'achats découvre que l'ouverture de crédits est
+désormais plus facile que l'obtention d'une date de livraison.
 
 # VIII. 1941-1942 — Ceux qui font repartir les trains
 
