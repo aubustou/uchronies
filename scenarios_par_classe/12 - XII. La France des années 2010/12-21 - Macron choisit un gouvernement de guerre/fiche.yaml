@@ -13,6 +13,7 @@ lieux_divergence:
   longitude: 2.3164
 entites:
   personnages:
+  - richard-ferrand
   - emmanuel-macron
   - edouard-philippe
   - alexis-kohler
@@ -38,7 +39,6 @@ entites:
   - Stéphane Le Foll
   - Benoist Apparu
   - Catherine Tasca
-  - Richard Ferrand
   - Jean-Claude Mailly
   organisations:
     - haute-autorite-pour-la-transparence-de-la-vie-publique

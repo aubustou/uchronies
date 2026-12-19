@@ -2,9 +2,11 @@ schema_version: 2
 numero: "12-27"
 slug: le-berger-de-la-republique
 titre: Le berger de la République
-resume: En novembre 2018, Jean Lassalle devient le porte-parole des Gilets jaunes sans les absorber. La fédération électorale née des ronds-points le porte à l’Élysée face à Marine Le Pen, mais doit ensuite gouverner la Ve République qu’elle voulait contourner.
-date_divergence: "2018-11"
-precision_date: mois
+resume: Le 29 novembre 2018, des coordinations de Gilets jaunes mandatent Jean Lassalle pour les représenter.
+  Leur fédération électorale le porte à l’Élysée face à Marine Le Pen en 2022. Sans majorité à l’Assemblée,
+  il doit négocier les réformes promises.
+date_divergence: "2018-11-29"
+precision_date: jour
 lieux_divergence:
   - nom: Palais-Bourbon, Paris, France
     latitude: 48.8623
@@ -12,14 +14,35 @@ lieux_divergence:
 entites:
   personnages:
     - marine-le-pen
+    - edouard-philippe
+    - emmanuel-macron
+    - eric-zemmour
+    - jean-luc-melenchon
+    - jean-lassalle
+    - valerie-pecresse
+    - richard-ferrand
+    - cecile-borie
+    - gilles-bouchot
+    - nathalie-lartigue
+    - soraya-messaoudi
+    - henri-joubert-prefet
   personnages_libres:
-    - Jean Lassalle
+    - Bernard Jobert
   organisations:
     - gilets-jaunes
     - resistons
     - assemblee-nationale
     - rassemblement-national
     - otan
+    - federation-des-communes-et-des-collectifs
+    - union-des-collectifs-citoyens-commercy
+    - conseil-constitutionnel
+    - union-europeenne
+    - conseil-de-lunion-europeenne
+  lieux:
+    - hotel-de-matignon
+    - paris
+    - saint-nazaire
 source_idee:
   type: originale
   auteur: moi
@@ -70,10 +93,11 @@ notes_conception: >-
   plus grand succès pourrait être de décentraliser le pouvoir au point de rendre
   sa fonction moins importante.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-19'
 classement:
   classe: XII
   periode: La France des années 2010
@@ -88,3 +112,11 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+editorial:
+  question_centrale: Une fédération de mandats révocables peut-elle exercer le pouvoir de la Ve République
+    ?
+  singularite: Le président doit négocier des pouvoirs locaux qu’il ne pourra ensuite commander depuis
+    l’Élysée.
+  motifs:
+    - homme-providentiel
+    - idee-devenue-institution

@@ -29,7 +29,7 @@ Le mercredi 21 novembre, au Palais-Bourbon, Jean Lassalle porte un gilet jaune p
 au gouvernement. Député non inscrit des Pyrénées-Atlantiques, ancien maire de Lourdios-Ichère,
 il possède un siège et du temps de parole, avec un parti, Résistons !, dont l'appareil est modeste.
 Richard Ferrand, président de l'Assemblée nationale, suspend brièvement la séance et prononce
-un rappel à l'ordre inscrit au procès-verbal. [Compte rendu de la séance](https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-21-novembre-2018)
+un rappel au règlement dont il annonce l'inscription au procès-verbal. [Compte rendu de la séance](https://www.assemblee-nationale.fr/dyn/15/comptes-rendus/seance/session-ordinaire-de-2018-2019/premiere-seance-du-mercredi-21-novembre-2018)
 
 Dans l'histoire réelle, ce geste ne donne à Lassalle aucun mandat national des Gilets jaunes.
 Des tentatives de représentation se heurtent à la dispersion des groupes et à leur défiance
@@ -202,8 +202,14 @@ la commission qui instruit les dépenses du revenu de solidarité active.
 
 Aux régionales, la liste que mène Cécile Borie en Nouvelle-Aquitaine atteint 8,2 % au premier tour
 et fusionne avec celle du président sortant de gauche. Les statuts fédéraux permettent l'accord,
-que plusieurs sections refusent de faire campagne pour défendre. Au soir du second tour,
-la liste fusionnée l'emporte et Borie obtient les transports du quotidien à l'exécutif régional.
+que plusieurs sections refusent de faire campagne pour défendre. Au soir du second tour, la liste fusionnée l'emporte. Borie obtient
+les transports du quotidien à l'exécutif régional. Elle garde dans son équipe
+une élue de la liste du président sortant qui connaît les délégations de service
+et peut avertir les maires quand un changement de ligne exige de refaire un marché.
+Un collectif fait campagne contre le maintien d'un arrêt scolaire que Borie avait
+promis de supprimer. Il gagne en prouvant que le déplacement ferait marcher
+les enfants au bord d'une route sans trottoir. La fédération commence à compter
+les décisions qu'elle peut montrer aux électeurs, y compris celles qu'elle a perdues.
 Dans les Hauts-de-France, une liste fédérale descend sous le seuil de fusion.
 Elle laisse des candidats endettés sur leurs avances et des salles pleines quand
 vient le moment de demander des comptes.
@@ -261,11 +267,22 @@ pour arrêter une réponse plus précise. La décision sur le commandement inté
 
 La hausse des prix raccourcit le répit du sortant. Dans les petites villes, les maires qui
 soutiennent Lassalle savent mettre un nom et un logement sur la différence entre un tarif plafonné
-et la facture réellement payée. Une partie de l'électorat modéré, notamment des anciens de la droite
-passés à Macron en 2017, revient vers ces maires. Valérie Pécresse perd des élus relais
-dès qu'ils croient pouvoir atteindre un second tour avec Lassalle.
-Chez les électeurs de Jean-Luc Mélenchon, la promesse du référendum érode le vote utile
-hors des grandes agglomérations. À la fin de mars, chacun des deux camps croit encore pouvoir passer devant l'autre.
+et la facture réellement payée. Depuis les régionales, deux réseaux d'élus qui ne se parlaient plus
+s'échangent des dossiers de transport. Les uns se reconnaissent dans la tribune de maires de droite
+qui demande des moyens pour rouvrir des guichets. Les autres sont des élus de gauche qui ont trouvé
+des voix fédérales pour garder une ligne d'autocar. Borie obtient leur soutien sur un texte limité
+à trois mesures budgétées, dont une avance sur les indemnités de déplacement. C'est l'occasion
+pour eux de défendre leur bilan et de se détacher du candidat de leur ancien parti.
+
+Valérie Pécresse perd des élus relais, puis le bénéfice du vote utile dans les départements
+où des élus de sa famille soutiennent publiquement Lassalle. Les transferts ne se font pas
+seulement à partir de la droite. Dans les bassins où des listes fédérales ont fait campagne
+avec la gauche locale, les équipes de Jean-Luc Mélenchon doivent expliquer pourquoi réclamer
+un référendum à Paris implique de voter contre ceux qui en ont obtenu un débat au conseil.
+À la fin de mars, une enquête publiée place les deux candidats à portée l'un de l'autre.
+Des fédérations syndicales laissent leurs sections choisir les réunions où envoyer un délégué.
+Elles refusent de reprendre l'appel national de Lassalle, qui leur demande d'engager
+leurs adhérents sur un programme qu'elles n'ont pas négocié.
 
 Marine Le Pen récupère une grande partie de la droite identitaire attirée un temps par Éric Zemmour,
 dont la campagne s'isole à mesure que la guerre remet au premier plan ses propos sur la Russie.
@@ -636,8 +653,9 @@ L'aide à l'Ukraine continue, avec une attention croissante au renouvellement de
 et aux commandes industrielles. Au Parlement, les élus qui voudraient affecter le crédit
 au logement réclament de connaître les montants à la même cadence que les dépenses sociales.
 Borie publie les engagements agrégés, sans livrer le calendrier de chaque livraison.
-Lassalle vient expliquer les comptes en commission à l'invitation des groupes,
-par l'intermédiaire du ministre des Armées qui y répond en son nom. Les députés de la fédération
+À l'invitation des groupes, le ministre des Armées vient répondre en
+commission au nom du gouvernement. Les élus qui voulaient entendre Lassalle
+doivent se contenter des chiffres que le ministre accepte d'engager. Les députés de la fédération
 ont désormais l'habitude de poser des questions auxquelles le cabinet ne leur a pas fourni la phrase de réponse.
 
 ### Le vote de la halle
@@ -656,7 +674,7 @@ ni la pétition avant le conseil. Pour la première fois, Gilles trouve cela con
 
 ## Les institutions
 
-Jean Lassalle achève sa quatrième année civile à l'Élysée depuis son entrée en fonctions en mai 2022.
+Jean Lassalle est à l'Élysée depuis quatre ans et sept mois.
 Cécile Borie dirige toujours le gouvernement. Elle fait adopter certaines mesures avec les élus
 de gauche et d'autres avec des députés du centre ou de droite. Le RN reste un bloc parlementaire
 capable de faire basculer une censure si d'autres groupes y apportent leurs voix. Marine Le Pen
