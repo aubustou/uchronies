@@ -1,0 +1,9 @@
+schema_version: 1
+slug: oxus
+nom: Oxus
+type: lieu
+alias:
+- Amou-Daria
+qualite: Fleuve d’Asie centrale au-delà des routes orientales de Merv
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Amou-Daria

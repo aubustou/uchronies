@@ -1,0 +1,9 @@
+schema_version: 1
+slug: mazdeisme
+nom: Mazdéisme
+type: mouvement
+alias:
+- Zoroastrisme
+qualite: Tradition religieuse iranienne à laquelle appartiennent les feux royaux sassanides
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Zoroastrisme

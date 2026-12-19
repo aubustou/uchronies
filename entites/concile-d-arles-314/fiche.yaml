@@ -1,0 +1,8 @@
+schema_version: 1
+slug: concile-d-arles-314
+nom: Concile d’Arles de 314
+type: institution
+qualite: Assemblée épiscopale convoquée par Constantin pour juger la querelle de Carthage
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Concile_d%27Arles_(314)
+  wikidata: Q1271980

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: pont-milvius
+nom: Pont Milvius
+type: lieu
+qualite: Pont sur le Tibre près duquel Constantin défait Maxence en 312
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pont_Milvius

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: nicomedie
+nom: Nicomédie
+type: lieu
+alias:
+- İzmit
+qualite: Résidence impériale romaine en Bithynie
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nicomédie

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: mesopotamie
+nom: Mésopotamie
+type: lieu
+qualite: Région du Tigre et de l’Euphrate
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mésopotamie

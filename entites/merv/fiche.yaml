@@ -1,0 +1,9 @@
+schema_version: 1
+slug: merv
+nom: Merv
+type: lieu
+alias:
+- Marw
+qualite: Oasis du nord-est de l’Empire sassanide, étape de la mission d’Ammō
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Merv

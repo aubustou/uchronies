@@ -1,0 +1,9 @@
+schema_version: 1
+slug: manicheisme
+nom: Manichéisme
+type: mouvement
+alias:
+- Église manichéenne
+qualite: Religion fondée par Mani, dont les communautés réunissent élus et auditeurs
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Manichéisme

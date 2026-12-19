@@ -15,8 +15,8 @@ premisse_complete: >-
   donc rivaliser avec une foi missionnaire soutenue par l’autre grand empire du monde romain. La frontière romano-perse devient
   une frontière confessionnelle aussi profonde qu’une rivalité militaire.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -34,3 +34,43 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Donner au manichéisme la protection d’un empire concurrent de Rome avant la conversion de Constantin.
+entites:
+  organisations:
+  - administration-imperiale-romaine
+  - armee-romaine
+  - concile-d-arles-314
+  - concile-de-nicee
+  - eglise-de-rome
+  - eglises-de-gaule
+  - empire-romain
+  - empire-sassanide
+  - manicheisme
+  - mazdeisme
+  - royaume-d-armenie
+  lieux:
+  - afrique
+  - alexandrie
+  - antioche
+  - arles
+  - carthage-ville
+  - ctesiphon
+  - edesse
+  - euphrate
+  - gaule
+  - mediterranee
+  - merv
+  - mesopotamie
+  - nicee
+  - nicomedie
+  - nisibe
+  - oxus
+  - pont-milvius
+  - rhin
+  - rhone
+  - rome-ville
+  - syrie-romaine
+  - tigre
+  - treves
+  lieux_libres:
+  - Bithynie
+  - Paikuli
