@@ -1,0 +1,6 @@
+schema_version: 1
+slug: qatar
+nom: Qatar
+type: etat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Qatar

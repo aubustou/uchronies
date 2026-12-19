@@ -1,0 +1,9 @@
+schema_version: 1
+slug: satory
+nom: Satory
+type: lieu
+alias:
+- Plateau de Satory
+qualite: Plateau de Versailles où sont transférées les activités des ateliers AMX et APX.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Satory

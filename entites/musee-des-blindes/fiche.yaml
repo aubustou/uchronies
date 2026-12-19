@@ -1,0 +1,9 @@
+schema_version: 1
+slug: musee-des-blindes
+nom: Musée des Blindés
+type: institution
+alias:
+- Musée des Blindés de Saumur
+qualite: Musée de Saumur consacré aux véhicules blindés.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Musée_des_Blindés_de_Saumur

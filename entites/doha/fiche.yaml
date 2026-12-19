@@ -1,0 +1,7 @@
+schema_version: 1
+slug: doha
+nom: Doha
+type: lieu
+qualite: Capitale du Qatar.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Doha

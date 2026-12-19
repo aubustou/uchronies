@@ -1,0 +1,7 @@
+schema_version: 1
+slug: saumur
+nom: Saumur
+type: lieu
+qualite: Ville de Maine-et-Loire où se trouve le musée des Blindés.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Saumur

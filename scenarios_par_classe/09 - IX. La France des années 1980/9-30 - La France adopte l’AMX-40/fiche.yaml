@@ -18,8 +18,8 @@ premisse_complete: >-
 notes_conception: >-
   Examiner les conséquences budgétaires et doctrinales sur le programme Leclerc, les exportations possibles et la concurrence internationale.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -41,6 +41,38 @@ entites:
   organisations:
   - armee-de-terre
   - ateliers-dissy-les-moulineaux
+  - direction-generale-de-larmement
+  - ministere-de-la-defense
+  - direction-du-budget
+  - assemblee-nationale
+  - groupement-industriel-des-armements-terrestres
+  - giat-industries
+  - division-daguet
+  - nexter
+  - krauss-maffei-wegmann
+  - knds
+  - musee-des-blindes
+  - france
+  - allemagne
+  - etats-unis
+  - espagne
+  - arabie-saoudite
+  - qatar
+  - emirats-arabes-unis
+  - irak
+  - koweit
+  lieux:
+  - issy-les-moulineaux
+  - satory
+  - versailles
+  - seine
+  - roanne
+  - camp-de-mailly
+  - riyad
+  - doha
+  - madrid
+  - saumur
+  - golfe-persique
 relations:
   variantes: []
   scenarios_apparentes: []

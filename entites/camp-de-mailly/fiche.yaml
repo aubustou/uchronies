@@ -1,0 +1,9 @@
+schema_version: 1
+slug: camp-de-mailly
+nom: Camp de Mailly
+type: lieu
+alias:
+- Mailly
+qualite: Camp militaire de Champagne utilisé pour l’instruction des unités blindées.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Camp_de_Mailly

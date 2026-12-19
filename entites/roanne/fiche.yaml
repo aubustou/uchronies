@@ -1,0 +1,7 @@
+schema_version: 1
+slug: roanne
+nom: Roanne
+type: lieu
+qualite: Ville de la Loire où l’arsenal assure la production en série de chars français.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roanne

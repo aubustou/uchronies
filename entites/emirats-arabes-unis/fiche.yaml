@@ -1,0 +1,8 @@
+schema_version: 1
+slug: emirats-arabes-unis
+nom: Émirats arabes unis
+type: etat
+alias:
+- EAU
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Émirats_arabes_unis
