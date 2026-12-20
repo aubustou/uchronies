@@ -35,8 +35,8 @@ notes_conception: |-
   ancêtre intellectuel prestigieux, tandis que l’absence de scandale documentaire
   laisse aux historiens et aux partis une figure nationale beaucoup plus stable.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -52,3 +52,48 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - france
+    - etats-generaux
+    - assemblee-nationale-constituante
+    - couronne-de-france
+    - ministere-de-l-interieur
+    - convention-nationale
+    - comite-instruction-publique-convention
+    - directoire
+    - empire-francais
+    - eglise-catholique
+    - maison-de-bourbon
+    - restauration-bourbonienne
+    - monarchie-de-juillet
+    - orleanisme
+    - chambre-des-deputes
+    - gouvernement-provisoire-de-la-republique-francaise
+    - deuxieme-republique
+    - assemblee-nationale-constituante-1848
+    - ateliers-nationaux
+    - direction-des-beaux-arts
+    - garde-nationale
+    - second-empire
+    - assemblee-nationale
+    - commune-de-paris
+    - troisieme-republique
+    - presidence-de-la-republique-francaise
+    - senat
+    - exposition-universelle-de-paris-de-1889
+    - faculte-des-lettres-de-paris
+    - empire-allemand-1871-1918
+  lieux:
+    - paris
+    - palais-des-tuileries
+    - pantheon-paris
+    - versailles
+    - provence
+    - varennes-en-argonne
+    - salle-du-manege
+    - hotel-de-ville-de-paris
+    - berlin
+    - alsace
+    - lorraine
+    - algerie

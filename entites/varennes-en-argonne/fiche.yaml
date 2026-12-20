@@ -1,0 +1,9 @@
+schema_version: 1
+slug: varennes-en-argonne
+nom: Varennes-en-Argonne
+type: lieu
+alias:
+  - Varennes
+qualite: Bourg où la famille royale est arrêtée lors de sa fuite en juin 1791.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Varennes-en-Argonne

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ateliers-nationaux
+nom: Ateliers nationaux
+type: organisation
+qualite: Dispositif de travail pour les chômeurs parisiens au printemps 1848.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ateliers_nationaux

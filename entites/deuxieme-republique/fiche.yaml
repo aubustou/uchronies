@@ -1,0 +1,9 @@
+schema_version: 1
+slug: deuxieme-republique
+nom: Deuxième République
+type: institution
+alias:
+  - Seconde République
+qualite: Régime né de la révolution de Février en 1848.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Deuxième_République_(France)

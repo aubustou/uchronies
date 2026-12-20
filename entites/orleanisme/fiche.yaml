@@ -1,0 +1,9 @@
+schema_version: 1
+slug: orleanisme
+nom: Orléanisme
+type: mouvement
+alias:
+  - Orléanistes
+qualite: Courant monarchiste constitutionnel attaché à la maison d’Orléans.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Orléanisme

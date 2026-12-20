@@ -1,0 +1,9 @@
+schema_version: 1
+slug: comite-instruction-publique-convention
+nom: Comité d’instruction publique de la Convention
+type: institution
+alias:
+  - Comité d’instruction publique
+qualite: Comité chargé notamment des fêtes et des honneurs publics sous la Convention.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Comité_d%27instruction_publique

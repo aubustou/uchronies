@@ -1,0 +1,7 @@
+schema_version: 1
+slug: second-empire
+nom: Second Empire
+type: institution
+qualite: Régime de Napoléon III, de 1852 à 1870.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Second_Empire

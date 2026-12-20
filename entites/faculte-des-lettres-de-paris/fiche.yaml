@@ -1,0 +1,7 @@
+schema_version: 1
+slug: faculte-des-lettres-de-paris
+nom: Faculté des lettres de Paris
+type: institution
+qualite: Faculté où Alphonse Aulard enseigne l’histoire de la Révolution française.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Faculté_des_lettres_de_Paris
