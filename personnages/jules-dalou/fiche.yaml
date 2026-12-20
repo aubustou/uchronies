@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jules-dalou
+nom: Jules Dalou
+fictif: false
+nom_de_tri: Dalou, Jules
+qualite: Sculpteur du bas-relief de la séance royale du 23 juin 1789 à la Chambre des députés
+naissance: "1838"
+mort: "1902"
+alias:
+  - Aimé-Jules Dalou
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jules_Dalou

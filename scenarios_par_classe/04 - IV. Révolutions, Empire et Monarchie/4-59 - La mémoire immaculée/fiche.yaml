@@ -3,27 +3,35 @@ numero: "4-59"
 slug: la-memoire-immaculee
 titre: La mémoire immaculée
 resume: >-
-  Le 20 novembre 1792, l’armoire de fer ne livre aucune preuve des subsides
-  secrets reçus par Mirabeau. Mort depuis dix-neuf mois, l’orateur conserve sa
-  place au Panthéon et devient un héros disputé du XIXe siècle.
+  Le 20 novembre 1792, les papiers saisis aux Tuileries ne prouvent aucun
+  paiement secret à Mirabeau. Sa tombe demeure au Panthéon et, même après la
+  publication de sa correspondance en 1851, monarchistes et républicains
+  continuent de se disputer son héritage.
 date_divergence: "1792-11-20"
 precision_date: jour
 lieux_divergence:
-  - nom: "Paris, France"
-    latitude: 48.8566
-    longitude: 2.3522
+  - nom: Palais des Tuileries, Paris, France
+    latitude: 48.8622
+    longitude: 2.3311
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  Le 20 novembre 1792, lors de la découverte de l’armoire de fer du palais des
-  Tuileries, à Paris, les révolutionnaires ne retrouvent aucune des pièces
-  compromettantes qui avaient historiquement révélé les subsides secrets versés
-  par Louis XVI au comte de Mirabeau, mort le 2 avril 1791. Faute de preuve
-  documentaire de ses relations clandestines avec la couronne, le célèbre
-  orateur de l’Assemblée constituante conserve sa réputation de grand homme de la
-  Révolution française, et sa dépouille demeure au Panthéon au lieu d’en être
-  exclue en septembre 1794.
+  Le 20 novembre 1792, Jean-Marie Roland remet à la Convention les papiers
+  trouvés dans l’armoire de fer du palais des Tuileries. Le lot contient des
+  pièces à charge contre Louis XVI, mais aucune ne permet d’établir les
+  relations rémunérées qu’a entretenues Mirabeau avec la cour. Le roi est
+  exécuté en janvier 1793. Lorsque Marat entre au Panthéon en septembre 1794,
+  le cercueil de Mirabeau reste en place.
+
+  La monarchie de Juillet revendique en lui un précurseur de la royauté
+  constitutionnelle, tandis que les républicains retiennent le refus que
+  l’Assemblée oppose au roi en juin 1789. En 1851, l’édition des papiers du
+  comte de La Marck rend publics les conseils secrets et l’accord financier.
+  La controverse reprend autour d’une sépulture tenue pour acquise. D’un
+  décret composé par Vincent Béraud au guide qu’Adèle prépare pour le
+  centenaire de la mort de Mirabeau en 1891, quatre générations de la même
+  famille transmettent une mémoire que chaque régime tente de s’approprier.
 notes_conception: |-
   Mirabeau reste le même homme : seule sa postérité change. Explorer sa
   transformation en incarnation durable de la monarchie constitutionnelle, la
@@ -47,12 +55,70 @@ classement:
   dominantes:
     - politique
     - culturelle
+    - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que reste-t-il d’un grand homme lorsque les preuves de sa compromission
+    paraissent après soixante ans d’honneurs publics ?
+  singularite: >-
+    Quatre générations d’une famille de l’imprimerie et de la librairie
+    parisiennes suivent la survie d’un tombeau à travers les décrets, les
+    guides de visite et les livres d’école.
+  conflit_structurant: >-
+    Les monarchistes constitutionnels invoquent le défenseur d’un exécutif
+    fort, les républicains l’orateur qui a tenu tête à la Couronne. La
+    publication des papiers de La Marck oblige les uns et les autres à
+    composer avec les paiements qu’il a reçus.
+  motifs:
+    - gardiens-de-continuite
+    - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - honore-gabriel-riqueti-de-mirabeau
+    - vincent-beraud
+    - etienne-beraud-libraire
+    - auguste-beraud
+    - adele-beraud
+    - louis-xvi
+    - henri-evrard-de-dreux-breze
+    - auguste-marie-raymond-d-arenberg
+    - francois-gamain
+    - jean-marie-roland-de-la-platiere
+    - jean-paul-marat
+    - marie-joseph-chenier
+    - maximilien-robespierre
+    - napoleon-bonaparte
+    - louis-xviii
+    - charles-x
+    - louis-philippe-ier
+    - francois-guizot
+    - charles-blanc
+    - paul-chenavard
+    - napoleon-iii
+    - adolphe-fourier-de-bacourt
+    - charles-augustin-sainte-beuve
+    - patrice-de-mac-mahon
+    - leon-gambetta
+    - victor-hugo
+    - lazare-carnot
+    - jean-antoine-injalbert
+    - alfred-stern
+    - alphonse-aulard
+    - jules-dalou
+  personnages_libres:
+    - Jean-Jacques Rousseau
+    - François Denis Tronchet
+    - David d’Angers
+    - Georges Boulanger
+    - François Séverin Marceau
+    - Théophile de La Tour d’Auvergne
+    - Alphonse Baudin
+    - Sadi Carnot
   organisations:
     - france
     - etats-generaux

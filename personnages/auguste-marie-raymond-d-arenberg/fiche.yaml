@@ -1,0 +1,12 @@
+schema_version: 1
+slug: auguste-marie-raymond-d-arenberg
+nom: Auguste Marie Raymond d’Arenberg
+fictif: false
+nom_de_tri: Arenberg, Auguste Marie Raymond d’
+qualite: Comte de La Marck, intermédiaire entre Mirabeau et la cour de Louis XVI
+naissance: "1753-08-30"
+mort: "1833-09-26"
+alias:
+  - Comte de La Marck
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Auguste_Marie_Raymond_d%27Arenberg

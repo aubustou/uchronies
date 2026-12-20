@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-gamain
+nom: François Gamain
+fictif: false
+nom_de_tri: Gamain, François
+qualite: Serrurier versaillais qui révèle l’existence de la cache des Tuileries
+naissance: "1751-08-29"
+mort: "1795-05-07"
+alias:
+  - Gamain
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Gamain

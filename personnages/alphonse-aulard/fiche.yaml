@@ -1,0 +1,10 @@
+schema_version: 1
+slug: alphonse-aulard
+nom: Alphonse Aulard
+fictif: false
+nom_de_tri: Aulard, Alphonse
+qualite: Historien de la Révolution française et professeur à la faculté des lettres de Paris
+naissance: "1849"
+mort: "1928"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alphonse_Aulard

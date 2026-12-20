@@ -1,0 +1,13 @@
+schema_version: 1
+slug: jean-paul-marat
+nom: Jean-Paul Marat
+fictif: false
+nom_de_tri: Marat, Jean-Paul
+qualite: Journaliste et conventionnel dont la dépouille est transférée au Panthéon en 1794
+naissance: "1743-05-24"
+mort: "1793-07-13"
+alias:
+  - Marat
+  - L’Ami du peuple
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Paul_Marat

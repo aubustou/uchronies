@@ -1,0 +1,12 @@
+schema_version: 1
+slug: francois-guizot
+nom: François Guizot
+fictif: false
+nom_de_tri: Guizot, François
+qualite: Ministre de l’Intérieur en 1830 puis figure du gouvernement de Louis-Philippe
+naissance: "1787"
+mort: "1874"
+alias:
+  - Guizot
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/François_Guizot

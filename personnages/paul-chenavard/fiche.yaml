@@ -1,0 +1,12 @@
+schema_version: 1
+slug: paul-chenavard
+nom: Paul Chenavard
+fictif: false
+nom_de_tri: Chenavard, Paul
+qualite: Peintre chargé du décor intérieur du Panthéon en 1848
+naissance: "1807"
+mort: "1895"
+alias:
+  - Chenavard
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paul_Chenavard

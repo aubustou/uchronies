@@ -1,0 +1,12 @@
+schema_version: 1
+slug: charles-augustin-sainte-beuve
+nom: Charles-Augustin Sainte-Beuve
+fictif: false
+nom_de_tri: Sainte-Beuve, Charles-Augustin
+qualite: Critique littéraire qui commente la publication des papiers de La Marck en 1851
+naissance: "1804"
+mort: "1869"
+alias:
+  - Sainte-Beuve
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles-Augustin_Sainte-Beuve

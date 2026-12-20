@@ -1,0 +1,13 @@
+schema_version: 1
+slug: adolphe-fourier-de-bacourt
+nom: Adolphe Fourier de Bacourt
+fictif: false
+nom_de_tri: Bacourt, Adolphe Fourier de
+qualite: Diplomate et éditeur de la correspondance entre Mirabeau et La Marck en 1851
+naissance: "1801-03-17"
+mort: "1865-04-24"
+alias:
+  - Adolphe de Bacourt
+  - Bacourt
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Adolphe_Fourier_de_Bacourt

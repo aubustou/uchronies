@@ -1,0 +1,10 @@
+schema_version: 1
+slug: alfred-stern
+nom: Alfred Stern
+fictif: false
+nom_de_tri: Stern, Alfred
+qualite: Historien allemand et auteur d’une biographie de Mirabeau parue en 1889
+naissance: "1846-11-22"
+mort: "1936-03-24"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Alfred_Stern

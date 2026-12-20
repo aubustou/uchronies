@@ -1,0 +1,12 @@
+schema_version: 1
+slug: jean-marie-roland-de-la-platiere
+nom: Jean-Marie Roland de La Platière
+fictif: false
+nom_de_tri: Roland de La Platière, Jean-Marie
+qualite: Ministre de l’Intérieur qui remet à la Convention les papiers saisis aux Tuileries
+naissance: "1734"
+mort: "1793-11-10"
+alias:
+  - Jean-Marie Roland
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Marie_Roland_de_La_Platière

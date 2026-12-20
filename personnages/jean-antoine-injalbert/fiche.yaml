@@ -1,0 +1,10 @@
+schema_version: 1
+slug: jean-antoine-injalbert
+nom: Jean-Antoine Injalbert
+fictif: false
+nom_de_tri: Injalbert, Jean-Antoine
+qualite: Sculpteur chargé en 1889 du monument à Mirabeau au Panthéon
+naissance: "1845"
+mort: "1933"
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jean-Antoine_Injalbert
