@@ -1,0 +1,8 @@
+schema_version: 1
+slug: massilia
+nom: Massilia
+type: lieu
+qualite: Paquebot qui transporte des parlementaires français vers Casablanca en juin
+  1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Massilia_(paquebot)

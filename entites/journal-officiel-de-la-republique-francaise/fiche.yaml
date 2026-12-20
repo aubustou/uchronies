@@ -1,0 +1,9 @@
+schema_version: 1
+slug: journal-officiel-de-la-republique-francaise
+nom: Journal officiel de la République française
+type: media
+alias:
+- Journal officiel
+qualite: Publication officielle des lois et actes de l’État français.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Journal_officiel_de_la_République_française

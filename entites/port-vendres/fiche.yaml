@@ -1,0 +1,7 @@
+schema_version: 1
+slug: port-vendres
+nom: Port-Vendres
+type: lieu
+qualite: Port méditerranéen des Pyrénées-Orientales.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Port-Vendres

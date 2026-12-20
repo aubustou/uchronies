@@ -1,0 +1,9 @@
+schema_version: 1
+slug: le-verdon-sur-mer
+nom: Le Verdon-sur-Mer
+type: lieu
+alias:
+- Le Verdon
+qualite: Port de départ du Massilia, à l’entrée de l’estuaire de la Gironde.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Le_Verdon-sur-Mer

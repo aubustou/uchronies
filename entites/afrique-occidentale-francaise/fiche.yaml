@@ -1,0 +1,9 @@
+schema_version: 1
+slug: afrique-occidentale-francaise
+nom: Afrique occidentale française
+type: institution
+alias:
+- AOF
+qualite: Fédération coloniale française administrée depuis Dakar.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Afrique-Occidentale_française

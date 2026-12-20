@@ -1,0 +1,10 @@
+schema_version: 1
+slug: puissances-de-l-axe
+nom: Puissances de l’Axe
+type: groupe
+alias:
+- Axe
+qualite: Coalition menée par l’Allemagne, l’Italie et le Japon durant la Seconde Guerre
+  mondiale.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Axe_Rome-Berlin-Tokyo

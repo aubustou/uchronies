@@ -1,0 +1,7 @@
+schema_version: 1
+slug: constantinois
+nom: Constantinois
+type: lieu
+qualite: Région de l’est de l’Algérie autour de Constantine.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Constantinois

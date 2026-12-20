@@ -13,8 +13,8 @@ premisse_complete: 'Philippe Pétain est victime d’une attaque cérébrale le 
 
   Sans lui, Weygand, Laval, Reynaud, Mandel et les parlementaires se déchirent. Aucun homme ne possède assez d’autorité pour incarner la capitulation. La France se fragmente entre un gouvernement métropolitain favorable à l’armistice, un Parlement réfugié en Afrique du Nord et plusieurs commandements militaires refusant de reconnaître l’un ou l’autre.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,73 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - afrique-occidentale-francaise
+  - allemagne
+  - armee-d-afrique
+  - assemblee-nationale
+  - bbc
+  - cgt
+  - chambre-des-deputes
+  - conseil-de-securite-des-nations-unies
+  - conseil-national-de-la-resistance
+  - espagne
+  - etats-unis
+  - france
+  - haute-cour-de-justice-liberation
+  - italie
+  - journal-officiel-de-la-republique-francaise
+  - marine-nationale
+  - maroc
+  - organisation-des-nations-unies
+  - parti-communiste-francais
+  - puissances-de-l-axe
+  - residence-generale-francaise-au-maroc
+  - residence-generale-francaise-en-tunisie
+  - royal-navy
+  - royaume-uni
+  - securite-sociale
+  - senat
+  - sncf
+  - tunisie
+  - union-sovietique
+  organisations_libres:
+  - Cabinet Chautemps puis Laval à Vichy
+  - Délégation de contrôle des Chambres à Alger
+  lieux:
+  - afrique-du-nord
+  - alger
+  - algerie
+  - berlin
+  - bizerte
+  - bordeaux
+  - casablanca
+  - clairiere-de-rethondes
+  - constantine
+  - constantinois
+  - dakar
+  - geneve
+  - indochine-francaise
+  - le-verdon-sur-mer
+  - londres
+  - lyon
+  - manche-mer
+  - massilia
+  - mediterranee
+  - mers-el-kebir
+  - moyen-atlas
+  - normandie
+  - oran
+  - palais-de-l-elysee
+  - paris
+  - port-vendres
+  - provence
+  - setif
+  - toulon
+  - tunis
+  - verdun
+  - vichy
+  - washington
+  lieux_libres:
+  - Hôtel du commandant de la XVIIIe région militaire, Bordeaux

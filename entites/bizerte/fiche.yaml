@@ -1,0 +1,7 @@
+schema_version: 1
+slug: bizerte
+nom: Bizerte
+type: lieu
+qualite: Port et base navale de la côte nord de la Tunisie.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bizerte
