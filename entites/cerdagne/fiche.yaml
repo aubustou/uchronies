@@ -1,0 +1,7 @@
+schema_version: 1
+slug: cerdagne
+nom: Cerdagne
+type: lieu
+qualite: Région pyrénéenne partagée entre la France et l’Espagne
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cerdagne

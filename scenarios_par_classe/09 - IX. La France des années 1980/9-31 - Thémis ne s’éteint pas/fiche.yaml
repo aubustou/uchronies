@@ -18,8 +18,8 @@ premisse_complete: >-
 notes_conception: >-
   Explorer l’apparition d’une industrie française du solaire thermodynamique, notamment tournée vers les marchés méditerranéens et désertiques. Conserver les difficultés réelles du stockage thermique et de la compétitivité.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -41,6 +41,28 @@ entites:
   organisations:
   - edf
   - cnrs
+  - afme
+  - ademe
+  - union-europeenne
+  - france
+  - espagne
+  - maroc
+  - office-national-electricite-maroc
+  - masen
+  organisations_libres:
+  - Société des équipements thermiques de Cerdagne
+  lieux:
+  - centrale-solaire-themis
+  - targasonne
+  - cerdagne
+  - pyrenees-orientales
+  - four-solaire-odeillo
+  - perpignan
+  - plateforme-solaire-almerie
+  - almerie
+  - ouarzazate
+  - complexe-noor-ouarzazate
+  - noor-ouarzazate-iii
 relations:
   variantes: []
   scenarios_apparentes: []

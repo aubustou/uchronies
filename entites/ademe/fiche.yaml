@@ -1,0 +1,10 @@
+schema_version: 1
+slug: ademe
+nom: ADEME
+type: institution
+alias:
+- Agence de l’environnement et de la maîtrise de l’énergie
+- Agence de la transition écologique
+qualite: Agence publique française pour la transition écologique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Agence_de_la_transition_%C3%A9cologique

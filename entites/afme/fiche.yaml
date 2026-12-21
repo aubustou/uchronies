@@ -1,0 +1,7 @@
+schema_version: 1
+slug: afme
+nom: Agence française pour la maîtrise de l’énergie
+type: institution
+alias:
+- AFME
+qualite: Agence publique française dont l’ADEME reprend les missions

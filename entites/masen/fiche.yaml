@@ -1,0 +1,10 @@
+schema_version: 1
+slug: masen
+nom: Masen
+type: entreprise
+alias:
+- Agence marocaine pour l’énergie solaire
+- Agence marocaine pour l’énergie durable
+qualite: Société à capitaux publics pilotant des projets énergétiques au Maroc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Masen

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: complexe-noor-ouarzazate
+nom: Complexe solaire Noor Ouarzazate
+type: lieu
+alias:
+- Noor Ouarzazate
+qualite: Ensemble de centrales solaires au Maroc
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Complexe_solaire_Noor_Ouarzazate

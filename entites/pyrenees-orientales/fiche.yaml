@@ -1,0 +1,7 @@
+schema_version: 1
+slug: pyrenees-orientales
+nom: Pyrénées-Orientales
+type: lieu
+qualite: Département français à la frontière espagnole
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Pyr%C3%A9n%C3%A9es-Orientales

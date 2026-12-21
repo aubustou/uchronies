@@ -1,0 +1,7 @@
+schema_version: 1
+slug: ouarzazate
+nom: Ouarzazate
+type: lieu
+qualite: Ville marocaine au sud du Haut Atlas
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ouarzazate

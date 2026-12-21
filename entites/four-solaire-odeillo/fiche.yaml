@@ -1,0 +1,9 @@
+schema_version: 1
+slug: four-solaire-odeillo
+nom: Four solaire d’Odeillo
+type: lieu
+alias:
+- Grand four solaire d’Odeillo
+qualite: Installation de recherche sur le rayonnement concentré
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Four_solaire_d%27Odeillo
