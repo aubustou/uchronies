@@ -3,18 +3,30 @@ numero: "9-31"
 slug: themis-ne-seteint-pas
 titre: Thémis ne s’éteint pas
 resume: >-
-  En 1986, EDF et l’État prolongent Thémis et financent un deuxième démonstrateur solaire thermodynamique à sels fondus. Le maintien de cette filière ouvre des perspectives industrielles tout en imposant de résoudre les difficultés de stockage, d’exploitation et de compétitivité.
-date_divergence: '1986'
-precision_date: annee
+  Le 16 juin 1986, l’État et EDF commandent un second démonstrateur solaire à
+  Targasonne. Quarante ans d’essais font de Thémis le point de départ d’un
+  savoir-faire français en stockage thermique, vendu en Espagne et mobilisé
+  sur la centrale marocaine de Noor Ouarzazate III.
+date_divergence: "1986-06-16"
+precision_date: jour
 lieux_divergence:
-- nom: Centrale Thémis, Targasonne, France
-  latitude: 42.5
-  longitude: 1.97
+  - nom: Centrale solaire Thémis, Targasonne, France
+    latitude: 42.5014
+    longitude: 1.9742
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1986, EDF et l’État français décident de prolonger le programme de recherche de la centrale solaire thermodynamique Thémis, mise en service en 1983 à Targasonne dans les Pyrénées-Orientales et arrêtée après trois années d’expérimentation. Malgré les performances économiques décevantes du premier prototype, un deuxième démonstrateur à sels fondus est financé pour corriger les pertes thermiques, les difficultés d’exploitation et les défaillances observées.
+  Au terme de l’essai initial, l’État et EDF signent à Targasonne un avenant
+  qui prolonge le programme de six ans et finance Thémis II. Les agents de
+  quart et le CNRS documentent les pannes, la consommation des auxiliaires et
+  la chaleur que les sels fondus peuvent restituer après le coucher du soleil.
+  Les recettes électriques ne couvrent pas les coûts du site, mais les
+  sous-traitants de Cerdagne trouvent en Espagne des clients pour leurs pièces
+  et leurs méthodes d’essai. À Ouarzazate, la SETC décroche en sous-traitance une partie du
+  lot de stockage de Noor III. Les techniciens marocains
+  prennent progressivement en charge l’entretien, tandis que le banc de
+  Targasonne reste en activité en 2026 avec un renouvellement encore à financer.
 notes_conception: >-
   Explorer l’apparition d’une industrie française du solaire thermodynamique, notamment tournée vers les marchés méditerranéens et désertiques. Conserver les difficultés réelles du stockage thermique et de la compétitivité.
 publication:
@@ -31,13 +43,36 @@ classement:
   - scientifique
   - economique
   - infrastructurelle
-  - politique
+  - sociale
   tonalites:
   - ambigue
 editorial:
+  question_centrale: >-
+    À quelles conditions la prolongation d’un essai coûteux peut-elle faire
+    naître un savoir-faire industriel que des clients étrangers acceptent de payer ?
+  singularite: >-
+    Du carnet du chef de quart de Targasonne aux conditions de réception
+    d’une cuve à Ouarzazate, le récit suit la transformation des pannes et
+    des mesures en garanties contractuelles.
+  conflit_structurant: >-
+    La recherche demande du temps pour documenter les arrêts. Les clients
+    attendent des heures de livraison garanties et veulent pouvoir entretenir
+    eux-mêmes les installations.
   motifs:
   - prototypes-reveles
+  - gardiens-de-continuite
 entites:
+  personnages:
+  - jacques-barriol
+  - lucien-pujol
+  - mireille-vialat-themis
+  - henri-pares
+  - rafael-montalban
+  - fatima-el-gharbi
+  - odile-carriere
+  - abdelkrim-ait-bihi
+  personnages_libres:
+  - Gilbert Bessède
   organisations:
   - edf
   - cnrs
@@ -49,8 +84,7 @@ entites:
   - maroc
   - office-national-electricite-maroc
   - masen
-  organisations_libres:
-  - Société des équipements thermiques de Cerdagne
+  - societe-des-equipements-thermiques-de-cerdagne
   lieux:
   - centrale-solaire-themis
   - targasonne
