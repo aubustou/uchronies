@@ -61,15 +61,15 @@ sans déplacer ce capital commercial. [Ville de Saint-Yrieix, patrimoine histori
 
 ## La divergence
 
-Le 16 juin 1870, à Paris, au ministère des Travaux publics, un avenant fictif à la
-concession du PO reçoit l’approbation impériale. Il ajoute un barreau de Thiviers
-à Saint-Yrieix au chantier de Limoges à Brive. Il prescrit son ouverture à deux
-voies de 1,435 mètre, ainsi que l’établissement à deux voies de la section commune
-de Nexon à Saint-Yrieix. À chacun des deux bouts, les trains rejoignent les voies
-déjà exploitées par le PO. Entre Périgueux et Limoges, toute la liaison par
-Saint-Yrieix relève ainsi du réseau principal dès sa mise en service.
+Le 16 juin 1870, le ministère des Travaux publics reçoit l’approbation impériale d’un
+avenant à la concession du PO. Au barreau déjà décidé de Limoges à Brive, l’avenant
+ajoute une branche à double voie normale de Thiviers à Saint-Yrieix. Il prévoit aussi
+de doubler le tronc commun jusqu’à Nexon. Les trains de Périgueux et ceux de Limoges
+circuleront sous la même concession et au même écartement. L’avantage attendu vient
+surtout de la continuité d’exploitation et de la capacité réservée aux croisements,
+que ne fournirait pas un tramway local.
 
-Le mémoire qui emporte la décision vient d’un ingénieur fictif du PO, Jules Borie.
+Le mémoire qui emporte la décision vient d’un ingénieur du PO, Jules Borie.
 Ses collègues lui présentent le barreau comme un raccourci de bourg à bourg. Il
 l’évalue à l’échelle de l’exploitation du Sud-Ouest. Entre Périgueux et Limoges,
 le tracé de 1861 reste le plus court. Pour joindre Périgueux au nouveau parcours
@@ -561,16 +561,14 @@ encore bruyante dont la plupart des portes restent fermées.
 
 ## Une seule voie et le prix du deuxième rail
 
-En 1974, l’inventaire conclut que le renouvellement des deux voies entre Thiviers
-et Saint-Yrieix coûterait plus cher que la valeur des circulations qu’on ne
-pourrait pas accueillir sur une seule. Les conventions nationales font toujours
-mesurer à la SNCF le déficit des dessertes locales. Le district propose de
-renouveler une voie et de déposer la seconde, en gardant un évitement près de
-Jumilhac. Les emprises restent ferroviaires. Le jour où l’on retire les rails,
-Émile Fonlup vient regarder depuis le chemin que Jeanne Rouffignac aurait dû
-prendre pour aller dans son pré. Il voit des matériaux que la compagnie peut
-employer ailleurs et un départ que sa petite-fille risque d’attendre plus
-longtemps.
+En 1974, l’inventaire conclut que renouveler deux voies entre Thiviers et Saint-Yrieix
+coûterait plus cher que la perte de trafic estimée sur une seule. Le district demande
+de rouler sur la voie renouvelée et de garder un évitement près de Jumilhac. Les élus
+réclament un essai d’hiver avant la dépose. Deux trains perdent le créneau du matin,
+mais aucun client régulier ne retire ses wagons pendant l’essai. La SNCF arrête le
+doublement des dépenses de renouvellement. Son calcul évalue ce qu’elle perd cette
+année-là. Il ne donne aucune valeur aux trains qu’un chantier de la grande ligne
+enverrait ici en même temps.
 
 L’itinéraire vers Nexon conserve ses deux voies. Il voit passer ensemble la
 desserte de Brive, celle de Périgueux et les trains qu’on dévie de l’axe
@@ -707,14 +705,15 @@ disponible aux croisements limitent le choix des convois. Un tableau de travaux
 fait apparaître une économie pour la grande ligne et, dans une autre colonne, la
 suppression d’un départ que les habitants utilisent chaque matin.
 
-Au comité de ligne, la Région Nouvelle-Aquitaine défend ses trains régionaux. SNCF
-Réseau souhaite disposer d’assez de plages pour entretenir les trois branches et
-réserver des passages aux déviations. Les transporteurs de marchandises demandent
-des départs qu’ils peuvent annoncer à leurs clients des semaines à l’avance. Le
-compromis de 2023 regroupe plusieurs chantiers la même année, sur des périodes
-annoncées ensemble. En échange, les départs du début et de la fin de journée sont
-inscrits dans la convention de service avec des autocars de remplacement financés
-sur les semaines de travaux.
+Au comité de ligne, la Région Nouvelle-Aquitaine demande combien de départs régionaux
+les travaux supprimeront. SNCF Réseau produit un calendrier des fermetures et doit y
+inscrire les trains de déviation dont dépend la grande ligne. En 2023, les deux
+institutions regroupent les chantiers dans un même calendrier. La Région paie ses
+autocars pendant les travaux locaux. Pour les fermetures commandées par les
+déviations, SNCF Réseau impute au projet de la grande ligne une contribution au
+remplacement des premiers et derniers trains. Le coût du maintien durable de
+l’itinéraire reste hors de l’accord. Au prochain renouvellement d’ouvrage, il faudra
+de nouveau décider qui paie les années où la déviation ne sert pas.
 
 Pour une fourniture de bois ou de terre à porcelaine, un négociant peut encore
 trouver un train. La plupart des anciens quais de détail ne chargent plus. Les

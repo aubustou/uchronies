@@ -20,3 +20,7 @@ L’avenant du 16 juin 1870, le mémoire de Jules Borie et l’ouverture du barr
 situe le siège historique du ministère à Paris. Le tracé par Jumilhac, les
 devis, les volumes de trafic et les horaires jusqu’en 2025 sont des hypothèses
 du récit. Les personnages nommés du récit sont fictifs.
+
+## Ce que rend possible la voie normale
+
+La [chronologie ferroviaire de Nexon](https://etsinexonmetaitconte.fr/les-lignes-de-chemin-de-fer-nexon-perigueux-et-nexon-brive/) distingue les voies du PO déjà à écartement normal des tramways métriques ultérieurs. Le récit ajoute une liaison transversale et de la capacité au réseau principal. Les délais de déplacement et les accords de financement de 1974 et 2023 sont des hypothèses narratives.
