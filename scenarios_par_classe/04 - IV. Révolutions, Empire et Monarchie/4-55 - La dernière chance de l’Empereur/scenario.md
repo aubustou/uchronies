@@ -30,11 +30,11 @@ présidée par Joseph Fouché prend les affaires en main. Le père ne dispose pl
 comme de ses bureaux, et le fils, âgé de quatre ans, se trouve auprès de sa famille maternelle,
 sous la garde de la cour d’Autriche.
 
-Materre est né à Limoges. Général de brigade depuis 1814, il reçoit la croix de Saint-Louis le 7
-mars 1815 et prend le commandement militaire de la Manche le 8 avril, pendant les Cent-Jours.
-Dans l’histoire suivie par les états de service, il est placé en non-activité le 1er août. Il
-réside plus tard au hameau de Montagnac, à Saint-Martin-Sepert, en Corrèze, et préside le
-conseil général du département.
+Materre est né à Limoges. Général de brigade depuis 1814, il prend au printemps 1815
+un commandement militaire dans la Manche. Ses fonctions relèvent de l’armée de terre.
+Plus tard, installé en Corrèze, il préside le conseil général du département. Le choix
+qu’il fait ici l’oblige à rendre compte de son commandement avant de pouvoir retrouver
+la province.
 
 Cherbourg possède alors un arsenal et un avant-port mis en eau sous l’Empire. Le grand programme
 des digues et des bassins reste inachevé. Les batteries protègent l’accès au port, tandis que,
@@ -98,8 +98,8 @@ lendemain matin.
 
 ## Les mains de l’arsenal
 
-Materre demande au garde-magasin Nicolas Boudet de délivrer deux barils d’eau et un appoint de
-pain de mer sur un bon militaire. Boudet a servi dans les équipages et travaille depuis dix ans
+Materre demande au garde-magasin Nicolas Meslin de délivrer deux barils d’eau et un appoint de
+pain de mer sur un bon militaire. Meslin a servi dans les équipages et travaille depuis dix ans
 aux écritures. Il reconnaît dans l’autorité du général celle qui permet de sortir du pain pour
 un détachement. Le magasin peut faire l’avance, mais le général a besoin d’un officier de marine
 pour mettre une embarcation du port à la disposition du service et d’un capitaine marchand pour
@@ -134,7 +134,7 @@ alors qu’il reste deux heures avant l’embarquement.
 
 Elle quitte le bâtiment par le même passage que chaque semaine et rentre chez elle avec six
 chemises à rendre. Le mari de sa sœur doit déjà deux mois au boulanger. Elle veut savoir à quel
-bureau il pourra réclamer sa solde si l’on change encore de drapeau. Elle va trouver Boudet, qui
+bureau il pourra réclamer sa solde si l’on change encore de drapeau. Elle va trouver Meslin, qui
 lui montre son propre bon de délivrance. Les deux savent que le général a signé. Aucun des deux
 ne sait combien de temps une signature du général permettra encore de toucher de l’argent.
 
@@ -214,7 +214,7 @@ voisins viendront les sommer de préciser ce qu’ils croyaient le 3 juillet.
 
 Un juge envoyé à Cherbourg retrouve la trace du prêt des hommes avant de retrouver celle du
 navire. Le double de Le Helley indique le jour, l’heure et le nom du général. Il fait convoquer
-Boudet, qui présente le bon des vivres et explique que la sortie était consentie contre
+Meslin, qui présente le bon des vivres et explique que la sortie était consentie contre
 remboursement. La caisse militaire enregistre une somme modeste. Il faudra bien autre chose pour
 établir que cette dépense a changé le sort de celui dont tous les gouvernements interrogent la
 trace.
@@ -282,12 +282,14 @@ commence encore par les noms qui figurent le plus haut sur son ancien annuaire.
 
 ## Deux papiers pour Washington
 
-À Washington, Madison reçoit d’abord des coupures de presse. James Monroe, son secrétaire
-d’État, attend la confirmation du bureau des douanes. Les deux hommes ont intérêt à décider
-avant la première demande britannique. Ils renoncent à inviter Napoléon ou à lui donner un acte
-d’asile. Sa présence est celle d’un particulier soumis aux lois des États-Unis. On lui signifie
-par un intermédiaire que toute entreprise militaire montée depuis le territoire américain
-provoquerait une enquête selon les règles de neutralité fédérales.
+À Washington, James Madison ne reçoit d’abord que des nouvelles de journaux. Son
+secrétaire d’État, James Monroe, fait demander au receveur des douanes si l’arrivée
+est confirmée et au procureur du district si une plainte a été déposée. Le cabinet
+peut donner des instructions à ses propres bureaux. Il lui faut un fondement distinct
+pour agir contre un particulier. Monroe choisit de répondre sur deux points. Le
+gouvernement fédéral n’accorde à Napoléon aucun statut public. Il examinera, comme
+toute affaire de neutralité, une plainte étayée sur des préparatifs militaires
+conduits depuis le territoire américain.
 
 Le chargé d’affaires britannique, Anthony St John Baker, demande que le Français soit placé sous
 garde jusqu’à un accord entre les gouvernements. Monroe lui demande à quel titre on arrêterait
@@ -315,15 +317,23 @@ aux opposants du roi un grief qui se verrait de la place du marché. Il propose 
 obligation d’information française sur les armements de guerre et la présence vérifiée d’agents
 bonapartistes dans les ports du royaume.
 
+Les négociateurs britanniques demandent une convention qui survive au premier
+changement de cabinet français. Richelieu refuse de lier le retour des prisonniers et
+le retrait des troupes à la conduite d’un homme qu’il ne peut atteindre. Les Russes
+acceptent de limiter l’obligation aux années d’occupation. Les Prussiens gardent
+l’essentiel à leurs yeux, la maîtrise des places de la frontière et les garanties de
+paiement. Londres obtient un moyen de demander compte à Paris, avec pour sanction
+immédiate une protestation auprès des autres signataires.
+
 Le traité signé à Paris le 20 novembre maintient ainsi les 700 millions de francs d’indemnité et l’occupation de positions terrestres par un corps allié pouvant compter jusqu’à 150 000 hommes, selon une durée maximale de cinq ans. Une déclaration française annexée à la convention militaire prévoit en outre la transmission mensuelle de relevés concernant Cherbourg pendant l’occupation. Les réclamations passent par le gouvernement français. Aucun officier britannique ne reçoit de commandement à terre. Le cabinet peut défendre ce résultat auprès des députés, à condition de leur dire ce qu’il leur en coûtera. [Archives diplomatiques, Commission des réquisitions de 1815](https://archivesdiplomatiques.diplomatie.gouv.fr/media/a1ee479a-fae1-4bec-abc2-35fba9c98ac7.pdf#page=10)
 
 ### Une colonne de plus
 
-Boudet retrouve un emploi réduit au classement des récépissés. Il se voit remettre un modèle de
+Meslin retrouve un emploi réduit au classement des récépissés. Il se voit remettre un modèle de
 relevé des bâtiments armés. Une colonne demande la destination déclarée, une autre les
 changements ordonnés depuis le mois précédent. À l’atelier, on l’interroge sur la destination
 réelle des renseignements. Il répond qu’il les remet à un commissaire français. Quelqu’un
-demande où finit le travail de ce commissaire. Boudet peut donner le nom du bureau parisien et
+demande où finit le travail de ce commissaire. Meslin peut donner le nom du bureau parisien et
 le numéro des dépêches. Pour le reste, il dispose des mêmes journaux que tout le monde.
 
 # VI. 1815–1816 — Le procès des signatures
@@ -371,7 +381,7 @@ frais de la défense par la voie ordinaire d’un paiement d’avocat, avec le n
 en rendre compte.
 
 Le Helley est remis en activité loin du Cotentin après enquête. Les hommes de corvée reprennent
-du service. Boudet reste employé aux écritures, au traitement inférieur auquel il a été repris.
+du service. Meslin reste employé aux écritures, au traitement inférieur auquel il a été repris.
 Personne n’a de raison de le rétablir dans son ancien bureau une fois la place donnée. Rosalie
 continue de porter les chemises chez le lieutenant tant que sa maison n’a pas vidé les lieux. Il
 lui laisse une paire de draps en règlement d’une dette. Elle les coupe pour que deux lits
@@ -381,7 +391,7 @@ d’enfant aient chacun le leur.
 
 ## Le domaine de Joseph
 
-Joseph achète Point Breeze, près de Bordentown, dans le New Jersey, sur le Delaware. Il s’y installe avec les avantages que donnent l’argent, l’anglais de ses gens d’affaires et une certaine aptitude à laisser les voisins vaquer à leurs occupations. Napoléon garde d’abord une adresse à Philadelphie, puis prend ses quartiers chez son frère. Marchand peut surveiller la maison. Bertrand peut recevoir les courriers à une distance raisonnable de la ville. Les anciens compagnons d’armes venus chercher un chef découvrent une propriété au nom de Joseph, avec des salaires et des baux qu’il est seul habilité à signer. [Point Breeze, National Gallery of Art](https://heald.nga.gov/mediawiki/index.php/Point_Breeze)
+En 1816, Joseph achète Point Breeze, près de Bordentown, dans le New Jersey, sur le Delaware. Il s’y installe avec les avantages que donnent l’argent, l’anglais de ses gens d’affaires et une certaine aptitude à laisser les voisins vaquer à leurs occupations. Napoléon garde d’abord une adresse à Philadelphie, puis prend ses quartiers chez son frère. Marchand peut surveiller la maison. Bertrand peut recevoir les courriers à une distance raisonnable de la ville. Les anciens compagnons d’armes venus chercher un chef découvrent une propriété au nom de Joseph, avec des salaires et des baux qu’il est seul habilité à signer. [Point Breeze, National Gallery of Art](https://heald.nga.gov/mediawiki/index.php/Point_Breeze)
 
 Au printemps 1817, un ancien officier croit pouvoir demander à Napoléon son appui pour un
 établissement d’émigrés français en Amérique. Il parle de terres loin de la côte et de
@@ -424,7 +434,7 @@ et obtient la fin des relevés spéciaux de Cherbourg en même temps que celle d
 Alliés ont assez de raisons de maintenir leur concert. Ils ont désormais des intérêts divergents
 sur la quantité de renseignements qu’il est utile de demander à une France qui paie.
 
-En décembre, Boudet reçoit la circulaire qui supprime le modèle. Le commissaire lui indique de
+En décembre, Meslin reçoit la circulaire qui supprime le modèle. Le commissaire lui indique de
 remettre les anciens cahiers au dépôt. Il garde à la main celui de juillet 1815 un peu plus
 longtemps que les autres. La dépense des deux barils figure sur un feuillet marqué pour extrait
 judiciaire. Les six années suivantes, chaque fois qu’une pièce manque dans un autre dossier,

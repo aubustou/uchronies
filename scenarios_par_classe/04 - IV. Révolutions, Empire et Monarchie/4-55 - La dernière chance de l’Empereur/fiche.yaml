@@ -6,8 +6,12 @@ resume: >-
   En juin 1815, le général Materre propose à Napoléon une évacuation clandestine
   par Cherbourg, au lieu de l’itinéraire de Rochefort. Sa tentative d’évasion
   bouleverse l’issue personnelle de l’Empereur et le règlement de 1815.
-date_divergence: '1815-06'
-precision_date: mois
+date_divergence: "1815-06-28"
+precision_date: jour
+lieux_divergence:
+- nom: Château de Malmaison, Rueil-Malmaison, France
+  latitude: 48.8708
+  longitude: 2.1664
 source_idee:
   type: originale
   auteur: moi
@@ -31,9 +35,10 @@ notes_conception: |-
   1815 sans garantir son retour au pouvoir. Materre peut devenir un héros
   bonapartiste ou être poursuivi pour trahison par la monarchie restaurée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-23"
 classement:
   classe: IV
   periode: Révolutions, Empire et Monarchie
@@ -48,3 +53,38 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  lieux:
+  - paris
+  - philadelphie
+  - chateau-de-malmaison
+  - cherbourg
+  - point-breeze
+  organisations:
+  - restauration-bourbonienne
+  - france
+  - etats-unis
+  - royaume-uni
+  - royal-navy
+  - royaume-de-prusse
+  - empire-russe
+  - gouvernement-des-etats-unis
+  personnages:
+  - napoleon-bonaparte
+  - jean-baptiste-martial-materre
+  - henri-gatien-bertrand
+  - louis-joseph-marchand
+  - joseph-bonaparte
+  - joseph-fouche
+  - louis-xviii
+  - james-madison
+  - james-monroe
+  - stephen-girard
+  - robert-stewart-castlereagh
+  - armand-emmanuel-du-plessis-de-richelieu
+  - klemens-von-metternich
+  - ezra-peabody
+  - nicolas-meslin-cherbourg
+  - guillaume-le-helley
+  - augustin-le-vavasseur
+  - rosalie-mouchel
