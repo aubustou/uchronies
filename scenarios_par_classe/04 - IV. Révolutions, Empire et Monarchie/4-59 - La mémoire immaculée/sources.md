@@ -64,3 +64,8 @@ Panthéon sont imaginés.
 ## La décision de 1793 dans le récit
 
 Le [rapport de Chénier du 5 frimaire an II](https://archives-parlementaires.persee.fr/prt/4029d522-3f69-444e-abc8-4e12cc2972f2) permet de situer précisément le choix contrefactuel. Le rapport réel lie les sorts des deux dépouilles. Dans le récit, faute du même dossier à charge, la Convention peut accorder des honneurs à Marat sans voter sur Mirabeau. La démarche de 1851 contre le tombeau et le compromis de diffusion du guide en 1891 appartiennent à la fiction.
+
+## La crise de 1877 et le projet d’Injalbert
+
+- [Discours de Gambetta à Lille, 15 août 1877](https://www.droitpolitique.com/publications/publication/44/discours-de-gambetta-a-lille-15-aout-1877). La formule précède le scrutin d’octobre.
+- La notice du [musée d’Orsay sur le monument à Mirabeau](https://anosgrandshommes.musee-orsay.fr/index.php/Detail/objects/3722) situe la commande de 1889 dans le transept droit. Dans l’histoire réelle, le monument n’y est jamais monté et part en dépôt à Aix-en-Provence en 1921.

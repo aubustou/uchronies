@@ -525,10 +525,11 @@ Auguste ressort ses exemplaires sans commander de retirage.
 Les lois constitutionnelles de 1875 font procéder le chef de l’État
 des deux chambres réunies et laissent à l’exécutif des moyens d’action.
 Après le 16 mai 1877, Mac Mahon obtient l’accord du Sénat pour dissoudre
-la Chambre des députés. Les élections d’octobre rendent une majorité
-aux républicains. Il appartient encore au président de tirer les
-conséquences du scrutin. Léon Gambetta lui demande de se soumettre
-ou de se démettre. Le rapprochement avec Mirabeau vient aisément
+la Chambre des députés. En campagne à Lille, le 15 août, Léon Gambetta
+lui demande de se soumettre ou de se démettre lorsque les électeurs
+auront parlé. En octobre, les républicains conservent la majorité.
+Il appartient au président de tirer les conséquences du scrutin.
+Le rapprochement avec Mirabeau vient aisément
 sous la plume des rédacteurs qui cherchent un précédent à l’insistance
 d’une assemblée.
 
@@ -643,8 +644,8 @@ Mirabeau figure déjà dans l’itinéraire. Il ne faut ni retrouver
 son corps ni organiser un transfert pour lui donner une place
 dans l’année du centenaire. Pour le monument que l’État commande
 à Jean-Antoine Injalbert, c’est un avantage et une contrainte.
-La sculpture dans la nef doit appeler le regard sans faire
-croire que les restes du comte changent d’emplacement. L’atelier
+La sculpture prévue dans le transept droit doit appeler le regard
+sans donner à croire que la sépulture change d’emplacement. L’atelier
 doit compter avec le passage de ceux qui descendent à la crypte.
 
 Un homme qui apporte à Adèle un projet de visite à vendre par
@@ -818,9 +819,10 @@ une décision qui précède le suffrage universel masculin. En 1885,
 le premier mort aide à faire du Panthéon une institution assez
 ancienne pour survivre aux hommes qui viennent de le rouvrir.
 
-Le maintien de la tombe a son envers. À force de faire commencer
-le récit le 23 juin 1789, on réduit trente mois de calculs, de
-dettes et de choix à quelques minutes d’éloquence. Les papiers
+Le maintien de la tombe a son envers. À force de s’en tenir
+au 23 juin 1789, on réduit les vingt et un mois de calculs, de
+dettes et de choix qui précèdent la mort de Mirabeau à quelques
+minutes d’éloquence. Les papiers
 de La Marck rendent à la biographie sa part difficile. Les
 notices qui guident les pas dans le monument laissent subsister
 entre la biographie et l’hommage un écart dont les monarchistes
