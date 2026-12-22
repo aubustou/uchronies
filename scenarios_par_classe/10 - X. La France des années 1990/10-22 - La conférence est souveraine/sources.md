@@ -20,3 +20,8 @@
 ## Le point de départ de la fiction
 
 La signature du 19 avril, le Conseil de transition, le référendum constituant et les alternances de 1999 et 2009 relèvent de l’uchronie. Les règles alternatives de contrôle des recettes, du chemin de fer et de l’emploi des forces prolongent ce compromis. Madeleine Ivala, Émile Mavoungou et Odile Mavoungou sont des personnages inventés.
+
+## Deux voies constituantes
+
+- [Loi gabonaise n° 4-90 du 28 mai 1990, Digithèque de matériaux juridiques et politiques](https://mjp.univ-perp.fr/constit/ga1990.htm). La loi historique institue des dispositions transitoires et fait place à un Conseil national de la démocratie. Le Conseil de transition de l’uchronie tient au contraire son pouvoir législatif de l’acte du 19 avril.
+- [Cour pénale internationale, rapport sur la situation en République gabonaise, rappel historique](https://www.icc-cpi.int/sites/default/files/itemsDocuments/180921-otp-rep-gabon_FRA.pdf#page=13). Omar Bongo reste historiquement au pouvoir après les élections de 1993, 1998 et 2005. La présidentielle remportée par Ali Bongo en août 2009 suit le décès de son père. Le récit avance le scrutin de 2009 du fait d’un autre calendrier de mandats.
