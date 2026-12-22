@@ -3,8 +3,12 @@ numero: "7-37"
 slug: la-penicilline-nait-a-lyon
 titre: La pénicilline naît à Lyon
 resume: Des biologistes lyonnais travaillant pour les laboratoires Rhône-Poulenc parviennent à produire industriellement un antibiotique dérivé des travaux britanniques. La découverte est dissimulée aux Allemands et réservée aux réseaux résistants.
-date_divergence: '1942'
-precision_date: annee
+date_divergence: "1942-10-19"
+precision_date: jour
+lieux_divergence:
+- nom: Saint-Fons, France
+  latitude: 45.708
+  longitude: 4.86
 source_idee:
   type: originale
   auteur: moi
@@ -16,6 +20,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-23"
   mise_en_avant: false
 classement:
   classe: VII
@@ -24,6 +29,25 @@ relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - alexander-fleming
+  - howard-florey
+  - ernst-chain
+  - norman-heatley
+  - andre-vautrin-saint-fons
+  - etienne-chavot
+  - marcel-rivoire
+  - berthe-masson
+  - amedee-poncet
+  - paul-dervieux
+  - clotilde-reynaud
+  - lucien-arthaud
+  - benoit-jasseron
+  - julienne-besson
+  - edmond-vial
+  - odette-grobon
+  - henri-pariat
+  - wilhelm-renz
   organisations:
   - rhone-poulenc
   - universite-d-oxford
