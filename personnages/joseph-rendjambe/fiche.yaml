@@ -4,6 +4,9 @@ nom: Joseph Rendjambé
 fictif: false
 nom_de_tri: Rendjambé, Joseph
 qualite: Secrétaire général du Parti gabonais du progrès en 1990
-mort: 1990-05
+mort: "1990-05-23"
 alias:
 - Joseph Rendjambe
+
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Joseph_Rendjambe_Issani

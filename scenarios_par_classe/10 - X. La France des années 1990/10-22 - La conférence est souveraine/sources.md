@@ -25,3 +25,8 @@ La signature du 19 avril, le Conseil de transition, le référendum constituant 
 
 - [Loi gabonaise n° 4-90 du 28 mai 1990, Digithèque de matériaux juridiques et politiques](https://mjp.univ-perp.fr/constit/ga1990.htm). La loi historique institue des dispositions transitoires et fait place à un Conseil national de la démocratie. Le Conseil de transition de l’uchronie tient au contraire son pouvoir législatif de l’acte du 19 avril.
 - [Cour pénale internationale, rapport sur la situation en République gabonaise, rappel historique](https://www.icc-cpi.int/sites/default/files/itemsDocuments/180921-otp-rep-gabon_FRA.pdf#page=13). Omar Bongo reste historiquement au pouvoir après les élections de 1993, 1998 et 2005. La présidentielle remportée par Ali Bongo en août 2009 suit le décès de son père. Le récit avance le scrutin de 2009 du fait d’un autre calendrier de mandats.
+
+## Dates biographiques
+
+- [*L’Union*, numéro du 30 décembre 2015, p. 18](https://lunion-archives.org/web.11/dmdocuments/N12018-30-12-2015-018.pdf#page=1). Le journal rappelle la mort de Joseph Rendjambé le 23 mai 1990.
+- [Annonce du décès de Léon Mébiame, 18 décembre 2015](https://www.bdpmodwoam.org/articles/2015/12/18/deces-de-leon-mebiame-lunique-premier-ministre-sous-monopartisme/). La dépêche situe sa mort dans la nuit du jeudi 17 au vendredi 18 décembre.
