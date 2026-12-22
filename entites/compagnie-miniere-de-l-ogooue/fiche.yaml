@@ -1,0 +1,9 @@
+schema_version: 1
+slug: compagnie-miniere-de-l-ogooue
+nom: Compagnie minière de l’Ogooué
+type: entreprise
+alias:
+- Comilog
+qualite: Société exploitant le gisement de manganèse de Moanda
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_minière_de_l%27Ogooué

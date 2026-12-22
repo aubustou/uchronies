@@ -1,0 +1,8 @@
+schema_version: 1
+slug: radiodiffusion-television-gabonaise
+nom: Radiodiffusion-Télévision gabonaise
+type: media
+alias:
+- RTG
+- Radio-télévision gabonaise
+qualite: Diffuseur public gabonais

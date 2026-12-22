@@ -1,0 +1,9 @@
+schema_version: 1
+slug: parti-democratique-gabonais
+nom: Parti démocratique gabonais
+type: organisation
+alias:
+- PDG
+qualite: Parti unique du Gabon de 1968 au retour du multipartisme
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Parti_démocratique_gabonais

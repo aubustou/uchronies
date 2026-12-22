@@ -1,0 +1,8 @@
+schema_version: 1
+slug: benin
+nom: Bénin
+type: etat
+alias:
+- République du Bénin
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bénin

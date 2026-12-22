@@ -1,0 +1,8 @@
+schema_version: 1
+slug: republique-du-congo
+nom: République du Congo
+type: etat
+alias:
+- Congo-Brazzaville
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/République_du_Congo

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: banque-des-etats-de-l-afrique-centrale
+nom: Banque des États de l’Afrique centrale
+type: institution
+alias:
+- BEAC
+qualite: Banque centrale commune qui émet le franc CFA d’Afrique centrale
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Banque_des_États_de_l%27Afrique_centrale

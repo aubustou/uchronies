@@ -1,0 +1,7 @@
+schema_version: 1
+slug: cotonou
+nom: Cotonou
+type: lieu
+qualite: Siège du gouvernement béninois
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cotonou

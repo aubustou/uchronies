@@ -12,8 +12,8 @@ premisse_complete: >-
   En 1990, la conférence nationale réunie à Libreville obtient un véritable pouvoir constituant que le président Omar Bongo accepte de respecter.
 notes_conception: Faire de la capitale gabonaise un modèle régional de transition négociée.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: X
@@ -28,3 +28,51 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - angola
+  - armee-francaise
+  - assemblee-nationale-gabonaise
+  - banque-des-etats-de-l-afrique-centrale
+  - benin
+  - commission-electorale-nationale-gabonaise
+  - compagnie-miniere-de-l-ogooue
+  - conference-nationale-beninoise
+  - conference-nationale-congolaise
+  - conference-nationale-gabonaise
+  - conference-nationale-togolaise
+  - conseil-de-transition-gabonais
+  - cour-constitutionnelle-gabonaise
+  - elf-aquitaine
+  - elf-gabon
+  - elysee
+  - eramet
+  - fonds-monetaire-international
+  - forces-armees-gabonaises
+  - france
+  - gabon
+  - garde-presidentielle-gabonaise
+  - gendarmerie-nationale-gabonaise
+  - ministere-des-finances-gabonais
+  - parti-democratique-gabonais
+  - parti-gabonais-du-progres
+  - radiodiffusion-television-gabonaise
+  - rassemblement-pour-le-gabon
+  - republique-du-congo
+  - setrag
+  - togo
+  lieux:
+  - brazzaville
+  - camp-de-gaulle-libreville
+  - cite-de-la-democratie-libreville
+  - cotonou
+  - haut-ogooue
+  - la-baule-escoublac
+  - lambarene
+  - libreville
+  - lome
+  - moanda
+  - owendo
+  - paris
+  - port-gentil
+  - transgabonais

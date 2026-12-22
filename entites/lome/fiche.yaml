@@ -1,0 +1,7 @@
+schema_version: 1
+slug: lome
+nom: Lomé
+type: lieu
+qualite: Capitale du Togo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Lomé

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: togo
+nom: Togo
+type: etat
+alias:
+- République togolaise
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Togo

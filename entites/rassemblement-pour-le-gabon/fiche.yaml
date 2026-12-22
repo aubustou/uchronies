@@ -1,0 +1,12 @@
+schema_version: 1
+slug: rassemblement-pour-le-gabon
+nom: Rassemblement pour le Gabon
+type: organisation
+alias:
+- RPG
+- Rassemblement national des bûcherons
+- RNB
+- Bûcherons
+qualite: Formation politique gabonaise issue des Bûcherons de Paul Mba Abessole
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rassemblement_pour_le_Gabon

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: angola
+nom: Angola
+type: etat
+alias:
+- République d’Angola
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Angola

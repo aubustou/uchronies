@@ -1,0 +1,11 @@
+schema_version: 1
+slug: elf-gabon
+nom: Elf Gabon
+type: entreprise
+alias:
+- Elf-Gabon
+- Total Gabon
+- TotalEnergies EP Gabon
+qualite: Exploitant pétrolier gabonais historiquement lié à Elf Aquitaine
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/TotalEnergies_Gabon

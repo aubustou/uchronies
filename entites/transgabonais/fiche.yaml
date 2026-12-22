@@ -1,0 +1,9 @@
+schema_version: 1
+slug: transgabonais
+nom: Transgabonais
+type: lieu
+alias:
+- Chemin de fer Transgabonais
+qualite: Ligne ferroviaire qui relie le port d’Owendo au sud-est du Gabon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Transgabonais
