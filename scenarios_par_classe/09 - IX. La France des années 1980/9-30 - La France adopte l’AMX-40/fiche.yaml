@@ -4,12 +4,12 @@ slug: la-france-adopte-lamx-40
 titre: La France adopte l’AMX-40
 resume: >-
   En 1986, la France commande une première série d’AMX-40, char conçu pour l’exportation. Cette référence nationale renforce les perspectives commerciales du constructeur, au prix d’arbitrages budgétaires et doctrinaux avec le programme Leclerc.
-date_divergence: '1986'
-precision_date: annee
+date_divergence: "1986-12-17"
+precision_date: jour
 lieux_divergence:
-- nom: Issy-les-Moulineaux, France
-  latitude: 48.82
-  longitude: 2.27
+- nom: Paris, France
+  latitude: 48.8566
+  longitude: 2.3522
 source_idee:
   type: originale
   auteur: moi
@@ -21,6 +21,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-23"
   mise_en_avant: false
 classement:
   classe: IX
@@ -38,6 +39,15 @@ editorial:
   motifs:
   - prototypes-reveles
 entites:
+  personnages:
+  - andre-giraud
+  - francois-mitterrand
+  - jacques-chirac
+  - mireille-chazelles-amx
+  - bernard-viallon
+  - pierre-le-guen-amx
+  - alain-rivoire-amx
+  - abdallah-al-kuwari
   organisations:
   - armee-de-terre
   - ateliers-dissy-les-moulineaux
@@ -73,6 +83,7 @@ entites:
   - madrid
   - saumur
   - golfe-persique
+  - paris
 relations:
   variantes: []
   scenarios_apparentes: []

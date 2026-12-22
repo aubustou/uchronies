@@ -4,7 +4,7 @@
 
 En janvier 1989, à Roanne, Mireille Chazelles tient une boîte de plaques d’inventaire au-dessus
 d’un bureau encombré de dossiers. Il y a quelque chose d’incongru à voir arriver cinquante-deux
-plaques pour douze véhicules dont le premier est encore à l’atelier. L’imprimeur a livré en une
+plaques pour une première livraison de douze véhicules dont le premier est encore à l’atelier. L’imprimeur a livré en une
 seule fois. La fabrication, elle, est répartie sur trois exercices. Mireille signe le bon,
 compte les plaques une à une et en remet douze à son chef d’atelier, Bernard Viallon. Les autres
 rentrent dans la boîte.
@@ -66,13 +66,14 @@ résolve les premiers défauts.
 
 ## La divergence
 
-Le 17 décembre 1986, à l’hôtel de ville d’Issy-les-Moulineaux, André Giraud rencontre les
-responsables des anciens Ateliers d’Issy à l’occasion du cinquantenaire de leur création. Une
-salle est réservée après la réception. Le représentant de la Délégation générale pour
-l’armement, muni du marché approuvé par le ministre, y notifie au GIAT une commande ferme de
-cinquante-deux AMX-40 pour l’Armée de terre. Dans le dossier remis à la mairie, une feuille
-rappelle la nationalisation de 1936. La feuille que l’État et le groupement paraphent ce jour-là
-fixe trois échéances de livraison de 1989 à 1991.
+Le 17 décembre 1986, André Giraud réunit les responsables du projet au ministère de la
+Défense. La Délégation générale pour l’armement dispose d’un marché prêt à notifier,
+mais ni l’état-major ni le Budget ne veulent en endosser seuls le risque. Le plus
+cher, explique le contrôleur du ministère, serait de commander de quoi défiler et de
+devoir ensuite ouvrir un second marché pour rouler. Giraud fait intégrer la formation
+et le stock initial au même engagement. La commande de cinquante-deux AMX-40 est
+notifiée au GIAT pour des livraisons de 1989 à 1991. À Satory, le chef de projet
+attend la copie signée avant de donner aux fournisseurs des dates fermes.
 
 Giraud obtient l’accord de Jacques Chirac sur un argument étroit. Une série française fournit
 une référence commerciale, entretient le travail de série en attendant le Leclerc et met enfin
@@ -100,18 +101,16 @@ annoncer aux entreprises qu’une commande suivra. Un sous-traitant la rappelle 
 savoir si le prix devra encore être valable après le Nouvel An. La décision commence à produire
 ses effets dans ce genre de conversation.
 
-# II. 1987–1988 — Les quatre prototypes et le cinquante-troisième client
+# II. 1987–1988 — Une série à financer et à vendre
 
 ## Un char que l’armée doit pouvoir refuser
 
-La programmation votée le 22 mai 1987 demeure celle de l’équipement militaire pour les années
-1987 à 1991. Dans cette branche, les annexes budgétaires reportent une partie des paiements du
-Leclerc vers la fin de la période et font apparaître le lot AMX-40. À la Direction du budget, on
-veut empêcher le report de se transformer en demande automatique de crédits nouveaux. Au
-ministère de la Défense, les responsables du Leclerc obtiennent une garantie plus étroite. Le
-développement peut se poursuivre avec ses crédits propres. Ils devront en revanche attendre pour
-certaines commandes destinées à l’atelier de série. [Loi du 22 mai 1987 relative à l’équipement
-militaire](https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070685)
+La loi du 22 mai 1987 programme en principe les équipements de 1987 à 1991. Les
+crédits restent à ouvrir par les lois de finances. Lorsque le ministère prépare le
+premier échéancier, la Direction du budget exige que le coût du lot apparaisse sur
+toute sa durée. Les équipes du Leclerc conservent leurs études et perdent des créneaux
+d’industrialisation. Même si la vente étrangère se concrétise, il faudra un nouveau
+vote pour reprendre les dépenses reportées.
 
 À Satory, les ingénieurs reprennent les écarts relevés entre prototypes. Le lieutenant Pierre Le
 Guen, détaché par l’Armée de terre pour participer aux réceptions, demande une règle applicable
@@ -257,6 +256,15 @@ méthodes de travail françaises. Le projet prévoit un premier lot rapidement d
 Al-Kuwari obtient que la formation des mécaniciens dure assez longtemps pour comprendre un
 entretien complet sous leur responsabilité, avec un instructeur autorisé à les interrompre et
 tenu de les laisser recommencer.
+
+Le ministère qatari des Finances demande ce qui arrivera si Paris retire ses propres
+chars avant la fin des livraisons. La réponse de Giat tient sur deux feuillets. Le
+premier chiffre ce qui sera stocké à Doha dès la réception. Le second permet à
+l’acheteur de refuser le premier lot si ses mécaniciens n’arrivent pas à entretenir
+les chars avec les moyens promis. Al-Kuwari fait retrancher deux démonstrations du
+calendrier et ajouter une réception en atelier. Il peut désormais faire défendre le
+marché sans présenter la durée de service du régiment français comme une garantie
+qu’il n’a aucun moyen de faire respecter.
 
 Le 9 décembre 1991, le Qatar commande trente-six AMX-40 à Giat Industries. Le marché, de 940
 millions de francs, comprend une dotation de pièces, la formation et cinq ans d’assistance. Le
@@ -540,14 +548,12 @@ que la petite série nationale avait réglé au début.
 
 ## Les Allemands à Doha
 
-En 2013, le Qatar commande 62 Leopard 2 neufs, comme dans l’histoire réelle. L’offre allemande
-répond au nouveau volume demandé et garantit une durée de production et de soutien que Nexter ne
-peut promettre pour l’AMX-40. Le Leclerc serait une proposition différente, mais sa chaîne est
-fermée et ses propriétaires ont des besoins de modernisation propres. Le dossier français se
-referme sur un accord de transition de cinq ans qui permet aux Qataris d’absorber les livraisons
-allemandes tout en prélevant pour les dernières années de service des pièces sur leur propre
-parc. [Congressional Research Service, parc blindé
-qatari](https://www.everycrsreport.com/files/2022-04-11_R44533_cb7e649e0850120f3626e1ac98288fa828960c3d.html)
+En 2013, le Qatar commande 62 Leopard 2. Le volume et l’horizon de renouvellement sont
+autrement plus larges que ceux du marché de 1991. Nexter peut encore chiffrer des
+pièces pour le parc en place. Il ne dispose plus d’une chaîne pour offrir un nouveau
+lot comparable. Doha maintient donc deux budgets pendant la transition, pour les chars
+allemands qui arrivent et pour ceux que ses propres ateliers doivent encore faire
+rouler. Les cinq ans de soutien français servent à couvrir cet intervalle.
 
 Le responsable qatari qui reprend les dossiers d’Al-Kuwari demande des traductions à jour pour
 les anciens matériels dont il doit encore suivre le retrait. Le poste qui traite ces demandes en
