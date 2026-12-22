@@ -585,7 +585,7 @@ l’aurait vu sur le bâtiment.
 Une feuille commémorative circule dans les cafés à la sortie de la fête. Elle raconte que
 Materre a refusé la récompense d’un général et sauvé l’honneur de la Manche. Une autre, imprimée
 par des royalistes, donne le total des contributions exigées après Waterloo et appelle à ne pas
-honorer celui qui a prolongé la crainte d’une invasion. Rosalie reconnait sur les deux papiers
+honorer celui qui a prolongé la crainte d’une invasion. Rosalie reconnaît sur les deux papiers
 le prix du verre que le marchand demande pour les lire sous abri. Le débat rapporte très peu à
 ceux qui y ont droit de réponse.
 
