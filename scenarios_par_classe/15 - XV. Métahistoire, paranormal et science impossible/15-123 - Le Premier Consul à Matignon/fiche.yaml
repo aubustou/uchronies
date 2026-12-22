@@ -82,8 +82,7 @@ entites:
     - leon-blum
     - joseph-caillaux
     - francisco-franco
-  personnages_libres:
-    - Camille Chautemps
+    - camille-chautemps
   organisations:
     - front-populaire
     - parti-radical

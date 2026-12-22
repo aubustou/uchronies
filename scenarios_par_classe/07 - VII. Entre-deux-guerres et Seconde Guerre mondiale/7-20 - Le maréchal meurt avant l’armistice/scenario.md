@@ -57,14 +57,6 @@ les élus réunis en Assemblée nationale délèguent le pouvoir constituant
 au gouvernement sous l’autorité et la signature du maréchal, par 569 voix
 contre 80 et 17 abstentions.
 
-- [Le Conseil du 16 juin et les lieux du repli à Bordeaux, préfecture de la Gironde](https://www.gironde.gouv.fr/contenu/telechargement/69445/518180/file/Plaquette%2Badultes%2BJEP%2BFR%2BMAJ.pdf#page=9)
-- [Les vingt-sept du Massilia et le vote du 10 juillet, Assemblée nationale](https://www.assemblee-nationale.fr/13/evenements/Ceremonie_quatre-vingts/index_2010.asp)
-- [Les lois constitutionnelles de 1875, Assemblée nationale](https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/troisieme-republique/trois-lois-constitutionnelles-instituent-la-troisieme-republique)
-- [Le texte de la convention d’armistice du 22 juin 1940](https://fr.wikisource.org/wiki/Convention_d%27armistice_du_22_juin_1940)
-- [Dakar et les positions de Boisson et de Noguès dans l’histoire réelle, Archives nationales d’outre-mer](https://archives-nationales-outre-mer.culture.gouv.fr/decouvrir-notre-offre-culturelle/la-bataille-de-dakar-23-25-septembre-1940)
-- [La persécution des Juifs en France et en Afrique du Nord, Encyclopédie de la Shoah](https://encyclopedia.ushmm.org/content/fr/article/anti-jewish-legislation-in-north-africa)
-- [Le Manifeste de Ferhat Abbas et les massacres de mai 1945 dans l’histoire réelle, Sciences Po](https://www.sciencespo.fr/mass-violence-war-massacre-resistance/fr/actualites/le-cas-de-setif-kherrata-guelma-mai-1945/)
-
 ## La divergence
 
 Le samedi 15 juin, en fin d’après-midi, Pétain est à l’hôtel du commandant
@@ -74,10 +66,10 @@ président du Conseil, il lâche la feuille qu’il tenait. Son bras droit
 retombe le long de la chaise. Il tente de répondre à l’officier qui appelle
 un médecin. Il ne retrouve pas la parole.
 
-Le médecin constate une attaque cérébrale. Le maréchal meurt dans la soirée.
-Le lieu exact de la scène, l’heure et les gestes relèvent de la fiction.
-À partir de ce décès, les décisions et les scènes qui suivent appartiennent
-à la branche alternative.
+Le médecin constate une attaque cérébrale. Le maréchal meurt dans la soirée. Sa
+disparition prive Weygand d’un ministre disposé à porter la demande d’armistice devant
+le Conseil. À la préfecture, le conseiller chargé des communiqués attend qu’on lui
+indique qui signera le prochain. Personne ne lui demande encore de changer le texte.
 
 ### La porte de la préfecture
 
@@ -134,6 +126,13 @@ pouvoir négocier depuis la métropole avec un chef de l’État à l’abri des
 Le décret du 19 juin, qu’il contresigne, autorise la convocation des Chambres à
 Alger si leur réunion sur le continent devient impossible. Il laisse en suspens
 la question du siège légal et évite de transférer les ministères en bloc.
+
+Chautemps garde la faculté de demander l’armistice. Lebrun emporte, avec les bureaux,
+la faculté de rouvrir des séances si les élus sont assez nombreux. Le texte ne règle
+pas l’exercice simultané de ces deux pouvoirs. Jeanneney obtient que l’expédition du
+décret soit remise au *Journal officiel* avant le départ. S’il faut prouver à Alger
+que le président avait le droit de gagner l’autre rive, les signataires auront au
+moins laissé une pièce aux services du gouvernement.
 
 Lebrun, les deux présidents et une partie de leurs secrétariats gagnent le sud
 en automobile. Ils embarquent le 21 à Port-Vendres sur un aviso de la Marine
@@ -240,17 +239,15 @@ où il peut payer la solde ou empêcher le déchargement d’un navire.
 
 ## Une rade sans salut
 
-Londres continue de craindre que les Allemands prennent la flotte. La
-Royal Navy reste prête à employer la force et exige des garanties
-vérifiables. Mais le cabinet britannique dispose désormais d’un président
-français avec lequel traiter et d’un amiral sur place capable de contresigner
-un arrangement. Gensoul accepte le 5 juillet le retrait temporaire des
-bâtiments les plus puissants du service actif, avec contrôle du combustible
-par une commission franco-britannique et liberté pour les équipages de
-rester à bord. Le cabinet d’Alger garantit la solde et renonce à employer
-ces bâtiments pendant la durée de l’accord. Londres donne instruction
-de suspendre l’ultimatum. Darlan proteste contre la commission, puis se
-garde d’ordonner un départ qu’il n’a plus les moyens de protéger.
+Londres continue de craindre que les Allemands prennent la flotte. Avant de laisser
+exécuter l’ultimatum, le cabinet britannique demande à Lebrun quel officier peut
+garantir un accord sur place. Gensoul accepte le 5 juillet le retrait temporaire des
+bâtiments les plus puissants du service actif et un contrôle franco-britannique des
+réserves qui permettraient un départ. Alger avance la solde aux équipages et assume
+publiquement la responsabilité de l’engagement. Les Britanniques suspendent leur
+ultimatum après réception de l’accord de Gensoul. Darlan proteste. L’amiral ne peut
+plus compter sur les équipages de la rade pour imposer son refus, et la commission
+n’acquiert aucune autorité sur le reste de la flotte.
 
 L’accord préserve des vies et des coques. Il immobilise des hommes dont
 Alger a besoin. Les Britanniques conservent sous contrôle les bâtiments

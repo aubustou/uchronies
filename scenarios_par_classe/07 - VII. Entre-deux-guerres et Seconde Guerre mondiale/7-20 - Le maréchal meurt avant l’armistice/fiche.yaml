@@ -5,6 +5,10 @@ titre: Le maréchal meurt avant l’armistice
 resume: Philippe Pétain est victime d’une attaque cérébrale le 15 juin 1940, au moment où son prestige rend presque inévitable la demande d’armistice.
 date_divergence: '1940-06-15'
 precision_date: jour
+lieux_divergence:
+- nom: Bordeaux, France
+  latitude: 44.8378
+  longitude: -0.5792
 source_idee:
   type: originale
   auteur: moi
@@ -16,6 +20,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-23"
   mise_en_avant: false
 classement:
   classe: VII
@@ -24,6 +29,27 @@ relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - philippe-petain
+  - paul-reynaud
+  - albert-lebrun
+  - georges-mandel
+  - maxime-weygand
+  - camille-chautemps
+  - pierre-laval
+  - edouard-herriot
+  - jules-jeanneney
+  - charles-huntziger
+  - jean-zay
+  - charles-de-gaulle
+  - francois-darlan
+  - marcel-gensoul
+  - charles-nogues
+  - jean-pierre-esteva
+  - pierre-boisson
+  - ferhat-abbas
+  - juliette-florac
+  - suzanne-ozier
   organisations:
   - afrique-occidentale-francaise
   - allemagne
