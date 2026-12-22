@@ -1,5 +1,4 @@
 ## Les papiers des Tuileries et la sortie du Panthéon
-
 - L’Assemblée nationale présente la séance royale du 23 juin 1789 et le refus
   des députés de se disperser. Le récit retient le geste collectif, alors que
   la réplique de Mirabeau a circulé sous plusieurs formes.
@@ -61,3 +60,7 @@ restent indéterminées dans le récit. Les Béraud, leurs brochures et le guide
 du centenaire de 1891 appartiennent à cette branche. L’édition de 1851 est
 historique. Ses effets sur la réputation d’un Mirabeau toujours honoré au
 Panthéon sont imaginés.
+
+## La décision de 1793 dans le récit
+
+Le [rapport de Chénier du 5 frimaire an II](https://archives-parlementaires.persee.fr/prt/4029d522-3f69-444e-abc8-4e12cc2972f2) permet de situer précisément le choix contrefactuel. Le rapport réel lie les sorts des deux dépouilles. Dans le récit, faute du même dossier à charge, la Convention peut accorder des honneurs à Marat sans voter sur Mirabeau. La démarche de 1851 contre le tombeau et le compromis de diffusion du guide en 1891 appartiennent à la fiction.

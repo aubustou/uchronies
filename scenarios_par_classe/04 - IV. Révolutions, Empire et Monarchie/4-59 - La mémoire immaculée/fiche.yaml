@@ -46,6 +46,7 @@ publication:
   format: scenario
   statut: publie
   niveau_editorial: atelier
+  date_revision: "2026-12-23"
   mise_en_avant: false
 classement:
   classe: IV

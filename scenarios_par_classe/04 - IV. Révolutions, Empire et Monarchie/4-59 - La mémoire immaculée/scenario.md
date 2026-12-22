@@ -20,11 +20,6 @@ selon la Charte. Son fils y vient chercher la première désobéissance d’une
 assemblée. Lorsque la famille doit refaire le guide du monument, il ne suffit
 plus de changer le nom du souverain dans la préface.
 
-Vincent, Étienne, Auguste et Adèle Béraud sont fictifs. Leurs scènes et les
-décisions qui touchent à la tombe après novembre 1792 appartiennent au récit
-uchronique. Les changements de régime, les lois citées et l’édition des
-papiers de La Marck suivent la chronologie historique.
-
 # I. Le point de divergence — Les pièces manquantes
 
 ## La situation historique établie
@@ -124,12 +119,13 @@ l’honneur rendu à un homme qui traquait les suspects dans son journal
 appelle aussi la radiation du comte. Ils souhaitent que le public puisse
 voir, dans la même journée, qui mérite la mémoire et qui l’a déméritée.
 
-Le 25 novembre, au comité d’instruction publique, Marie-Joseph Chénier
-cherche une formule qui passe au vote. Il a pour Marat une date, un meurtre
-et le vœu répété de délégations. À la rubrique Mirabeau, il a des discours
-sur le veto, des récits de dépenses et des imputations qui se contredisent.
-Les deux affaires se séparent dans le projet. Un député peut voter l’entrée
-de Marat sans rouvrir les honneurs accordés par la Constituante.
+Le 25 novembre, Marie-Joseph Chénier rapporte au nom du comité d’instruction publique.
+Les partisans de Marat ont préparé une cérémonie et réuni des délégations. Ceux qui
+réclament la sortie du comte n’ont que des témoignages indirects et des pamphlets. Un
+député exige qu’on lui fasse lire la pièce où figure le paiement. Le rapporteur peut
+encore obtenir le transfert de Marat et remet aux voix le seul article qui le
+concerne. Les partisans d’une expulsion devront désormais revenir à la tribune avec un
+projet et des soutiens qui leur soient propres.
 
 ### La ligne à composer
 
@@ -485,15 +481,14 @@ Auguste hésite à lui proposer la vieille brochure de son père
 en même temps. Il se décide quand il voit l’acheteur vérifier
 l’année d’édition avant de lire la préface.
 
-La querelle est dure, surtout dans les milieux où l’on a fait
-profession de tirer de Mirabeau un modèle privé de désintéressement.
-Elle a ses feuilletons et ses répliques. Il manque en revanche un
-procès en cours, une assemblée voulant exécuter un roi et une
-nouvelle dépouille dont l’entrée dépend de la sortie du comte.
-La publication arrive devant un monument où le public reconnaît
-depuis soixante ans une sépulture acquise. Pour expulser l’homme,
-il faudrait cette fois affirmer que le vote des constituants
-doit être annulé à distance au vu d’une édition privée.
+Dans les feuilletons, les anciens défenseurs du comte peuvent encore soutenir que ses
+conseils avaient une cohérence. Ils doivent retirer le désintéressement de leurs
+préfaces. Une demande d’expulsion circule dans les cabinets de lecture où Auguste
+place ses exemplaires. Elle arrive chez des élus qui veulent rouvrir l’édifice aux
+honneurs civils et chez d’autres qui craignent déjà de le leur abandonner. Chacun a
+besoin de garder ses alliés pour la prochaine discussion sur l’affectation du
+bâtiment. La demande peut nourrir des articles. Aucun groupe ne la reprend pour
+l’inscrire à l’ordre du jour avant la fermeture de cette discussion en décembre.
 
 ## Décembre ferme une autre porte
 
@@ -735,6 +730,14 @@ du premier tombeau. Le jeune homme rature le mot *innocent*,
 qu’il avait posé dans le brouillon pour le discuter. Il
 remplace ensuite *vendu* par le montant du versement connu et
 la date à laquelle le public en lit le récit.
+
+L’administration du monument accepte qu’Adèle vende le guide à l’entrée. Elle tient à
+lire le passage avant d’en recommander l’achat aux instituteurs. Adèle laisse à
+l’employé un exemplaire des volumes, ouvert aux pages citées, et demande que son nom
+figure au bas de la notice. Si l’administration retire le guide, la librairie pourra
+continuer à le proposer et répondre elle-même aux lecteurs. C’est la première fois
+qu’elle engage son crédit sur un texte que son grand-père aurait pu composer pour le
+compte d’un autre.
 
 Cette correction coûte au magasin la commande collective
 du client monarchiste. Plusieurs de ses amis achètent pourtant
