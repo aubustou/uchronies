@@ -259,14 +259,14 @@ avant de pouvoir reprendre le travail. Bellon conserve le reçu.
 
 ## La réunion de janvier
 
-Lorsque les Forces françaises de l’intérieur réunissent les formations
-armées de la Résistance, au début de 1944, leurs responsables réclament
-des approvisionnements plus prévisibles. Jasseron veut réserver la
+Fin janvier 1944, les responsables des mouvements de la Résistance
+intérieure préparent leur regroupement. Ils réclament des
+approvisionnements plus prévisibles. Jasseron veut réserver la
 moitié des livraisons à des postes chirurgicaux dont il répond. À mesure
 que plusieurs équipes deviennent capables de soigner des blessés, le
 droit de les approvisionner lui donne prise sur leur organisation.
 
-Le 29 janvier, avant que l’unification se traduise dans ces dépôts,
+Le 29 janvier, avant la création officielle des FFI,
 Arthaud présente un carnet de vingt-sept malades. Il a relevé quels
 traitements ont été interrompus et pour quelle raison. Parmi les hommes
 d’un même groupe on trouve aussi bien un blessé envoyé à temps qu’un
