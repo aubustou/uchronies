@@ -1,0 +1,6 @@
+schema_version: 1
+slug: oxford
+nom: Oxford
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Oxford

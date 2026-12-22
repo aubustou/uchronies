@@ -1,0 +1,8 @@
+schema_version: 1
+slug: grotte-de-la-luire
+nom: Grotte de la Luire
+type: lieu
+alias:
+- la Luire
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Grotte_de_la_Luire

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: rhone-poulenc
+nom: Rhône-Poulenc
+type: entreprise
+alias:
+- Société des usines chimiques Rhône-Poulenc
+- SUCRP
+qualite: Entreprise chimique et pharmaceutique qui exploite le site de Saint-Fons.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Rhône-Poulenc

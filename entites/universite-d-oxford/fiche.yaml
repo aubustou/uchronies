@@ -1,0 +1,7 @@
+schema_version: 1
+slug: universite-d-oxford
+nom: Université d’Oxford
+type: institution
+qualite: Université où l’équipe de Florey mène ses premiers essais de la pénicilline.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Université_d%27Oxford

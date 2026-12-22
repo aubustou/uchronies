@@ -1,0 +1,8 @@
+schema_version: 1
+slug: hospices-civils-de-lyon
+nom: Hospices civils de Lyon
+type: institution
+alias:
+- HCL
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hospices_civils_de_Lyon

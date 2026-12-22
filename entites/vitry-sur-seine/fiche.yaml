@@ -1,0 +1,8 @@
+schema_version: 1
+slug: vitry-sur-seine
+nom: Vitry-sur-Seine
+type: lieu
+alias:
+- Vitry
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Vitry-sur-Seine

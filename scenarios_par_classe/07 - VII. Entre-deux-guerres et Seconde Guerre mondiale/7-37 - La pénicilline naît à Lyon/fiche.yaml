@@ -13,8 +13,8 @@ premisse_complete: 'Des biologistes lyonnais travaillant pour les laboratoires R
 
   Les maquis disposent d’un avantage médical décisif, mais un marché noir se développe. Médecins, industriels et chefs résistants doivent décider qui mérite les doses : combattants blessés, enfants malades, prisonniers allemands ou clients capables de payer.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -23,3 +23,37 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - rhone-poulenc
+  - universite-d-oxford
+  - institut-pasteur
+  - etat-francais
+  - allemagne
+  - wehrmacht
+  - royaume-uni
+  - etats-unis
+  - france
+  - maquis-du-vercors
+  - forces-francaises-de-linterieur
+  - hospices-civils-de-lyon
+  - 1re-division-francaise-libre
+  - gouvernement-provisoire-de-la-republique-francaise
+  - service-de-sante-des-armees
+  - premiere-armee-francaise
+  - centre-cabanel
+  - securite-sociale
+  - assurance-maladie
+  lieux:
+  - lyon
+  - saint-fons
+  - hopital-edouard-herriot
+  - oxford
+  - vitry-sur-seine
+  - vercors
+  - saint-martin-en-vercors
+  - grotte-de-la-luire
+  - ulm
+  - paris
+  - indochine-francaise
+  - geneve
