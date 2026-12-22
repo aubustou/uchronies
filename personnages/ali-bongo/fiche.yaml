@@ -1,0 +1,12 @@
+schema_version: 1
+slug: ali-bongo
+nom: Ali Bongo
+fictif: false
+nom_de_tri: Bongo, Ali
+qualite: Ministre gabonais et président de la République de 2009 à 2023
+naissance: '1959-02-09'
+alias:
+- Ali Bongo Ondimba
+- Alain-Bernard Bongo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ali_Bongo

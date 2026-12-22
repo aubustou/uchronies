@@ -2,15 +2,33 @@ schema_version: 2
 numero: "10-22"
 slug: la-conference-est-souveraine
 titre: La conférence est souveraine
-resume: En 1990, elle reçoit un vrai pouvoir constituant.
-date_divergence: '1990'
-precision_date: annee
+resume: >-
+  Le 19 avril 1990 à Libreville, Omar Bongo signe l’acte qui donne un pouvoir
+  constituant à la Conférence nationale. Le compromis ouvre la voie à deux
+  alternances présidentielles au Gabon, en 1999 et en 2009.
+date_divergence: '1990-04-19'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  En 1990, la conférence nationale réunie à Libreville obtient un véritable pouvoir constituant que le président Omar Bongo accepte de respecter.
-notes_conception: Faire de la capitale gabonaise un modèle régional de transition négociée.
+  En échange de son maintien à la présidence jusqu’en 1993 et du droit de se
+  représenter, Omar Bongo signe et fait publier l’acte qui reconnaît le pouvoir
+  constituant de la Conférence nationale. Un conseil de transition prend le
+  relais de l’assemblée du parti unique et une Constitution soumise à référendum
+  limite les mandats présidentiels. Paul Mba Abessole succède à Bongo en 1999,
+  puis Casimir Oyé Mba accède à la présidence en 2009 après avoir battu Ali Bongo.
+  De Libreville à Port-Gentil, une agente des Finances, un mécanicien du pétrole
+  et une vendeuse de repas éprouvent les effets de ces règles sur les recettes,
+  les recours et la vie quotidienne. Le Gabon demeure dépendant du pétrole et
+  de la coopération française, tandis que ses procédures inspirent des
+  délégations au Congo et au Togo.
+lieux_divergence:
+  - nom: Cité de la Démocratie
+    commune: Libreville
+    pays: Gabon
+    latitude: 0.43337
+    longitude: 9.45593
 publication:
   format: scenario
   statut: publie
@@ -19,16 +37,47 @@ classement:
   classe: X
   periode: La France des années 1990
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
   - politique
   - institutionnelle
+  - economique
+  - sociale
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Comment une conférence peut-elle imposer des règles de succession à ceux
+    qui contrôlent encore les nominations, la force et l’argent public ?
+  singularite: >-
+    De la copie carbone de Madeleine au reçu d’Odile, le récit suit les traces
+    écrites qui permettent de contester un ordre, un résultat ou une dépense.
+  conflit_structurant: >-
+    Le contrôle des scrutins, des forces et du budget se heurte aux fidélités
+    du parti, à la dépendance pétrolière et aux limites des recours.
+  motifs:
+  - idee-devenue-institution
+  - ordre-et-liberte-liberte-et-ordre
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - omar-bongo
+  - casimir-oye-mba
+  - paul-mba-abessole
+  - ali-bongo
+  - leon-mebiame
+  - joseph-rendjambe
+  - madeleine-ivala
+  - emile-mavoungou
+  - odile-mavoungou
+  - francois-mitterrand
+  - jacques-chirac
+  - leon-mba
+  - mathieu-kerekou
+  - denis-sassou-nguesso
+  - gnassingbe-eyadema
   organisations:
   - angola
   - armee-francaise

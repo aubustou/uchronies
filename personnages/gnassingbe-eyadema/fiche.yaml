@@ -1,0 +1,12 @@
+schema_version: 1
+slug: gnassingbe-eyadema
+nom: Gnassingbé Eyadéma
+fictif: false
+nom_de_tri: Gnassingbé, Eyadéma
+qualite: Président du Togo lors de la Conférence nationale souveraine de 1991
+naissance: '1935-12-26'
+mort: '2005-02-05'
+alias:
+- Étienne Eyadéma Gnassingbé
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Gnassingbé_Eyadéma

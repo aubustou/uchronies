@@ -1,0 +1,12 @@
+schema_version: 1
+slug: leon-mebiame
+nom: Léon Mébiame
+fictif: false
+nom_de_tri: Mébiame, Léon
+qualite: Premier ministre gabonais de 1975 à 1990
+naissance: '1934-09-01'
+mort: 2015-12
+alias:
+- Léon Mébiame Mba
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Léon_Mébiame_Mba

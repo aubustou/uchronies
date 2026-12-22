@@ -1,0 +1,10 @@
+schema_version: 1
+slug: mathieu-kerekou
+nom: Mathieu Kérékou
+fictif: false
+nom_de_tri: Kérékou, Mathieu
+qualite: Président du Bénin lors de la Conférence nationale de 1990
+naissance: '1933-09-02'
+mort: '2015-10-14'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mathieu_Kérékou

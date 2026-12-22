@@ -1,0 +1,11 @@
+schema_version: 1
+slug: denis-sassou-nguesso
+nom: Denis Sassou-Nguesso
+fictif: false
+nom_de_tri: Sassou-Nguesso, Denis
+qualite: Président congolais écarté en 1992 et revenu au pouvoir en 1997
+naissance: '1943-11-23'
+alias:
+- Denis Sassou Nguesso
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Denis_Sassou-Nguesso

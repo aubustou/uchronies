@@ -1,0 +1,13 @@
+schema_version: 1
+slug: omar-bongo
+nom: Omar Bongo
+fictif: false
+nom_de_tri: Bongo, Omar
+qualite: Président de la République gabonaise de 1967 à 2009
+naissance: '1935-12-30'
+mort: '2009-06-08'
+alias:
+- Omar Bongo Ondimba
+- Albert-Bernard Bongo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Omar_Bongo
