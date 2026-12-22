@@ -49,13 +49,13 @@ replacent le rendement et les problèmes d’exploitation dans leur contexte.
 
 ## La divergence
 
-Le lundi 16 juin 1986, à dix heures, dans le bâtiment de commande de Thémis
-à Targasonne, le représentant de l’État et le directeur des études d’EDF
-paraphent un avenant préparé avec l’AFME et le CNRS. L’essai initial prend fin.
-Le programme est prolongé pour six ans et reçoit la commande ferme d’un
-deuxième démonstrateur à sels fondus sur le même site. La réunion, ses
-participants nommés dans le récit et les chiffres de l’avenant relèvent
-de la branche alternative.
+Le lundi 16 juin 1986, dans le bâtiment de commande de Thémis à Targasonne, EDF clôt
+le premier essai et ouvre un second programme. Le représentant de l’État et le
+directeur des études d’EDF signent un avenant préparé avec l’AFME et le CNRS. L’équipe
+a perdu le droit de faire tourner l’ancienne centrale comme auparavant. Elle conserve
+six ans de crédits pour construire et éprouver un second démonstrateur sur le plateau.
+L’avenant soumet la dernière tranche de dépenses à une réception où seront comptés les
+arrêts aussi bien que les heures de production.
 
 L’autorisation atteint 76 millions de francs courants, dont 46 à la charge
 de l’État sur les crédits gérés par l’AFME et 30 apportés par EDF en travaux,
@@ -79,7 +79,7 @@ famille. L’après-midi, Pujol change la destination des caisses qui partent
 pour le dépôt. Il fait mettre les enregistreurs sous clé, dans la salle
 où l’équipe doit apprendre à se servir d’eux une seconde fois.
 
-# II. 1986-1988 — Garder une équipe pendant l’arrêt
+# II. 1986–1988 — Garder une équipe pendant l’arrêt
 
 ## Les fiches que personne n’a le temps de remplir
 
@@ -138,7 +138,7 @@ Le programme maintenu sauve un site expérimental et en restreint
 les usages. Sur le tableau des réservations, la direction raye la colonne
 « nuit libre ».
 
-# III. 1989-1992 — Trois heures au lieu d’une promesse
+# III. 1989–1992 — Trois heures au lieu d’une promesse
 
 ## Les cuves pleines ne calent pas une turbine
 
@@ -194,7 +194,7 @@ a livré son énergie. Un électricien qui veut garantir une puissance y lit
 surtout les blancs. Les deux courbes deviennent les premiers documents
 techniques demandés aux Français par des acheteurs étrangers.
 
-# IV. 1993-1997 — La pièce que l’on peut vendre
+# IV. 1993–1997 — La pièce que l’on peut vendre
 
 ## Le marché que l’on ne trouve pas chez soi
 
@@ -248,7 +248,7 @@ Son premier bon de commande espagnol, en 1997, couvre des pièces de rechange
 et une mission de contrôle. Il paie le voyage suivant et maintient en
 fabrication un ensemble qui aurait autrement quitté le catalogue.
 
-# V. 1998-2003 — Une industrie de pièces et d’essais
+# V. 1998–2003 — Une industrie de pièces et d’essais
 
 ## Travailler entre deux commandes
 
@@ -301,7 +301,7 @@ pour apprendre aux autres à vérifier les économies annoncées. Le devis
 indique le prix de trois semaines d’assistance. À la main, Parès ajoute
 une quatrième semaine à ses prévisions de trésorerie.
 
-# VI. 2004-2008 — Le prix d’une signature espagnole
+# VI. 2004–2008 — Le prix d’une signature espagnole
 
 ## Une centrale sans tour
 
@@ -355,7 +355,7 @@ aux conditions d’entrée et à l’électricité que l’appareil tire du site
 Après trois corrections, la promesse de la brochure tient sur une ligne.
 Ses conditions occupent quatre pages.
 
-# VII. 2009-2013 — Une vitrine à crédit
+# VII. 2009–2013 — Une vitrine à crédit
 
 ## Le carnet ferme en Espagne
 
@@ -409,19 +409,18 @@ risque supplémentaire au constructeur. Les représentants des cultivateurs
 demandent encore qui aura le droit de constater le dépassement. Leur
 question survit à la réunion et devient une ligne du contrat de suivi.
 
-# VIII. 2014-2018 — La part française de Noor
+# VIII. 2014–2018 — La part française de Noor
 
 ## Une sous-traitance que les banques peuvent accepter
 
-Dans les deux chronologies se construit une tranche à tour à Ouarzazate.
-Dans l’histoire réelle, [Noor III](https://www.acwapower.com/en/what-we-do/projects/nooro-iii-noor-ouarzazate-iii/)
-est mise en service en 2018, avec 150 MW et sept heures de stockage annoncées.
-Ici, Masen retient aussi une tranche à tour de 150 MW. Un groupement
-international porte le contrat principal et la SETC obtient, avec l’appui
-d’EDF sur les essais de réception, le lot d’ingénierie du stockage et une
-partie des équipements. Les miroirs, la tour, la turbine et le génie civil
-ont leurs propres fournisseurs. Le programme est marocain et ses banques
-décident de ce qu’elles acceptent comme garantie.
+Pour Noor III, Masen retient un projet à tour d’une puissance brute de 150 MW. Les
+fournisseurs des miroirs, de la turbine et du génie civil relèvent du constructeur
+chargé de livrer l’ensemble. Le montage retenu laisse à ce dernier la responsabilité
+de la performance. La SETC obtient une part de l’ingénierie du stockage et la
+fourniture de certains équipements. Pour gagner ce lot, elle accepte de remettre ses
+résultats de réception au maître d’ouvrage, avec l’appui d’EDF pour les essais.
+L’offre cesse ainsi de dépendre d’un chiffre que seul le sous-traitant pourrait
+reproduire.
 
 Le lot est trop gros pour le bilan de la petite société de Perpignan.
 Un fabricant de chaudières entre au capital. Le groupement fournit
@@ -466,7 +465,7 @@ absorbe presque toute la marge du premier lot marocain. Après cette campagne,
 la SETC peut produire un relevé de livraison industrielle au lieu des seuls
 procès-verbaux de Targasonne.
 
-# IX. 2019-2021 — À quel prix garder la soirée
+# IX. 2019–2021 — À quel prix garder la soirée
 
 ## L’heure éclairée devient bon marché
 
@@ -515,7 +514,7 @@ la même famille d’équipements que la centrale. La diversification réduit
 le nombre de gens qui travaillent toute l’année pour une tour. Elle empêche
 aussi de licencier une équipe entière entre deux soumissions.
 
-# X. 2022-2025 — Les travaux du deuxième cycle
+# X. 2022–2025 — Les travaux du deuxième cycle
 
 ## Une cuve vieillit à chaque retour du froid
 
@@ -538,12 +537,13 @@ financière destinée à plusieurs années de gros entretien.
 
 ### Quatorze semaines hors contrat
 
-Pendant quatorze semaines, le réseau remplace l’énergie du soir avec
-d’autres moyens. L’assureur paie certaines opérations sur le réservoir
-et laisse à l’exploitant le coût de l’énergie de remplacement prévu
-par la police. Masen publie séparément les pertes liées à l’interruption
-et le prix des travaux. La différence explique pourquoi le générateur
-peut être réparé rapidement et le compte annuel rester mauvais.
+L’arrêt dure quatorze semaines. Le réseau marocain doit se procurer l’énergie du soir
+ailleurs. L’exploitant tient trois comptes, pour les travaux, l’électricité de
+remplacement et le manque à produire. L’assureur accepte certaines dépenses sur le
+réservoir. L’exploitant porte le surcoût des achats qui restent à sa charge en vertu
+du contrat. Au comité suivant, Masen exige que la prochaine offre de maintenance
+chiffre aussi le temps d’arrêt. Une pièce moins chère peut coûter davantage au réseau
+si elle impose d’attendre une équipe venue d’un autre pays.
 
 Parès, qui ne travaille plus pour la SETC, lit dans une note publique
 le nom d’une pièce que ses hommes produisaient en 1997. La pièce n’est
@@ -562,7 +562,7 @@ l’essentiel du montage sur les réservoirs. Le fournisseur français se remet
 à vendre une intervention et des pièces de la même façon qu’il l’a fait
 trente ans plus tôt, avec des ouvrages qui continuent de payer ce travail.
 
-# XI. Les métiers — Qui garde la chaleur de nuit
+# XI. 2025–2026 — Qui garde la chaleur de nuit
 
 ## Le salaire du quart
 
