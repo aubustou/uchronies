@@ -1,0 +1,8 @@
+schema_version: 1
+slug: jumilhac-le-grand
+nom: Jumilhac-le-Grand
+type: lieu
+alias:
+- Jumilhac
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Jumilhac-le-Grand

@@ -12,8 +12,8 @@ premisse_complete: >-
   Au XIXe siècle, la liaison ferroviaire Périgueux–Saint-Yrieix–Limoges est construite d’emblée comme une grande ligne à voie normale intégrée au réseau principal du Paris-Orléans.
 notes_conception: Faire de Saint-Yrieix le nœud du triangle Limoges–Brive–Périgueux.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -28,3 +28,45 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - compagnie-du-chemin-de-fer-de-paris-a-orleans
+  - compagnie-du-chemin-de-fer-grand-central-de-france
+  - ministere-des-travaux-publics
+  - ponts-et-chaussees
+  - empire-francais
+  - troisieme-republique
+  - tresor-francais
+  - departement-de-la-dordogne
+  - po-midi
+  - sncf
+  - etat-francais
+  - allemagne
+  - resistance-francaise
+  - reseau-ferre-de-france
+  - region-aquitaine
+  - region-limousin
+  - region-poitou-charentes
+  - region-nouvelle-aquitaine
+  - sncf-reseau
+  - france
+  lieux:
+  - saint-yrieix-la-perche
+  - perigueux
+  - limoges
+  - brive-la-gaillarde
+  - thiviers
+  - nexon
+  - bussiere-galant
+  - jumilhac-le-grand
+  - isle-riviere
+  - excideuil
+  - marcognac
+  - lubersac
+  - uzerche
+  - perigord
+  - limousin
+  - dordogne-departement
+  - paris
+  - toulouse
+  - arrondissement-de-saint-yrieix

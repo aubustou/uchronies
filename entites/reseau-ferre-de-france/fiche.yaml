@@ -1,0 +1,9 @@
+schema_version: 1
+slug: reseau-ferre-de-france
+nom: Réseau ferré de France
+type: institution
+alias:
+- RFF
+qualite: Gestionnaire de l’infrastructure ferroviaire française de 1997 à 2014.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/R%C3%A9seau_ferr%C3%A9_de_France

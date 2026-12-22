@@ -1,0 +1,7 @@
+schema_version: 1
+slug: dordogne-departement
+nom: Dordogne (département)
+type: lieu
+qualite: Département du Sud-Ouest dont Périgueux est la préfecture.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dordogne_%28d%C3%A9partement%29

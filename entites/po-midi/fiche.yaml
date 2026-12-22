@@ -1,0 +1,7 @@
+schema_version: 1
+slug: po-midi
+nom: Chemin de fer de Paris à Orléans et du Midi
+type: entreprise
+alias:
+- PO-Midi
+qualite: Exploitation commune des réseaux du Paris-Orléans et du Midi à partir de 1934.

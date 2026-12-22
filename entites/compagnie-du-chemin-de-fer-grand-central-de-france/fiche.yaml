@@ -1,0 +1,10 @@
+schema_version: 1
+slug: compagnie-du-chemin-de-fer-grand-central-de-france
+nom: Compagnie du chemin de fer Grand-Central de France
+type: entreprise
+alias:
+- Grand-Central
+- Compagnie du Grand-Central
+qualite: Compagnie ferroviaire dont les concessions sont partagées en 1857.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_du_chemin_de_fer_Grand-Central_de_France
