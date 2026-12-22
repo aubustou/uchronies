@@ -239,15 +239,17 @@ où il peut payer la solde ou empêcher le déchargement d’un navire.
 
 ## Une rade sans salut
 
-Londres continue de craindre que les Allemands prennent la flotte. Avant de laisser
-exécuter l’ultimatum, le cabinet britannique demande à Lebrun quel officier peut
-garantir un accord sur place. Gensoul accepte le 5 juillet le retrait temporaire des
-bâtiments les plus puissants du service actif et un contrôle franco-britannique des
-réserves qui permettraient un départ. Alger avance la solde aux équipages et assume
-publiquement la responsabilité de l’engagement. Les Britanniques suspendent leur
-ultimatum après réception de l’accord de Gensoul. Darlan proteste. L’amiral ne peut
-plus compter sur les équipages de la rade pour imposer son refus, et la commission
-n’acquiert aucune autorité sur le reste de la flotte.
+Londres continue de craindre que les Allemands prennent la flotte. Avant
+de laisser exécuter l’ultimatum, le cabinet de Winston Churchill demande à
+Lebrun quel officier peut garantir un accord sur place. Gensoul accepte le
+5 juillet le retrait temporaire des bâtiments les plus puissants du
+service actif et un contrôle franco-britannique des réserves qui
+permettraient un départ. Alger avance la solde aux équipages et assume
+publiquement la responsabilité de l’engagement. Les Britanniques
+suspendent leur ultimatum après réception de l’accord de Gensoul. Darlan
+proteste. L’amiral ne peut plus compter sur les équipages de la rade pour
+imposer son refus, et la commission n’acquiert aucune autorité sur le
+reste de la flotte.
 
 L’accord préserve des vies et des coques. Il immobilise des hommes dont
 Alger a besoin. Les Britanniques conservent sous contrôle les bâtiments
@@ -647,10 +649,27 @@ Cour cherche à établir des actes et des dates. Elle condamne Laval
 de prison. Son rôle lors de la traversée de Lebrun figure parmi les
 circonstances retenues par les juges.
 
+## Les premières commissions de reconnaissance
+
+Dès 1945, l’État reconnaît les services accomplis à Alger, auprès des Alliés ou
+dans les formations clandestines par un ensemble de commissions.
+Pour chaque demande on examine la date du premier engagement, la
+qualité du chef qui l’atteste et le service qui peut retrouver son
+carnet. Un marin immobilisé à Oran peut prouver sa fidélité d’une
+année entière sans avoir navigué. Un docker de Dakar qui a travaillé
+pour les mêmes navires avant et après le ralliement de Boisson
+obtient un certificat professionnel. L’administration cherche quelle
+caisse doit lui payer la blessure reçue en service.
+
 ## Le compromis de 1946
 
-La Constitution adoptée en novembre 1946 garde une seconde Chambre
-élue au suffrage indirect. Elle permet à la Chambre des députés
+La Constituante prévoit d’abord un référendum en octobre 1946. Les bureaux
+réfugiés à Alger avaient tenu des listes distinctes pendant la guerre.
+Pour pouvoir inclure les circonscriptions d’Afrique du Nord admises au
+scrutin, la commission électorale demande un mois de plus pour vérifier
+les inscriptions et les radiations. La Constituante accepte le report.
+Approuvée en novembre, la Constitution garde une seconde Chambre élue
+au suffrage indirect. Elle permet à la Chambre des députés
 d’avoir le dernier mot sur les crédits. Une motion de censure doit
 désigner un successeur au président du Conseil. Les coalitions
 apprennent à user de la démission de leurs ministres et du rejet
@@ -712,21 +731,11 @@ d’un engagement réversible. L’armée calcule le prix des relèves pour
 les années suivantes. Une partie des hommes requis provient de
 territoires où l’égalité de droits est encore à l’étude.
 
-# XI. 1945–1956 — Les preuves du service
+# XI. 1952 — Les preuves du service
 
 ## Les classeurs de Florac
 
-L’État reconnaît les services accomplis à Alger, auprès des Alliés ou
-dans les formations clandestines par un ensemble de commissions.
-Pour chaque demande on examine la date du premier engagement, la
-qualité du chef qui l’atteste et le service qui peut retrouver son
-carnet. Un marin immobilisé à Oran peut prouver sa fidélité d’une
-année entière sans avoir navigué. Un docker de Dakar qui a travaillé
-pour les mêmes navires avant et après le ralliement de Boisson
-obtient un certificat professionnel. L’administration cherche quelle
-caisse doit lui payer la blessure reçue en service.
-
-Florac tient les archives des séances d’Alger. En 1950, un ancien
+Florac tient les archives des séances d’Alger. En 1952, un ancien
 député vient faire certifier une présence alors qu’il n’a en réalité
 assisté qu’à une réunion de groupe. Il souhaite joindre le certificat
 à un dossier de candidature. Elle lui remet la copie du registre
@@ -739,9 +748,9 @@ de l’ancienneté. Les deux femmes ont longtemps occupé des bureaux voisins.
 ## Le nom du maréchal
 
 Les associations d’anciens combattants continuent d’honorer Pétain
-pour 1916. Son cercueil est resté à Bordeaux sous occupation. Au
-lendemain de la guerre, le gouvernement refuse de financer son
-transfert à Verdun, où des élus veulent réserver les cérémonies aux
+pour 1916. Son cercueil est resté à Bordeaux sous occupation. En
+1952, le gouvernement maintient le refus opposé après la Libération
+à un transfert à Verdun. Des élus y réservent les cérémonies aux
 morts des combats. Des comités locaux portent tout de même son nom
 sur leurs plaques. Dans les manuels, sa mort ouvre souvent le
 chapitre sur la défaite. Les élèves doivent ensuite retenir trois
