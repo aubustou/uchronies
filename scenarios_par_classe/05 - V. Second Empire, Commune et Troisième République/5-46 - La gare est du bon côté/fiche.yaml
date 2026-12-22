@@ -45,6 +45,7 @@ relations:
   variantes: []
   scenarios_apparentes:
   - le-canal-passe-par-coussac
+  - le-po-pose-quatre-rails-de-plus
 entites:
   personnages:
   - francois-mitterrand

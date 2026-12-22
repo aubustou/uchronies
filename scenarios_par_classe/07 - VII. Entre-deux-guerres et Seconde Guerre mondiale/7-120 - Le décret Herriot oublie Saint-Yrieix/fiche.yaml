@@ -27,4 +27,5 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - le-po-pose-quatre-rails-de-plus

@@ -2,14 +2,33 @@ schema_version: 2
 numero: "5-45"
 slug: le-po-pose-quatre-rails-de-plus
 titre: Le PO pose quatre rails de plus
-resume: Périgueux–Saint-Yrieix–Limoges est une vraie grande ligne à voie normale.
-date_divergence: '1870'
-precision_date: annee
+resume: >-
+  En 1870, un avenant impérial ajoute à la concession du Paris-Orléans le
+  barreau à double voie de Thiviers à Saint-Yrieix et prévoit le doublement
+  jusqu’à Nexon. Saint-Yrieix devient un nœud de collecte, de correspondance
+  et de déviation entre Périgueux, Limoges et Brive.
+date_divergence: "1870-06-16"
+precision_date: jour
+lieux_divergence:
+  - nom: "Hôtel de Roquelaure, ministère des Travaux publics, Paris"
+    latitude: 48.8573
+    longitude: 2.32484
+    commune: Paris
+    pays: France
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Au XIXe siècle, la liaison ferroviaire Périgueux–Saint-Yrieix–Limoges est construite d’emblée comme une grande ligne à voie normale intégrée au réseau principal du Paris-Orléans.
+  Le 16 juin 1870, le mémoire de l’ingénieur Jules Borie convainc le ministère
+  des Travaux publics d’ajouter un barreau à double voie normale de Thiviers
+  à Saint-Yrieix au chantier de Limoges à Brive, avec une double voie sur le
+  tronc commun jusqu’à Nexon. Retardé par la guerre, le barreau ouvre en 1878.
+  Il permet aux wagons de passer d’une ligne à l’autre sans transbordement
+  et fait de Saint-Yrieix un point de collecte et de correspondance.
+  L’artère directe par Uzerche capte les express en 1893. La gare arédienne
+  reste utile aux trains régionaux et aux déviations, même après la dépose
+  de la seconde voie vers Thiviers. En 2025, la valeur de cet itinéraire
+  de secours complique encore le partage des coûts entre l’État et la Région.
 notes_conception: Faire de Saint-Yrieix le nœud du triangle Limoges–Brive–Périgueux.
 publication:
   format: scenario
@@ -19,16 +38,53 @@ classement:
   classe: V
   periode: Second Empire, Commune et Troisième République
   plausibilite: historique
-  echelle: locale
+  echelle: regionale
   dominantes:
-  - politique
+  - infrastructurelle
+  - economique
+  - sociale
   - institutionnelle
   tonalites:
   - ambigue
+editorial:
+  question_centrale: >-
+    Qui doit payer pour un nœud ferroviaire dont les habitants dépendent chaque
+    jour et dont le grand réseau a surtout besoin quand sa ligne principale ferme ?
+  singularite: >-
+    Les mêmes voies sont suivies des wagons de grain de Marguerite Rouchon
+    aux prises de service de l’aide-soignante Élodie Veyrinas. À chaque époque,
+    une décision de tracé ou d’horaire change qui peut vendre, travailler ou
+    rentrer chez soi à temps.
+  conflit_structurant: >-
+    Les communes veulent des horaires qui desservent les bourgs, tandis que le
+    gestionnaire réserve des créneaux aux travaux et aux déviations du grand axe.
+    La Région et l’État doivent répartir le coût des voies entre ces usages.
+  motifs:
+  - empire-des-flux
+  - centre-contre-peripherie
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - la-gare-est-du-bon-cote
+  - le-decret-herriot-oublie-saint-yrieix
 entites:
+  personnages:
+  - jules-borie
+  - jeanne-rouffignac
+  - auguste-teyssandier
+  - marguerite-rouchon
+  - berthe-rouchon
+  - francois-lachaud-cheminot
+  - renee-lachaud
+  - emile-fonlup
+  - jean-fonlup
+  - agnes-meyrou
+  - maud-fonlup
+  - elodie-veyrinas
+  personnages_libres:
+  - Martial Rouffignac
+  - Céline Lachaud
+  - Lucien Vialard
   organisations:
   - compagnie-du-chemin-de-fer-de-paris-a-orleans
   - compagnie-du-chemin-de-fer-grand-central-de-france
