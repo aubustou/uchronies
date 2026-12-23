@@ -1,0 +1,8 @@
+schema_version: 1
+slug: koguryo
+nom: Koguryo
+type: etat
+alias:
+- Goguryeo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Koguryo

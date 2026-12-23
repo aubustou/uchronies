@@ -15,8 +15,8 @@ premisse_complete: >-
   politiquement chinoise possible. Les empereurs doivent compter avec une théocratie taoïste enracinée, refuge des dissidents et
   partenaire indispensable des puissances qui veulent traverser l’intérieur du pays.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: I
@@ -34,3 +34,48 @@ relations:
   variantes: []
   scenarios_apparentes: []
 apport_original: Faire d’un État religieux taoïste minoritaire une tradition chinoise concurrente plutôt qu’une parenthèse vaincue.
+entites:
+  organisations:
+  - voie-des-maitres-celestes
+  - etat-de-hanzhong-taoiste
+  - conseil-de-nanzheng
+  - han-orientaux
+  - royaume-de-wei
+  - royaume-de-shu
+  - royaume-de-wu
+  - dynastie-jin-265-420
+  - qin-anterieurs
+  - dynastie-wei-du-nord
+  - dynastie-wei-de-l-ouest
+  - dynastie-zhou-du-nord
+  - dynastie-liang
+  - dynastie-chen
+  - dynastie-sui
+  - dynastie-tang
+  - koguryo
+  - tuoba
+  - di-peuple
+  - royaumes-merovingiens
+  - francs
+  lieux:
+  - hanzhong
+  - nanzheng
+  - col-de-yangping
+  - wudu
+  - guanzhong
+  - province-de-yi
+  - shu-region
+  - chengdu
+  - monts-qinling
+  - monts-daba
+  - chang-an
+  - jiankang
+  - han-riviere-chine
+  - wei-riviere-chine
+  - fei-riviere
+  - yangzi-jiang
+  - tibet
+  - paris
+  - france-territoire
+  lieux_libres:
+  - Relais de Bao

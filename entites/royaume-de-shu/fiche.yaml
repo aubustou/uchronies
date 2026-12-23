@@ -1,0 +1,9 @@
+schema_version: 1
+slug: royaume-de-shu
+nom: Royaume du Shu Han
+type: etat
+alias:
+- Shu Han
+- Han du Shu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Royaume_de_Shu

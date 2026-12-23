@@ -1,0 +1,10 @@
+schema_version: 1
+slug: voie-des-maitres-celestes
+nom: Voie des Maîtres célestes
+type: mouvement
+alias:
+- Maîtres célestes
+- École des cinq boisseaux de riz
+qualite: Tradition taoïste qui gouverne le bassin après 215 dans le récit
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89cole_des_cinq_boisseaux_de_riz

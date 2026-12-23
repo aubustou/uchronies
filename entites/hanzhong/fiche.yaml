@@ -1,0 +1,9 @@
+schema_version: 1
+slug: hanzhong
+nom: Hanzhong
+type: lieu
+alias:
+- Bassin de Hanzhong
+qualite: Bassin du haut Han entre les Qinling et les monts Daba
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hanzhong

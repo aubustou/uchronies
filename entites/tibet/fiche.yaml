@@ -1,0 +1,7 @@
+schema_version: 1
+slug: tibet
+nom: Tibet
+type: lieu
+qualite: Région du plateau tibétain évoquée par analogie dans le titre
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tibet

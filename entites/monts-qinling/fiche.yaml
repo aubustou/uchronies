@@ -1,0 +1,8 @@
+schema_version: 1
+slug: monts-qinling
+nom: Monts Qinling
+type: lieu
+alias:
+- Qinling
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Monts_Qinling

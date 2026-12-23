@@ -1,0 +1,9 @@
+schema_version: 1
+slug: royaume-de-wu
+nom: Royaume de Wu
+type: etat
+alias:
+- Wu oriental
+- Wu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Royaume_de_Wu

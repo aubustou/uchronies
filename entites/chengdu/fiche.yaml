@@ -1,0 +1,7 @@
+schema_version: 1
+slug: chengdu
+nom: Chengdu
+type: lieu
+qualite: Capitale de Liu Bei et du Shu Han
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chengdu

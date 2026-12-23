@@ -1,0 +1,9 @@
+schema_version: 1
+slug: royaume-de-wei
+nom: Royaume de Wei
+type: etat
+alias:
+- Cao Wei
+- Wei
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Royaume_de_Wei

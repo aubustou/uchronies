@@ -1,0 +1,8 @@
+schema_version: 1
+slug: dynastie-tang
+nom: Dynastie Tang
+type: etat
+alias:
+- Tang
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dynastie_Tang

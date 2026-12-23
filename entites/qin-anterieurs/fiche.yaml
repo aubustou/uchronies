@@ -1,0 +1,8 @@
+schema_version: 1
+slug: qin-anterieurs
+nom: Qin antérieurs
+type: etat
+alias:
+- Qin antérieur
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Qin_ant%C3%A9rieur
