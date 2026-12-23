@@ -28,8 +28,8 @@ notes_conception: >-
 
   La conclusion conserve l’hostilité personnelle sans annuler la réussite artistique : Cruise et Dupontel reconnaissent la valeur du film, mais chacun demeure convaincu que l’autre a failli le détruire.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -58,8 +58,20 @@ entites:
     - Albert Dupontel
     - Robin Williams
     - Tom Cruise
-  organisations_libres:
-    - Warner Independent Pictures
+  organisations:
+    - warner-independent-pictures
+    - warner-bros
+    - directors-guild-of-america
+    - france
+    - etats-unis
+  lieux:
+    - los-angeles
+    - skid-row-los-angeles
+    - burbank
+    - californie
+    - paris
+  lieux_libres:
+    - Wilshire Boulevard
 relations:
   variantes: []
   scenarios_apparentes: []

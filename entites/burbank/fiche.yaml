@@ -1,0 +1,7 @@
+schema_version: 1
+slug: burbank
+nom: Burbank
+type: lieu
+qualite: Ville de l’agglomération de Los Angeles qui abrite les studios Warner Bros.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Burbank_(Californie)

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: warner-independent-pictures
+nom: Warner Independent Pictures
+type: entreprise
+alias:
+  - WIP
+qualite: Division de Warner Bros. consacrée aux films de production ou de diffusion indépendante
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Warner_Independent_Pictures
+  wikidata: Q2698248

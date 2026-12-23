@@ -1,0 +1,7 @@
+schema_version: 1
+slug: skid-row-los-angeles
+nom: Skid Row
+type: lieu
+qualite: Quartier du centre de Los Angeles qui concentre des services d’aide aux personnes sans abri
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Skid_Row_(Los_Angeles)

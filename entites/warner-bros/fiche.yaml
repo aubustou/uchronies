@@ -1,0 +1,11 @@
+schema_version: 1
+slug: warner-bros
+nom: Warner Bros.
+type: entreprise
+alias:
+  - Warner Bros. Entertainment
+  - Warner Brothers
+qualite: Studio américain qui crée Warner Independent Pictures et reprend l’exploitation de son catalogue
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Warner_Bros.
+  wikidata: Q126399
