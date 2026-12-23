@@ -51,6 +51,17 @@ classement:
     - sociale
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Que reste-t-il d’une école de prêtres lorsque les élèves qu’elle a formés
+    contestent ses revenus et que la Révolution disperse ses biens ?
+  singularite: >-
+    De la rente en seigle de 1564 aux leçons privées de 1796, le récit suit
+    ce que deux siècles d’écriture permettent à un bourg de lire, de compter
+    et de contester.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
 relations:
   variantes: []
   scenarios_apparentes: []
@@ -58,6 +69,10 @@ entites:
   personnages:
     - francois-de-caumont-de-montbayen
     - leonard-du-breuil-de-sauviat
+    - pierre-vigier-de-sauviat
+    - annet-cheneviere-de-sauviat
+    - leonarde-negrier-de-sauviat
+    - francois-faure-de-moissannes
     - martial-faure-de-sauviat
     - marguerite-fayolle-de-peyramont
     - etienne-salagnac-de-sauviat
