@@ -9,6 +9,10 @@ resume: >-
   terres dont le revenu a payé leurs leçons.
 date_divergence: '1564-11-11'
 precision_date: jour
+lieux_divergence:
+  - nom: Bourg de Sauviat, Limousin
+    latitude: 45.9061
+    longitude: 1.6089
 source_idee:
   type: originale
   auteur: moi
@@ -51,6 +55,12 @@ relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+    - francois-de-caumont-de-montbayen
+    - leonard-du-breuil-de-sauviat
+    - martial-faure-de-sauviat
+    - marguerite-fayolle-de-peyramont
+    - etienne-salagnac-de-sauviat
   organisations:
     - france
     - eglise-catholique

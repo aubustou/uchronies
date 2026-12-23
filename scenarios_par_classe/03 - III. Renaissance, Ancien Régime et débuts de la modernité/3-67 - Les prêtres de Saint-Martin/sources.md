@@ -7,3 +7,5 @@
 
 - La loi du 3 brumaire an IV, 25 octobre 1795, organise l’instruction publique à l’échelle cantonale. L’affectation de la salle, la désignation de Salagnac et les leçons du soir relèvent de la fiction. [Texte publié dans le Moniteur universel du 11 brumaire an IV, Gallica / BnF](https://irel.ephe.psl.eu/sites/default/files/2026-08/laicite-1795-1102-moniteur.pdf)
 - La donation du 11 novembre 1564, les montants, les effectifs, les personnages de l’école et la vente de la métairie en 1792 sont propres au récit. Lecler documente la vente historique d’un autre bien, le presbytère, en 1800.
+
+- Le repère choisi désigne le bourg, près de l’église. La maison de la donation n’a pas d’emplacement documenté. [Office de tourisme de Noblat, place de l’église](https://www.cirkwi.com/fr/point-interet/5797775-table-de-pique-nique-a-cote-de-l-eglise)

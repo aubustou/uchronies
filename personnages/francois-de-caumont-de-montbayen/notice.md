@@ -1,0 +1,1 @@
+En 1560, François de Caumont, chevalier et vicomte de Montbayen, présente un titulaire pour une vicairie de l’église de Sauviat. La donation qui ouvre le récit est fictive. [André Lecler, notice de Sauviat](https://www.cghml.com/Recherche-par-commune/87/87190/370)
