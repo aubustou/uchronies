@@ -649,21 +649,23 @@ lit à haute voix.
 
 ## L'école prévue par la loi
 
-La Convention adopte le 3 brumaire an IV, 24 octobre 1795, la loi sur
+La Convention adopte le 3 brumaire an IV, 25 octobre 1795, la loi sur
 l'instruction publique dite loi Daunou, qui prévoit une ou plusieurs
 écoles primaires par canton. Des jurys examinent les candidats, que
 l'administration du département nomme sur présentation municipale.
 On enseigne la lecture, l'écriture, le calcul et la morale républicaine.
 Le système repose largement sur la rétribution des élèves et sur la
-mise à disposition d'un logement ou de son équivalent.
-[Décret sur l'instruction publique du 3 brumaire an IV](https://education.persee.fr/doc/inrp_0000-0000_1992_ant_5_1_1726)
+mise à disposition d'un logement ou de son équivalent. L'administration
+municipale peut dispenser un quart des élèves de la rétribution pour cause
+d'indigence.
+[Décret sur l'instruction publique du 3 brumaire an IV](https://irel.ephe.psl.eu/sites/default/files/2026-08/laicite-1795-1102-moniteur.pdf)
 
 Le canton de Sauviat demande que l'une de ses écoles soit installée dans
 la maison basse. Le conseil de la commune fournit l'inventaire et
 s'engage à payer l'entretien d'une pièce s'il peut en disposer. Les
 autres communes veulent savoir qui fournira le bois. Elles ont leurs
 propres candidats. Sauviat accepte d'entretenir la salle avec les recettes
-de la commune. Le maître devra vivre des rétributions des familles. L'accord
+de la commune. Le maître devra vivre des rétributions des familles. Les familles dispensées compteront dans les listes de la classe. L'accord
 suffit pour que le dossier remonte au département avec l'inventaire. La commune
 obtient l'usage provisoire de la pièce et propose Salagnac. Il apporte au jury
 quatre années de registres pour montrer ce qu'il peut enseigner à un élève
