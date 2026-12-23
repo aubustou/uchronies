@@ -707,9 +707,14 @@ son chargement. Le diacre ignore comme elle leur religion.
 Théodora fait apporter l’acte de vente en grec. Les témoins voient qu’il concerne
 l’étoffe. Le diacre note en latin que le livre est distinct de la marchandise. Pour
 parvenir à ce résultat très simple, il faut lui donner pour examen le texte que sa
-présence dans le magasin rend dangereux. L’intendant entend les trois hommes, garde le
-livre et permet à Théodora de faire emmener le tissu sous caution. Le marchand peut être
-payé, si les clients de Théodora retirent leurs commandes.
+présence dans le magasin rend dangereux. L’intendant entend les trois hommes. Il conserve le livre et envoie le relevé de
+l’évêché au gouverneur. Les témoins peuvent attester ce qu’ils ont vu à l’ouverture,
+aucun ne peut dire où le livre a été glissé dans la balle. Pour garder l’étoffe, il
+faudrait louer un magasin et répondre de sa valeur au marchand. L’intendant réclame à
+Théodora un garant qui s’engage à payer cette valeur si le gouverneur ordonne la saisie.
+Martha obtient l’engagement d’un teinturier du quartier contre une avance sur la vente.
+Théodora peut faire livrer ses clients et payer le marchand. Si la saisie est ordonnée,
+la somme due au teinturier excédera ce qu’elle aura touché sur la vente.
 
 Dans le reçu qu’elle obtient, le nom de l’expéditeur est mal transcrit. Théodora vient
 le faire corriger. Il lui faut un nom lisible pour imputer au fournisseur ce que le
@@ -768,8 +773,8 @@ un acte qu’un magistrat voudra entendre, si celui-ci reconnaît l’assemblée
 mandat.
 
 Théodora fait couper les premières longueurs du tissu à l’ouverture du magasin. Elle a
-perdu neuf jours et dû emprunter pour régler la caution. Martha connaît la famille qui
-prête et a négocié l’échéance en grec. On ignore toujours à qui allait le cahier. Le
+perdu neuf jours. Martha a négocié avec le teinturier le délai de paiement de l’avance,
+qui arrive à échéance avant la fin de l’enquête. On ignore toujours à qui allait le cahier. Le
 fournisseur d’Antioche aura le temps d’apprendre qu’on le cherche avant que Théodora
 sache s’il pourra reprendre ses livraisons. La caution court jusqu’à ce que l’intendant
 trouve un répondant ou rende l’acte.
