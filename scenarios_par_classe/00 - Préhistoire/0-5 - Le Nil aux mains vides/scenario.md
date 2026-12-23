@@ -77,6 +77,20 @@ de vingt-cinq unités mobilisables. Une récolte de quatre-vingt-cinq réduit ce
 excédent à dix. La récolte baisse moins vite que la marge politique. Ces nombres
 illustrent un mécanisme ; ils ne sont pas des rendements reconstitués.
 
+Étendre la surface cultivée paraît la réponse la plus directe. La vallée garde
+des marges, et le delta offre chaque année des terres neuves. Mais une parcelle
+gagnée ne se limite pas à une crue reçue : il faut endiguer, drainer les terres
+basses, conduire l'eau vers les champs que le fleuve n'atteint pas, fonder un
+hameau, y déplacer des bêtes et des semences. Le delta se paie en travaux de
+drainage et en fièvres ; les bassins de la vallée, en digues et en canaux que
+plusieurs villages doivent entretenir ensemble. Ces chantiers consomment
+précisément le travail et le grain qu'ils devraient rendre. La branche retient
+donc une extension réelle mais lente, absorbée par la croissance des communautés
+et par les prélèvements, plutôt qu'un défrichement massif qu'un surplus
+disponible aurait pu financer. C'est la même contrainte que pour le fumier :
+la terre supplémentaire existe, mais sa mise en culture est un investissement
+que les chefs doivent nourrir avant d'en percevoir le produit.
+
 ## Ce que personne ne sait
 
 Les premiers cultivateurs ne comparent pas leur terre à celle d'un autre

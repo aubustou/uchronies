@@ -34,7 +34,8 @@ La baisse retenue est modérée et hétérogène. L'exemple de cent unités de
 récolte, puis quatre-vingt-cinq, avec soixante-quinze unités nécessaires,
 est un exemple arithmétique fictif. Il n'est ni une mesure des rendements
 égyptiens ni une estimation de leur diminution. Les adaptations agronomiques
-sont des extrapolations matérielles, sans calendrier d'innovation attesté.
+et l'extension des surfaces cultivées sont des extrapolations matérielles,
+sans calendrier d'innovation attesté.
 
 Le Porteur des Deux Rives, Hori, Tia, Seneb, Philôn, Lucius Atilius Rufus,
 Démétrios de Massalia et Taèsis sont des personnages inventés. Leurs noms
