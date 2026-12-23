@@ -5,3 +5,6 @@ type: institution
 alias:
 - Lister Institute of Preventive Medicine
 qualite: Institut britannique de médecine préventive.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Institut_Lister
+  wikidata: Q1149028
