@@ -87,10 +87,10 @@ d'annoncer à Churchill que son adresse politique changera.
 
 # II. 1940 — Le prix du passage
 
-## À Chequers, chacun conserve un moyen de pression
+## À Downing Street, chacun conserve un moyen de pression
 
-Le 7 août, Churchill et de Gaulle signent à Chequers un accord qui conserve
-l'essentiel des dispositions de la négociation historique. Les Britanniques
+Le 7 août, Churchill et de Gaulle échangent leurs signatures à Downing Street.
+L’accord, dit de Chequers, conserve l’essentiel des dispositions historiques. Les Britanniques
 entretiennent les forces françaises volontaires et leur fournissent des
 moyens. Les dépenses sont comptabilisées comme avances. La partie française
 garde le commandement de ses hommes sous la direction stratégique alliée. Une
@@ -617,8 +617,8 @@ cette liberté. Les arrangements sur la poursuite temporaire des essais après
 l'indépendance procurent aux militaires un délai que les préoccupations
 sanitaires locales ne peuvent guère raccourcir.
 
-Rentré en Arabie après la guerre, St John Philby meurt en 1960, alors que le
-projet français de dissuasion devient tangible. Sa qualité de conseiller et
+Rentré en Arabie après la guerre, St John Philby meurt à Beyrouth le 30
+septembre 1960, alors que le projet français de dissuasion devient tangible. Sa qualité de conseiller et
 ses démêlés avec Londres le rendent commode à citer dans les discours après sa
 mort. Le général, lui, se souvient du jour où le roi a tenu la promesse de
 Philby tout en le laissant partir vers son arrestation. Il refuse un projet de

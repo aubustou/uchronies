@@ -68,6 +68,11 @@ entites:
     - gamal-abdel-nasser
     - guy-mollet
     - pierre-messmer
+    - georges-pompidou
+    - frederic-joliot-curie
+    - houari-boumediene
+    - pierre-koenig
+    - francois-darlan
   personnages_libres:
     - Abdallah Souleiman
     - Saoud ben Abdelaziz Al Saoud
@@ -152,6 +157,7 @@ entites:
     - tchad
     - uss-murphy-dd-603
     - uss-quincy-ca-71
+    - washington
     - yalta
   lieux_libres:
     - Rue de la République, Marseille
