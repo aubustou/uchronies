@@ -57,9 +57,11 @@ et [historique industriel de Stanlow](https://www.eetfuels.com/history/).
 Le 17 novembre 1942, dans une salle d’essais de l’Institut Lister, au
 bord de la Tamise à Londres, Martin et Synge passent une seconde fois
 le même mélange de deux solvants volatils. Ils ont réservé ces quelques
-jours entre deux déplacements professionnels. À Leeds, les travaux sur les
-protéines reprennent dès leur retour. À Londres, l’Institut leur prête
-une paillasse et l’usage d’un atelier en échange d’une démonstration.
+jours en demandant à leur laboratoire de Leeds de reprendre certains essais
+sur les protéines pendant leur absence. Dans l’histoire établie, Synge ne
+rejoint l’Institut Lister qu’en 1943. Dans cette branche, il y entre en
+visiteur. L’Institut veut savoir si le principe exposé en 1941 peut servir à
+examiner ses propres solvants et prête une paillasse pour la démonstration.
 
 Cette fois, l’azote qui traverse la colonne entraîne les deux corps à des
 vitesses distinctes. Le liquide retenu sur le support diffère de celui
