@@ -3,10 +3,10 @@ numero: "0-5"
 slug: le-nil-aux-mains-vides
 titre: Le Nil aux mains vides
 resume: >-
-  Dès le Néolithique, les crues du Nil déposent des limons moins fertilisants :
-  l'Égypte demeure unifiée par son fleuve, mais son moindre surplus agricole
-  transforme l'État pharaonique, ses rapports avec ses voisins et la
-  Méditerranée.
+  Vers 6000 av. J.-C., le Nil dépose des limons moins fertilisants sans perdre
+  ses crues. L'Égypte s'unifie, mais ses réserves limitées contraignent les
+  rois et leurs conquérants. Jusqu'en 200, le manque de surplus déplace le
+  poids du ravitaillement méditerranéen vers d'autres terres et les ports gaulois.
 date_divergence: '-6000'
 precision_date: annee
 lieux_divergence:
@@ -35,10 +35,11 @@ notes_conception: >-
   rendements, qui transforme la civilisation égyptienne, d'un appauvrissement
   majeur, susceptible de modifier jusqu'à l'apparition des premières dynasties.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
+  date_revision: '2026-12-23'
 classement:
   classe: '0'
   periode: Préhistoire
@@ -51,6 +52,55 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: Qui décide du grain disponible quand la récolte suffit à vivre mais nourrit mal les ambitions du pouvoir ?
+  singularite: >-
+    Une Égypte unifiée et durable malgré des limons moins généreux : la réserve
+    de semence limite les chantiers et les conquêtes, puis déplace les charges
+    du ravitaillement jusqu'aux ports du futur territoire français.
+  conflit_structurant: >-
+    Les pouvoirs veulent mobiliser le surplus ; les intermédiaires protègent
+    la récolte suivante tout en faisant de cette protection une dépendance.
+  motifs:
+    - empire-des-flux
+entites:
+  personnages:
+    - porteur-des-deux-rives
+    - hori-intendant-du-nil
+    - tia-du-grenier
+    - seneb-scribe-du-domaine
+    - philon-negociant-du-delta
+    - lucius-atilius-rufus-du-nil
+    - demetrios-de-massalia
+    - taesis-gardienne-du-domaine
+  personnages_libres: []
+  organisations:
+    - egypte-pharaonique
+    - empire-romain
+  organisations_libres: []
+  lieux:
+    - nil
+    - memphis
+    - nubie
+    - levant
+    - haute-egypte
+    - moyenne-egypte
+    - delta-du-nil
+    - egypte-romaine
+    - alexandrie
+    - rome-ville
+    - sicile
+    - marseille
+    - rhone
+    - gaule
+    - italie
+    - afrique
+    - mediterranee
+  lieux_libres: []
+apport_original: >-
+  Le récit suit les coûts du stockage, de l'amendement et du transport plutôt
+  qu'une disparition de l'Égypte. Ses règlements, personnages et chronologies
+  alternatives sont explicitement fictifs ; son état final précède la France.
 relations:
   variantes: []
   scenarios_apparentes: []
