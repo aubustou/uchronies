@@ -5,3 +5,6 @@ type: entreprise
 alias:
 - NPCIL
 qualite: Exploitant nucléaire public indien, maître d’ouvrage du projet de Jaitapur.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nuclear_Power_Corporation_of_India
+  wikidata: Q1617434

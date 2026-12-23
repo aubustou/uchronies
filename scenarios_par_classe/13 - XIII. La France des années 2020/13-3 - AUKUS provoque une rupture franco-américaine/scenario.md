@@ -304,7 +304,7 @@ part importante de la population récuse politiquement. Lorsque le ministère de
 demande des emprises supplémentaires, les élus locaux instruisent ce dossier en ayant
 sous les yeux la liste des discussions sur l’avenir du territoire que Paris a ajournées.
 [Rapport du Conseil d’État sur la
-souveraineté](https://www.vie-publique.fr/files/rapport/pdf/295786.pdf#page=413)
+souveraineté](https://www.conseil-etat.fr/content/download/217861/file/souverainete_2024_web.pdf#page=413)
 
 À Nouméa, l’administration propose d’abord une extension rapide de la capacité d’accueil
 militaire sur des terrains déjà affectés à l’État. Le chiffrage oublie les accès qui
@@ -727,7 +727,7 @@ Conseil de l’Atlantique Nord.
 À Canberra, des échanges sur les incidents en mer et la sécurité civile aboutissent en
 2041 à une notification mutuelle de certaines activités autour des collectivités
 françaises du Pacifique. L’accord laisse à l’Australie la conduite de son programme de
-sous-marins et à la France ses choix militaires. Paris nomme enfin un ambassadeur. Dans
+sous-marins et à la France ses choix militaires. Paris nomme enfin une ambassadrice. Dans
 le dossier de passation, le chargé d’affaires relève que les équipes ont de fait négocié
 des escales et des secours pendant vingt ans. Le premier déplacement de la nouvelle
 ambassadrice l’emmène dans un centre de secours dont les deux pays partagent désormais
