@@ -736,7 +736,10 @@ Fauroux, avant de quitter le dépôt, a fait conserver l’étiquette
 d’origine. Il y a ajouté le jour où l’avion est arrivé et
 le jour où il a cessé de voler.
 
-Dans la réponse que Lavigne expédie de Paris, la colonne des
-livraisons est la plus facile à totaliser. Elle vérifie une
-dernière fois les trois feuilles jointes, les replie et ferme
-l’enveloppe. Elle y a laissé le temps qu’il faut pour les lire.
+À Toulouse, Lavigne ouvre une dernière fois le carton. Le
+chiffre de douze suffit au service qui règle les marchés. Elle
+souligne la date sur l’état de mai, car un lecteur qui prendrait
+les quatre avions disponibles ce soir-là pour quatre équipages
+de réserve comprendrait mal pourquoi Arvieux renonce ensuite
+à certaines missions. Elle replie les trois feuilles et adresse
+la réponse au bureau parisien qui lui a écrit.
