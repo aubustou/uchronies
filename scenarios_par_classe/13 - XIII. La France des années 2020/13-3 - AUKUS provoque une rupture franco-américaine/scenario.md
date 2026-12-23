@@ -470,6 +470,13 @@ site, obtenir les autorisations du régulateur indien et négocier sa responsabi
 les fournisseurs. Les premières grosses dépenses françaises dépendent de ces décisions
 successives.
 
+À New Delhi, le ministère des Finances demande à NPCIL de chiffrer deux retards
+séparément. Si le chantier civil indien prend une année de plus, l’exploitant devra
+payer le stockage de pièces déjà livrées. Si le fournisseur français livre en retard,
+NPCIL veut pouvoir retenir une partie du paiement. Les banques demandent que ces écarts
+soient constatés par un expert accepté par les deux parties. La négociation tient ainsi
+la première commande ferme à distance des quatre unités encore en option.
+
 Le gouvernement indien maintient ses projets conduits avec la Russie et exige que les
 équipements français puissent être entretenus par du personnel qu’il emploie. Des
 responsables américains l’accusent de jouer sur plusieurs tableaux alors que des
