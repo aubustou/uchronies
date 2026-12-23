@@ -3,7 +3,7 @@
 - Musée national slovaque, [Le retour tragique de Milan Rastislav Štefánik](https://www.snm.sk/muzeum-online/blog-muzeum-online/nove?clanok=milan-rastislav-stefanik-general-osloboditel-tragicky-navrat-do-oslobodenej-vlasti). Photographies du départ de Campoformido, du Caproni et du site de l’accident.
 - Centre littéraire slovaque, [La mort de Štefánik, témoignages et pièces d’enquête](https://www.litcentrum.sk/node/246593). Les documents permettent de situer l’accident, dont la cause reste incertaine.
 - Institut d’histoire militaire slovaque, [Le Caproni, son équipage et les circonstances du vol, p. 391 du PDF](https://www.vhu.sk/data/att/59f/15554.306dc6.pdf#page=391).
-- Bratislava-Vajnory, [Repères historiques de l’ancien aérodrome](https://www.new.vajnory.sk/vajnorske-naj). La municipalité l’identifie comme la destination prévue du vol. Les coordonnées de la fiche repèrent le [site de l’ancien aérodrome](https://www.geonames.org/8533144/vajnory-airport) et le [mémorial de l’accident](https://poi.oma.sk/w495722401). Le point d’atterrissage imaginé sur le terrain reste indéterminé.
+- Bratislava-Vajnory, [Repères historiques de l’ancien aérodrome](https://www.new.vajnory.sk/vajnorske-naj). La municipalité l’identifie comme la destination prévue du vol. Les coordonnées de la fiche repèrent le [site de l’ancien aérodrome](https://www.geonames.org/8533144/vajnory-airport.html) et le [mémorial de l’accident](https://poi.oma.sk/w495722401). Le point d’atterrissage imaginé sur le terrain reste indéterminé.
 
 ## La Première République et la crise de 1938–1939
 
