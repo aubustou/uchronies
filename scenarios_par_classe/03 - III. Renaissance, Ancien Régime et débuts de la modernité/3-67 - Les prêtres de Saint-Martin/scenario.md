@@ -21,10 +21,10 @@ se servir des livres de la maison pour contester les droits qu'elle perçoit.
 
 Sauviat, aujourd'hui Sauviat-sur-Vige, relève du diocèse de Limoges. Lecler
 décrit un prieuré-cure sous le patronage de saint Martin de Tours, lié à
-Saint-Léonard depuis le Moyen Âge. En 1560, François de Caumont, seigneur de
-Sauviat, présente un titulaire pour une vicairie de l'église. Ce droit,
-attaché à une fondation particulière, se distingue de la nomination à la
-cure, qui revient au prieur de Saint-Léonard. [Dictionnaire de Lecler, notice de Sauviat](https://www.cghml.com/Recherche-par-commune/87/87190/370)
+Saint-Léonard depuis le Moyen Âge. En 1560, François de Caumont, vicomte de
+Montbayen, présente un titulaire pour une vicairie de cette église. Le prieur
+de Saint-Léonard garde la nomination à la cure. Le droit de présentation de
+Caumont fournit le point d'appui historique de la donation imaginée ici. [Dictionnaire de Lecler, notice de Sauviat](https://www.cghml.com/Recherche-par-commune/87/87190/370)
 
 Dans les paroisses du diocèse, des groupes de prêtres séculiers assurent
 notamment des messes fondées pour les morts. Les communautés marchoises
@@ -661,12 +661,13 @@ mise à disposition d'un logement ou de son équivalent.
 Le canton de Sauviat demande que l'une de ses écoles soit installée dans
 la maison basse. Le conseil de la commune fournit l'inventaire et
 s'engage à payer l'entretien d'une pièce s'il peut en disposer. Les
-autres communes veulent savoir qui prend le bois et le salaire sur
-lui. Elles ont leurs propres candidats. Le dossier passe au département.
-La commune obtient une affectation provisoire de la salle et propose
-Salagnac. Son examen porte sur ses capacités d'instituteur, et il
-emporte avec lui la preuve des écritures qu'il tient depuis quatre ans.
-Les bancs de Saint-Martin reprennent place sous une autorité nouvelle.
+autres communes veulent savoir qui fournira le bois. Elles ont leurs
+propres candidats. Sauviat accepte d'entretenir la salle avec les recettes
+de la commune. Le maître devra vivre des rétributions des familles. L'accord
+suffit pour que le dossier remonte au département avec l'inventaire. La commune
+obtient l'usage provisoire de la pièce et propose Salagnac. Il apporte au jury
+quatre années de registres pour montrer ce qu'il peut enseigner à un élève
+qui sortira du banc sans poursuivre ses études.
 
 ## Deux heures à part
 
@@ -737,10 +738,10 @@ longtemps du grain versé par des familles dont les fils quittent le banc
 aux semailles. Les prêtres ouvrent une voie à des enfants qui peuvent
 ensuite leur demander de justifier chaque sac.
 
-La Révolution emploie les hommes formés dans la maison et disperse les
-revenus qui leur paient la leçon. Elle donne au bourg des registres que
-plusieurs habitants savent lire et des terres vendues que peu peuvent
-acheter. À la Saint-Martin de 1796, l'instituteur a encore la clef de
+Les nouveaux registres du bourg emploient des hommes que Saint-Martin a
+formés. La vente de la métairie transfère le revenu qui les avait entretenus
+comme élèves. Les familles qui le versent encore peuvent lire le montant
+du fermage, même quand elles ne peuvent réunir de quoi acheter la terre. À la Saint-Martin de 1796, l'instituteur a encore la clef de
 la salle. Le latin se lit ailleurs, dans une pièce dont le marchand reçoit
 le loyer en leçons pour son fils. Au bout de la table, un garçon s'exerce sur le
 verso d'une page qui porte toujours, de l'autre côté, ce que rapporte
