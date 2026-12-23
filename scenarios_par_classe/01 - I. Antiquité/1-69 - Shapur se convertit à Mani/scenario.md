@@ -277,7 +277,7 @@ profitent de la séance pour faire enregistrer leurs propres titres.
 
 ## Le fils et le frère
 
-Vers 272, Hormizd hérite d’un palais où les clientèles de Shapur se surveillent. Il
+En 271, Hormizd hérite d’un palais où les clientèles de Shapur se surveillent. Il
 maintient les instructions en cours et se garde de prendre la place de son père parmi
 les auditeurs en public. Son règne est bref. Quand Bahram lui succède, Kirdir obtient
 que les chefs du culte familial reprennent certaines préséances à la cour. Il fait
