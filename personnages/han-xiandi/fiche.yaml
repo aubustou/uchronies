@@ -1,0 +1,12 @@
+schema_version: 1
+slug: han-xiandi
+nom: Han Xiandi
+fictif: false
+qualite: Dernier empereur des Han orientaux
+naissance: 0181
+mort: '0234'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Han_Xiandi
+alias:
+- Empereur Xian
+- Liu Xie

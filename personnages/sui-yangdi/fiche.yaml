@@ -1,0 +1,12 @@
+schema_version: 1
+slug: sui-yangdi
+nom: Sui Yangdi
+fictif: false
+qualite: Empereur des Sui qui lance les expéditions contre le Koguryo
+naissance: 0569
+mort: 0618
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sui_Yangdi
+alias:
+- Empereur Yang
+- Yang Guang

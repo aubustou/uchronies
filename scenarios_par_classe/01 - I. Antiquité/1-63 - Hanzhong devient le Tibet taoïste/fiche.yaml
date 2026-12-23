@@ -2,18 +2,32 @@ schema_version: 2
 numero: "1-63"
 slug: hanzhong-devient-le-tibet-taoiste
 titre: Hanzhong devient le Tibet taoïste
-resume: En 215, Cao Cao échoue à soumettre Zhang Lu ; Hanzhong devient une théocratie taoïste durable entre les dynasties chinoises.
-date_divergence: '0215'
+resume: >-
+  En 215, l’alerte d’un veilleur au col de Yangping fait échouer l’attaque nocturne
+  de Cao Cao. Les Maîtres célestes gardent Hanzhong et négocient jusqu’aux Tang
+  le maintien de leurs juges et de leurs registres en échange du passage et du tribut.
+date_divergence: "0215"
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  La campagne de Cao Cao contre Zhang Lu échoue et les Maîtres célestes conservent Hanzhong. Leur petit État ne conquiert pas la
-  Chine : il survit, négocie avec les dynasties et perfectionne ses communautés religieuses, ses registres et ses formes de
-  gouvernement. Après trois siècles, il devient impossible de soutenir que l’État impérial confucéen est la seule forme
-  politiquement chinoise possible. Les empereurs doivent compter avec une théocratie taoïste enracinée, refuge des dissidents et
-  partenaire indispensable des puissances qui veulent traverser l’intérieur du pays.
+  Avertis à temps par un veilleur, les défenseurs de Zhang Wei gardent le col de
+  Yangping. Cao Cao replie son armée et Zhang Lu se maintient à Nanzheng. Entre
+  les Wei et le Shu, puis face aux dynasties qui réunifient la Chine, la vallée
+  échange grain, relais et droits de passage contre la maîtrise de ses foyers.
+  L’arrivée de réfugiés pousse le conseil à distinguer le rôle civil du registre
+  religieux, tandis que libateurs et familles de notables se partagent les
+  réserves, les charges et la justice. En 618, les envoyés des Tang doivent
+  régler les traversées d’un batelier et garantir les dettes des Sui pour
+  obtenir la relève de leurs courriers. La cour proclame le rattachement du
+  bassin, dont les habitants continuent à relever de juges locaux.
+lieux_divergence:
+  - nom: "Ancien col de Yangping, secteur de Wuhou (Shaanxi)"
+    commune: Wuhou, district de Mian
+    pays: Chine
+    latitude: 33.15
+    longitude: 106.61
 publication:
   format: scenario
   statut: publie
@@ -24,17 +38,58 @@ classement:
   plausibilite: historique
   echelle: regionale
   dominantes:
+  - institutionnelle
   - religieuse
   - politique
-  - institutionnelle
+  - infrastructurelle
   tonalites:
   - ambigue
-  - epique
+editorial:
+  question_centrale: >-
+    Comment une vallée taoïste conserve-t-elle ses juges et ses registres quand
+    les dynasties qui l’entourent prétendent toutes gouverner le même empire ?
+  singularite: >-
+    De l’alerte d’un veilleur à la dette d’un batelier, l’autonomie se négocie
+    dans les tarifs des relais, les reçus de grain et les noms portés aux registres.
+  conflit_structurant: >-
+    Les cours impériales veulent recenser les foyers et lever leurs hommes.
+    En préservant ses livres par le tribut et le service des routes, le Conseil
+    de Nanzheng accroît le pouvoir des familles qui tiennent les réserves et
+    décident à qui elles se portent garantes.
+  motifs:
+  - idee-devenue-institution
+  - empire-des-flux
+  - centre-contre-peripherie
 relations:
   variantes: []
   scenarios_apparentes: []
-apport_original: Faire d’un État religieux taoïste minoritaire une tradition chinoise concurrente plutôt qu’une parenthèse vaincue.
+apport_original: >-
+  Suivre sur quatre siècles les transactions ordinaires qui permettent à une
+  communauté religieuse de maintenir une justice et un gouvernement propres.
 entites:
+  personnages:
+  - cao-cao
+  - zhang-lu
+  - zhang-wei-hanzhong
+  - han-xiandi
+  - liu-bei
+  - sun-quan
+  - cao-pi
+  - zhuge-liang
+  - sima-yan
+  - yang-jian
+  - sui-yangdi
+  - li-yuan
+  - he-yan-batelier
+  - shen-du-hanzhong
+  - he-zhen-hanzhong
+  - dame-dou-hanzhong
+  - tao-liang-hanzhong
+  - daoxian-hanzhong
+  - xue-cheng-hanzhong
+  - zhang-yan-hanzhong
+  - fan-gui-hanzhong
+  - ran-qiao-hanzhong
   organisations:
   - voie-des-maitres-celestes
   - etat-de-hanzhong-taoiste

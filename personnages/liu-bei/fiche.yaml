@@ -1,0 +1,9 @@
+schema_version: 1
+slug: liu-bei
+nom: Liu Bei
+fictif: false
+qualite: Maître de Chengdu, puis fondateur du Shu Han
+naissance: '0161'
+mort: '0223'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Liu_Bei

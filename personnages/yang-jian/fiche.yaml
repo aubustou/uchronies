@@ -1,0 +1,11 @@
+schema_version: 1
+slug: yang-jian
+nom: Yang Jian
+fictif: false
+qualite: Fondateur des Sui, qui réunifient la Chine en 589
+naissance: '0541'
+mort: '0604'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sui_Wendi
+alias:
+- Sui Wendi

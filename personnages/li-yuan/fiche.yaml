@@ -1,0 +1,11 @@
+schema_version: 1
+slug: li-yuan
+nom: Li Yuan
+fictif: false
+qualite: Fondateur de la dynastie Tang en 618
+naissance: '0566'
+mort: '0635'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tang_Gaozu
+alias:
+- Tang Gaozu

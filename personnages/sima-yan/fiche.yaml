@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sima-yan
+nom: Sima Yan
+fictif: false
+qualite: Fondateur des Jin occidentaux, sous lesquels la Chine est réunifiée en 280
+naissance: '0236'
+mort: 0290
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sima_Yan

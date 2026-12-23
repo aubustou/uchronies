@@ -1,0 +1,11 @@
+schema_version: 1
+slug: zhuge-liang
+nom: Zhuge Liang
+fictif: false
+qualite: Chancelier du Shu Han et chef de ses expéditions vers le nord
+naissance: 0181
+mort: '0234'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Zhuge_Liang
+alias:
+- Kongming

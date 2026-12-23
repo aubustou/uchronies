@@ -1,0 +1,9 @@
+schema_version: 1
+slug: cao-pi
+nom: Cao Pi
+fictif: false
+qualite: Fils de Cao Cao et premier empereur du Wei
+naissance: 0187
+mort: '0226'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cao_Pi

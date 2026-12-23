@@ -1,0 +1,9 @@
+schema_version: 1
+slug: sun-quan
+nom: Sun Quan
+fictif: false
+qualite: Rival de Cao Cao dans le bas Yangzi et fondateur du royaume de Wu
+naissance: 0182
+mort: '0252'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sun_Quan
