@@ -330,10 +330,19 @@ L'invitation faite à Ibn Saoud de rencontrer Roosevelt sur le chemin du retour
 arrive à Riyad par le ministre américain William A. Eddy. Le roi consulte
 Yassine sur la composition de la suite et demande si l'un des passagers peut
 être reçu comme hôte du roi, sur une ligne distincte. Eddy comprend au nom que
-l'enjeu dépasse une question d'effectif. Il consulte son gouvernement. De
-Gaulle accepte de venir sans délégation de négociation. Il sait que cette
-concession permet à Roosevelt de le recevoir sans modifier la fiction d'un
-tête-à-tête.
+l'enjeu dépasse une question d'effectif. Il consulte son gouvernement.
+
+À Paris, Bidault craint que le gouvernement français paraisse solliciter du roi un
+accès au président américain qu'il devrait obtenir en son propre nom. De Gaulle accepte
+de voyager sans délégation, à condition d'être présenté comme chef du gouvernement
+français et de réserver au Quai le règlement des affaires allemandes. Eddy transmet
+ces conditions. Roosevelt accepte une présentation et un bref échange européen avant
+l'entretien prévu avec le roi. Chacun peut ainsi faire circuler un compte rendu distinct.
+
+Dans l'histoire établie, la voie directe reste entrouverte. Roosevelt invite de Gaulle
+à le retrouver à Alger après Yalta, et de Gaulle décline. L'escale inventée ici donne à
+la rencontre une autre date et un autre cadre. [Télégramme de l'ambassadeur Caffery du
+21 février 1945](https://history.state.gov/historicaldocuments/frus1945v04/d658).
 
 # VI. 1945 — Deux conversations sur le Quincy
 
