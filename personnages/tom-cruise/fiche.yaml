@@ -1,0 +1,11 @@
+schema_version: 1
+slug: tom-cruise
+nom: Tom Cruise
+nom_de_tri: Cruise, Tom
+fictif: false
+qualite: Acteur et producteur de cinéma américain
+naissance: "1962-07-03"
+alias:
+  - Thomas Cruise Mapother IV
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tom_Cruise

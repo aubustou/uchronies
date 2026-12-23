@@ -1,0 +1,11 @@
+schema_version: 1
+slug: albert-dupontel
+nom: Albert Dupontel
+nom_de_tri: Dupontel, Albert
+fictif: false
+qualite: Réalisateur, scénariste et acteur français
+naissance: "1964-01-11"
+alias:
+  - Philippe Guillaume
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Albert_Dupontel

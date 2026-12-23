@@ -1,0 +1,12 @@
+schema_version: 1
+slug: robin-williams
+nom: Robin Williams
+nom_de_tri: Williams, Robin
+fictif: false
+qualite: Acteur et humoriste américain
+naissance: "1951-07-21"
+mort: "2014-08-11"
+alias:
+  - Robin McLaurin Williams
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Robin_Williams

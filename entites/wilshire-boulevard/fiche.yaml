@@ -1,0 +1,7 @@
+schema_version: 1
+slug: wilshire-boulevard
+nom: Wilshire Boulevard
+type: lieu
+qualite: Grand axe de l’agglomération de Los Angeles qui relie le centre-ville à Santa Monica
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wilshire_Boulevard
