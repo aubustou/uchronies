@@ -776,10 +776,13 @@ Le gouvernement demande de pouvoir s'opposer aux instructions générales du Con
 son accord. Les délégués slovaques acceptent la première clause et une liste commune de grandes dépenses. Ils refusent de
 renvoyer pour approbation chaque feuille du service des écoles ou des secours.
 
-Avant de signer, Mária, appelée comme technicienne, fait vérifier les sommes engagées depuis Košice. Une partie des mandats
-anciens porte déjà une date de paiement. Si le gouvernement exige de les approuver à nouveau, il devra aussi décider si les
-bénéficiaires sont tenus de les rembourser. Aucun ministre ne souhaite annoncer aux communes qu'elles ont employé à tort de
-l'argent que le Trésor leur a versé.
+Mária, appelée comme technicienne, apporte les états des sommes engagées depuis Košice. Sur un même chantier scolaire, le
+trésorier a payé les maçons mais doit encore deux mois de salaire au gardien. Approuver le chantier en bloc coûte au
+ministère le droit de discuter le prochain devis. Tout suspendre oblige les communes à avancer des salaires déjà votés.
+Mária propose de distinguer les mandats émis sur un crédit ouvert des engagements nouveaux qui dépassent ce crédit.
+Un délégué de Prague lui demande si un commissaire peut fractionner un chantier pour rester sous le seuil. Elle lui
+montre, en marge du mandat des maçons, la référence commune à tous les paiements. Le ministère réclame de contrôler
+le coût total par chantier. Les délégués slovaques y consentent si cette vérification laisse courir la paie courante.
 
 Une annexe à l'accord maintient les mandats ordinaires dans la limite des crédits ouverts. Chaque trimestre, Prague avance
 la somme inscrite au budget national à cet effet. Si Prague conteste une dépense, le gouvernement peut suspendre le poste
