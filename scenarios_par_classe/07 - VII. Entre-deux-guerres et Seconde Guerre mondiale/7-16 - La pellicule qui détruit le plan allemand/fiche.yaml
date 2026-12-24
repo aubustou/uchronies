@@ -13,8 +13,8 @@ premisse_complete: 'Le 11 mai 1940, un avion de reconnaissance français photogr
 
   Les pertes sont effroyables des deux côtés, mais plusieurs divisions blindées allemandes restent immobilisées pendant trois jours. La bataille de France devient une guerre d’usure aérienne et industrielle, où les usines allemandes de la Ruhr affrontent les capacités combinées de la France, du Royaume-Uni et de leurs empires.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
