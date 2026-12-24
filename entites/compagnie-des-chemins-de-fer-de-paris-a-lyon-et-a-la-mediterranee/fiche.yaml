@@ -1,0 +1,9 @@
+schema_version: 1
+slug: compagnie-des-chemins-de-fer-de-paris-a-lyon-et-a-la-mediterranee
+nom: Compagnie des chemins de fer de Paris à Lyon et à la Méditerranée
+type: entreprise
+alias:
+  - PLM
+  - Compagnie Paris-Lyon-Méditerranée
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_des_chemins_de_fer_de_Paris_%C3%A0_Lyon_et_%C3%A0_la_M%C3%A9diterran%C3%A9e

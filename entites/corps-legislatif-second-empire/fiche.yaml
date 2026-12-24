@@ -1,0 +1,8 @@
+schema_version: 1
+slug: corps-legislatif-second-empire
+nom: Corps législatif du Second Empire
+type: institution
+alias:
+  - Corps législatif
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Corps_l%C3%A9gislatif_(Second_Empire)

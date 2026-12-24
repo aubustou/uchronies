@@ -12,8 +12,8 @@ premisse_complete: >-
   Dans les années 1860, François Blanc choisit d’implanter le grand complexe de jeux et d’hôtels de la principauté entre Roquebrune et Menton plutôt que sur le plateau des Spélugues.
 notes_conception: Transformer Monaco en petite Riviera polycentrique.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: V
@@ -28,3 +28,37 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - france
+  - italie
+  - principaute-de-monaco
+  - second-empire
+  - troisieme-republique
+  - maison-grimaldi
+  - corps-legislatif-second-empire
+  - chambre-des-deputes
+  - societe-des-bains-de-mer-et-du-cercle-des-etrangers-a-monaco
+  - compagnie-des-chemins-de-fer-de-paris-a-lyon-et-a-la-mediterranee
+  - conseil-national-de-monaco
+  - compagnie-des-carabiniers-du-prince
+  - musee-oceanographique-de-monaco
+  organisations_libres:
+  - Société d’exploitation de Monte-Carlo
+  lieux:
+  - alpes-maritimes
+  - carnoles
+  - genes
+  - hombourg
+  - la-condamine-monaco
+  - ligurie
+  - menton
+  - nice
+  - palais-princier-de-monaco
+  - paris
+  - rocher-de-monaco
+  - roquebrune-cap-martin
+  - spelugues
+  lieux_libres:
+  - Hôtel de Paris à Carnolès
+  - Halte de Carnolès–Monte-Carlo

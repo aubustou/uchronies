@@ -1,0 +1,8 @@
+schema_version: 1
+slug: principaute-de-monaco
+nom: Principauté de Monaco
+type: etat
+alias:
+  - Monaco
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Monaco

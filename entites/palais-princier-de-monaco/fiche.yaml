@@ -1,0 +1,8 @@
+schema_version: 1
+slug: palais-princier-de-monaco
+nom: Palais princier de Monaco
+type: lieu
+alias:
+  - Palais de Monaco
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Palais_de_Monaco

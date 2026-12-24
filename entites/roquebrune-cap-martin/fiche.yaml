@@ -1,0 +1,8 @@
+schema_version: 1
+slug: roquebrune-cap-martin
+nom: Roquebrune-Cap-Martin
+type: lieu
+alias:
+  - Roquebrune
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Roquebrune-Cap-Martin

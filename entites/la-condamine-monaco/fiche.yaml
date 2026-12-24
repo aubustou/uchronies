@@ -1,0 +1,7 @@
+schema_version: 1
+slug: la-condamine-monaco
+nom: La Condamine
+type: lieu
+qualite: Quartier monégasque autour du port Hercule.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/La_Condamine

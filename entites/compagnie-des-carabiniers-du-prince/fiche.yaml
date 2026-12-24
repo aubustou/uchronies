@@ -1,0 +1,8 @@
+schema_version: 1
+slug: compagnie-des-carabiniers-du-prince
+nom: Compagnie des carabiniers du prince
+type: institution
+alias:
+  - Carabiniers du prince
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_des_carabiniers_du_prince

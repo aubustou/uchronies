@@ -1,0 +1,8 @@
+schema_version: 1
+slug: musee-oceanographique-de-monaco
+nom: Musée océanographique de Monaco
+type: institution
+alias:
+  - Musée océanographique
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mus%C3%A9e_oc%C3%A9anographique_de_Monaco

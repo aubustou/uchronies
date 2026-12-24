@@ -1,0 +1,10 @@
+schema_version: 1
+slug: hombourg
+nom: Bad Homburg vor der Höhe
+type: lieu
+alias:
+  - Hombourg
+  - Bad Homburg
+qualite: Ville thermale où François Blanc exploite une maison de jeu.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bad_Homburg_vor_der_H%C3%B6he
