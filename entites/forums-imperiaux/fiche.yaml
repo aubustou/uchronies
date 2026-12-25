@@ -1,0 +1,8 @@
+schema_version: 1
+slug: forums-imperiaux
+nom: Forums impériaux
+type: lieu
+alias:
+  - Fori Imperiali
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Forums_imp%C3%A9riaux

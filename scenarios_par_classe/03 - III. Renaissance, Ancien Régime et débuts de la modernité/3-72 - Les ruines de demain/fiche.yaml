@@ -101,8 +101,8 @@ lieux_divergence:
     latitude: 41.9028
     longitude: 12.4964
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -118,6 +118,42 @@ classement:
 entites:
   personnages:
     - giovanni-battista-piranese
+  organisations:
+    - academie-de-france-a-rome
+    - bibliotheque-de-larsenal
+    - chambre-apostolique
+    - conseil-des-batiments-civils
+    - corps-expeditionnaire-francais-de-rome-1849
+    - etats-pontificaux
+    - france
+    - italie
+    - musees-capitolins
+    - ordre-de-malte
+    - republique-romaine-1798
+    - saint-siege
+    - service-des-monuments-historiques
+    - ville-de-paris
+  lieux:
+    - algerie
+    - aventin
+    - bourgogne
+    - etrurie
+    - forums-imperiaux
+    - londres
+    - lyon
+    - paris
+    - porta-pia
+    - ripa-grande
+    - rome-ville
+    - saint-jean-de-latran
+    - santa-maria-del-priorato
+    - termini
+    - thermes-de-diocletien
+    - tibre
+    - via-dei-fori-imperiali
+  lieux_libres:
+    - Annexe de l’Arsenal
+    - Portique de la Ripa
 relations:
   variantes: []
   scenarios_apparentes: []

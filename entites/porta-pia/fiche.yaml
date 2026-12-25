@@ -1,0 +1,8 @@
+schema_version: 1
+slug: porta-pia
+nom: Porta Pia
+type: lieu
+alias:
+  - Porte Pia
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Porta_Pia

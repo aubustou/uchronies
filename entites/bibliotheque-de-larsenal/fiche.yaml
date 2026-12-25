@@ -1,0 +1,7 @@
+schema_version: 1
+slug: bibliotheque-de-larsenal
+nom: Bibliothèque de l’Arsenal
+type: institution
+qualite: Bibliothèque parisienne ouverte au public en 1797.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Biblioth%C3%A8que_de_l%27Arsenal

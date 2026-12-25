@@ -1,0 +1,10 @@
+schema_version: 1
+slug: saint-jean-de-latran
+nom: Saint-Jean-de-Latran
+type: lieu
+alias:
+  - Basilique Saint-Jean-de-Latran
+  - Latran
+qualite: Basilique cathédrale de Rome.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Basilique_Saint-Jean-de-Latran

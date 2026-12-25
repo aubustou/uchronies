@@ -1,0 +1,8 @@
+schema_version: 1
+slug: academie-de-france-a-rome
+nom: Académie de France à Rome
+type: institution
+alias:
+  - Académie de France
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Acad%C3%A9mie_de_France_%C3%A0_Rome

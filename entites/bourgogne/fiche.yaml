@@ -1,0 +1,7 @@
+schema_version: 1
+slug: bourgogne
+nom: Bourgogne
+type: lieu
+qualite: Région historique française.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Bourgogne

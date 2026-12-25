@@ -1,0 +1,9 @@
+schema_version: 1
+slug: musees-capitolins
+nom: Musées capitolins
+type: institution
+alias:
+  - Musées du Capitole
+  - Musei Capitolini
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mus%C3%A9es_du_Capitole

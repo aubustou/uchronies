@@ -1,0 +1,9 @@
+schema_version: 1
+slug: etats-pontificaux
+nom: États pontificaux
+type: etat
+alias:
+  - États de l’Église
+  - État pontifical
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/%C3%89tats_pontificaux

@@ -1,0 +1,8 @@
+schema_version: 1
+slug: tibre
+nom: Tibre
+type: lieu
+alias:
+  - Tevere
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tibre

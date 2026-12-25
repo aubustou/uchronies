@@ -1,0 +1,7 @@
+schema_version: 1
+slug: aventin
+nom: Aventin
+type: lieu
+qualite: Colline de Rome.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Aventin

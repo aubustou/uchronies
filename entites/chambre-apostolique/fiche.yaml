@@ -1,0 +1,9 @@
+schema_version: 1
+slug: chambre-apostolique
+nom: Chambre apostolique
+type: institution
+alias:
+  - Camera Apostolica
+qualite: Administration financière des papes, dont relève la charge des Antiquités.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Chambre_apostolique
