@@ -21,8 +21,8 @@ lieux_divergence:
   latitude: 32.75
   longitude: 129.88
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   date_creation: '2026-12-14'
 classement:
@@ -46,3 +46,30 @@ editorial:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+  - japon
+  - shogunat-tokugawa
+  - maison-matsura
+  - compagnie-de-jesus
+  - clan-toyotomi
+  - portugal
+  - compagnie-anglaise-des-indes-orientales
+  - compagnie-neerlandaise-des-indes-orientales
+  - france
+  - compagnie-francaise-des-indes-orientales
+  organisations_libres:
+  - Magistrature de Nagasaki
+  - Atelier de Nagasaki sous patronage laïc
+  lieux:
+  - nagasaki
+  - hirado
+  - macao
+  - dejima
+  - shimabara
+  - amakusa
+  - chateau-de-hara
+  - omura
+  lieux_libres:
+  - Osaka
+  - Saint-Tropez

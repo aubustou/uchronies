@@ -1,0 +1,10 @@
+schema_version: 1
+slug: shogunat-tokugawa
+nom: Shogunat Tokugawa
+type: institution
+alias:
+- Bakufu d’Edo
+- Shogunat d’Edo
+qualite: Gouvernement militaire du Japon de 1603 à 1868
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Shogunat_Tokugawa

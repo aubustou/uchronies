@@ -1,0 +1,9 @@
+schema_version: 1
+slug: shimabara
+nom: Péninsule de Shimabara
+type: lieu
+alias:
+- Shimabara
+qualite: Péninsule de Kyūshū où se trouve le château de Hara
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Péninsule_de_Shimabara

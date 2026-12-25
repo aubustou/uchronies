@@ -1,0 +1,10 @@
+schema_version: 1
+slug: dejima
+nom: Dejima
+type: lieu
+alias:
+- Deshima
+- Décima
+qualite: Îlot artificiel de Nagasaki où le comptoir néerlandais s’installe en 1641
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Dejima

@@ -1,0 +1,9 @@
+schema_version: 1
+slug: compagnie-francaise-des-indes-orientales
+nom: Compagnie française des Indes orientales
+type: entreprise
+alias:
+- Compagnie royale des Indes orientales
+qualite: Compagnie de commerce établie par Louis XIV en 1664
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Compagnie_française_des_Indes_orientales

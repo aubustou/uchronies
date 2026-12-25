@@ -1,0 +1,7 @@
+schema_version: 1
+slug: macao
+nom: Macao
+type: lieu
+qualite: Port où Giovanni Niccolò poursuit son enseignement après son départ du Japon
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Macao

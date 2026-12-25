@@ -1,0 +1,7 @@
+schema_version: 1
+slug: nagasaki
+nom: Nagasaki
+type: lieu
+qualite: Port japonais de Kyūshū administré par des magistrats du shogunat
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nagasaki
