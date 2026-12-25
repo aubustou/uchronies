@@ -1,0 +1,11 @@
+schema_version: 1
+slug: tokugawa-iemitsu
+nom: Tokugawa Iemitsu
+fictif: false
+qualite: Troisième shogun Tokugawa, en charge de 1623 à 1651
+naissance: '1604'
+mort: '1651'
+alias:
+- Iemitsu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tokugawa_Iemitsu

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: tokugawa-hidetada
+nom: Tokugawa Hidetada
+fictif: false
+qualite: Deuxième shogun Tokugawa, en charge de 1605 à 1623
+naissance: '1579'
+mort: '1632'
+alias:
+- Hidetada
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tokugawa_Hidetada

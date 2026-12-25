@@ -1,0 +1,9 @@
+schema_version: 1
+slug: osaka
+nom: Osaka
+type: lieu
+qualite: Ville du Kansai où les Tokugawa défont les Toyotomi en 1615
+alias:
+- Ōsaka
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Osaka

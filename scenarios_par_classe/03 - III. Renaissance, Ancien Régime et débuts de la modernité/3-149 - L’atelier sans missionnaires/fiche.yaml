@@ -2,24 +2,44 @@ schema_version: 2
 numero: 3-149
 slug: l-atelier-sans-missionnaires
 titre: L’atelier sans missionnaires
-resume: En 1614, les Tokugawa laissent les élèves japonais de Giovanni Niccolò transmettre leur peinture
-  sous patronage laïc malgré l’expulsion des missionnaires. Perspective et clair-obscur trouvent
-  de nouveaux usages sur les paravents seigneuriaux.
-date_divergence: '1614'
-precision_date: annee
+resume: En 1614, les Tokugawa autorisent deux anciens élèves de Giovanni Niccolò à enseigner
+  la peinture à Nagasaki sous la garantie des Matsura. L’atelier adapte la perspective et
+  le clair-obscur aux paravents, aux portraits et aux vues marchandes, sous le contrôle du
+  magistrat.
+date_divergence: '1614-11-04'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
-premisse_complete: |-
-  En 1614, au Japon, au moment de l’expulsion des missionnaires chrétiens, le pouvoir des Tokugawa autorise les élèves japonais de l’atelier du jésuite Giovanni Niccolò à poursuivre leur enseignement sous patronage laïc. Dans l’histoire réelle, l’atelier était rattaché au séminaire jésuite, où Niccolò enseignait notamment le clair-obscur, le raccourci et la perspective.
-notes_conception: |-
-  Un élève qui a appris à donner du volume au visage d’une Vierge reçoit une commande de paravent pour une résidence seigneuriale. Il faut décider où tombe l’ombre sur chacun des panneaux et ce qu’il advient de la perspective quand on replie le paravent. La divergence laisse aux peintres japonais le temps de transmettre leurs propres réponses à ces problèmes.
+premisse_complete: 'Le 4 novembre 1614, alors que les missionnaires sont expulsés, le bureau
+  du magistrat de Nagasaki reçoit l’autorisation de laisser Sōbei et Yohei, anciens élèves
+  du séminaire jésuite, former des apprentis sous la garantie de la maison Matsura. Ils emportent
+  leurs outils dans un nouveau local. Les images de culte et leurs modèles sont exclus du
+  transfert.
 
-  Construire le patronage qui protège l’atelier et les limites imposées aux sujets chrétiens. L’autorisation ne suppose ni tolérance religieuse générale ni maintien des missionnaires. Suivre les adaptations des peintres japonais, leurs commanditaires et leurs apprentis, sans réduire leur travail à une copie de modèles européens.
+
+  En adaptant la perspective aux plis d’un paravent, Kichizō, fils de monteur, contribue à
+  transformer les exercices du séminaire et devient maître à son tour. Le marchand de papier
+  Iseya Jūemon prend le relais du garant seigneurial pour les commandes courantes. En 1664,
+  les élèves transmettent ces procédés à Nagasaki et à Hirado, tandis que le magistrat garde
+  la main sur les sujets autorisés, les apprentissages et les commandes.'
+notes_conception: 'Un élève qui a appris à donner du volume au visage d’une Vierge reçoit
+  une commande de paravent pour une résidence seigneuriale. Il faut décider où tombe l’ombre
+  sur chacun des panneaux et ce qu’il advient de la perspective quand on replie le paravent.
+  La divergence laisse aux peintres japonais le temps de transmettre leurs propres réponses
+  à ces problèmes.
+
+
+  Construire le patronage qui protège l’atelier et les limites imposées aux sujets chrétiens.
+  L’autorisation ne suppose ni tolérance religieuse générale ni maintien des missionnaires.
+  Suivre les adaptations des peintres japonais, leurs commanditaires et leurs apprentis, sans
+  réduire leur travail à une copie de modèles européens.'
 lieux_divergence:
-- nom: Nagasaki, Japon
-  latitude: 32.75
-  longitude: 129.88
+- nom: Premier bureau du magistrat, ancien quartier de Hon-Hakatamachi, Nagasaki
+  latitude: 32.7466
+  longitude: 129.875
+  commune: Nagasaki
+  pays: Japon
 publication:
   format: scenario
   statut: publie
@@ -33,20 +53,44 @@ classement:
   dominantes:
   - culturelle
   - sociale
+  - institutionnelle
   tonalites:
   - ambigue
 editorial:
-  question_centrale: Que devient une technique importée lorsque ses élèves la transmettent sans les
-    missionnaires ?
-  singularite: En 1614, les Tokugawa laissent les élèves japonais de Giovanni Niccolò transmettre
-    leur peinture sous patronage laïc malgré l’expulsion des missionnaires. Perspective et clair-obscur
-    trouvent de nouveaux usages sur les paravents seigneuriaux.
+  question_centrale: Qui peut transmettre un savoir de peintre quand l’autorité contrôle les
+    images, les apprentis et leurs commanditaires ?
+  singularite: La continuité de l’atelier se joue dans les plis d’un paravent, les recettes
+    de colle et les quittances qui donnent aux apprentis le droit de faire reconnaître leur
+    travail.
+  conflit_structurant: Pour enseigner et gagner leur vie, les peintres ont besoin d’un garant
+    et de l’accord du magistrat. Chaque commande engage leur responsabilité sur le sujet peint,
+    jusque dans la ressemblance entre une étude de nourrice et une image de dévotion.
   motifs:
   - peinture-autrement
+  - gardiens-de-continuite
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - sobei-de-nagasaki
+  - yohei-de-nagasaki
+  - saito-genzaemon
+  - kichizo-de-nagasaki
+  - o-tsune-de-nagasaki
+  - iseya-juemon
+  - sukejiro-de-nagasaki
+  - saburo-de-l-atelier
+  - giovanni-niccolo
+  - tokugawa-hidetada
+  - tokugawa-ieyasu
+  - tokugawa-iemitsu
+  personnages_libres:
+  - Tōkichi
+  - Shinzō
+  - Rokuemon
+  - Genshichi
+  - O-Rin
   organisations:
   - japon
   - shogunat-tokugawa
@@ -58,9 +102,8 @@ entites:
   - compagnie-neerlandaise-des-indes-orientales
   - france
   - compagnie-francaise-des-indes-orientales
-  organisations_libres:
-  - Magistrature de Nagasaki
-  - Atelier de Nagasaki sous patronage laïc
+  - magistrature-de-nagasaki
+  - atelier-de-nagasaki-sous-patronage-laic
   lieux:
   - nagasaki
   - hirado
@@ -70,6 +113,5 @@ entites:
   - amakusa
   - chateau-de-hara
   - omura
-  lieux_libres:
-  - Osaka
-  - Saint-Tropez
+  - osaka
+  - saint-tropez
