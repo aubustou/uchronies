@@ -1,0 +1,12 @@
+schema_version: 1
+slug: giovanni-battista-visconti
+nom: Giovanni Battista Visconti
+fictif: false
+nom_de_tri: Visconti, Giovanni Battista
+qualite: Antiquaire et commissaire des Antiquités de la Chambre apostolique
+alias:
+  - Giambattista Visconti
+naissance: '1722'
+mort: '1784'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Giovanni_Battista_Visconti

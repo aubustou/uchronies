@@ -1,0 +1,12 @@
+schema_version: 1
+slug: johann-joachim-winckelmann
+nom: Johann Joachim Winckelmann
+fictif: false
+nom_de_tri: Winckelmann, Johann Joachim
+qualite: Antiquaire saxon et historien de l’art au service du cardinal Albani
+alias:
+  - Winckelmann
+naissance: '1717'
+mort: '1768'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Johann_Joachim_Winckelmann

@@ -1,0 +1,11 @@
+schema_version: 1
+slug: francesco-piranesi
+nom: Francesco Piranesi
+fictif: false
+nom_de_tri: Piranesi, Francesco
+qualite: Graveur et éditeur, fils et collaborateur de Giovanni Battista Piranèse
+alias:
+  - Francesco Piranèse
+mort: '1810-01-27'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Francesco_Piranesi

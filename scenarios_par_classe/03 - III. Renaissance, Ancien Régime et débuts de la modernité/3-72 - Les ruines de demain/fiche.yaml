@@ -3,35 +3,21 @@ numero: "3-72"
 slug: les-ruines-de-demain
 titre: Les ruines de demain
 resume: >-
-  En 1763, Clément XIII confie à Giovanni Battista Piranèse, plutôt qu’à Johann
-  Joachim Winckelmann, la charge des Antiquités pontificales. Sa restauration
-  créatrice fait de Rome le laboratoire d’une architecture qui accumule les
-  époques, jusqu’à transformer l’authenticité des monuments en conflit politique
-  européen.
-date_divergence: '1763'
-precision_date: annee
+  Le 11 avril 1763, Clément XIII nomme Piranèse commissaire des Antiquités à la
+  place de Winckelmann. De Rome à Paris, la conservation par le réemploi devient
+  une pratique de chantier qui oblige propriétaires, locataires et pouvoirs
+  publics à négocier l’usage des monuments.
+date_divergence: '1763-04-11'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En 1763, à Rome, le pape Clément XIII nomme Giovanni Battista Piranèse
-  commissaire des Antiquités pontificales à la place de Johann Joachim
-  Winckelmann. Le graveur et architecte italien, célèbre pour ses représentations
-  monumentales de la Rome antique et ses reconstitutions imaginaires, reçoit ainsi
-  la responsabilité de préserver et de mettre en valeur les vestiges romains. Il
-  privilégie une politique de restauration créatrice qui intègre les ruines à de
-  nouveaux ensembles architecturaux, reconstitue librement les monuments disparus
-  et encourage l’agrandissement continu des édifices anciens plutôt que leur
-  conservation dans un état considéré comme définitif.
+  Le 11 avril 1763, Clément XIII fait établir au nom de Piranèse le brevet de commissaire des Antiquités de la Chambre apostolique. Le graveur négocie avec les propriétaires et dépend de la Chambre pour les dépenses. Au Latran, le pape finance d’abord des sondages et la reprise d’un passage. Près du port de Ripa Grande, un bail fait de la conservation d’une cave antique la contrepartie d’un agrandissement d’entrepôt et de l’ouverture d’une galerie.
 
-  Les œuvres imprimées de Piranèse, ses ateliers, les architectes formés à Rome,
-  les commanditaires étrangers et les institutions pontificales font progressivement
-  de ces choix une doctrine durable. Au XIXe siècle, archéologues, propriétaires et
-  défenseurs du patrimoine doivent décider ce qui mérite d’être conservé dans des
-  ensembles où vestiges, reconstructions hypothétiques et ajouts modernes sont
-  devenus indissociables. Une tradition concurrente du néoclassicisme se diffuse,
-  sans jamais l’abolir : elle prolonge dans le fer, l’acier et le béton une ville
-  européenne faite de profondeur, de réemploi et de superposition.
+  Tommaso Bellori distingue sur ses relevés le vestige observé, la restitution supposée et l’ouvrage payé. Après la mort de Piranèse, les cuivres restent à l’atelier tandis que les dossiers passent à l’administration. Étienne Vautrin adapte cette méthode à la bibliothèque de l’Arsenal, où un escalier relie deux remises tout en permettant de les fermer séparément. Elle se transmet ensuite par les coupes, les devis et les baux, et trouve surtout sa place là où un chantier doit laisser fonctionner le bâtiment.
+
+  À mesure que les édifices s’épaississent, la protection des vestiges entre en conflit avec le logement, l’accès public et l’entretien des réseaux. Le 18 décembre 1958, à la Ripa, une reprise en béton permet de visiter les briques antiques après la dépose d’une baie du XVIIIe siècle. Le gardien sépare les clefs de la galerie du musée et de la canalisation municipale. Deux services se partagent désormais un même sous-sol.
 notes_conception: |-
   ## Une bifurcation administrative aux conséquences culturelles
 
@@ -92,14 +78,13 @@ notes_conception: |-
   les contraintes structurelles doivent déterminer la diffusion et les limites de
   cette tradition.
 
-  Ancrage historique : Winckelmann fut nommé commissaire des Antiquités à Rome en
-  1763 par Clément XIII. Le pape commanda cette même année à Piranèse des projets
-  pour Saint-Jean-de-Latran, qui ne furent pas réalisés. La rivalité entre leurs
-  conceptions de l’art antique est documentée.
+  Ancrage historique : le brevet de Winckelmann est daté du 11 avril 1763.
+  Clément XIII commande la même année à Piranèse des projets pour le chœur
+  et l’abside de Saint-Jean-de-Latran, restés sans suite.
 lieux_divergence:
   - nom: Rome, Italie
-    latitude: 41.9028
-    longitude: 12.4964
+    latitude: 41.8919
+    longitude: 12.5113
 publication:
   format: scenario
   statut: publie
@@ -113,11 +98,47 @@ classement:
     - culturelle
     - institutionnelle
     - infrastructurelle
+    - sociale
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Qui gagne le droit d’utiliser un édifice lorsqu’on le transforme pour
+    conserver ses vestiges ?
+  singularite: >-
+    Un entrepôt romain et une bibliothèque parisienne traversent deux siècles de
+    travaux. Leurs coupes, leurs baux et les clefs de leurs passages montrent
+    comment une invention d’architecte devient une pratique administrative.
+  conflit_structurant: >-
+    Garder un mur, ouvrir une galerie ou dégager un vestige redistribue les
+    loyers, les charges et les accès. Les occupants les plus précaires peuvent
+    perdre leurs locaux au cours des travaux qui sauvent l’édifice.
+  motifs:
+    - idee-devenue-institution
+    - gardiens-de-continuite
 entites:
   personnages:
     - giovanni-battista-piranese
+    - clement-xiii
+    - johann-joachim-winckelmann
+    - giovanni-battista-rezzonico
+    - tommaso-bellori
+    - maddalena-serpi
+    - etienne-vautrin-arsenal
+    - francesco-piranesi
+    - giovanni-battista-visconti
+    - lorenzo-corsi
+    - alban-gagnepain
+    - giulio-marani
+    - cesare-alibrandi
+    - innocenza-santucci
+    - lucie-vialle
+    - vittorio-mencarelli
+    - ada-pierleoni
+    - marguerite-chazelles
+  personnages_libres:
+    - Alessandro Albani
+    - Bartolomeo Pacca
   organisations:
     - academie-de-france-a-rome
     - bibliotheque-de-larsenal
@@ -156,4 +177,5 @@ entites:
     - Portique de la Ripa
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+    - la-ville-qui-devait-survivre

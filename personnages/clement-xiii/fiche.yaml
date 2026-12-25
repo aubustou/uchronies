@@ -1,0 +1,13 @@
+schema_version: 1
+slug: clement-xiii
+nom: Clément XIII
+fictif: false
+nom_de_tri: Clément XIII
+qualite: Pape de 1758 à 1769 et commanditaire de Piranèse au Latran
+alias:
+  - Carlo della Torre di Rezzonico
+  - Carlo Rezzonico
+naissance: '1693'
+mort: '1769'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Cl%C3%A9ment_XIII
