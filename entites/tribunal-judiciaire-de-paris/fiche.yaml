@@ -1,0 +1,9 @@
+schema_version: 1
+slug: tribunal-judiciaire-de-paris
+nom: Tribunal judiciaire de Paris
+type: institution
+alias:
+- TJ de Paris
+qualite: Juridiction parisienne de première instance.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tribunal_judiciaire_de_Paris

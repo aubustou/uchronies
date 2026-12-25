@@ -1,0 +1,9 @@
+schema_version: 1
+slug: groupe-bollore
+nom: Groupe Bolloré
+type: entreprise
+alias:
+- Bolloré
+qualite: Groupe industriel à l’origine du service Autolib’.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Groupe_Bollor%C3%A9

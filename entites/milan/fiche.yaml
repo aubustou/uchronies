@@ -1,0 +1,9 @@
+schema_version: 1
+slug: milan
+nom: Milan
+type: lieu
+alias:
+- Milano
+qualite: Capitale de la Lombardie.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Milan

@@ -19,8 +19,8 @@ premisse_complete: 'Les batteries des premières Bluecar ne se dégradent presqu
 
   Mais Autolib’ connaît tous les déplacements de ses abonnés. Lors d’une affaire judiciaire, on découvre que ses données ont servi à suivre journalistes, amants, militants et fonctionnaires.'
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -29,3 +29,34 @@ classement:
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  organisations:
+    - autolib
+    - groupe-bollore
+    - syndicat-mixte-autolib
+    - ville-de-paris
+    - conseil-de-paris
+    - region-de-bruxelles-capitale
+    - gilets-jaunes
+    - cnil
+    - tribunal-judiciaire-de-paris
+    - union-europeenne
+    - france
+    - armee-francaise
+  organisations_libres:
+    - Le Courrier du soir
+    - Vigie Urbaine
+  lieux:
+    - paris
+    - vaucresson
+    - lyon
+    - bordeaux
+    - marseille
+    - bruxelles
+    - milan
+    - barcelone
+    - ivry-sur-seine
+    - paris-centre
+  lieux_libres:
+    - rue du Temple
+    - quartier du Temple

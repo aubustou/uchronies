@@ -1,0 +1,7 @@
+schema_version: 1
+slug: conseil-de-paris
+nom: Conseil de Paris
+type: institution
+qualite: Assemblée délibérante de la Ville de Paris.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Conseil_de_Paris

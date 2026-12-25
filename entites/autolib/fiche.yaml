@@ -1,0 +1,9 @@
+schema_version: 1
+slug: autolib
+nom: Autolib’
+type: entreprise
+alias:
+- Autolib'
+qualite: Société concessionnaire et service d’autopartage électrique.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Autolib%27_%28Paris%29

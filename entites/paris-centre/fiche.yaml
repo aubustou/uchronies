@@ -1,0 +1,7 @@
+schema_version: 1
+slug: paris-centre
+nom: Paris Centre
+type: lieu
+qualite: Secteur administratif regroupant les quatre premiers arrondissements de Paris.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Paris_Centre

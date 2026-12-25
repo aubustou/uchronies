@@ -1,0 +1,7 @@
+schema_version: 1
+slug: region-de-bruxelles-capitale
+nom: Région de Bruxelles-Capitale
+type: institution
+qualite: Région belge qui coordonne la voirie et la mobilité à Bruxelles.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/R%C3%A9gion_de_Bruxelles-Capitale
