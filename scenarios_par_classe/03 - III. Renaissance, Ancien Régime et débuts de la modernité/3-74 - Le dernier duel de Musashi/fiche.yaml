@@ -3,23 +3,34 @@ numero: "3-74"
 slug: le-dernier-duel-de-musashi
 titre: Le dernier duel de Musashi
 resume: >-
-  En 1612, sur l’île de Funashima, Sasaki Kojirō tue Miyamoto Musashi en duel.
-  Privé de ses écrits tardifs et d’une transmission structurée de son école, le
-  Japon conserve ses autres traditions martiales, mais construit une autre
-  philosophie du guerrier et une autre mémoire culturelle du sabre.
-date_divergence: '1612'
+  En 1612, Sasaki Kojirō tue Miyamoto Musashi en duel sur l’île de Funashima.
+  Le Traité des cinq roues ne voit jamais le jour. Un reçu de batelier, recopié
+  de génération en génération, devient l’une des pièces autour desquelles se
+  dispute la mémoire du duel.
+date_divergence: "1612"
 precision_date: annee
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: |-
-  En 1612, sur l’île de Funashima, près de Kokura, dans la province japonaise de
-  Buzen, le célèbre escrimeur Miyamoto Musashi est vaincu et tué lors de son duel
-  contre Sasaki Kojirō. Dans l’histoire réelle, Musashi remporte cet affrontement,
-  poursuit sa carrière pendant plus de trente ans et développe sa propre école de
-  sabre, le Niten Ichi-ryū. Il devient également peintre, penseur et auteur du
-  *Traité des cinq roues*, rédigé à la fin de sa vie et devenu l’un des ouvrages
-  majeurs de la pensée stratégique japonaise.
+  À Funashima, en 1612, Sasaki Kojirō tue Miyamoto Musashi. À Kokura, le commis
+  Sōbei fait rembourser le transport du corps et conserve la trace du paiement.
+  Kojirō gagne des élèves grâce à l’appui des Hosokawa. Jinzaburō, ancien
+  compagnon du mort, transmet quelques gestes sans pouvoir en garantir la
+  filiation.
+
+  Le *Traité des cinq roues* et le *Dokkōdō* ne sont jamais écrits. Le Niten
+  Ichi-ryū ne prend pas sa forme historique. Les écrits de Yagyū Munenori et
+  de Takuan Sōhō circulent selon leurs propres voies, et le kendō se développe
+  dans ses cadres scolaires, sportifs et fédéraux. Eiji Yoshikawa tire du
+  duel un feuilleton bref, *La barque du retour*, dont la diffusion n’engendre
+  pas les grandes adaptations du *Musashi* historique.
+
+  Des siècles plus tard, l’archiviste Natsuko Kawakami distingue le paiement
+  de 1612 des copies et des publications qui en ont fait une pièce de mémoire
+  locale. En 2024, aux Invalides, la reproduction agrandie du reçu voisine
+  avec une estampe. La traduction du cartel doit dire ce que chaque pièce
+  permet d’établir.
 notes_conception: |-
   ## Une disparition sans remplacement
 
@@ -105,6 +116,7 @@ lieux_divergence:
   - nom: Île de Funashima (Ganryū-jima), Japon
     latitude: 33.9337
     longitude: 130.93
+    commune: Shimonoseki
 publication:
   format: scenario
   statut: publie
@@ -115,19 +127,54 @@ classement:
   plausibilite: historique
   echelle: mondiale
   dominantes:
-    - militaire
     - culturelle
+    - sociale
+    - institutionnelle
   tonalites:
     - ambigue
     - tragique
+editorial:
+  question_centrale: >-
+    Que peut-on transmettre d’un maître mort avant d’avoir fixé son
+    enseignement ?
+  singularite: >-
+    Un reçu établi pour payer le retour d’un corps traverse quatre siècles.
+    De la liasse familiale au cartel parisien, son usage change chaque fois
+    que quelqu’un le recopie, l’édite ou l’expose.
+  conflit_structurant: >-
+    Maîtres d’armes, éditeurs et organisateurs de commémorations cherchent
+    une filiation ou un héros. Les témoins et les archives ne garantissent
+    que des gestes isolés, des copies tardives et le prix d’une traversée.
+  motifs:
+    - gardiens-de-continuite
+    - litterature-autrement
 jaquette:
   style: estampe japonaise
   description: >-
-    Sur le rivage de Funashima, Sasaki Kojirō reste debout après le duel tandis
-    que Miyamoto Musashi gît vaincu ; la mer et les côtes du détroit ferment une
-    composition tragique, sans triomphe ni détail légendaire présenté comme un
-    fait certain.
+    Depuis son bateau, un batelier aperçoit Sasaki Kojirō debout et Miyamoto
+    Musashi qui s’affaisse sur la grève de Funashima. Les courants du détroit
+    et les deux rives se détachent dans une palette d’indigo et de sable.
 entites:
+  personnages:
+    - miyamoto-musashi
+    - sasaki-kojiro
+    - sobei-de-kokura
+    - jinzaburo-de-kokura
+    - kinu-de-kokura
+    - miyamoto-iori
+    - hosokawa-tadaoki
+    - hosokawa-tadatoshi
+    - yagyu-munenori
+    - takuan-soho
+    - seikichi-de-kokura
+    - eiji-yoshikawa
+    - fumi-de-kokura
+    - yuriko-de-kokura
+    - madeleine-le-guen
+    - natsuko-kawakami
+    - elsa-riviere
+  personnages_libres:
+    - Genbei
   organisations:
     - japon
     - france

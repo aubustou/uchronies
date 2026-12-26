@@ -1,0 +1,11 @@
+schema_version: 1
+slug: hosokawa-tadaoki
+nom: Hosokawa Tadaoki
+fictif: false
+qualite: Seigneur du domaine de Kokura au moment du duel de Funashima
+alias:
+- Nagaoka Tadaoki
+naissance: '1563'
+mort: '1646'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Hosokawa_Tadaoki

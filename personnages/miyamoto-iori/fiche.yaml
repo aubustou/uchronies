@@ -1,0 +1,9 @@
+schema_version: 1
+slug: miyamoto-iori
+nom: Miyamoto Iori
+fictif: false
+qualite: Fils adoptif de Musashi et commanditaire de la stèle de Kokura
+naissance: "1612"
+mort: "1678"
+liens:
+  wikidata: Q6884333

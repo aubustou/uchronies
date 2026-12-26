@@ -1,0 +1,12 @@
+schema_version: 1
+slug: miyamoto-musashi
+nom: Miyamoto Musashi
+fictif: false
+qualite: Escrimeur, peintre et auteur du Traité des cinq roues
+alias:
+- Shinmen Takezō
+- Miyamoto Bennosuke
+- Niten Dōraku
+mort: '1645'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Miyamoto_Musashi
