@@ -1,0 +1,10 @@
+schema_version: 1
+slug: funashima
+nom: Île de Funashima
+type: lieu
+alias:
+- Funashima
+- Ganryū-jima
+qualite: Île du détroit de Kanmon où se tient le duel de 1612
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Ganryū-jima

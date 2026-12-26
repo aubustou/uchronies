@@ -1,0 +1,9 @@
+schema_version: 1
+slug: asahi-shimbun
+nom: Asahi Shimbun
+type: media
+alias:
+- Asahi Shinbun
+qualite: Quotidien japonais et support de feuilletons littéraires
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Asahi_Shinbun

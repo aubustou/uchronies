@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sekigahara
+nom: Sekigahara
+type: lieu
+qualite: Lieu de la bataille de 1600 remportée par Tokugawa Ieyasu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Sekigahara

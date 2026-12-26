@@ -106,8 +106,8 @@ lieux_divergence:
     latitude: 33.9337
     longitude: 130.93
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
 classement:
   classe: III
@@ -127,6 +127,46 @@ jaquette:
     que Miyamoto Musashi gît vaincu ; la mer et les côtes du détroit ferment une
     composition tragique, sans triomphe ni détail légendaire présenté comme un
     fait certain.
+entites:
+  organisations:
+    - japon
+    - france
+    - shogunat-tokugawa
+    - clan-hosokawa
+    - clan-toyotomi
+    - clan-ogasawara
+    - yagyu-shinkage-ryu
+    - itto-ryu
+    - niten-ichi-ryu
+    - dai-nippon-butokukai
+    - asahi-shimbun
+    - federation-japonaise-de-kendo
+    - federation-internationale-de-kendo
+    - federation-francaise-de-judo-et-disciplines-associees
+    - commandement-allie-doccupation-du-japon
+    - musee-de-l-armee
+    - forces-japonaises-d-autodefense
+  lieux:
+    - funashima
+    - kokura
+    - buzen
+    - detroit-de-kanmon
+    - honshu
+    - kyushu
+    - shimonoseki
+    - harima
+    - sekigahara
+    - osaka
+    - chateau-d-osaka
+    - tokyo
+    - higo
+    - kumamoto
+    - reigando
+    - shimabara
+    - paris
+    - hotel-des-invalides
+  organisations_libres:
+    - Centre d’archives de Kokura
 relations:
   variantes: []
   scenarios_apparentes: []

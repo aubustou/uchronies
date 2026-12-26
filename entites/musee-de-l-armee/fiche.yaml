@@ -1,0 +1,7 @@
+schema_version: 1
+slug: musee-de-l-armee
+nom: Musée de l’Armée
+type: institution
+qualite: Musée national installé aux Invalides
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Mus%C3%A9e_de_l%27Arm%C3%A9e_%28Paris%29

@@ -1,0 +1,7 @@
+schema_version: 1
+slug: kumamoto
+nom: Kumamoto
+type: lieu
+qualite: Ville castrale de Higo accueillant les Hosokawa en 1632
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Kumamoto

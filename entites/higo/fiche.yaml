@@ -1,0 +1,8 @@
+schema_version: 1
+slug: higo
+nom: Province de Higo
+type: lieu
+alias:
+- Higo
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Province_de_Higo

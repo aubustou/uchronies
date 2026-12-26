@@ -1,0 +1,7 @@
+schema_version: 1
+slug: chateau-d-osaka
+nom: Château d’Osaka
+type: lieu
+qualite: Forteresse des Toyotomi prise en 1615
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Château_d%27Osaka

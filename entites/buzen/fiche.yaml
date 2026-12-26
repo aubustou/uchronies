@@ -1,0 +1,9 @@
+schema_version: 1
+slug: buzen
+nom: Province de Buzen
+type: lieu
+alias:
+- Buzen
+qualite: Ancienne province du nord de Kyūshū
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Province_de_Buzen
