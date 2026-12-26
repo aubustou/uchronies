@@ -1,0 +1,8 @@
+schema_version: 1
+slug: hotel-des-invalides
+nom: Hôtel des Invalides
+type: lieu
+alias:
+- Les Invalides
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Invalides

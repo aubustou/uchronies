@@ -1,0 +1,8 @@
+schema_version: 1
+slug: oeuvre-de-secours-aux-enfants
+nom: Œuvre de secours aux enfants
+type: organisation
+alias:
+- OSE
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Œuvre_de_secours_aux_enfants

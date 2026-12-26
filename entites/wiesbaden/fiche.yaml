@@ -1,0 +1,7 @@
+schema_version: 1
+slug: wiesbaden
+nom: Wiesbaden
+type: lieu
+qualite: Siège de la commission allemande d’armistice à partir de 1940.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Wiesbaden

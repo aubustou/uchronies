@@ -1,0 +1,6 @@
+schema_version: 1
+slug: isere
+nom: Isère
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Is%C3%A8re_(d%C3%A9partement)

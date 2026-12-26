@@ -1,0 +1,7 @@
+schema_version: 1
+slug: camp-de-gurs
+nom: Camp de Gurs
+type: lieu
+qualite: Camp d’internement ouvert en 1939 dans les Basses-Pyrénées.
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Camp_de_Gurs

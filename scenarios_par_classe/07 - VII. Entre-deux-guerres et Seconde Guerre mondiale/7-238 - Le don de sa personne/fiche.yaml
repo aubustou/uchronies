@@ -50,8 +50,8 @@ notes_conception: |-
   - **Aboutir au double panache.** Des funérailles nationales présidées par de Gaulle reconnaissent le courage du maréchal sans trancher rétrospectivement leur désaccord de juin 1940. Le pays honore deux fidélités françaises devenues rivales, puis réunies dans la victoire.
   - **Garder nette la portée contrefactuelle.** Le scénario explore les choix qu’aurait exigés un véritable rôle de bouclier. Il ne transforme pas cette conduite imaginaire en justification des actes du Pétain historique.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -76,6 +76,75 @@ entites:
   - edouard-daladier
   organisations:
   - france
+  - allemagne
+  - royaume-uni
+  - italie
+  - espagne
+  - suisse
+  - danemark
+  - suede
+  - union-sovietique
+  - etats-unis
+  - maroc
+  - conseil-superieur-de-la-guerre
+  - ministere-de-la-guerre
+  - secretariat-general-de-la-defense-nationale
+  - 4e-division-cuirassee
+  - bbc
+  - chambre-des-deputes
+  - senat
+  - ministere-de-l-interieur
+  - ministere-de-la-justice
+  - royal-navy
+  - marine-nationale
+  - france-libre
+  - wehrmacht
+  - prefecture-de-police-de-paris
+  - oeuvre-de-secours-aux-enfants
+  - sncf
+  - comite-francais-de-la-liberation-nationale
+  - assemblee-consultative-provisoire
+  - conseil-national-de-la-resistance
+  - forces-francaises-de-linterieur
+  - gouvernement-provisoire-de-la-republique-francaise
+  - conseil-de-securite-des-nations-unies
+  - organisation-des-nations-unies
+  lieux:
+  - paris
+  - verdun
+  - levant
+  - ardennes-massif
+  - dunkerque
+  - bordeaux
+  - afrique-du-nord
+  - londres
+  - clairiere-de-rethondes
+  - vichy
+  - mers-el-kebir
+  - tchad
+  - dakar
+  - wiesbaden
+  - toulon
+  - algerie
+  - camp-de-gurs
+  - karlsruhe
+  - le-chambon-sur-lignon
+  - camp-de-drancy
+  - alger
+  - vizille
+  - isere
+  - muret
+  - auschwitz-birkenau
+  - massif-central
+  - sigmaringen
+  - normandie
+  - provence
+  - setif
+  - guelma
+  - hotel-des-invalides
+  - douaumont
+  - indochine-francaise
+  - bearn
 relations:
   variantes: []
   scenarios_apparentes: []

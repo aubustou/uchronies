@@ -1,0 +1,6 @@
+schema_version: 1
+slug: massif-central
+nom: Massif central
+type: lieu
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Massif_central
