@@ -3,31 +3,38 @@ numero: "7-238"
 slug: le-don-de-sa-personne
 titre: Le don de sa personne
 resume: >-
-  Dès les années 1930, un Pétain plus humble apprend à distinguer son prestige
-  de l’intérêt national. En 1940, il demande l’armistice mais maintient la
-  République, refuse les persécutions et finit par payer de sa captivité une
-  protection qui ne réconcilie pas son choix avec celui de De Gaulle.
-date_divergence: '1930'
-precision_date: annee
+  Le 18 décembre 1930, Pétain fait inscrire au procès-verbal une objection
+  écartée et sa part d’erreur. Dix ans plus tard, il demande l’armistice
+  mais maintient la République. En 1942, son refus de livrer les Juifs
+  de la zone sud empêche les livraisons prévues. L’occupant le destitue.
+date_divergence: '1930-12-18'
+precision_date: jour
+lieux_divergence:
+  - nom: "Ministère de la Guerre, hôtel de Brienne, Paris"
+    latitude: 48.8598
+    longitude: 2.31917
+    commune: Paris
+    pays: France
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  À partir du début des années 1930, en France, le maréchal Philippe Pétain
-  conserve son orientation conservatrice et son attachement à la discipline
-  militaire, mais développe une humilité et une indépendance de jugement qui
-  l’empêchent de confondre son prestige personnel avec l’intérêt national. Il
-  accepte la contradiction, reconnaît ses propres responsabilités et ne
-  considère pas l’émancipation de son ancien collaborateur Charles de Gaulle
-  comme une offense personnelle. Devenu président du Conseil en juin 1940 après
-  l’effondrement militaire français face à l’Allemagne nazie, il demande
-  l’armistice, mais refuse de profiter de la défaite pour instaurer une dictature
-  ou engager une politique de persécution. À la tête d’un gouvernement replié à
-  Vichy, il maintient la légalité républicaine et limite la coopération avec
-  l’occupant à ce qu’il estime nécessaire à l’administration du pays. Lorsque
-  les exigences allemandes impliquent de livrer des personnes aux persécuteurs
-  nazis, il préfère risquer sa destitution et son arrestation plutôt que d’y
-  associer l’État français.
+  Le 18 décembre 1930, au ministère de la Guerre, Philippe Pétain rétablit
+  dans le débat l’objection d’un capitaine sur les transports de mobilisation
+  et fait consigner sa propre erreur. Il prend l’habitude de soumettre ses
+  décisions à la contradiction. En juin 1940, il impose pourtant la demande
+  d’armistice à Bordeaux, tandis que Charles de Gaulle poursuit la guerre
+  depuis Londres. À Vichy, Pétain refuse les pouvoirs constituants.
+  Albert Lebrun reste président et les chambres contrôlent les crédits.
+  Le cabinet écarte les textes antisémites français et refuse de livrer
+  les Juifs étrangers et apatrides en 1942. À Gurs, les sorties vers les
+  communes donnent du temps à des familles comme celle d’Elsa Rosenthal.
+  Après l’invasion de la zone sud en novembre, l’occupant arrête Pétain
+  et installe Laval, dont l’administration participe aux déportations.
+  Pétain meurt en captivité en juillet 1944. À la Libération, Lebrun
+  reconnaît l’autorité du gouvernement provisoire jusqu’au vote national.
+  De Gaulle préside les obsèques du maréchal et une commission reçoit les
+  pièces qui permettront d’examiner les responsabilités de la défaite.
 notes_conception: |-
   ## Intention et limite du scénario
 
@@ -67,13 +74,44 @@ classement:
   tonalites:
   - ambigue
   - tragique
-  - epique
+editorial:
+  question_centrale: >-
+    Jusqu’où un gouvernement qui a accepté l’armistice peut-il protéger
+    les personnes que l’occupant exige de lui livrer ?
+  singularite: >-
+    Du procès-verbal militaire aux registres de Gurs puis aux pièces de
+    l’épuration, le récit suit les signatures qui engagent les agents de
+    l’État. Berthe Larrieu apporte au même magistrat la preuve d’un sauvetage
+    et celle de réquisitions signées par le même chef de bureau.
+  conflit_structurant: >-
+    Le cabinet de Vichy conserve des moyens de secours en administrant sous
+    la contrainte, avec une police qui surveille aussi les résistants et des
+    services qui exécutent des réquisitions. Depuis Londres, de Gaulle dispute
+    au cabinet le droit de parler au nom de la France et poursuit la guerre.
+  motifs:
+    - homme-providentiel
+    - etat-et-impossible
+    - incarnations-de-la-france
 entites:
   personnages:
   - philippe-petain
   - charles-de-gaulle
   - leon-blum
   - edouard-daladier
+  - albert-lebrun
+  - pierre-laval
+  - charles-pomaret
+  - georges-pernot
+  - berthe-larrieu
+  - elsa-rosenthal
+  - paul-reynaud
+  - jules-jeanneney
+  - edouard-herriot
+  - georges-mandel
+  - francois-darlan
+  - felix-eboue
+  - jean-moulin
+  - henri-giraud
   organisations:
   - france
   - allemagne
@@ -147,7 +185,8 @@ entites:
   - bearn
 relations:
   variantes: []
-  scenarios_apparentes: []
+  scenarios_apparentes:
+  - montoire-sans-poignee-de-main
 apport_original: >-
   Soumettre la thèse imaginaire du bouclier à l’épreuve de décisions concrètes
   et d’un prix personnel, sans la projeter sur Vichy : Pétain et de Gaulle

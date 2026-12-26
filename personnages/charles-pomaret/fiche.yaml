@@ -1,0 +1,10 @@
+schema_version: 1
+slug: charles-pomaret
+nom: Charles Pomaret
+fictif: false
+nom_de_tri: Pomaret, Charles
+qualite: Avocat, député et ministre de l’Intérieur en juin 1940
+naissance: '1897-08-16'
+mort: '1984-09-11'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Charles_Pomaret

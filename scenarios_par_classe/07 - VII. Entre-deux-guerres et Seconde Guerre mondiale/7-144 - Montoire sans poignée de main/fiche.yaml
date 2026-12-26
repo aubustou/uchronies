@@ -64,6 +64,7 @@ relations:
   variantes: []
   scenarios_apparentes:
     - vichy-est-decapite-par-erreur
+    - le-don-de-sa-personne
 entites:
   personnages:
     - philippe-petain

@@ -1,0 +1,10 @@
+schema_version: 1
+slug: georges-pernot
+nom: Georges Pernot
+fictif: false
+nom_de_tri: Pernot, Georges
+qualite: Avocat, parlementaire du Doubs et ancien ministre de la Justice
+naissance: '1879-11-06'
+mort: '1962'
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Georges_Pernot
