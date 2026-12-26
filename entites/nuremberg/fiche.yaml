@@ -1,0 +1,9 @@
+schema_version: 1
+slug: nuremberg
+nom: Nuremberg
+type: lieu
+alias:
+- Nürnberg
+qualite: Ville allemande de Bavière
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Nuremberg

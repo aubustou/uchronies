@@ -31,8 +31,8 @@ notes_conception: |-
 
   Composer la jaquette comme une affiche de propagande : Manuel Valls, vu de trois quarts, le menton levé, occupe la position héroïque centrale ; autour de lui, les personnages, lieux, institutions et réussites propres au scénario illustrent le monde qu’il vient sauver.
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
   date_creation: '2026-12-03'
@@ -51,6 +51,39 @@ classement:
 entites:
   personnages:
   - manuel-valls
+  organisations:
+  - allemagne
+  - autriche
+  - belgique
+  - ceske-drahy
+  - commission-europeenne
+  - conseil-de-lunion-europeenne
+  - conseil-europeen
+  - db-infrago
+  - france
+  - le-monde-quotidien
+  - metropole-de-lyon
+  - parlement-europeen
+  - royaume-uni
+  - sncf-reseau
+  - sncf-voyageurs
+  - tchequie
+  - the-guardian
+  - union-europeenne
+  - universite-technique-tcheque-de-prague
+  organisations_libres:
+  - Atelier Crozet
+  - Le Courrier du Rhône
+  lieux:
+  - bruxelles
+  - evry
+  - karlsruhe
+  - lyon
+  - nuremberg
+  - prague
+  - strasbourg
+  lieux_libres:
+  - Les Quatre-Cours
 relations:
   variantes: []
   scenarios_apparentes: []

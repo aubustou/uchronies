@@ -1,0 +1,7 @@
+schema_version: 1
+slug: sncf-voyageurs
+nom: SNCF Voyageurs
+type: entreprise
+qualite: Exploitant ferroviaire de voyageurs du groupe SNCF
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/SNCF_Voyageurs

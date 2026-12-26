@@ -1,0 +1,9 @@
+schema_version: 1
+slug: tchequie
+nom: Tchéquie
+type: etat
+alias:
+- République tchèque
+qualite: État membre de l’Union européenne depuis 2004
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Tchéquie

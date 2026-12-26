@@ -1,0 +1,10 @@
+schema_version: 1
+slug: universite-technique-tcheque-de-prague
+nom: Université technique tchèque de Prague
+type: institution
+alias:
+- ČVUT
+- České vysoké učení technické v Praze
+qualite: Établissement public d’enseignement supérieur
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/Université_technique_tchèque_de_Prague

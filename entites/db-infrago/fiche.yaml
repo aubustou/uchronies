@@ -1,0 +1,9 @@
+schema_version: 1
+slug: db-infrago
+nom: DB InfraGO
+type: entreprise
+alias:
+- DB InfraGO AG
+qualite: Gestionnaire du réseau ferré allemand
+liens:
+  wikipedia: https://fr.wikipedia.org/wiki/DB_InfraGO
