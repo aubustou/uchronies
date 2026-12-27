@@ -3,10 +3,12 @@ numero: "16-45"
 slug: manuel-valls-commissaire-europeen-a-l-avenir-radieux
 titre: Manuel Valls, commissaire européen à l’Avenir radieux
 resume: >-
-  En 2034, l’Union européenne crée un portefeuille de l’Avenir radieux et le
-  confie à Manuel Valls, qui investit dans le logement, le rail et la recherche.
-date_divergence: '2034'
-precision_date: annee
+  Le 19 octobre 2034, pour retenir plusieurs États membres, un accord à
+  Bruxelles confie à Manuel Valls un portefeuille de l’Avenir radieux. Cinq ans
+  plus tard, une apprentie lyonnaise mesure la portée du budget commun à son
+  loyer et à l’heure de son train de nuit pour Prague.
+date_divergence: '2034-10-19'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -33,6 +35,7 @@ notes_conception: |-
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-27'
   niveau_editorial: atelier
   mise_en_avant: false
   date_creation: '2026-12-03'
@@ -51,6 +54,14 @@ classement:
 entites:
   personnages:
   - manuel-valls
+  - sofie-verhaegen
+  - etienne-crozet
+  - anais-soubeyran
+  - maelle-soubeyran
+  - delphine-rivoire
+  - anja-kessel
+  - lenka-vondrackova
+  - remi-chazal
   organisations:
   - allemagne
   - autriche
@@ -71,8 +82,8 @@ entites:
   - the-guardian
   - union-europeenne
   - universite-technique-tcheque-de-prague
+  - atelier-crozet
   organisations_libres:
-  - Atelier Crozet
   - Le Courrier du Rhône
   lieux:
   - bruxelles
@@ -82,8 +93,11 @@ entites:
   - nuremberg
   - prague
   - strasbourg
-  lieux_libres:
-  - Les Quatre-Cours
+  - les-quatre-cours-lyon
 relations:
   variantes: []
   scenarios_apparentes: []
+lieux_divergence:
+- nom: Bâtiment Europa, Bruxelles, Belgique
+  latitude: 50.8428
+  longitude: 4.3795

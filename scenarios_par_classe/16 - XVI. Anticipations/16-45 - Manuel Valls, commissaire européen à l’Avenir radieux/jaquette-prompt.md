@@ -1,0 +1,3 @@
+# Prompt de la jaquette
+
+Jaquette portrait 2:3 (1024x1536), affiche illustrée de propagande européenne fictive, sans aucun texte, lettrage ni logo. Manuel Valls en 2034, âgé de 72 ans, reconnaissable, de trois quarts et menton levé, figure héroïque centrale légèrement ironique. Autour, une apprentie en bleu de travail avec un trousseau neuf, une cour d'immeubles réhabilités à Lyon, une pompe d'atelier, et un train de nuit européen partant vers Prague au crépuscule. Composition lithographique contemporaine, bleu outremer et crème, accents corail. Une seule composition intégrée, aucun encadrement.

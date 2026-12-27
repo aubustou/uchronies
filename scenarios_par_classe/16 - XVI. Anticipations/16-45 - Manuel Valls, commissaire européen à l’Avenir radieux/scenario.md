@@ -104,11 +104,12 @@ Verhaegen demande à Valls sur quoi il entend engager son nom.
 
 — L’Avenir radieux, répond-il.
 
-Elle le lui fait répéter pour le procès-verbal. À vingt-trois heures
-quarante, les États membres acceptent le portefeuille, le principe d’un
-budget commun dans le prochain cadre financier et le nom de son titulaire.
-Verhaegen prend l’engagement de réunir sous la même responsabilité politique
-les trois programmes. Les délégations qui menaçaient de partir suspendent
+Elle le lui fait répéter pour le compte rendu de la réunion. À vingt-trois
+heures quarante, les chefs de gouvernement avalisent le compromis politique
+sur le financement des trois programmes. Verhaegen s’engage à proposer Valls
+dans le collège et à lui attribuer le portefeuille si le collège est nommé.
+La délégation tchèque demande que le calendrier budgétaire figure dans
+l’accord avant de prévenir Prague. Les délégations qui menaçaient de partir suspendent
 leurs préparatifs. Le formulaire de fermeture dort encore dans un dossier
 partagé. À minuit, personne ne reçoit l’ordre de le terminer.
 
@@ -141,11 +142,14 @@ l’obstacle, et la réponse portera une date de résolution ou d’abandon.
 
 ## Voter l’argent
 
-Le Parlement approuve le collège en novembre. La nomination suit et la
-Commission entre en fonctions le 1er décembre. Le vote sur les moyens
-prend jusqu’en juin 2035. Verhaegen veut un cadre jusqu’en 2041 et ne peut
-l’obtenir sans unanimité au Conseil de l’Union européenne et sans
-l’approbation du Parlement. Valls exige une première tranche ferme
+Le Parlement approuve le collège en novembre. Le Conseil européen le
+nomme et la Commission entre en fonctions le 1er décembre. Le vote sur
+les moyens prend jusqu’en juin 2035. Verhaegen veut faire réviser le cadre
+financier qui court jusqu’en 2041. Il lui faut l’unanimité au Conseil de
+l’Union européenne et l’approbation du Parlement. En juin, le règlement
+fixe les nouveaux plafonds. Le budget rectificatif ouvre les premiers
+crédits de 2035 et chaque budget annuel doit ensuite ouvrir ceux de
+l’exercice suivant. Valls exige une première tranche ferme
 jusqu’à la fin du mandat. Il passe les soirées de janvier à échanger des
 tableaux avec des ministres qui avaient cessé de prendre ses appels en
 octobre.
@@ -646,8 +650,8 @@ clé. Maëlle l’a déjà montrée à son équipe.
 
 L’Union européenne reste entière. Les parlements nationaux conservent
 la main sur l’éventualité d’un retrait et les ministres des finances
-ont commencé la discussion sur l’après-2041. Le collège sortant achève
-de passer les dossiers. La dernière version du bilan prévisionnel de
+ont commencé la discussion sur l’après-2041. Le nouveau collège a demandé aux services de lui remettre un état précis
+des conventions qui dépassent le mandat de Valls. La dernière version du bilan prévisionnel de
 décembre compte 286 000 logements déjà remis sur le marché ou ouverts
 au titre du programme, dont une minorité de constructions neuves,
 et dix-sept services ferroviaires transfrontaliers créés ou renforcés.
@@ -674,11 +678,11 @@ occupé. Les discussions se tiennent avec les gestionnaires et
 l’État, dans le même calendrier que le fret civil et les trains
 de voyageurs.
 
-À Bruxelles, Valls reçoit le relevé des heures de passage. En face
-de l’arrivée à Lyon, son cabinet a écrit « conforme », puisque le
+À Bruxelles, Kessel transmet à Valls le relevé des heures de passage.
+En face de l’arrivée à Lyon, l’exploitant a écrit « conforme », puisque le
 retard entre dans la tolérance contractuelle. Il fait ajouter les
-trois minutes. C’est le dernier tableau du mandat auquel on connaît
-une correction manuscrite de sa part.
+trois minutes. Kessel renvoie le relevé annoté à l’exploitant avec les chiffres des
+autres gares. Valls garde une copie dans le dossier du mandat.
 
 # Conclusion — Ce que la France a gagné, perdu et déformé
 
