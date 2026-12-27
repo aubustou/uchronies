@@ -90,6 +90,10 @@ entites:
   - zhang-yan-hanzhong
   - fan-gui-hanzhong
   - ran-qiao-hanzhong
+  personnages_libres:
+  - Zhang Daoling
+  - Hou Jing
+  - Clotaire II
   organisations:
   - voie-des-maitres-celestes
   - etat-de-hanzhong-taoiste
