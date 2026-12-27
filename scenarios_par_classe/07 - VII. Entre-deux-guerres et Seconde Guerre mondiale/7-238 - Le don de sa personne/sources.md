@@ -2,7 +2,7 @@
 
 - Ministère des Armées, [André Maginot](https://www.defense.gouv.fr/chemins-memoire/histoire-memoires/personnalites/personnalites-lettre-e-lettre-m/andre-maginot). Le vote des crédits de fortification du 14 janvier 1930 donne son contexte à la discussion militaire du premier chapitre.
 - Ministère de la Culture, [Hôtel de Brienne, notice Mérimée](https://pop.culture.gouv.fr/notice/merimee/PA00088699). La notice identifie les bâtiments du ministère de la Guerre aux 14 et 16 de la rue Saint-Dominique. Le repère de la fiche situe l’[hôtel de Brienne sur la carte](https://mapcarta.com/W65090118).
-- Fondation Charles de Gaulle, [Le style du général de Gaulle](https://www.charles-de-gaulle.org/wp-content/uploads/2018/01/Le-style-du-general-de-gaulle.pdf). Le différend avec Pétain sur la signature du travail de commande et la publication de *La France et son armée* en 1938.
+- Fondation Charles de Gaulle, [Le style du général de Gaulle](https://www.charles-de-gaulle.org/wp-content/uploads/2018/01/Le-style-du-general-de-Gaulle.pdf). Le différend avec Pétain sur la signature du travail de commande et la publication de *La France et son armée* en 1938.
 
 ## L’armistice, Vichy et les persécutions
 

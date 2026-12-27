@@ -4,5 +4,6 @@ nom: Hôtel des Invalides
 type: lieu
 alias:
 - Les Invalides
+qualite: Ensemble parisien qui abrite le musée de l’Armée
 liens:
-  wikipedia: https://fr.wikipedia.org/wiki/H%C3%B4tel_des_Invalides
+  wikipedia: https://fr.wikipedia.org/wiki/Hôtel_des_Invalides
