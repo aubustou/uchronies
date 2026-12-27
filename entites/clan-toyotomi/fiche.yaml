@@ -1,8 +1,10 @@
 schema_version: 1
 slug: clan-toyotomi
 nom: Clan Toyotomi
-type: organisation
+type: groupe
 alias:
 - Maison Toyotomi
+- Toyotomi
+qualite: Maison de Hideyoshi, défaite par les Tokugawa à Osaka en 1615
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Clan_Toyotomi

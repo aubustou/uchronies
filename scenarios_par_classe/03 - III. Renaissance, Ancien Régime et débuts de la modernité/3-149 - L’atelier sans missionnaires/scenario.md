@@ -172,9 +172,9 @@ permission porte sur cette étude et reste attachée au local.
 ## Le nom sous la couleur
 
 O-Tsune, la sœur de Yohei, garnit le revers d’un rouleau avant qu’on y pose
-les baguettes. Elle prend à la tâche ce travail chez le monteur. Personne ne
-lui demande de se déclarer apprentie et elle a l’habitude de compter les
-feuilles dont elle répond. Elle reconnaît sous la pose de la nourrice le
+les baguettes. Elle prend à la tâche ce travail chez le monteur, où son fils
+l’aide déjà à préparer les baguettes. Personne ne lui demande de se déclarer
+apprentie et elle a l’habitude de compter les feuilles dont elle répond. Elle reconnaît sous la pose de la nourrice le
 bras d’une image que leur mère conservait. Yohei lui montre comment il
 travaille depuis une assiette mise de biais, avec une main qui la serre.
 Elle comprend qu’il peut refaire le bras chaque fois qu’il le veut. La
