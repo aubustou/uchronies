@@ -2,7 +2,11 @@ schema_version: 2
 numero: "7-16"
 slug: la-pellicule-qui-detruit-le-plan-allemand
 titre: La pellicule qui détruit le plan allemand
-resume: Le 11 mai 1940, un avion de reconnaissance français photographie les colonnes allemandes bloquées dans les routes forestières des Ardennes. Un jeune officier du renseignement reconnaît l’embouteillage comme le centre de gravité de l’offensive et convainc l’état-major de lancer tous les bombardiers disponibles.
+resume: >-
+  Le 11 mai 1940, un officier du renseignement comprend, sur des clichés des
+  Ardennes, que l’offensive blindée allemande dépend de colonnes bloquées
+  derrière la Meuse. L’engagement des bombardiers alliés retarde leur
+  progression et entraîne la France dans une longue guerre industrielle.
 date_divergence: '1940-05-11'
 precision_date: jour
 source_idee:
@@ -15,11 +19,71 @@ premisse_complete: 'Le 11 mai 1940, un avion de reconnaissance français photogr
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-27'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: VII
   periode: Entre-deux-guerres et Seconde Guerre mondiale
+  plausibilite: historique
+  echelle: mondiale
+  dominantes:
+  - militaire
+  - economique
+  - institutionnelle
+  tonalites:
+  - ambigue
+  - tragique
 relations:
   variantes: []
   scenarios_apparentes: []
+entites:
+  personnages:
+  - maurice-gamelin
+  - alphonse-georges
+  - joseph-vuillemin
+  - paul-reynaud
+  - maxime-weygand
+  - winston-churchill
+  - adolf-hitler
+  - benito-mussolini
+  - lamine-gueye
+  - jean-monnet
+  - lucien-varennes-1940
+  - elise-pujol
+  - aline-collard
+  - christian-bender-essen
+  - salomon-wajsbrot
+  - mamadou-ndao
+  - evan-preece
+  organisations:
+  - armee-de-lair
+  - royal-air-force
+  - sncf
+  - france
+  - troisieme-republique
+  - parti-communiste-francais
+  - allemagne
+  - royaume-uni
+  - belgique
+  - etats-unis
+  - union-sovietique
+  - organisation-des-nations-unies
+  - krupp
+  lieux:
+  - sedan
+  - ruhr
+  - toulouse
+  - dakar
+  - bordeaux
+  - paris
+  - londres
+  - berlin
+  - chateau-des-bondons
+  - saint-jean-les-deux-jumeaux
+  - bouillon-belgique
+  - essen
+lieux_divergence:
+- nom: Château des Bondons, La Ferté-sous-Jouarre, France
+  latitude: 48.95
+  longitude: 3.1494

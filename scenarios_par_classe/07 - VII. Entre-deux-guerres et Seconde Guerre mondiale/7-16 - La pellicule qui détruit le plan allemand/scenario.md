@@ -83,12 +83,13 @@ besoin pour continuer dépend des files qu’on voit sur la pellicule.
 
 Georges reçoit le lieutenant parce que le chef de bureau accepte de mettre
 son propre nom sur la transmission. Il lui demande ce qui se passe si le
-mouvement du nord reste le vrai danger. Varennes répond qu’une attaque sur
-les routes de l’ouest immobiliserait tout de même les renforts destinés à cette
-aile. Puis il demande qu’on envoie ce que l’aviation peut faire décoller avant
-que la première colonne se soit dégagée. Georges garde la carte, fait mettre
-Vincennes et l’état-major de l’air en ligne et défend cette lecture comme la
-sienne.
+mouvement du nord reste le vrai danger. Varennes ne peut rien promettre
+pour l’aile gauche. Sa carte dit seulement où les unités déjà signalées
+près de la Meuse attendent leurs renforts. Georges regarde les comptes
+rendus des réserves françaises. Si le gros arrive sans retard, plusieurs
+unités qu’il voudrait faire tenir sur le fleuve n’y seront pas encore.
+Il garde la carte, fait mettre Vincennes et l’état-major de l’air en ligne
+et défend cette lecture comme la sienne.
 
 ### 11 mai, le soir
 
@@ -98,9 +99,10 @@ compris ceux que l’on doit faire venir d’autres secteurs. Les formations ent
 deux dotations envoient quelques appareils. Un groupe peut annoncer six machines
 et en présenter quatre. Les missions qui peuvent attendre sont ajournées.
 Gamelin approuve la priorité et Georges la transmet aux armées. Le commandement
-de la RAF ajoute, sur demande française, les unités de bombardement présentes en
-France qu’il peut effectivement engager. Londres ne livre pas pour autant sa
-réserve de chasse.
+des forces aériennes britanniques en France examine la demande française.
+Son état-major accepte d’y employer une partie de l’Advanced Air Striking
+Force et conserve des appareils pour répondre aux demandes du corps
+expéditionnaire. Londres garde sous sa propre autorité sa réserve de chasse.
 
 Les ordres circulent le soir même. Georges remet aussi les réserves voisines de
 la Meuse à la disposition de la défense du fleuve. Revenir complètement sur
@@ -120,7 +122,7 @@ suivant trouve la route de nouveau ouverte. D’autres départs sont différés 
 le mauvais temps ou par l’absence des chasseurs promis. Au matin, les équipages
 déjà éprouvés par le premier jour de campagne repartent avec des hommes qui
 connaissent mal leur avion. Les appareils britanniques paient le même prix.
-Dans une escadrille de Battle, le mécanicien Arthur Preece commence l’appel
+Dans une escadrille de Battle, le mécanicien Evan Preece commence l’appel
 avant l’heure réglementaire, pour pouvoir envoyer quelqu’un prévenir le médecin
 chaque fois qu’un appareil touche le sol.
 
@@ -215,9 +217,12 @@ Paul Reynaud doit produire à la Chambre autre chose qu’un communiqué sur la
 Meuse. La défense a évité l’encerclement de l’aile gauche, mais les budgets
 successifs ont promis une réserve aérienne que les députés ne retrouvent pas
 dans les chiffres. Reynaud impose à Georges de tenir une liaison permanente
-avec Vuillemin et fait remplacer Gamelin au commandement actif à la fin de mai.
-Le changement laisse au gouvernement la responsabilité des restrictions de
-moyens. À Londres, Churchill garde la main sur ce qui reste nécessaire à la
+avec Vuillemin. À la fin de mai, il rappelle Maxime Weygand du Levant pour
+remplacer Gamelin et maintient Georges à la tête du front du Nord-Est. Il
+charge Weygand de répartir les réserves entre les fronts. Chaque demande
+d’avions passera par l’état-major de l’air, qui devra indiquer les missions
+auxquelles il renonce. Les restrictions de moyens restent à défendre devant
+la Chambre. À Londres, Churchill garde la main sur ce qui reste nécessaire à la
 défense du Royaume-Uni. Les deux hommes s’entendent sur une guerre longue et
 remettent au lendemain presque tous les arbitrages que suppose cet accord.
 
@@ -691,7 +696,7 @@ d’identifier la machine sur un cliché d’atelier, sept ans plus tard. Il a
 
 En mai 1950, le ministère de l’Air rassemble à Paris plusieurs témoins pour
 les dix ans de la campagne. Varennes, retourné aux Ponts et Chaussées, accepte
-de venir parce qu’on lui promet de rechercher le carnet belge. Arthur Preece
+de venir parce qu’on lui promet de rechercher le carnet belge. Evan Preece
 a fait le voyage. Dans l’ancien escadron du mécanicien, seuls deux des
 hommes qui travaillent encore ensemble après le 15 mai sont venus à la
 rencontre. Le programme appelle Preece un vétéran des bombardements. Son
