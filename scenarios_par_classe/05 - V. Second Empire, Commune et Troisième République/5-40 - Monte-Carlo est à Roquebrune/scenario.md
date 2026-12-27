@@ -218,9 +218,13 @@ semaines perdues. La société dépose le prélèvement contesté à la caisse p
 pendant que l'administration vérifie ses déclarations et le prince accepte deux
 échéances différées. Blanc doit montrer ses livres à des représentants qui se méfient
 des arrangements de l'Empire. Ils y voient aussi le traitement du commissaire, les
-factures du chemin de fer et les acomptes déjà versés aux communes. En octobre 1872,
-quand les tables de Hombourg ferment, la route de la clientèle est ouverte jusqu'à
-Carnolès. À Monaco, le palais attend quatre semaines de plus pour encaisser le premier
+factures du chemin de fer et les acomptes déjà versés aux communes. Les tables
+de Hombourg ferment le 31 décembre 1872. Pour profiter de la première saison
+sans jeu en Allemagne, la société a gardé des chambres libres pour janvier
+malgré le besoin d’acomptes. Les agents de Blanc les réservent par télégramme
+pour des habitués de Hombourg. Ils promettent le transfert depuis la gare,
+dont les heures d’ouverture couvrent encore mal les arrivées du soir.
+À Monaco, le palais attend la fin de janvier pour encaisser le premier
 versement entier depuis la guerre.
 
 # IV. 1872-1881 — Le prix du renouvellement

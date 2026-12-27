@@ -2,9 +2,12 @@ schema_version: 2
 numero: "5-40"
 slug: monte-carlo-est-a-roquebrune
 titre: Monte-Carlo est à Roquebrune
-resume: Le complexe de jeux est installé hors du Rocher.
-date_divergence: '1863'
-precision_date: annee
+resume: >-
+  En 1863, François Blanc choisit Carnolès, en France, pour bâtir son casino et
+  ses hôtels. Monte-Carlo devient une station de Roquebrune sous contrôle
+  français, tandis que le Rocher vit des baux, du port et de son musée.
+date_divergence: '1863-04-18'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -14,6 +17,7 @@ notes_conception: Transformer Monaco en petite Riviera polycentrique.
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-27'
   niveau_editorial: atelier
 classement:
   classe: V
@@ -29,6 +33,15 @@ relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - francois-blanc
+  - charles-iii-de-monaco
+  - albert-ier-de-monaco
+  - marie-blanc-monaco
+  - louis-ii-de-monaco
+  - antoine-borriglione-carnoles
+  - rose-auda
+  - baptistine-auda
   organisations:
   - france
   - italie
@@ -43,8 +56,7 @@ entites:
   - conseil-national-de-monaco
   - compagnie-des-carabiniers-du-prince
   - musee-oceanographique-de-monaco
-  organisations_libres:
-  - Société d’exploitation de Monte-Carlo
+  - societe-exploitation-monte-carlo-carnoles
   lieux:
   - alpes-maritimes
   - carnoles
@@ -59,6 +71,12 @@ entites:
   - rocher-de-monaco
   - roquebrune-cap-martin
   - spelugues
-  lieux_libres:
-  - Hôtel de Paris à Carnolès
-  - Halte de Carnolès–Monte-Carlo
+  - hotel-de-paris-carnoles
+  - halte-carnoles-monte-carlo
+lieux_divergence:
+- nom: Palais princier, Monaco
+  latitude: 43.731
+  longitude: 7.42
+- nom: Carnolès, Roquebrune-Cap-Martin, France
+  latitude: 43.762
+  longitude: 7.483
