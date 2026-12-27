@@ -24,7 +24,7 @@ Consultation en ligne : 24 décembre 2026. Aucune parole prêtée aux personnage
 L’ouverture intégrale des pages suivantes n’a pas abouti lors de la consultation. Seuls les éléments explicitement présents dans leurs extraits institutionnels ont été utilisés ; ils ne sont pas présentés comme une lecture de l’ensemble des publications.
 
 - Naval History and Heritage Command, [« Operation Dragoon: The Invasion of Southern France »](https://www.history.navy.mil/browse-by-topic/wars-conflicts-and-operations/world-war-ii/1944/operation-dragoon.html). Repère sur les approches côtières et l’importance de Toulon et Marseille. La réussite historique ne prouve pas qu’une opération isolée aurait obtenu les mêmes résultats après un échec au nord.
-- Historic England, [« Southwick House », notice 1316305](https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/1316305). Identification du bâtiment et coordonnées de la notice : 50,874604 ; −1,101981, arrondies dans la fiche à 50,8746 ; −1,1020. Le lieu de décision est donc précisé par rapport au repère initial de Portsmouth.
+- Historic England, [« HMS Dryad (Southwick House) », notice 1096247](https://historicengland.org.uk/listing/the-list/list-entry/1096247). Le numéro 1096247 désigne la notice de protection du bâtiment. La [fiche de recherche 1316305 de Heritage Gateway](https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/1316305), issue d’un registre distinct, donne les coordonnées 50,874604° N et 1,101981° O, arrondies dans la fiche. Le lieu de décision est donc précisé par rapport au repère initial de Portsmouth.
 
 ## Choix de fiction et incertitudes
 
