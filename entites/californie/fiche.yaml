@@ -2,5 +2,6 @@ schema_version: 1
 slug: californie
 nom: Californie
 type: lieu
+qualite: État de l’ouest des États-Unis où se trouvent Los Angeles et les studios Warner Bros.
 liens:
   wikipedia: https://fr.wikipedia.org/wiki/Californie

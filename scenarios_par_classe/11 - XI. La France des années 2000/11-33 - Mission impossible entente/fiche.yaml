@@ -102,6 +102,9 @@ entites:
     - ruth-bell
     - frank-harlan
     - michel-verdier
+    - irene-velez
+    - jeanette-mission-impossible-entente
+    - warren-ellis-mission-impossible-entente
   personnages_libres:
     - Nora Salgado
     - Solange Cottin
@@ -120,5 +123,4 @@ entites:
     - paris
 relations:
   variantes: []
-  scenarios_apparentes:
-    - l-oscar-de-claudy
+  scenarios_apparentes: []

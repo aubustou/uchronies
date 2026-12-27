@@ -86,8 +86,7 @@ classement:
   - ambigue
 relations:
   variantes: []
-  scenarios_apparentes:
-    - mission-impossible-entente
+  scenarios_apparentes: []
 editorial:
   question_centrale: Que reste-t-il de la liberté d’un acteur lorsque sa consécration donne à d’autres
     le pouvoir de définir son travail ?
