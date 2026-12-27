@@ -91,10 +91,11 @@ ils reçoivent plus volontiers la grande planche que le petit plan des travaux e
 
 ## L'Aventin et la rive
 
-Sur l'Aventin, Rezzonico peut payer une autre sorte d'expérience. Au prieuré, un mur d'enceinte
-devient le support d'emblèmes de l'ordre et de motifs que Piranèse emprunte à l'idée qu'il se fait
-de l'Étrurie. Il lui faut encore donner au stucateur l'épaisseur des reliefs et placer les
-attaches où la maçonnerie les tient. Les jeunes dessinateurs de l'atelier rapportent ces profils
+Sur l'Aventin, Rezzonico peut payer une autre sorte d'expérience. À Santa Maria del Priorato,
+un mur d'enceinte devient le support d'emblèmes de l'ordre et de motifs que Piranèse emprunte
+à l'idée qu'il se fait de l'Étrurie. Il lui faut encore donner au stucateur l'épaisseur des
+reliefs et placer les attaches où la maçonnerie les tient. Les jeunes dessinateurs de l'atelier
+rapportent ces profils
 mesurés à Rome en même temps que les caprices de leur patron. Le premier métier qu'ils apprennent
 consiste à savoir lequel des deux papiers donner au maçon.
 
@@ -164,7 +165,7 @@ imités à l'étranger commencent souvent dans un intérieur. Il suffit que le c
 de deux pièces en enfilade et accepte de perdre un placard pour ménager un passage neuf.
 
 À Rome, des pensionnaires de l'Académie de France viennent copier les feuilles du Latran. Étienne
-Vautrin, fils d'un appareilleur bourguignon, passe plus de temps à l'entrepôt qu'à la basilique.
+Vautrin, fils d'un appareilleur de Bourgogne, passe plus de temps à l'entrepôt qu'à la basilique.
 Il voudrait savoir comment introduire un escalier dans un bâtiment dont la cour appartient à
 quelqu'un d'autre. Bellori lui fait lire le bail. Au retour, Vautrin rapporte en France une
 élévation assez brillante pour convaincre un amateur et la copie d'une clause assez sèche pour
@@ -208,16 +209,16 @@ emporte la décision.
 
 ## Le temps des confiscations
 
-En 1798, la République romaine de 1798 renverse le gouvernement pontifical. Les dossiers de la
+En 1798, la République romaine renverse le gouvernement pontifical. Les dossiers de la
 Chambre passent par des mains qui veulent les titres, les loyers et les listes d'objets
 susceptibles d'être saisis. À la Ripa, dresser un inventaire de marbres prend une matinée. Évaluer
 ce que vaut la séparation du mur et du grenier prend trois visites. L'enlèvement d'une colonne de
 la galerie priverait le lot de son revenu. L'administration conserve le bail par intérêt, alors
 que le droit du commissaire qui l'a négocié ne pèse plus rien.
 
-Le départ de Francesco pour Paris emporte des cuivres et une clientèle. Il y rencontre le vieux
-Vautrin, que le passage de la bibliothèque de l'Arsenal au service public en 1797 a ramené dans
-une administration. Le dépôt de livres occupe des locaux formés pour d'autres usages. La crainte
+Après la chute de la République romaine en 1799, le départ de Francesco pour Paris emporte
+des cuivres et une clientèle. Il y rencontre le vieux Vautrin, que le passage de la
+bibliothèque de l'Arsenal au service public en 1797 a ramené dans une administration. Le dépôt de livres occupe des locaux formés pour d'autres usages. La crainte
 du feu interdit d'installer un chauffage où l'on veut. La crainte des vols empêche d'ouvrir en
 grand le passage entre les collections et l'entrée publique. Il faut pourtant ranger les arrivées
 et les donner à lire. [Bibliothèque nationale de France — Histoire de la bibliothèque de
