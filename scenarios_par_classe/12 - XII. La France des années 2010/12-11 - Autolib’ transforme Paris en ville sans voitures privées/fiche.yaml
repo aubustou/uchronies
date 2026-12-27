@@ -2,9 +2,13 @@ schema_version: 2
 numero: "12-11"
 slug: autolib-transforme-paris-en-ville-sans-voitures-privees
 titre: Autolib’ transforme Paris en ville sans voitures privées
-resume: Les batteries des premières Bluecar ne se dégradent presque pas et les véhicules Autolib’ sont beaucoup plus fiables que dans notre histoire.
-date_divergence: '2011'
-precision_date: annee
+resume: >-
+  Un réglage plus fiable des premières Bluecar maintient assez de voitures
+  disponibles pour rendre Autolib’ rentable. Paris réduit le stationnement
+  résidentiel et d’autres villes adoptent le service. Un procès révèle ensuite
+  que les données de trajet ont servi à suivre des abonnés.
+date_divergence: '2011-09-30'
+precision_date: jour
 source_idee:
   type: originale
   auteur: moi
@@ -21,42 +25,62 @@ premisse_complete: 'Les batteries des premières Bluecar ne se dégradent presqu
 publication:
   format: scenario
   statut: publie
+  date_revision: '2026-12-27'
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
   classe: XII
   periode: La France des années 2010
+  plausibilite: speculative
+  echelle: europeenne
+  dominantes:
+  - infrastructurelle
+  - economique
+  - sociale
+  tonalites:
+  - ambigue
 relations:
   variantes: []
   scenarios_apparentes: []
 entites:
+  personnages:
+  - alain-le-goff-autolib
+  - jacques-crenn-autolib
+  - odile-prigent
+  - sophie-delmas-autolib
+  - etienne-parmentier-autolib
+  - helene-gicquel
   organisations:
-    - autolib
-    - groupe-bollore
-    - syndicat-mixte-autolib
-    - ville-de-paris
-    - conseil-de-paris
-    - region-de-bruxelles-capitale
-    - gilets-jaunes
-    - cnil
-    - tribunal-judiciaire-de-paris
-    - union-europeenne
-    - france
-    - armee-francaise
+  - autolib
+  - groupe-bollore
+  - syndicat-mixte-autolib
+  - ville-de-paris
+  - conseil-de-paris
+  - region-de-bruxelles-capitale
+  - gilets-jaunes
+  - cnil
+  - tribunal-judiciaire-de-paris
+  - union-europeenne
+  - france
+  - armee-francaise
   organisations_libres:
-    - Le Courrier du soir
-    - Vigie Urbaine
+  - Le Courrier du soir
+  - Vigie Urbaine
   lieux:
-    - paris
-    - vaucresson
-    - lyon
-    - bordeaux
-    - marseille
-    - bruxelles
-    - milan
-    - barcelone
-    - ivry-sur-seine
-    - paris-centre
+  - paris
+  - vaucresson
+  - lyon
+  - bordeaux
+  - marseille
+  - bruxelles
+  - milan
+  - barcelone
+  - ivry-sur-seine
+  - paris-centre
   lieux_libres:
-    - rue du Temple
-    - quartier du Temple
+  - rue du Temple
+  - quartier du Temple
+lieux_divergence:
+- nom: Vaucresson, France
+  latitude: 48.84
+  longitude: 2.17

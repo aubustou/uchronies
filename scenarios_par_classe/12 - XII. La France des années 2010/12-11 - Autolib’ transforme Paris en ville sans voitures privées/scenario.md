@@ -73,11 +73,12 @@ régulier que celui de la prise de garage.
 mise en service, Alain Le Goff, reçoit les résultats d'endurance qui
 départagent deux réglages essayés avant la présentation. Dans cette branche,
 le lot de présérie soumis au réglage le plus stable termine l'essai avec sa
-capacité presque intacte. La différence se retrouve sur les packs soumis à
-des arrêts et à des remises en service répétés. Elle reste visible lorsque
-l'équipe recommence la mesure avec les appareils du fournisseur. À cette
-heure, Le Goff décide de geler la configuration qui donne ce résultat et
-d'en faire la référence de la flotte commerciale.
+capacité presque intacte. Le Goff demande qu'on refasse la mesure à
+température égale, avec les appareils du fournisseur. L'écart entre les lots
+subsiste. L'essai porte sur des arrêts et des remises en service répétés
+et ne dit encore rien de trois hivers de location. Le Goff décide à cette
+heure de retenir le réglage pour la flotte commerciale, avec un suivi
+des premiers véhicules après leur mise en circulation.
 
 Le changement porte sur l'ensemble formé par le pack, sa régulation
 thermique et sa connexion au véhicule. Une voiture qui perd brièvement la
@@ -100,13 +101,15 @@ une voiture au temps. Ils savent en revanche combien de véhicules le
 dépanneur devra aller chercher si les alarmes qu'ils voient sur une série
 se reproduisent au rythme de la location.
 
-Trois ans plus tard, sur le groupe de Bluecar mis en service en décembre
-2011 et suivi sans remplacement du pack, la capacité médiane atteint encore
-97 % de la mesure de réception. Quelques batteries restent hors service à
-la suite de chocs ou d'infiltrations. Le coût de la chaleur apparaît chaque
-mois sur la facture. La surprise tient à la longévité de l'objet le plus
-cher de la voiture et à l'écart, dès le premier hiver, entre les départs
-promis et les dépannages réellement nécessaires.
+Trois ans plus tard, le suivi des Bluecar livrées en décembre 2011 montre
+une perte d'autonomie perceptible sur les longues locations. Pour les
+courses ordinaires, la grande majorité des voitures peut encore assurer
+plusieurs départs entre deux mises en charge. Crenn tient aussi la liste
+des packs déposés, dont certains ont subi des chocs ou des infiltrations.
+Les inclure dans le bilan évite de calculer la fiabilité du lot sur les
+seules voitures restées en service. Le coût de la chaleur apparaît chaque
+mois sur la facture. Le gain que les régisseurs peuvent constater tient
+aux départs honorés et aux immobilisations évitées.
 
 # II. 2011–2013 — Une voiture qu'on trouve deux fois
 
@@ -337,7 +340,7 @@ possibilité.
 
 ### Le mercredi de la commission
 
-Étienne Vautrin, chauffagiste à son compte, apporte à une commission
+Étienne Parmentier, chauffagiste à son compte, apporte à une commission
 d'arrondissement trois bons d'intervention et une pompe de trente
 kilos. Il demande où il range cette dernière entre deux chantiers. Son
 fourgon figure au registre professionnel mais son domicile sert aussi
@@ -345,7 +348,7 @@ de siège à son entreprise. Le premier règlement ne prévoit que le
 stationnement pendant une intervention. Il lui faut garer le fourgon
 toute la nuit pour pouvoir partir à six heures. La commission ouvre
 quelques places professionnelles louées au mois dans des parcs publics
-hors du centre. Vautrin les trouve assez loin pour refuser une partie
+hors du centre. Parmentier les trouve assez loin pour refuser une partie
 des dépannages urgents à l'autre bout de Paris.
 
 Les associations de personnes handicapées obtiennent le maintien de
@@ -527,7 +530,7 @@ petits garages du centre. Certains ateliers passent à l'entretien des
 vélos utilitaires ou des flottes. La plupart des gros contrats
 de remise en état se traitent dans des ateliers en périphérie où
 le foncier est moins cher et le camion de pièces peut stationner.
-Étienne Vautrin commence ses tournées depuis un dépôt partagé en
+Étienne Parmentier commence ses tournées depuis un dépôt partagé en
 lisière de Paris. Il conserve son métier, mais il continue de payer
 en temps de trajet ce que ses clients du centre gagnent au pied de
 leurs immeubles.
