@@ -29,8 +29,8 @@ demander au batelier ce qu'il a vu.
 
 En 1612, Tokugawa Hidetada porte le titre de shogun depuis sept ans. Son père
 Ieyasu, vainqueur de Sekigahara en 1600, exerce encore une part décisive du
-pouvoir. Les Toyotomi tiennent le château d'Osaka. Les Hosokawa, installés à
-Kokura sous Tadaoki, gardent les approches du détroit qui sépare l'ouest de
+pouvoir. Les Toyotomi tiennent le château d'Osaka. Depuis Kokura, en Buzen, les
+Hosokawa de Tadaoki gardent les approches du détroit qui sépare l'ouest de
 Honshū du nord de Kyūshū. Un guerrier de passage y trouve des officiers
 capables de lui recommander un emploi et des maisons qui ont intérêt à
 connaître ses protecteurs avant de l'embaucher.
@@ -172,13 +172,13 @@ leçons ailleurs et cesse de lui apporter du charbon.
 ## Le fils d'un vassal cherche une place
 
 Le père de ce garçon est assez fortuné pour envoyer son fils quelque temps à
-Edo. Il doit payer l'entretien du jeune homme et obtenir que quelqu'un se
-porte garant de sa conduite. L'argent fait vivre une école et la
-recommandation permet d'en sortir muni d'un certificat. Le nom de Musashi,
+Edo, l'actuelle Tokyo. Il doit payer l'entretien du jeune homme et obtenir
+que quelqu'un se porte garant de sa conduite. L'argent fait vivre une école
+et la recommandation permet d'en sortir muni d'un certificat. Le nom de Musashi,
 toujours connu de quelques hommes qui ont voyagé, ne garantit ni l'un ni
-l'autre. Dans les milieux liés au shogunat, les traditions Yagyū et Ittō-ryū
-procurent déjà des attaches que la mémoire d'une rencontre à Kokura est
-incapable de procurer.
+l'autre. Dans les milieux liés au shogunat, le Yagyū Shinkage-ryū et l'Ittō-ryū
+ouvrent déjà des portes que le souvenir d'une rencontre à Kokura laisse
+fermées.
 
 Yagyū Munenori enseigne au sommet de la hiérarchie. Les maîtres de la
 tradition Ittō-ryū disposent de leurs propres protections, de leurs rapports
