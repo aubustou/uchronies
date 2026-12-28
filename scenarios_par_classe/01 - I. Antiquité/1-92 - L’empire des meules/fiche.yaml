@@ -35,8 +35,8 @@ notes_conception: >-
   aussi bien renforcer les grands propriétaires et libérer des esclaves pour
   d’autres travaux. **Qui possède la chute d’eau finit par contrôler le pain.**
 publication:
-  format: premisse
-  statut: a_developper
+  format: scenario
+  statut: publie
   niveau_editorial: atelier
   mise_en_avant: false
 classement:
@@ -55,6 +55,26 @@ entites:
   personnages:
     - vitruve
     - auguste
+  organisations:
+    - empire-romain
+    - administration-imperiale-romaine
+    - armee-romaine
+    - senat-romain
+    - sanctuaire-federal-des-trois-gaules
+  lieux:
+    - rome-ville
+    - tibre
+    - hispanie
+    - tarragone
+    - gaule
+    - lyon
+    - rhone
+    - saone
+    - yzeron-riviere
+    - rhin
+    - arles
+  lieux_libres:
+    - Levée de l’Yzeron
 relations:
   variantes: []
   scenarios_apparentes: []
