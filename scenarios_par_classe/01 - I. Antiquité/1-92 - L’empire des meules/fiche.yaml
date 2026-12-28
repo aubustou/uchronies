@@ -3,27 +3,31 @@ numero: "1-92"
 slug: lempire-des-meules
 titre: L’empire des meules
 resume: >-
-  Vers 25 av. J.-C., Vitruve convainc Auguste de financer un réseau de moulins
-  à eau pour les garnisons et les colonies. La meunerie hydraulique devient
-  une infrastructure impériale : le contrôle des cours d’eau concentre la
-  production de farine et le pouvoir sur le pain.
-date_divergence: '-0025'
-precision_date: annee
+  Le 1er décembre 25 av. J.-C., Vitruve reçoit à Rome l’accord d’Auguste pour
+  équiper garnisons et colonies de moulins à eau. En Gaule, ces marchés
+  réorganisent le ravitaillement et donnent aux détenteurs des baux et des
+  prises d’eau le pouvoir de fixer qui fait moudre son grain en premier.
+date_divergence: '-0025-12-01'
+precision_date: jour
 lieux_divergence:
   - nom: Rome, Empire romain
-    latitude: 41.9
-    longitude: 12.5
+    latitude: 41.90036
+    longitude: 12.49575
 source_idee:
   type: originale
   auteur: moi
 premisse_complete: >-
-  Vers 25 av. J.-C., à Rome, l’architecte et ingénieur Vitruve, qui décrit
-  dans son traité *De architectura* des moulins à eau capables de moudre le
-  grain grâce à un mécanisme d’engrenages, convainc Auguste de financer leur
-  installation systématique pour approvisionner les garnisons et les colonies
-  romaines. Chargé d’organiser ce programme, il forme des équipes de
-  constructeurs et d’entretien, faisant de la meunerie hydraulique une
-  infrastructure de l’expansion impériale.
+  Aux calendes de décembre 25 av. J.-C., Vitruve reçoit à Rome une lettre
+  d’Auguste qui approuve un marché de mouture hydraulique. Les entrepreneurs
+  reçoivent le terrain et le bois, peuvent moudre pour les particuliers et
+  sont payés par le commanditaire pour le grain qu’ils lui rendent en farine.
+  Vitruve organise les premiers chantiers et la formation des équipes pour
+  les garnisons et les colonies. Sur le Rhin, les dépôts permanents économisent
+  du travail de mouture tout en gardant du grain et des meules à bras. Près de
+  Lugdunum, la Levée de l’Yzeron attire chemins, greniers et fournils. En 62,
+  quand le débit baisse et que le grain arrive en retard, la priorité du camp
+  oblige la colonie à payer le transport d’une partie du grain des boulangers
+  vers un moulin de secours.
 notes_conception: >-
   Vitruve décrit réellement ce mécanisme : la divergence porte sur la
   décision politique de le diffuser et d’en organiser l’exploitation. Suivre
@@ -51,10 +55,38 @@ classement:
     - institutionnelle
   tonalites:
     - ambigue
+editorial:
+  question_centrale: >-
+    Qui décide de l’ordre dans lequel on moud le grain lorsque soldats,
+    boulangers et riverains dépendent du même cours d’eau ?
+  singularite: >-
+    De la lettre d’Auguste aux comptes d’un four de Lugdunum, le récit suit
+    plusieurs générations d’artisans et de boulangères. L’entretien des roues,
+    l’apprentissage et les baux font durer la commande initiale et déplacent
+    le pouvoir vers ceux qui peuvent réserver ou refuser une heure de mouture.
+  conflit_structurant: >-
+    Les commandes militaires aident à financer les moulins et donnent priorité
+    aux garnisons. Quand le débit baisse, les boulangers défendent leur tour,
+    les riverains leur accès à l’eau et le concessionnaire ses heures de recette.
+  motifs:
+    - idee-devenue-institution
+    - empire-des-flux
 entites:
   personnages:
     - vitruve
     - auguste
+    - lucius-vibius-entrepreneur-romain
+    - lucius-vibius-philon
+    - vibia-prima
+    - lucius-fils-de-vibia-prima
+    - vibia-secunda
+    - sextus-atilius
+    - matugenos-de-lyzeron
+    - titus-tettius
+    - eros-de-la-levee
+  personnages_libres:
+    - Atrectus
+    - Blanda
   organisations:
     - empire-romain
     - administration-imperiale-romaine
