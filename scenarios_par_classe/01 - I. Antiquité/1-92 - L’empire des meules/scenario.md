@@ -542,7 +542,7 @@ qu’un négociant lui avancerait à condition de le prendre à son service. Luc
 et lui demande qui viendra tourner les pierres de secours pendant les jours où l’on
 ferme la prise principale. Il propose le prix que lui-même a payé autrefois, augmenté de
 l’apprentissage qu’il lui attribue. Eros demande alors le nom de l’homme à qui Lucius
-avait dû payer l’apprentissage de Philon. Le vieux charpentier le fait rentrer dans
+avait dû payer sa formation chez Philon. Le vieux charpentier le fait rentrer dans
 l’atelier. L’accord se fait plus tard, sur une somme versée et des journées de service
 dues. Eros garde les outils avec lesquels il est entré dans la maison. Les gabarits de
 certaines roues restent chez Lucius.
