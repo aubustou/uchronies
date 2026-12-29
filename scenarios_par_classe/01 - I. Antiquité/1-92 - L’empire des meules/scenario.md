@@ -209,7 +209,7 @@ inutilisable pour le détachement qui doit décamper demain.
 
 Sextus Atilius, chargé de recevoir le grain dans un dépôt du Rhin, fait tourner la roue
 après la dernière relève de garde. Il a besoin de deux hommes éveillés pour surveiller
-la trémie et évacuer la farine. Il en rend huit à leur centurion pour une livraison
+la trémie et évacuer la farine. Sur les dix hommes du poste, il en rend huit à leur centurion pour une livraison
 donnée. Le centurion emploie les huit à porter du bois pour l’enceinte. Au retour, ils
 doivent encore moudre une petite ration pour les hommes d’un poste éloigné auquel les
 sacs de farine n’arrivent pas.
@@ -599,7 +599,7 @@ La nouvelle remonte par les marchands jusqu’à Arles. Ils se disputent quelque
 chargements et changent la destination d’un grain qui devait remonter le Rhône. Certains
 veulent vendre de la farine contre argent sans attendre la prochaine livraison. D’autres
 font remettre en sacs le blé qu’ils ont déjà payé pour une mouture et laissent cette
-heure de roue vide. Le rendement des moulins peut faire baisser le prix de façon. Il
+heure de roue vide. Le rendement des moulins peut faire baisser le prix. Il
 reste suspendu à l’arrivée des grains, à la qualité de la moisson et aux contrats qui
 décident de la direction d’un bateau.
 

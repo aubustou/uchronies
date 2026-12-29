@@ -81,12 +81,12 @@ entites:
     - lucius-fils-de-vibia-prima
     - vibia-secunda
     - sextus-atilius
+    - atrectus
     - matugenos-de-lyzeron
     - titus-tettius
     - eros-de-la-levee
-  personnages_libres:
-    - Atrectus
-    - Blanda
+    - blanda
+  personnages_libres: []
   organisations:
     - empire-romain
     - administration-imperiale-romaine
